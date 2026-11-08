@@ -31,6 +31,7 @@ related:
   - One Circle for the Bear
   - Mirel Fairproof
   - Valhop Board Variants
+  - Balo Pouch
 themes:
   - street game
   - play
@@ -158,4 +159,4 @@ The sayings borrow gently from familiar animals: the choir-frogs' rehearsed call
 
 The sun on the board and the side names **Team Sun** and **Team Moon** are the game's own marks and names. They make no claim about the sky or about any celestial body. *Valhop* and *the Hare* name only this game. *Hare-kind* in Nauw Market Slang is the older Softlane omen word, a cousin joke and not another name for the game. The wolf silhouette is a general wolf and is not linked to any canon pack. Artifact: [`Valhop Board`](../artifacts/valhop-board.md). Plate: [`Plate of the Valhop Board`](../artworks/plate-of-the-valhop-board.md).
 
-See also: how the game grew from a waystation dice toss, [`Valhop Origins and Spread`](../cultures/valhop-origins-and-spread.md) and the legend [`The Last Fruit at Seven`](../myths/the-last-fruit-at-seven.md); when crowds play, [`Valhop Gathering Days`](../cultures/valhop-gathering-days.md); the bets some onlookers place beside the board, which leave the street game itself unstaked, [`Valhop Side Wagers`](../cultures/valhop-side-wagers.md); a story, [`One Circle for the Bear`](../stories/one-circle-for-the-bear.md); the maker of the standard board, whose blocks follow these rules down to the cat being one gouge-width smaller than the wolf, [`Mirel Fairproof`](../inhabitants/mirel-fairproof.md); boards other than the standard one, all played by these same rules, [`Valhop Board Variants`](../artifacts/valhop-board-variants.md).
+See also: how the game grew from a waystation dice toss, [`Valhop Origins and Spread`](../cultures/valhop-origins-and-spread.md) and the legend [`The Last Fruit at Seven`](../myths/the-last-fruit-at-seven.md); when crowds play, [`Valhop Gathering Days`](../cultures/valhop-gathering-days.md); the bets some onlookers place beside the board, which leave the street game itself unstaked, [`Valhop Side Wagers`](../cultures/valhop-side-wagers.md); a story, [`One Circle for the Bear`](../stories/one-circle-for-the-bear.md); the maker of the standard board, whose blocks follow these rules down to the cat being one gouge-width smaller than the wolf, [`Mirel Fairproof`](../inhabitants/mirel-fairproof.md); boards other than the standard one, all played by these same rules, [`Valhop Board Variants`](../artifacts/valhop-board-variants.md); the common leather pouch many players carry their board and die in, which is never part of play and never a stake, [`Balo Pouch`](../artifacts/balo-pouch.md).

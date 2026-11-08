@@ -32,6 +32,7 @@ related:
   - Softlane Hares
   - F432 Domestic and Play
   - One Circle for the Bear
+  - Balo Pouch
 themes:
   - board-maker
   - block-cutting
@@ -107,6 +108,7 @@ The frog's block is the widest on the sheet, the moth's a little smaller, then t
 - **The maker's mark.** Because the face is the common face and the back belongs to the owner, she prints her mark on neither. Instead, a small square holding **three diagonal strokes**, a scrap of the hare's hatching, is **blind-pressed** without ink into the lower-left corner notch beside the little star, where it shows only when light slants across the sheet. The same mark is inked on the pouch flap. Players tilt a strange board toward a lamp to "find the hare's thumbprint," and that is how a Fairproof is told from a copy.
 - **Two runs, one face.** Most of what hangs on her drying lines is the kraft run: pale unbleached kraft, the cheap board, the one most people buy and most children learn on. A smaller cloth run is printed from the same blocks for people who would rather pay more. She proofs, folds, ties, and blind-presses both the same way, and will not say which is better. "Same face," she says. "One of them costs more to spill on."
 - **Worn boards welcome.** People bring her kraft boards gone soft as old letters: white-cracked at every fold, corners rounded, tea-ringed, taped and stitched along the gap, the ink faded to a ghost of a bear. She is quietly prouder of these than of anything on her drying lines. She tilts each one toward the lamp to find the hare's thumbprint, checks the hatching, and offers to print a fresh one at the kraft price. She never insists, and first-board keepers nearly always say no, which she expects. "Keep it," she tells them. "It has better luck than anything I print. I only made the paper." A jar of gummed paper strips sits by her door for exactly these customers, free for the taking.
+- **No leather.** Customers often ask whether she sells Balos, the common leather carry pouch. She does not, and says she never will: "I cut paper. Leather has opinions." She sends them to the stalls under the Shade Cloth, and she does admit that a Fairproof folded properly into a pocket square fits a Balo "as if somebody measured," which somebody did (see [`Balo Pouch`](../artifacts/balo-pouch.md)).
 - **No edge on her own lines.** At the back bench, Lineborn are often asked to "give it the edge" on a close 80% call. Mirel always declines when the board is one of hers. "I cut that line. I'm not neutral about it."
 
 ### The rivalry with Secondfire

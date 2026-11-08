@@ -28,6 +28,7 @@ related:
   - Eastbound Fruit Road
   - Driftfall Piers
   - F432 Domestic and Play
+  - Balo Pouch
 themes:
   - street game
   - folding board
@@ -83,6 +84,8 @@ The standard comes in two runs from the same blocks. The **kraft run**, on pale 
 Material shows up a little by region. On the Verdant Choir Meadows, where the hush prefers a board that does not crackle, more players than elsewhere save for a cloth board, and a kraft board on the meadow is laid on a folded coat to quiet it. At Kiln Laughter Yard, paper boards brown faster on the warm stones, and nobody minds.
 
 Kraft boards are the ones folded down into a palm-sized pocket square for daily carry, the pouch left at home (see Valhop Board), and they are the ones that age most visibly: soft and wrinkled, cracked into white lines at every fold, corners rounded, pebble-smudged, ringed with tea and fruit juice, patched with gummed paper tape or stitched along the gap, the ink faded to charcoal. A worn kraft board is **not a variant**. It is the same standard face, it settles a close call as well as a fresh one, and when two standards meet at a bench, politeness often lets the older one be unfolded.
+
+Many owners carry their pocket square, or a quarter-board after its single fold, in a **Balo Pouch**: a small leather pouch of a common pattern, sold by market leather-workers, with the owner's die strapped to the outside. A Balo changes nothing about the board inside it, so it is a way of carrying the game, not a variant. Cloth bags sewn at home, old tins, and plain coat pockets do the same job (see [`Balo Pouch`](balo-pouch.md)).
 
 Some players hold that their **first board** is lucky for them. They will not replace it, only patch it, and a few carry it folded beside a newer board they actually play on. Benches treat this as a personal habit, not a variant and not a rule.
 

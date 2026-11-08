@@ -29,6 +29,7 @@ related:
   - Mirel Fairproof
   - Valhop Board Variants
   - Softfruit Table Hall
+  - Balo Pouch
 themes:
   - street game
   - folding board
@@ -90,6 +91,8 @@ A small pouch of cloth, leather, or woven fiber goes with each board. It holds:
 
 The second player brings their own die and score rock. That is why so many people in Nauw, Wabet, and Sorel carry one die and one slightly sticky rock in a pocket even when they own no board.
 
+The pouch a board is sold in is plain. Many players later buy a leather carry pouch from a market leather-worker as well. The most common pattern is the [`Balo Pouch`](balo-pouch.md), with an angled flap, brass studs, and a strap on the outside that holds the owner's die. A pocket-square board or a quarter-board fits inside it, along with the pebble and the rock. It is one way of carrying a board among many, and no part of the game.
+
 ### Paper, cloth, and years of folding
 
 Most boards are **kraft paper**. The common run of the standard board is printed on pale, unbleached kraft, closer to cream than to brown, stout enough to take a deep-cut block and cheap enough that nobody thinks twice about owning one. **Cloth boards** carry the same face on plain undyed cloth. They are quieter under a die, they survive a spill better, and they cost more to buy. That is the whole of the difference. Nobody reads anything into which kind a player unfolds: a cloth board is a board someone paid a little more for, or was given.
@@ -118,4 +121,4 @@ Care is simple. Keep the sheet dry, or at least drier than the tea. Re-wax the s
 
 Rules: [`Valhop rules`](../rules/valhop-rules.md). Plate: [`Plate of the Valhop Board`](../artworks/plate-of-the-valhop-board.md). The sun, the crescent, and the side names Team Sun and Team Moon belong to the game only; they make no statement about the sky. The wolf silhouette is a general wolf, not a canon pack.
 
-See also: the board as the last stage of the game's growth, [`Valhop Origins and Spread`](../cultures/valhop-origins-and-spread.md); festivals and waits where boards come out in rows, [`Valhop Gathering Days`](../cultures/valhop-gathering-days.md); side bets, which are placed beside a board and never on it, [`Valhop Side Wagers`](../cultures/valhop-side-wagers.md); a marked back in [`One Circle for the Bear`](../stories/one-circle-for-the-bear.md); the maker of the standard board, [`Mirel Fairproof`](../inhabitants/mirel-fairproof.md); other kinds of board, [`Valhop Board Variants`](valhop-board-variants.md).
+See also: the board as the last stage of the game's growth, [`Valhop Origins and Spread`](../cultures/valhop-origins-and-spread.md); festivals and waits where boards come out in rows, [`Valhop Gathering Days`](../cultures/valhop-gathering-days.md); side bets, which are placed beside a board and never on it, [`Valhop Side Wagers`](../cultures/valhop-side-wagers.md); a marked back in [`One Circle for the Bear`](../stories/one-circle-for-the-bear.md); the maker of the standard board, [`Mirel Fairproof`](../inhabitants/mirel-fairproof.md); other kinds of board, [`Valhop Board Variants`](valhop-board-variants.md); the common leather carry pouch, [`Balo Pouch`](balo-pouch.md).
