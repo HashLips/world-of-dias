@@ -69,4 +69,6 @@ The Resonant Houses embody **grand, structured power** in the saga: the weight o
 
 Not every house is named in current canon. Future entries may add individual houses when artworks or stories require them.
 
-**Pillar exemplar (Factions):** file-and-stabilize worldview—echoes as something to classify before the realm panics. Stance map: [`cultures/echo-interpretation-stances.md`](../cultures/echo-interpretation-stances.md). Faction card: [`cultures/resonant-houses-faction-card.md`](../cultures/resonant-houses-faction-card.md). Org hub: [`Organizations of Dias`](../world/organizations-of-dias.md).
+**Pillar exemplar (Factions):** file-and-stabilize worldview—echoes as something to classify before the realm panics. Stance map: [`cultures/echo-interpretation-stances.md`](../cultures/echo-interpretation-stances.md). Institution card: [`cultures/resonant-houses-institution-card.md`](../cultures/resonant-houses-institution-card.md). Org hub: [`Organizations of Dias`](../world/organizations-of-dias.md).
+
+Terminology: "Factions" above uses the older sense of an institution or pressure group. The Houses are a **mixed institution**, not a frequency faction; their members come from every faction. See [Frequencies and Factions of Dias](../world/frequencies-and-factions-of-dias.md).

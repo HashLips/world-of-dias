@@ -95,6 +95,16 @@ Secondfire is proof-of-concept for “displacement is not the end.” It is also
 
 *The Exile Who Refused Second Beginning* is told carefully here—never as entertainment during Laughter Week. Kiln Walk Sketch is the settlement-level plate.
 
+## Factions Here
+
+Secondfire is a [Makers of the Unfinished](../cultures/makers-of-the-unfinished.md) kiln town inside Keeper country. Makers are primary, Keepers of the Last Warmth secondary, and [unknown factions](../world/unknown-factions-of-f432.md) arrivals keep pockets. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Everyday faction life:** Maker apprentices build the Kilnway's rest-sheds under [Oska Ennever](../inhabitants/oska-ennever.md). The town keeps [the Week of Open Seams](../cultures/the-week-of-open-seams.md), makes [Clean-Undo Joints](../artifacts/clean-undo-joints.md), and marks its ground with [open-ring cairns](../symbols/open-ring-cairns.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Hearthvale](hearthvale.md): Alwen Rusk, Second-Beginning Keeper of the Hearth Compact, a Keeper by adoption.
+
+**Roads here:** [The Kilnway](the-kilnway.md) (Makers, Hearthvale to Secondfire). See [Roads of F432](../world/roads-of-f432.md).
+
 ## Notes
 
 Warm reconstruction saga space south of Long Gate without replaying the crossing chapter.

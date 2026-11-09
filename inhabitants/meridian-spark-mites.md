@@ -2,6 +2,7 @@
 category: inhabitant
 name: Meridian Spark-Mites
 region: Aurel Meridian
+origin_frequency: F200
 culture:
 related:
   - Aurel Meridian

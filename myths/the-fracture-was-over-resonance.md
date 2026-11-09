@@ -29,3 +29,5 @@ They say the Prime Realm learned itself too well. Every thought, every footstep,
 ## Notes
 
 Often paired with the belief that the Prime Realm could return if the Frequencies ever fall back into one shared harmony.
+
+That hope is one voice among many in the factions' shared dream of making Dias whole. Whether any return is possible stays unknown. See [Preservation and Reunification of Dias](../world/preservation-and-reunification-of-dias.md).

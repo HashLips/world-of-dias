@@ -1,6 +1,7 @@
 ---
 category: phenomenon
 name: Soft-Ray Breath Pulse
+origin_frequency: F200
 region: Aurel Meridian
 culture:
 related:

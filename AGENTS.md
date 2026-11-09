@@ -19,6 +19,42 @@ Any agent that creates or edits lore must:
 
 Always-on reminder: [`.cursor/rules/dias-contributor.mdc`](.cursor/rules/dias-contributor.mdc).
 
+## Frequencies, factions and origin (required, owner direction 2026-11-09)
+
+- **A faction is a frequency's people living as a community in F432.** F432 is the hub and consists mainly of the native Stewards of the Living Ground, the frequency factions and unknown factions. Read [`world/frequencies-and-factions-of-dias.md`](world/frequencies-and-factions-of-dias.md) before writing peoples, cultures or F432 stories.
+- **Every new lore entry carries `origin_frequency`.** Allowed values: `F432`, `F200`, `F500`, `F960`, `F120`, `F380`, `F610`, `F840`, `unknown`, `disputed`, `not_applicable`. Use `not_applicable` for mixed overviews, regions, institutions and sagas. Use `unknown` or `disputed` rather than guessing.
+- **New stories consider factions without forcing them:** which faction communities are present in the scene, how the shared dream of making Dias whole touches the characters (if at all), and whether the F500 presence ([`The Unweaving`](world/the-unweaving-of-f500.md)) is felt. Use it sparingly and keep it mysterious.
+- **`faction` field (people only, optional):** usually matches origin, but may differ **by adoption**, for example `faction: Keepers of the Last Warmth (by adoption)`. Race and `origin_frequency` never change. See Joining a faction in the frequencies entry.
+- Institutions (Resonant Houses, Nauw Concord, Valorian Operators, Freebands and others) are **mixed**, and factions are **communities**. Do not make an institution a faction's government.
+- **Home territories:** check [`world/f432-faction-distribution-of-dias.md`](world/f432-faction-distribution-of-dias.md) and the [territories map](artworks/f432-faction-territories-map.md) before placing a faction. Veloria holds every faction; Long Gate is unowned but shared (Witnesses at the north mouth, Keepers at the south); Westfold is unowned; Averra and Aumere are unknown.
+- **Keep these open:** what "whole" means (restore the Prime or make a new whole), how the lineages first came to F432, and what the Unweaving is. The Unweaving is felt, not seen: no villain speeches, armies or fortresses. Communities are large and F432-born; new crossings stay rare.
+- **Never infer `origin_frequency` from looks.** Set it only from what the text states.
+
+## Faction check for every new entry (required, owner direction 2026-11-09)
+
+Dias has factions everywhere in F432. Before you write any new entry, answer these questions. "No faction", "unknown" and "shared" are good answers when they are true.
+
+1. **Faction:** does it belong to a faction, by origin or by adoption? Which one? Or is it no faction, unknown, or shared?
+2. **Origin:** what is its `origin_frequency`? Take it from the text only. Use `not_applicable` for regions, roads, overviews and institutions.
+3. **Place:** which region is it in, and which factions are prominent there? Check [`world/f432-faction-distribution-of-dias.md`](world/f432-faction-distribution-of-dias.md).
+4. **Leader:** who leads there? Check "Who Leads Where" in the same file.
+5. **Road:** is it on or near a famous road? Check [`world/roads-of-f432.md`](world/roads-of-f432.md).
+6. **Tension and hope:** does it touch a faction conflict ([`world/faction-relations-and-conflicts-of-dias.md`](world/faction-relations-and-conflicts-of-dias.md)) or the work of making Dias whole ([`world/preservation-and-reunification-of-dias.md`](world/preservation-and-reunification-of-dias.md))?
+7. **F500:** does it touch F500 or the Unweaving? Keep it as rumour. F500 has no faction.
+8. **Field:** is it a person? Then add `faction:` (for example `faction: Makers of the Unfinished` or `faction: Weavers of the Hearttide (by adoption)`). Do not use the field on places or things.
+9. **Links:** link the faction dossier, and where it helps, the faction's banner, the race plate, the region and the road.
+
+**References:** faction dossiers in `cultures/` (for example [`cultures/keepers-of-the-last-warmth.md`](cultures/keepers-of-the-last-warmth.md)); banners in [`artworks/faction-banners-of-f432.md`](artworks/faction-banners-of-f432.md); race plates in `artworks/` ([Humans](artworks/humans-race-plate.md), [Draftkin](artworks/draftkin-race-plate.md), [Ashkin](artworks/ashkin-race-plate.md), [Rhymekin](artworks/rhymekin-race-plate.md), [Tidehearts](artworks/tidehearts-race-plate.md), [Aurel-kind](artworks/aurel-kind-race-plate.md)); roads in [`world/roads-of-f432.md`](world/roads-of-f432.md); the [territories map](artworks/f432-faction-territories-map.md).
+
+**Faction guardrails (kept from the retired faction plan, 2026-11-09):**
+
+- **Canon comes first.** Never change a story's course, a character's motive or fate, or an established leader or institution to fit the factions. If something contradicts canon, stop and ask the owner.
+- **Ask the owner first** before you add a new flagship people (for example for the Readers of the Veil or any "not yet catalogued" lineage), a rule for children of mixed origin or any hybrid, a founding story or migration, a new route between frequencies, a change of regional leadership or borders, or a treaty, alliance or war. The same applies before turning a rumour into fact.
+- **Faction is not morality.** No faction is all good or all bad. Conflicts need a specific cause (money, records, safety, method, pride) and stay small: no open wars.
+- **Powers have limits and costs.** No one can cross between frequencies at will, and no inborn sense works as mind-reading, lie detection or prophecy.
+- **Flagship does not mean only.** Each faction includes more than its flagship people. The Stewards are seven native peoples, and ordinary native life stays central.
+- **Edit by hand.** No Python or bulk rewriting of lore. The dashboard build script is fine.
+
 ## Human docs agents should also read
 
 | File | Role |

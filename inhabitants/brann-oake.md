@@ -2,6 +2,7 @@
 category: inhabitant
 name: Brann Oake
 region: Driftfall
+origin_frequency: F432
 culture: Saltjaw Mine Safety Practices
 related:
   - The Island Saga

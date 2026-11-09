@@ -36,13 +36,15 @@ Background split vertical: pale cream left, burnt orange/terracotta right. Waist
 
 Asset reference: `assets/graceful-1.jpg`.
 
+**Rumour framing:** this plate shows F500 as F432 tellings imagine it. Talk of F500 residents and their customs is **rumour**. Entities do exist there, but F500 has **no faction** and stays mostly a mystery (see [the Unweaving](../world/the-unweaving-of-f500.md)).
+
 ## Real-World Role
 
 A frequency artifact plate: practice graceful pause at the color seam; do not perform fragility for attention.
 
 ## Lore Connection
 
-In F500, **Graceful** is a kept composure form. Periwinkle skin-tone in the plate is frequency-body talk, not an Earth race label. Cream/orange split is the boundary of two hours or two rooms. Wonder is soft strength. Dias name.
+Tellings say that in F500, **Graceful** is a kept composure form. Periwinkle skin-tone in the plate is frequency-body talk, not an Earth race label. Cream/orange split is the boundary of two hours or two rooms. Wonder is soft strength. Dias name.
 
 ## Notes
 

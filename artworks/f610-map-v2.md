@@ -53,3 +53,5 @@ Prior pass: [*F610 Map*](f610-map.md) (`assets/f610-map.jpg`). Soft limit: revea
 ## Notes
 
 Anti-stare manners still apply; looking ends.
+
+In F432, F610's people are a small faction, the [Readers of the Veil](../cultures/readers-of-the-veil.md), with no home territory of their own. This chart shows the home realm. See [Frequencies and Factions of Dias](../world/frequencies-and-factions-of-dias.md).

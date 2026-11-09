@@ -2,8 +2,11 @@
 category: inhabitant
 name: Sella Orrow
 region: Wabet
+origin_frequency: F432
+faction: Stewards of the Living Ground
 culture:
 related:
+  - Stewards of the Living Ground
   - The Vitrin Saga
   - The Mix Orchard
   - Orrow House
@@ -51,3 +54,5 @@ The grower. She catches Dain because cloth still smells like her stew and a cuff
 ## Notes
 
 Do not leave her erased. Do not publish her recipe. Edges may stay faded. That is a mark, not a deletion.
+
+Faction: Sella is a Steward ([Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md), F432), a farmer of rural Wabet near the Lent Strip, which is Steward country with Keeper hearths among the farms. Vitrin is her own mixing, not a faction craft.

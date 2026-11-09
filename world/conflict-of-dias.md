@@ -60,6 +60,8 @@ This section stacks **dry wood**. Sagas may ignite; we do not complete the burn 
 
 Faction stakes: [`Organizations of Dias`](organizations-of-dias.md). Pressures list: [`Slow Dark Initiatives`](../cultures/slow-dark-initiatives.md).
 
+Organizations above are institutions. Quarrels between frequency communities (factions in the current sense) are covered in [Faction Relations and Conflicts of Dias](faction-relations-and-conflicts-of-dias.md); there are no faction wars.
+
 ## Happiness zones (threatened, not consumed)
 
 Softfruit Hall · Ringwash · Coral Strand · Verdant choir evenings · Claimscar kettle peace · Hollowmere loft songs · Good Trade still hours · Calareth few-beds rest · Unclaimed breakfast ledges

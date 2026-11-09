@@ -2,8 +2,11 @@
 category: inhabitant
 name: Orrin Veld
 region: Calibration Row
+origin_frequency: F432
+faction: Stewards of the Living Ground
 culture:
 related:
+  - Stewards of the Living Ground
   - Calibration Row
   - Veloria City
   - Valorian Operators
@@ -82,3 +85,5 @@ Carries the science-led third saga: method beside Harmonic gift and Lumen hunger
 ## Notes
 
 Path: [`CALIBRATION-SAGA-PATH.md`](../CALIBRATION-SAGA-PATH.md). Spine: [`world/the-calibration-saga.md`](../world/the-calibration-saga.md). Echoform: [`the-caliburn.md`](the-caliburn.md).
+
+Faction: Orrin is one of the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) (F432). Calibration Row's benches belong mostly to Steward Kharad craft circles, and his rented alcove sits on Maker ground beside Seeker scientists, but he belongs to no circle of theirs. He is a Steward who chose method, not a Seeker.

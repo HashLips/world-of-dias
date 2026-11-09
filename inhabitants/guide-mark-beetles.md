@@ -2,6 +2,7 @@
 category: inhabitant
 name: Guide-Mark Beetles
 region: F960 (frequency realm)
+origin_frequency: F960
 culture:
 related:
   - F960 (frequency realm)

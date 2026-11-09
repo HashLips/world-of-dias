@@ -11,6 +11,8 @@ related:
   - F200 (frequency realm)
   - F432 (frequency realm)
   - The Unraveled
+  - The Unweaving
+  - Vorrith Kael
   - The Distant Companies
   - Distant lumen-abyss bleed
   - Partial Harmonic Index fragment
@@ -68,6 +70,7 @@ There is said to be **no single “there” in F500** in the way other realms ha
 
 **Inhabitants (reputation only)**  
 Stories acknowledge **whispers of inhabitants in the deep absence**, but **no culture agrees on proof**. These rumors are often grouped under the epithet **The Unraveled**—a name used in fear more than in taxonomy.
+Entities do exist in F500, so the band has residents of a sort, and [Vorrith Kael](../inhabitants/vorrith-kael.md) is said to have come through it before reaching F432 (his home band stays disputed). Everything else about them is rumour: they form **no faction**, and F500 stays mostly a mystery to everyone ([The Unweaving of F500](../world/the-unweaving-of-f500.md)).
 
 ## Lore
 
@@ -80,6 +83,8 @@ Diplomatic and scholarly records across F432 rarely treat F500 as a place to **v
 ### Awareness in F432
 
 F432’s hold on F500 is **almost entirely indirect**: **tavern myths**, **sealed-ledger gossip**, **bleed-cold weather** that refuses a clean forecast, and **rumors of the Unraveled** that **no court will verify**. That leaves F500 **present in mood and language** while **absent from treaty tables**—a frequency you can **fear and name** without being able to **negotiate with it** the way you negotiate a neighbor region.
+
+F500 has **no faction** in F432. Every faction does sense **the Unweaving**, a presence felt behind F500's nothing that does not want Dias made whole. That it is sensed is shared; what it is, and whether it has anything to do with the Unraveled, stays open ([The Unweaving of F500](../world/the-unweaving-of-f500.md)).
 
 ## Stories or Depictions
 

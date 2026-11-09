@@ -1,6 +1,7 @@
 ---
 category: artifact
 name: Scaffold Persistence Peg
+origin_frequency: F960
 artifact_type: unfinished persistence peg
 region: Unfinished Scaffold Mile
 culture:

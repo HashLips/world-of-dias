@@ -2,6 +2,7 @@
 category: artwork
 name: Tv
 region: Kindle Spur Rest Nook
+origin_frequency: F840
 culture:
 related:
   - Tv

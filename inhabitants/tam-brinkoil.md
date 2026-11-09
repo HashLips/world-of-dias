@@ -2,8 +2,11 @@
 category: inhabitant
 name: Tam Brinkoil
 region: Calibration Row
+origin_frequency: F432
+faction: Stewards of the Living Ground
 culture:
 related:
+  - Stewards of the Living Ground
   - The Calibration Saga
   - Orrin Veld
   - Spectrum Frame
@@ -60,3 +63,5 @@ Comedy foil and emotional witness across all three movements. Keeps the science 
 ## Notes
 
 Not Brink as in Calen Brink’s blood plot—name echo only if readers notice. Path-spanning apprentice for the Calibration Saga.
+
+Faction: Tam is a Steward ([Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md), F432), a Row apprentice from the Steward craft lanes. "Unfinished character" is fond Row slang, not a sign that he is one of the Makers of the Unfinished.

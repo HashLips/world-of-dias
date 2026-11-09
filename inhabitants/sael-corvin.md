@@ -2,8 +2,11 @@
 category: inhabitant
 name: Sael Corvin
 region: Averra Isle
+origin_frequency: F432
+faction: Stewards of the Living Ground
 culture:
 related:
+  - Stewards of the Living Ground
   - Averra Isle
   - Golden Teer (Sael Corvin Portrait)
   - Quiet Cloister
@@ -45,3 +48,5 @@ Sael represents controlled memory and the moral tension between preservation and
 Golden tears are frequently interpreted as signs of memory-fracture events.
 
 Saga canon: releases one harmonic census leaf to Calen Brink while withholding bulk archives—[`stories/veil-of-averra.md`](../stories/veil-of-averra.md). Moral stance remains ambiguous.
+
+Faction context: "Veil Keeper" is an Averra office. It is not membership of the [Readers of the Veil](../cultures/readers-of-the-veil.md) or of the [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md). Sael is Veyrin, of the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md); any Readers link to Averra is rumour only.

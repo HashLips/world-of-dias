@@ -2,6 +2,7 @@
 category: inhabitant
 name: Ember Quiet Glow-Ants
 region: F840 (frequency realm)
+origin_frequency: F840
 culture:
 related:
   - F840 (frequency realm)

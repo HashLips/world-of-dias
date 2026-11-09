@@ -2,6 +2,7 @@
 category: inhabitant
 name: Hadrin Stell
 region: Nauw
+origin_frequency: F432
 culture: Bleed Weather Ward
 related:
   - The Island Saga

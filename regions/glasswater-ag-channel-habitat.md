@@ -54,6 +54,12 @@ Habitat under Ecosystems and Habitats of Dias. Nesting under Glasswater Fields.
 
 Mirror Lull lore and Child Who Inherited a Tube both drink from this habitat.
 
+## Factions Here
+
+This habitat is Steward farm country: the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) are primary. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Glasswater Fields](glasswater-fields.md): Leora Finn, Harvest Warden of the Field Circles, a Steward.
+
 ## Notes
 
 Safe (watchful) with company; infrastructure is part of the living system.

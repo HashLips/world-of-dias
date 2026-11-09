@@ -2,6 +2,11 @@
 category: world
 name: Peoples of Dias
 related:
+  - Ashkin
+  - Rhymekin
+  - Tidehearts
+  - Frequencies and Factions of Dias
+  - Unknown Factions of F432
   - Dias
   - F432 Major Races Compact
   - F432 Shared Table
@@ -51,6 +56,9 @@ Personhood in Dias is **practiced**, not granted by silhouette. A market stall, 
 | **F432 major races** | Humans, Axiomorphs, Veyrin, Lineborn, Kharad, Choirglass, Palewind Swarms | Everyday neighbors across Nauw / Wabet / Sorel — see [Major Races Compact](../cultures/f432-major-races-compact.md) |
 | **Energy-kind** | [Aurel-kind](../inhabitants/aurel-kind.md) and Meridian kin | Bright-spine persons of F200; visit F432 as rare guests more often than settlers |
 | **Process-kind** | [Draftkin](../inhabitants/draftkin.md) | F960 citizens; revisable form, stable accountability |
+| **Recovery-kind** | [Ashkin](../inhabitants/ashkin.md) | F840 people; banked warmth, slow thorough healing; core of the Keepers of the Last Warmth |
+| **Recurrence-kind** | [Rhymekin](../inhabitants/rhymekin.md) | F120 people; difference sense, after-line; core of the Witnesses of Recurrence |
+| **Affect-attuned kind** | [Tidehearts](../inhabitants/tidehearts.md) | F380 people; tide-lines, consenting holds; core of the Weavers of the Hearttide |
 | **Echoforms (class)** | [Echoforms](../inhabitants/echoforms.md) | Emergent from accumulated resonance; personhood case-by-case—some kin, some hazard, some rumor |
 | **Minority / migrant pockets** | Unindexed races, rotating enclaves | High-contact F432 assumes more kinds than the seven |
 
@@ -77,6 +85,25 @@ Majority impression should stay: **people you’d love to meet**.
 | Palewind Swarms | rim winds, canopy air, fleet veils | One person, many motes—law treats continuity |
 
 ---
+
+## Factions of F432 (owner direction 2026-11-09)
+
+In F432 these peoples live as **factions**, large and established frequency communities (see [Frequencies and Factions of Dias](frequencies-and-factions-of-dias.md)). The "rare guests" wording above describes newcomers who cross from a home band, and they stay rare. The F432-born communities are big.
+
+| Faction | Origin | Flagship people (and other members) | Heartlands |
+| --- | --- | --- | --- |
+| [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) | F432 (native) | Humans, with Axiomorphs, Veyrin, Lineborn, Kharad, Choirglass, Palewind Swarms | Everywhere; the largest |
+| [Makers of the Unfinished](../cultures/makers-of-the-unfinished.md) | F960 | Draftkin | Sorel yards, Veloria workshops |
+| [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md) | F840 | Ashkin | Sorel (Hearthvale), Wabet valleys |
+| [Witnesses of Recurrence](../cultures/witnesses-of-recurrence.md) | F120 | Rhymekin | Nauw record rooms and tolls, Veloria archives |
+| [Weavers of the Hearttide](../cultures/weavers-of-the-hearttide.md) | F380 | Tidehearts | Wabet gathering grounds, Nauw shared tables |
+| [Seekers of Coherence](../cultures/seekers-of-coherence.md) | F200 | Aurel-kind | Veloria near the core |
+| [Readers of the Veil](../cultures/readers-of-the-veil.md) | F610 (minor) | No catalogued people | Veloria, Nauw pockets |
+| [Unknown factions](unknown-factions-of-f432.md) | unknown / disputed | Unindexed peoples, rotating enclaves | Ports, Sorel exile country |
+
+F500 has no faction. See [The Unweaving](the-unweaving-of-f500.md).
+
+The Heartlands column gives the broad picture. Named home territories (for example, Keepers in Aelwyn Canopy and Hearthvale, and Makers in Driftfall and Secondfire) are in [F432 Faction Distribution of Dias](f432-faction-distribution-of-dias.md), with the [F432 Faction Territories Map](../artworks/f432-faction-territories-map.md).
 
 ## Authoring rule
 

@@ -2,6 +2,7 @@
 category: artwork
 name: Suit Up
 region: F120 (frequency realm)
+origin_frequency: F120
 culture:
 related:
   - Suit Up

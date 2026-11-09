@@ -1,10 +1,11 @@
 ---
 category: inhabitant
 name: Rim-Rest Fireflies
-region: Rim Rest
+region: Rim-Rest
+origin_frequency: F432
 culture:
 related:
-  - Rim Rest
+  - Rim-Rest
   - Wabet
 themes:
   - insects
@@ -28,7 +29,7 @@ Beetle-fireflies, thumbnail sized. Pulse slow and calm. Children catch and relea
 
 ## Beliefs About Them
 
-Extinguishing a jared swarm for fun is scolded hard at Rim Rest.
+Extinguishing a jared swarm for fun is scolded hard at Rim-Rest.
 
 ## Narrative Role
 

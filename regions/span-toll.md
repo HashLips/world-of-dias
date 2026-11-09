@@ -55,6 +55,14 @@ Span Toll makes March law visible. Saga scenes can turn on a delayed crate, a fa
 
 ## Stories or Depictions
 
+## Factions Here
+
+Span Toll sits at the heart of the Witnesses' home area: the [Witnesses of Recurrence](../cultures/witnesses-of-recurrence.md) are primary, with Stewards secondary. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Brindle March](brindle-march.md): Bren Holloway, Road Marshal of the Marchbound Wardens, a Witness by adoption.
+
+**Roads here:** [The Ledger Road](the-ledger-road.md) (Witnesses, Veloria to the Long Gate); [Eastbound Fruit Road](eastbound-fruit-road.md) (Stewards, Wabet orchards to the Basin); [The Canopy Road](the-canopy-road.md) (Keepers, Aelwyn Canopy to Veloria). See [Roads of F432](../world/roads-of-f432.md).
+
 ## Notes
 
 Pins Brindle’s previously law-rich, place-poor geography.

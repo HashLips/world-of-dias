@@ -2,6 +2,7 @@
 category: artwork
 name: Hollow Stems, No Second Plant
 region: F120 (frequency realm)
+origin_frequency: F120
 culture:
 related:
   - Twice-Bell Reed

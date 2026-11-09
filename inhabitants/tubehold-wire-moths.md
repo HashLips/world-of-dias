@@ -2,6 +2,7 @@
 category: inhabitant
 name: Tubehold Wire-Moths
 region: Tubehold
+origin_frequency: F432
 culture:
 related:
   - Tubehold

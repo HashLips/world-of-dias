@@ -2,6 +2,7 @@
 category: artwork
 name: Construction Lines, Not Words
 region: The Unfinished
+origin_frequency: F960
 culture:
 related:
   - Sketchleaf

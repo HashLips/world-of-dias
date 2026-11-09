@@ -36,6 +36,8 @@ Directional maps alone fail. Travelers who treat F200 like a bright country beyo
 
 This is a soft limit cousin to “no subway”: understanding luminosity is not a ticket.
 
+"Indirectly" refers to the band itself. F432 also has a settled Aurel-kind community, the **Seekers of Coherence**, who keep F200 lineage and lore by tradition. Lineage lore is not a route either. See [Frequencies and Factions of Dias](../world/frequencies-and-factions-of-dias.md).
+
 ## Effect
 
 - Preserves F200’s structural clarity.

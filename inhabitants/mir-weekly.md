@@ -2,8 +2,11 @@
 category: inhabitant
 name: Mir Weekly
 region: Flagweek Strip
+origin_frequency: F432
+faction: Stewards of the Living Ground
 culture:
 related:
+  - Stewards of the Living Ground
   - Flagweek Strip
   - Flagweek Breakfast Rule
   - The Town That Changes Flags
@@ -45,3 +48,5 @@ Hearthvale calls Mir slippery. Driftfall calls Mir soft. Strip children call Mir
 Comic-dread border saga lead; allegiance as costume, care as constant.
 
 ## Notes
+
+Faction: Mir is Human, so one of the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md). Flagweek's two big communities are Makers and Keepers of the Last Warmth, so its mayor comes from neither, which suits someone who refuses permanent sides.

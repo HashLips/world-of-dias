@@ -1,6 +1,7 @@
 ---
 category: phenomenon
 name: Becoming-Draft Shimmer
+origin_frequency: F960
 region: Unfinished Scaffold Mile
 culture:
 related:

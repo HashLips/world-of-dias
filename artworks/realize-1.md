@@ -2,6 +2,7 @@
 category: artwork
 name: Realize
 region: F200 (frequency realm)
+origin_frequency: F200
 culture:
 related:
   - Realize

@@ -2,6 +2,7 @@
 category: inhabitant
 name: Jessa Quill
 region: Hollowmere
+origin_frequency: F432
 culture:
 related:
   - Hollowmere

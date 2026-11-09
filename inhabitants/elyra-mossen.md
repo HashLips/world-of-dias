@@ -2,8 +2,11 @@
 category: inhabitant
 name: Elyra Mossen
 region: Wabet
+origin_frequency: F432
+faction: Stewards of the Living Ground
 culture:
 related:
+  - Stewards of the Living Ground
   - Wabet
   - Aelwyn Canopy
   - Verdant Reach
@@ -47,3 +50,5 @@ Elyra represents restraint as power: governance that protects future habitabilit
 ## Notes
 
 Her authority is strongest where water access, harvest boundaries, and tribal passage rights intersect.
+
+Faction context: "First Keeper" heads Wabet's Keepers, the mixed stewardship institution, not the [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md) faction. Elyra is Human, of the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md).

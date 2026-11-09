@@ -1,6 +1,7 @@
 ---
 category: artifact
 name: Tangled
+origin_frequency: F432
 artifact_type: returnee dot-cloth
 region: F500 (frequency realm)
 culture:
@@ -42,3 +43,5 @@ Kept rolled in waystation chests on routes near F500 crossings, lent rather than
 ## Notes
 
 Culture- and religion-agnostic. Not medicine and not a ritual of any faith—just a counting cloth.
+
+The cloths are F432 waystation craft for returnees. Returnees' accounts of the null band, including talk of residents or entities met there, are **rumour**: F500 has residents of a sort but **no faction**, and its nature stays a mystery (see [the Unweaving](../world/the-unweaving-of-f500.md)).

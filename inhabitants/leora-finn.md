@@ -2,8 +2,11 @@
 category: inhabitant
 name: Leora Finn
 region: Glasswater Fields
+origin_frequency: F432
+faction: Stewards of the Living Ground
 culture:
 related:
+  - Stewards of the Living Ground
   - Glasswater Fields
   - Nauw
   - Flamingo 1 (Leora Finn Portrait)
@@ -43,3 +46,5 @@ Leora represents stabilizing stewardship where food security is treated as commu
 ## Notes
 
 Her public image emphasizes composure even under threat.
+
+Faction: Leora is Human, so one of the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md), the primary faction of the Glasswater Fields.

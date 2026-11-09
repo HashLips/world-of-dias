@@ -2,6 +2,7 @@
 category: flora
 name: Twice-Lane Moss
 region: The Returning Span
+origin_frequency: F120
 related:
   - The Returning Span
   - First Lane Milestone Rest

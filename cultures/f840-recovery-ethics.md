@@ -57,3 +57,5 @@ Selling “recovery tours” across cold gaps; sealing a hearth to punish a fact
 ## Notes
 
 Myth twin: [`The Warmth That Stayed`](../myths/the-warmth-that-stayed.md). Hub: [`Death and Legacy of Dias`](../world/death-and-legacy-of-dias.md).
+
+Faction note: in F432 these ethics are lived as well as borrowed. Hearthvale is the home country of the [Keepers of the Last Warmth](keepers-of-the-last-warmth.md), the large Ashkin-led faction, and many Keeper households keep Ember Keeper customs. Secondfire is a Maker kiln town inside Keeper country. "Punish a faction" above uses the word loosely for any group.

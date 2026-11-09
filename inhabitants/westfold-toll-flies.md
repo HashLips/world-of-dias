@@ -2,6 +2,7 @@
 category: inhabitant
 name: Westfold Toll Flies
 region: Westfold Toll
+origin_frequency: F432
 culture:
 related:
   - Westfold Toll

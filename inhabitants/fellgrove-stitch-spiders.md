@@ -2,6 +2,7 @@
 category: inhabitant
 name: Fellgrove Stitch-Spiders
 region: Fellgrove
+origin_frequency: F432
 culture:
 related:
   - Fellgrove

@@ -57,6 +57,8 @@ Organizations and cultures disagree about what echoes are and what should be don
 
 Existing groups such as the **Resonant Houses**, **Valorian Operators**, and **The Open Hand of Making** belong in this structure.
 
+Here "factions" is the older, everyday word for groups and stances. The frequency factions, the peoples of each frequency living in F432, are pillar 8. The Resonant Houses and Operators are mixed institutions. The Open Hand is an ethic that overlaps strongly with the Makers of the Unfinished; it is not their government.
+
 → [`cultures/echo-interpretation-stances.md`](cultures/echo-interpretation-stances.md)
 
 ### 7. A central mystery
@@ -66,6 +68,13 @@ Some questions should remain larger than any character and unanswered for a long
 **Frequency Zero** is a named open mystery: the theoretical absence of resonance. Cultures may disagree entirely about what it means. It is not explained here.
 
 → [`world/frequency-zero.md`](world/frequency-zero.md)
+
+
+### 8. Factions and the shared dream
+
+A frequency is a plane, and a **faction** is that frequency's people living as a community in **F432, the hub**. F432 consists mainly of the native **Stewards of the Living Ground**, large frequency factions (Makers of the Unfinished, Keepers of the Last Warmth, Witnesses of Recurrence, Weavers of the Hearttide, Seekers of Coherence, the minor Readers of the Veil) and many unknown factions. All of them share one thread: **uphold what remains and make Dias whole again.** They quarrel, keep mostly to themselves, have not succeeded, and stand together against **the Unweaving** sensed in F500. Institutions (pillar 6) are mixed bodies, and factions are communities.
+
+→ [`world/frequencies-and-factions-of-dias.md`](world/frequencies-and-factions-of-dias.md) · [`world/preservation-and-reunification-of-dias.md`](world/preservation-and-reunification-of-dias.md) · [`world/the-unweaving-of-f500.md`](world/the-unweaving-of-f500.md)
 
 ---
 
@@ -122,6 +131,14 @@ These entries are the working **proof set** for each pillar—deepened existing 
 ### 7. Central mystery
 - Named open mystery: [`world/frequency-zero.md`](world/frequency-zero.md) (contested readings table; **unresolved**)
 - Tension image: [`artworks/black-hole.md`](artworks/black-hole.md)
+
+
+### 8. Factions and the shared dream
+- Ground rules: [`world/frequencies-and-factions-of-dias.md`](world/frequencies-and-factions-of-dias.md)
+- Native faction: [`cultures/stewards-of-the-living-ground.md`](cultures/stewards-of-the-living-ground.md)
+- Shared dream: [`world/preservation-and-reunification-of-dias.md`](world/preservation-and-reunification-of-dias.md)
+- Opposing presence: [`world/the-unweaving-of-f500.md`](world/the-unweaving-of-f500.md)
+- Home territories: [`artworks/f432-faction-territories-map.md`](artworks/f432-faction-territories-map.md)
 
 ---
 

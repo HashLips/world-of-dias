@@ -1,6 +1,7 @@
 ---
 category: phenomenon
 name: F120 Near-Return Phrase Drift
+origin_frequency: F120
 region: F120 (frequency realm)
 culture:
 related:

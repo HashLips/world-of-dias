@@ -1,6 +1,7 @@
 ---
 category: myth
 name: The Bell That Rings Twice Differently
+origin_frequency: F120
 region: F120 (frequency realm)
 culture:
 related:
@@ -29,3 +30,5 @@ When apprentices ask why logs need difference marks, elders point to the bell my
 ## Notes
 
 Frequently used as a teaching story in route training and memory ethics.
+
+In F432 the tale survives among the [Witnesses of Recurrence](../cultures/witnesses-of-recurrence.md), who know the Returning Span through inherited song and rare travel accounts.

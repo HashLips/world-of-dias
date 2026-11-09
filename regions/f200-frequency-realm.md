@@ -77,6 +77,8 @@ F200 stands in **sharp contrast** to the low-resonance **F500** abyss: where F20
 
 F432 does not “see” F200 the way it sees a coastline. Knowledge arrives as **partial harmonics**: **leaked glow in the sky**, instrument jokes, and **disputed index fragments**—enough to **name** the band and guess at **serene energy life**, not enough for most ring-cities to treat it as a **trade partner** or **mapped ally**. Encounters matter for **story and omen**, rarely for **day-to-day governance** in Nauw, Wabet, or Sorel.
 
+F200's people living in F432 are the **Seekers of Coherence** (Aurel-kind), a long-established community concentrated in the Veloria core approaches. New crossings from F200 stay rare, and the plane itself is still met from F432 only as glow and partial harmonics ([Seekers of Coherence](../cultures/seekers-of-coherence.md)).
+
 ## Stories or Depictions
 
 Travelers’ tales from other frequencies often flatten F200 into a **single geometric icon** (triangle, circle, or line) in marginal diagrams—simplified emblems of **high purity and order**—while actual realm maps return to the **elongated rectangle** as the more faithful large-scale frame.

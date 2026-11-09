@@ -1,6 +1,7 @@
 ---
 category: artifact
 name: Need Your Time
+origin_frequency: F200
 artifact_type: kept craft
 region: F200 (frequency realm)
 culture:

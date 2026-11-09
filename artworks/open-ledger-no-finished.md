@@ -2,6 +2,7 @@
 category: artwork
 name: Open Ledger, No Finished
 region: Ghost Quarter Foundation Court
+origin_frequency: F960
 culture: The Open Hand of Making
 related:
   - Draft Pass Ledger

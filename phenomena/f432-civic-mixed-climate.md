@@ -1,6 +1,7 @@
 ---
 category: phenomenon
 name: F432 Civic Mixed Climate
+origin_frequency: F432
 region: F432 (frequency realm)
 culture: Softfruit Ways of Dias
 related:

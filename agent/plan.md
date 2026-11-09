@@ -648,6 +648,8 @@ Each phase lists **starting points**—places to open first. They are **not** a 
 
 **Completion note:** IV.1–IV.10 closed with definition-first hubs (peoples traits/contact; customs/expectations; speech/naming; ordinary day; authorities/factions; regional law-trade; beliefs/rituals; named profiles; visual briefs) plus enrichments to major culture packs and civic inhabitant reference profiles. Publication gates still separate. Soft limits intact (no Zero solve; no band ferry).
 
+**Faction note (owner direction 2026-11-09):** Volume IV now also draws on the frequency factions: [`../world/frequencies-and-factions-of-dias.md`](../world/frequencies-and-factions-of-dias.md), the home territories in [`../world/f432-faction-distribution-of-dias.md`](../world/f432-faction-distribution-of-dias.md) and the faction dossiers in `cultures/`. Phase IV.6's older "factions" means institutions and pressure groups; frequency factions are communities, not governments.
+
 ---
 
 ### Phase IV.1 — Major intelligent peoples

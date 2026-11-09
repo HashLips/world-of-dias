@@ -1,6 +1,7 @@
 ---
 category: phenomenon
 name: F610 Glassfold Brief Open
+origin_frequency: F610
 region: F610 (frequency realm)
 culture:
 related:

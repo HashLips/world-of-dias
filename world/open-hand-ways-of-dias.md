@@ -48,3 +48,5 @@ Making is care you can reopen. Mercy that erases undo is not Open Hand.
 ## Notes
 
 Not a franchise bible. Point scenes here when craft ethics matter more than House seals.
+
+Faction note: the Open Hand is a shared craft ethic, not a faction. It overlaps strongly with the **Makers of the Unfinished** (F960 community) but is not their government. See [Frequencies and Factions of Dias](frequencies-and-factions-of-dias.md).

@@ -1,6 +1,7 @@
 ---
 category: phenomenon
 name: Notice
+origin_frequency: F500
 region: F500 (frequency realm)
 culture:
 related:
@@ -26,6 +27,7 @@ Notice
 ## Overview
 
 **Notice** is an F500 depth-and-surface event: a dark boat on a yellow field casts a thin line into light-blue water where a headless blue sitter waits among rows of orange profile heads, and the hook hangs before only one of them.
+Everything known about it in F432 comes from tellings. Who the "realm walkers" are is **rumour**: entities do exist in F500, but no one in F432 knows who they are or how they live.
 
 ## Description
 
@@ -38,3 +40,5 @@ Yellow surface with dark sailboat and fisher; light-blue depth; headless blue cr
 ## Notes
 
 Selective attention as a named weather. Pair with the artwork plate in assets.
+
+Rumour-grade F500 account. F500 has residents of a sort but **no faction**, and nothing ties this event to [the Unweaving](../world/the-unweaving-of-f500.md).

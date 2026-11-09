@@ -163,3 +163,5 @@ Landmarks should **move bodies**. If a place cannot host arrival, bargain, vow, 
 ## Notes
 
 Detail lives in `regions/` entries. This file is the web. Atlas pins (`dashboard/map-registry.yaml`) should prefer these bones when adding Map-tab presence.
+
+Which faction is at home near each landmark: [F432 Faction Distribution of Dias](f432-faction-distribution-of-dias.md) and the [F432 Faction Territories Map](../artworks/f432-faction-territories-map.md).

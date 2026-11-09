@@ -2,6 +2,7 @@
 category: inhabitant
 name: Static Lap-Cats
 region: Veloria City
+origin_frequency: F432
 related:
   - Veloria City
   - Calibration Row

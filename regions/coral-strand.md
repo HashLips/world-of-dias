@@ -43,6 +43,12 @@ Coral Strand proves Calareth is not only prohibition. Joy is scheduled, watched,
 
 ## Stories or Depictions
 
+## Factions Here
+
+The strand lies in Calareth's Weaver country: the [Weavers of the Hearttide](../cultures/weavers-of-the-hearttide.md) are primary, with Stewards secondary. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Isle of Calareth](isle-of-calareth.md): Coris Vale, Isle Warden of the Calareth Watch, a Weaver by adoption.
+
 ## Notes
 
 Soft opening scenes for island sagas before Elder Shelf’s harder quiet.

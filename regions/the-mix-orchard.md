@@ -51,6 +51,12 @@ Neighbors who noticed the tree were told it was a failed sweetening and not to e
 
 The Vitrin Saga's hidden source. The yield people counted was about ten. One smaller fruit remained after the show and the stew. The mix is not published here.
 
+## Factions Here
+
+The orchard sits in rural Steward country: the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) are primary, with Keepers of the Last Warmth secondary. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Wabet](wabet.md): Elyra Mossen, First Keeper of the Wabet Keepers, a Steward.
+
 ## Notes
 
 Suspected parents are ordinary canon fruits. Suspicion is not a recipe. Status of the place is canonical; the method stays unknown.

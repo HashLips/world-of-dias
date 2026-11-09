@@ -2,6 +2,7 @@
 category: artwork
 name: Reincarnation
 region: F840 (frequency realm)
+origin_frequency: F840
 culture:
 related:
   - Reincarnation

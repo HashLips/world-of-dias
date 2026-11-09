@@ -36,6 +36,8 @@ The creature is deer-dog lean, not playful. Suspension looks clinical—study or
 
 Asset reference: `assets/label-1.jpg`.
 
+**Rumour framing:** this plate shows F500 as F432 tellings imagine it. Talk of F500 residents and their customs is **rumour**. Entities do exist there, but F500 has **no faction** and stays mostly a mystery (see [the Unweaving](../world/the-unweaving-of-f500.md)).
+
 ## Real-World Role
 
 A handling plate: labels are the lines and anchors that keep a living load from spinning while you move it.

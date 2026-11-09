@@ -2,6 +2,10 @@
 category: world
 name: Dias
 related:
+  - Frequencies and Factions of Dias
+  - Preservation and Reunification of Dias
+  - Faction Relations and Conflicts of Dias
+  - The Unweaving
   - F432 (frequency realm)
   - F200 (frequency realm)
   - F500 (frequency realm)
@@ -131,6 +135,8 @@ Alongside weightier tales, F432 in particular also carries **small, happy patter
 **Animals orientation:** for companions, work beasts, pests, and gentle wilds, see [`Animals of Dias`](animals-of-dias.md).
 
 **Relationship / stage orientation:** for hub webs and what journeys may touch, see [`Relationships of Dias`](relationships-of-dias.md) and [`Stage Readiness of Dias`](stage-readiness-of-dias.md).
+
+**Faction orientation (owner direction 2026-11-09):** a frequency is a plane, and a *faction* is what that frequency's people are called as a community in **F432, the hub of Dias**. F432 consists mainly of the native **Stewards of the Living Ground** (Humans and six other native peoples), the large frequency factions (**Makers of the Unfinished** of F960, **Keepers of the Last Warmth** of F840, **Witnesses of Recurrence** of F120, **Weavers of the Hearttide** of F380, **Seekers of Coherence** of F200, and the minor **Readers of the Veil** of F610), and many **unknown factions**. All of them share one dream: uphold what remains and make Dias whole by undoing the Fracture. They quarrel often, keep mostly to themselves, have not succeeded yet, and stand together against **the Unweaving**, the presence they sense in F500. Start with [`Frequencies and Factions of Dias`](frequencies-and-factions-of-dias.md), then [`Preservation and Reunification of Dias`](preservation-and-reunification-of-dias.md), [`Faction Relations and Conflicts of Dias`](faction-relations-and-conflicts-of-dias.md) and [`The Unweaving`](the-unweaving-of-f500.md).
 
 Across different cultures and realms, many myths attempt to explain the Fracture. Some claim it was a natural cosmic event; others blame a forgotten civilization, betrayal, war, or a resonance threshold the Prime Realm could not contain. Other tales widen the frame further—**The Census Echoes of the Prime Mark** imagines a pre-Fracture **tally of resonance and category** (in those tellings, about **reality’s harmonics**, not the counting of people as chattel), and even stable, trade-heavy F432 sometimes records strange **road-scale pauses** (see **Brindle March stillness**) that feel, to some, like an echo of that older order reasserting a rhythm.
 

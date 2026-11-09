@@ -2,6 +2,7 @@
 category: inhabitant
 name: Delci Beta
 region: Driftfall
+origin_frequency: F432
 culture:
 related:
   - Driftfall

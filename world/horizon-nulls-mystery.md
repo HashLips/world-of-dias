@@ -47,3 +47,5 @@ Use sparingly. Do not design a clean monster sheet that ends dread. Do not solve
 ## Notes
 
 Creature: [`F500 Horizon-Nulls`](../inhabitants/f500-horizon-nulls.md). Register: [`Mysteries of Dias`](mysteries-of-dias.md).
+
+Faction context: whether the Horizon-Nulls relate to the Unweaving, the F500 pressure the factions sense, is **unknown**, and this mystery stays locked. See [The Unweaving of F500](the-unweaving-of-f500.md).

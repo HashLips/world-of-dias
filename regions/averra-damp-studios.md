@@ -46,6 +46,12 @@ Supports Averra’s “obscured present”: art labor happens, but release is ga
 
 Flora: [`flora/averra-inkcap-mushroom.md`](../flora/averra-inkcap-mushroom.md). Parent isle: [`averra-isle.md`](averra-isle.md).
 
+## Factions Here
+
+The studios' faction make-up is unconfirmed. Mainland talk credits [unknown factions](../world/unknown-factions-of-f432.md). See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Averra Isle](averra-isle.md): Sael Corvin, Veil Keeper of the Quiet Cloister, a Steward.
+
 ## Notes
 
 Name kept lowercase “damp studios” to match existing related strings and flora region field.

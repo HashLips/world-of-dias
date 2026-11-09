@@ -1,6 +1,7 @@
 ---
 category: myth
 name: The Road that Almost Was
+origin_frequency: F120
 region: F120 (frequency realm)
 culture:
 related:

@@ -1,6 +1,7 @@
 ---
 category: artifact
 name: Try Pod Lines
+origin_frequency: F610
 artifact_type: scope sightline cords
 region: Third Window Shelf
 culture:

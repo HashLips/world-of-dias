@@ -2,6 +2,7 @@
 category: inhabitant
 name: Ledger Dust-Fleas
 region: Calibration Row
+origin_frequency: F432
 culture:
 related:
   - Calibration Row

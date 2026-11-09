@@ -2,6 +2,7 @@
 category: inhabitant
 name: Odile Brask
 region: Wabet
+origin_frequency: F432
 culture: Letter-Keepers of Sallow Strand
 related:
   - The Island Saga
@@ -56,3 +57,5 @@ The keeper. She is why the original survives unaltered and why the copies never 
 ## Notes
 
 The fair record carries her line at its foot: *Fair record of a sea-letter, made by O. Brask, keeper, so the original may rest. Not the original. Every mark copied; nothing added.*
+
+Name note: "Seekers" above means the people who came hunting the letter's island, not the [Seekers of Coherence](../cultures/seekers-of-coherence.md) faction. Odile is Lineborn, of the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md), keeping a house in the Weavers' home coast.

@@ -52,3 +52,5 @@ Prior pass: [*F120 Map*](f120-map.md) (`assets/f120-map.jpg`). Soft limit: lane 
 ## Notes
 
 Marginal flavor stays artwork until mirrored in text lore.
+
+In F432, F120's people live as the [Witnesses of Recurrence](../cultures/witnesses-of-recurrence.md), with their home in Brindle March. This chart shows the home realm, not their F432 lands. See [Frequencies and Factions of Dias](../world/frequencies-and-factions-of-dias.md).

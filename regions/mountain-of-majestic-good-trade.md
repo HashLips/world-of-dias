@@ -67,6 +67,14 @@ The full name is older than Delci's routine. Shore memory holds that crews once 
 
 *My Path* is the artwork most often paired with Delci's walk to the mountainside and through dream ground.
 
+## Factions Here
+
+The shore households around the mountain are mostly [unknown factions](../world/unknown-factions-of-f432.md), with Makers secondary from the salvage roofs and Weavers in pockets. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no leader is recorded. The mountain has no fixed seat; local habit decides.
+
+**Roads here:** [The Unlit Way](the-unlit-way.md) (unknown factions, eastern Sorel). See [Roads of F432](../world/roads-of-f432.md).
+
 ## Notes
 
 Treat as Driftfall's "good side" landmark: still Driftfall, but paced like hang-about culture rather than crew-yard volatility.

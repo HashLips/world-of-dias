@@ -2,6 +2,7 @@
 category: inhabitant
 name: Kharad
 region: F432 (frequency realm)
+origin_frequency: F432
 culture:
 related:
   - F432 (frequency realm)
@@ -56,3 +57,5 @@ Kharad anchor stories that center on material stakes: bridges, walls, shelter sy
 ## Notes
 
 Kharad are not uniformly heavy infantry archetypes; many are scholars, artists, and civic planners.
+
+In faction terms, Kharad are one of the seven native peoples of F432's native faction, the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md).

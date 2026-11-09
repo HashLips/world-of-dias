@@ -2,6 +2,7 @@
 category: inhabitant
 name: Claimscar Nail-Midges
 region: Claimscar Yard
+origin_frequency: F432
 culture:
 related:
   - Claimscar Yard

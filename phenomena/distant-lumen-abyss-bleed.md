@@ -1,6 +1,7 @@
 ---
 category: phenomenon
 name: Distant lumen-abyss bleed
+origin_frequency: unknown
 region: F432 (frequency realm)
 culture:
 related:

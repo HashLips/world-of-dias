@@ -2,6 +2,7 @@
 category: inhabitant
 name: Softlane Hares
 region: Nauw
+origin_frequency: F432
 culture:
 related:
   - Nauw

@@ -2,6 +2,7 @@
 category: inhabitant
 name: Dorrit Vash
 region: Driftfall
+origin_frequency: F432
 culture: Saltjaw Mine Safety Practices
 related:
   - The Island Saga

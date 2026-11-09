@@ -2,6 +2,8 @@
 category: inhabitant
 name: Ansel Kestry
 region: Driftfall
+origin_frequency: unknown
+faction: unknown
 culture: Saltjaw Mine Safety Practices
 related:
   - The Island Saga
@@ -90,3 +92,5 @@ In Act V he is absent. The two knocks and clean rising whistle that answer Maren
 - Do not confirm he is alive, dead, on Aumere, or anywhere else after chapter 26. The answer in chapter 30 has status **unknown**.
 - His ledger rule ("Write what you measured. Write what you guessed. Never let the second look like the first.") outlives him in Maren's notebook and in the Letter House.
 - The beak-tip crescent seal on the Kestry Letter is his, and it is unbroken.
+
+Faction: unknown. Ansel's home band is not recorded, so no faction is assigned. If the Driftfall legend that he came from F120 were true, his people would be among the [Witnesses of Recurrence](../cultures/witnesses-of-recurrence.md); no one has shown it, and his feathered body matches no catalogued Rhymekin trait. Saltjaw simply counts him as its own.

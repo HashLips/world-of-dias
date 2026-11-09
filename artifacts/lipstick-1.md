@@ -1,6 +1,7 @@
 ---
 category: artifact
 name: Lipstick
+origin_frequency: F610
 artifact_type: pigment bath set
 region: F610 (frequency realm)
 culture:

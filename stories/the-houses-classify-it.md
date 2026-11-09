@@ -7,7 +7,7 @@ related:
   - The Island Saga
   - Severin Ault
   - Resonant Houses
-  - Resonant Houses Faction Card
+  - Resonant Houses Institution Card
   - House unfound-shore protocol
   - F432 partial knowledge protocol
   - Fruit-Cart Copies of the Kestry Letter

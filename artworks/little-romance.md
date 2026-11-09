@@ -36,13 +36,15 @@ No faces, no clothes lines—only outline and the mysterious triangle. Soft mood
 
 Asset reference: `assets/little-romance.jpg`.
 
+**Rumour framing:** this plate shows F500 as F432 tellings imagine it. Talk of F500 residents and their customs is **rumour**. Entities do exist there, but F500 has **no faction** and stays mostly a mystery (see [the Unweaving](../world/the-unweaving-of-f500.md)).
+
 ## Real-World Role
 
 A care plate: romance as balanced lean with a visible oddity still allowed.
 
 ## Lore Connection
 
-F500 partners use Little Romance for consented leans where one body may carry a triangular craft fin (balance aid, resonant vane, or regalia) without apology. Local rule: if the triangle points, give it air—do not grab it mid-lean. Resonance prefers matched weight. Forcing a public lean empties the little into spectacle.
+Tellings say F500 partners use Little Romance for consented leans where one body may carry a triangular craft fin (balance aid, resonant vane, or regalia) without apology. Local rule: if the triangle points, give it air—do not grab it mid-lean. Resonance prefers matched weight. Forcing a public lean empties the little into spectacle.
 
 ## Notes
 

@@ -3,6 +3,7 @@ category: inhabitant
 nature: creature
 name: Have You Ever
 region: Songripe Isles
+origin_frequency: F432
 culture:
 related:
   - Songripe Isles

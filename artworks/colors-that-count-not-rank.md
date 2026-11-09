@@ -2,6 +2,7 @@
 category: artwork
 name: Colors That Count, Not Rank
 region: First Lane Milestone Rest
+origin_frequency: F120
 culture:
 related:
   - Pass-Count Pegboard

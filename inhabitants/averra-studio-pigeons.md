@@ -2,6 +2,7 @@
 category: inhabitant
 name: Averra Studio-Pigeons
 region: Averra Isle
+origin_frequency: F432
 culture:
 related:
   - Averra Isle

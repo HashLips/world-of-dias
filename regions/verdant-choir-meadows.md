@@ -50,6 +50,12 @@ Indexed under Landforms of F432. Completes Wabet landform trio with canopy river
 
 Choir-frog evenings appear in travel songs as “the west remembering how to be soft.”
 
+## Factions Here
+
+The meadows sit in Steward country: the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) are primary, with Weavers of the Hearttide secondary at evening gatherings. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Verdant Reach](verdant-reach.md): Maes Thorn, Orchard Warden of the Verdant Stewards, a Steward.
+
 ## Notes
 
 Safe (chosen calm) at evening with manners; edge toward That Forest becomes caution, not picnic.

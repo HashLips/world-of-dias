@@ -2,6 +2,7 @@
 category: inhabitant
 name: Riven Salt
 region: That Forest
+origin_frequency: F432
 culture:
 related:
   - That Forest

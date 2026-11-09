@@ -2,8 +2,11 @@
 category: inhabitant
 name: Sera Quillmend
 region: Veloria City
+origin_frequency: F432
+faction: Stewards of the Living Ground
 culture:
 related:
+  - Stewards of the Living Ground
   - The Calibration Saga
   - Orrin Veld
   - Softfruit Corner by the Row
@@ -59,3 +62,5 @@ Movement One joy anchor and folk-data engine; returns across later movements so 
 ## Notes
 
 Method: Softfruit Field Interview. Artifact/notes: Quillmend Softfruit Field Notes. Place: Softfruit Corner by the Row.
+
+Faction: Sera is a Steward ([Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md), F432), a Softfruit vendor of the Row corner and basin markets.

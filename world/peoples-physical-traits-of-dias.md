@@ -2,6 +2,10 @@
 category: world
 name: Peoples Physical Traits of Dias
 related:
+  - Ashkin
+  - Rhymekin
+  - Tidehearts
+  - Frequencies and Factions of Dias
   - Peoples of Dias
   - F432 Major Races Compact
   - F432 Shared Table
@@ -61,6 +65,11 @@ A people entry must answer: **what do they look like**, **what can they do that 
 | **Aurel-kind** | F200 | Filament core + corona light | High-coherence presence; rare F432 guests—do not touch corona uninvited; not a ferry ticket |
 | **Draftkin** | F960 | Revision seams; finished-in-motion | Revisable form; accountability stays—horror deformation forbidden |
 | **Echoforms** | Dias (class) | Variable; history-shaped | Emergent from resonance—case-by-case kin/hazard/rumor; not a seventh compact race |
+| **Ashkin** | F840 | Ember-veins; soot-grey to ash-brown; pale-gold healed scars | Banked warmth by contact, palm heat sense; not fire, cannot heat a hall; chronic chill in F432 |
+| **Rhymekin** | F120 | Paired striations; double broken-ring irises; faint after-line | Difference reading, pass-memory; not rewind or prophecy; bluff poorly |
+| **Tidehearts** | F380 | Tide-lines that tint with feeling; reed-filaments | Early climate reading (weak in F432), consenting holds; not mind-reading or lie detection |
+
+**Faction communities (owner direction 2026-11-09):** "rare F432 guests" in the rows above means newcomers who actually cross from a home band, and they stay rare. F432 also has **large, long-established, F432-born communities** of Aurel-kind, Draftkin, Ashkin, Rhymekin and Tidehearts: the factions described in [Frequencies and Factions of Dias](frequencies-and-factions-of-dias.md). Readers of the Veil (F610) have no catalogued body profile.
 
 ### What this sheet refuses
 

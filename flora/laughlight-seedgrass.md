@@ -2,6 +2,7 @@
 category: flora
 name: Laughlight Seedgrass
 region: F432 (frequency realm)
+origin_frequency: F432
 related:
   - Flora of Dias
   - F432 (frequency realm)

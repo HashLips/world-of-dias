@@ -2,8 +2,11 @@
 category: inhabitant
 name: Tamsin Vor
 region: Velorian Basin
+origin_frequency: F432
+faction: Stewards of the Living Ground
 culture:
 related:
+  - Stewards of the Living Ground
   - Velorian Basin
   - Nauw
   - Big Moon (Tamsin Vor Portrait)
@@ -62,3 +65,5 @@ Tamsin represents social cohesion as infrastructure: keeping a region functionin
 Her influence expands during seasonal gathering cycles.
 
 During echo-rise season she is among the first basin stewards to offer road-worn echo-readers practical shelter without demanding proof—an attitude that becomes central to her connection with **Calen Brink** in early saga canon.
+
+Faction: Tamsin is Human, so one of the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md), the primary faction of the Velorian Basin. "Market Steward" is her office's title.

@@ -37,6 +37,8 @@ New arrivals from Long Gate and other roads receive baseline protection and inta
 
 This is a practical signature of Sorel’s second-beginning ethos. Exclusion-first factions call it naive. Rebuild kitchens call it why children survive the first week.
 
+"Factions" in the line above means pressure groups. Hearthvale is also a home of the **Keepers of the Last Warmth**, the F840 frequency community ([F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md)).
+
 ## Effect
 
 - Cuts mortality and revenge-entry cycles.

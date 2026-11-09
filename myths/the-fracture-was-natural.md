@@ -29,3 +29,5 @@ They say the Prime Realm was too perfect to remain singular. Harmony, held too l
 ## Notes
 
 Often used to argue against attempts to “restore” the Prime Realm.
+
+In the present age the myth is often quoted in the factions' arguments over whether Dias should, or could, be made whole again. See [Preservation and Reunification of Dias](../world/preservation-and-reunification-of-dias.md).

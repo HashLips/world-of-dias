@@ -1,6 +1,7 @@
 ---
 category: phenomenon
 name: Mirror-Wake Inversion
+origin_frequency: F610
 region: F610 (frequency realm)
 culture:
 related:

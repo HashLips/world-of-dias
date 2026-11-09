@@ -2,6 +2,7 @@
 category: inhabitant
 name: Ledge Pane-Fleas
 region: The Glassfold Ledge
+origin_frequency: F610
 culture:
 related:
   - The Glassfold Ledge

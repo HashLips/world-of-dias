@@ -51,6 +51,7 @@ Menu: [Mysteries of Dias](mysteries-of-dias.md). Orientation: [Known Unknowns of
 | **Horizon-Nulls** | Soft-word customs; abyss dread; naming taboo | Confirmed taxonomy / promotion |
 | **Unfinished sky-whales** | F960 becoming talk; festival constructs vs draft beings | Final ontology of unfinished whales |
 | **Who seals what** | Ethics fights among House/Operator/Open Hand | Complete seal org chart for public |
+| **The Unweaving** | Every faction senses it, felt as coming from F500; it shapes the shared dream | What it is, what it wants, any link to Zero or the Horizon-Nulls |
 
 Distant Companies / Unraveled / Horizon-Nulls: rumor pressure only—do not promote casually ([canon-safety](../agent/canon-safety.md) lean).
 

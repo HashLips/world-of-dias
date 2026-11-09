@@ -48,6 +48,8 @@ A visual record of Humans as a widespread F432 race present in ordinary trade, k
 
 The artwork thickens the established human image from the F432 Major Races Compact and Peoples of Dias. It adds no new institutions, languages, or identity canons—only the visible plurality of ordinary F432 humans at shared work.
 
+Humans are the flagship people of the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md), F432's native faction.
+
 ## Notes
 
 The plate is visual only. Do not canonize decorative border ornaments or invented background architecture as facts. No invented kind-traits beyond established human baseline. Do not read Earth-ethnic costume into the figures.

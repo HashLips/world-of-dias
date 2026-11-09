@@ -2,6 +2,7 @@
 category: artwork
 name: Champagne Brightness Off a Body
 region: Soft-Ray Procession Hall
+origin_frequency: F200
 culture:
 related:
   - Meridian Quiet Rib

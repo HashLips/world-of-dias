@@ -47,6 +47,7 @@ Prefer **regional shaping** with present leftovers (a road, a law, a fear, a fes
 | Fruit-road packing eastbound | Nauw dependence; Wabet-sweet jokes; rank markets |
 | Rim loft settlement / barge spill | Tide-Song custodianship; First Line manners |
 | Open Hand Way teaching on F432 | Revision bands; reciprocity craft |
+| Frequency lineages settling in F432 (how they first came is argued) | Large F432-born faction communities; every faction in Veloria. See [Frequencies and Factions of Dias](frequencies-and-factions-of-dias.md) |
 
 ### Conflicts (present + legendary)
 

@@ -82,5 +82,13 @@ The Nauw Outer Rim Seas are treated as a vital food source and a social boundary
 
 See also **Marek Solon**, **The Split Tide Bloodline**, and **Singing Fishermen** inhabitant records for interlocking personality-scale hooks.
 
+## Factions Here
+
+The [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) are primary on the rim, the Singing Fishermen among them. Weavers of the Hearttide are secondary in loft-song life, Keepers of the Last Warmth hold wind-sheltered Cinder Nook, and [unknown factions](../world/unknown-factions-of-f432.md) keep pockets in the raft rings. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership and faction:** Marek Solon, Tide Warden, leads the Singing Nets Compact. Marek is of Palewind Swarm lineage, a [Steward](../cultures/stewards-of-the-living-ground.md), the primary faction on the rim.
+
+**Roads here:** [The Concord Road](the-concord-road.md) (Stewards, Basin to the Outer Rim). See [Roads of F432](../world/roads-of-f432.md).
+
 ## Notes
 

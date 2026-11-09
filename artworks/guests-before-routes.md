@@ -42,6 +42,8 @@ Out-of-world concept artwork; no in-world maker, historical occasion, or transpo
 
 Aurel-kind and Draftkin visits are genuine even when hosts cannot reproduce their passage. A shared table is not evidence of a public route.
 
+The guests shown are newcomers who crossed, which stays rare. Most Aurel-kind and Draftkin in F432 are F432-born members of the [Seekers of Coherence](../cultures/seekers-of-coherence.md) and the [Makers of the Unfinished](../cultures/makers-of-the-unfinished.md).
+
 ## Notes
 
 Generated with the built-in image generation tool; optimized as WebP. Prompt: painterly F432 stone-and-timber courtyard, human host listening to a gold-white filament guest with honey rings and a dignified Draftkin with revision seams; tea and bowls, amber and slate teal, restrained wonder; no portal, vehicles, tickets, captions, or technology demonstration. This is an illustrative composite, not additional canon about visitor anatomy or a specific encounter.

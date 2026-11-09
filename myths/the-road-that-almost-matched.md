@@ -1,6 +1,7 @@
 ---
 category: myth
 name: The Road That Almost Matched
+origin_frequency: F120
 region: The Returning Span
 culture:
 related:

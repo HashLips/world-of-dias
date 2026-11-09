@@ -21,8 +21,22 @@ These stay open or constrained unless the human gives a deliberate plan:
 | **Distant Companies / Horizon-Nulls / Unraveled** | Do not promote to confirmed taxonomy without a plan |
 | **Caliburn haunt signs** | Do not spam new slit variants; thicken carefully |
 | **War as default weather** | Prefer wonder, manners, craft, mystery over turning Dias into a war setting |
+| **The Unweaving (F500 presence)** | Shared perception is canonical. Nature, motive and reach stay theory or rumor. Never give it dialogue, an army or a fortress. Do not make it the proven cause of the Fracture, explain Frequency Zero or the bleed source with it, or unlock the Horizon-Nulls through it |
+| **Reunification of Dias** | The shared dream of every faction. Show progress, setbacks and argument, never final success, without a deliberate plan |
+| **Faction scale vs No-Ferry** | Faction communities are large and mostly F432-born. Newcomers crossing from home bands stay rare. Faction founding (the Stranding) stays a disputed theory |
+| **F500 as a faction** | F500 has no faction in F432. Do not create an F500 community or treat unknown factions as null-origin |
+| **Faction wars** | Factions quarrel, with no open wars. All stand against the Unweaving |
+| **Home territories** | Check [`../world/f432-faction-distribution-of-dias.md`](../world/f432-faction-distribution-of-dias.md) before placing a faction. A home territory is where a faction sets the tone, not sovereignty. Veloria holds every faction; Long Gate is unowned but shared (Witnesses at the north mouth, Keepers at the south); Westfold is unowned; Averra and Aumere stay unknown |
 
 See also [`stage-readiness.md`](stage-readiness.md) “Do not do next without deliberate plan.”
+
+## Origin metadata (owner direction 2026-11-09)
+
+Every new lore entry carries `origin_frequency` (`F432`, `F200`, `F500`, `F960`, `F120`, `F380`, `F610`, `F840`, `unknown`, `disputed`, `not_applicable`). It records established ancestry, not residence, region or institution. Never infer origin from appearance or ability. The heritage of mixed-origin children is undecided, so use `unknown` or `disputed`. Ground rules: [`../world/frequencies-and-factions-of-dias.md`](../world/frequencies-and-factions-of-dias.md).
+
+## Faction preflight (owner direction 2026-11-09)
+
+Before writing, decide and say in the entry whether it belongs to a faction (by origin or adoption), to no faction, to an unknown faction, or is shared. Never guess a faction or an origin from looks. Never give F500 a faction. Never make an institution a faction's government. Leaders of a home area are members of its faction by adoption, and race never changes. Full checklist: "Faction check for every new entry" in [`../AGENTS.md`](../AGENTS.md).
 
 ## Stable human paths
 

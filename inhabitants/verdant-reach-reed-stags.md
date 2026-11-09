@@ -2,6 +2,7 @@
 category: inhabitant
 name: Verdant Reach Reed-Stags
 region: Verdant Reach
+origin_frequency: F432
 culture:
 related:
   - Verdant Reach

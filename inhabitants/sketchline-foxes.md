@@ -2,6 +2,7 @@
 category: inhabitant
 name: Sketchline Foxes
 region: The Unfinished
+origin_frequency: F960
 culture:
 related:
   - The Unfinished

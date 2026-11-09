@@ -2,8 +2,11 @@
 category: inhabitant
 name: Vela Thirdslit
 region: Veloria City
+origin_frequency: F432
+faction: Stewards of the Living Ground
 culture:
 related:
+  - Stewards of the Living Ground
   - The Calibration Saga
   - Orrin Veld
   - Valorian Operators
@@ -57,3 +60,5 @@ Science catalyst in Movement One; returns for classification, punchline, and vau
 ## Notes
 
 Place: Third-to-Core Seam Cafe. Culture: Load-Noise Filing Manners. Path: What Operators Call Noise, Graphs That Agree, Vault and Break.
+
+Faction: Vela is a Steward technician ([Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md), F432) working the third-to-core seam, where the Seekers of Coherence set the tone. She is not an Operator and not a Seeker.

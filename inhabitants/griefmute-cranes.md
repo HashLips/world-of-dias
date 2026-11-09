@@ -2,6 +2,7 @@
 category: inhabitant
 name: Griefmute Cranes
 region: F380 (frequency realm)
+origin_frequency: F380
 culture:
 related:
   - F380 (frequency realm)

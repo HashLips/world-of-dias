@@ -67,6 +67,7 @@ A **mystery** is a public open question the world itself keeps asking. A **secre
 | Horizon-Nulls | Soft-word customs, abyss dread, naming taboo | [Horizon-Nulls Mystery](horizon-nulls-mystery.md) |
 | Unfinished sky-whales | F960 becoming, festival constructs vs draft beings | [Unfinished Sky-Whales Mystery](unfinished-sky-whales-mystery.md) |
 | Who seals what | Sealed ethics, House/Operator/Open Hand fights | [Who Seals What Mystery](who-seals-what-mystery.md) |
+| The Unweaving's nature | Every faction's dread and shared dream; F500 shadow | [The Unweaving of F500](the-unweaving-of-f500.md) |
 
 ## Notes
 

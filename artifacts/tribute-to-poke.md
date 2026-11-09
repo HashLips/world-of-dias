@@ -1,6 +1,7 @@
 ---
 category: artifact
 name: Tribute to Poke
+origin_frequency: F380
 artifact_type: memorial performance hat
 region: The Bloomline Estuary
 culture:

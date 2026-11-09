@@ -95,6 +95,7 @@ Readers should be able to sort: what must be treated as world behavior, what rem
 | Everyday remainder textures | Table Laughter Residue; Gate Argument Stain; Road Dust Gratitude Mark |
 | Band-flavored remainders | Near-Return Greeting Aftertone; Coherence Aftertone Pressure; Null-Margin Hush Remainder |
 | Unfinished margin migration | Unfinished edge drift |
+| The Unweaving: a pressure every F432 faction senses as coming from F500 (nature open) | The Unweaving of F500 |
 
 ### Taboo-guess-grade (handle with seals, jokes, prayer—not tools)
 

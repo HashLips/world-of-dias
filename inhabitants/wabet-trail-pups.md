@@ -2,6 +2,7 @@
 category: inhabitant
 name: Wabet Trail-Pups
 region: Wabet
+origin_frequency: F432
 culture:
 related:
   - Wabet

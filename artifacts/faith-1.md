@@ -1,6 +1,7 @@
 ---
 category: artifact
 name: Faith
+origin_frequency: F840
 artifact_type: costly keep tile
 region: F840 (frequency realm)
 culture:

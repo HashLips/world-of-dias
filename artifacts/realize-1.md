@@ -1,6 +1,7 @@
 ---
 category: artifact
 name: Realize
+origin_frequency: F200
 artifact_type: arch reveal board
 region: F200 (frequency realm)
 culture:

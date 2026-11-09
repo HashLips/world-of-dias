@@ -1,6 +1,7 @@
 ---
 category: myth
 name: The Phase Stamp That Blinked Twice
+origin_frequency: F610
 region: The Glassfold Ledge
 culture:
 related:

@@ -48,6 +48,8 @@ A visual record of Axiomorphs as a dominant non-humanoid F432 race whose identit
 
 The artwork thickens the established Axiomorph image from the F432 Major Races Compact and Peoples of Dias without adding new morphology, cognition rules, or civic claims. It stays with polyhedral lattice, glowing seams, and mid-reassembly step already described for the race.
 
+Axiomorphs are one of the native peoples of the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md), F432's native faction.
+
 ## Notes
 
 The plate is visual only. Do not canonize decorative border ornaments or invented background architecture as facts. No invented race traits.

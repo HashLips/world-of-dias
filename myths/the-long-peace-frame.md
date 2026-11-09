@@ -1,6 +1,7 @@
 ---
 category: myth
 name: The Long Peace Frame
+origin_frequency: F200
 region: Aurel Meridian
 culture:
 related:
@@ -38,3 +39,5 @@ Dimming stories attach as the frame’s fear, not as its moral. If the inner rec
 ## Notes
 
 Cartography nickname elevated to myth. Not a creation dogma for all Dias. Luminosity as community, not as a weapon.
+
+In F432 the [Seekers of Coherence](../cultures/seekers-of-coherence.md) know the Aurel Meridian and its hall through inherited light-patterns, and the myth travels with them.

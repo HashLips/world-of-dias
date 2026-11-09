@@ -70,3 +70,5 @@ Turn back or labor-tax those who advertise wells; treat accurate public water ma
 ## Notes
 
 Distinct from Averra’s sealed mystery and from Wabet Open Hand orchard ethics.
+
+Faction context: Lumira Sands is in the home area of the [Weavers of the Hearttide](weavers-of-the-hearttide.md), whose soft voices and shared assent suit the Silence Law. The law itself binds everyone who crosses, of every faction; see [F432 Faction Distribution](../world/f432-faction-distribution-of-dias.md).

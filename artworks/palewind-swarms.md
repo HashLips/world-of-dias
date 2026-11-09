@@ -48,6 +48,8 @@ A visual record of Palewind Swarms as a dominant F432 race whose personhood is d
 
 The artwork thickens the established Palewind image from the F432 Major Races Compact and Peoples of Dias. It adds no new partition law or swarm metaphysics—only the pale ash-white cloud and rough humanoid condensation already described for the race.
 
+Palewind Swarms are one of the native peoples of the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md), F432's native faction.
+
 ## Notes
 
 The plate is visual only. Do not canonize decorative border ornaments or invented background architecture as facts. No invented race traits.

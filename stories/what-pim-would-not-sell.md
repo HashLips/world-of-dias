@@ -86,3 +86,5 @@ On the step, the bell did not ring. They were leaving, and belief was no longer 
 ## Notes
 
 Chapter 2 of **The Farstock Saga**. Keeps the canon line from Hearttide Holding Cloth as shop policy Pim copied, not as a moral address. The stone is held and returned. No method of crossing is discussed.
+
+Pim and the three teenagers are outer-ring [Stewards](../cultures/stewards-of-the-living-ground.md). The holding-cloth sentence Pim copied comes from the consent customs of the [Weavers of the Hearttide](../cultures/weavers-of-the-hearttide.md).

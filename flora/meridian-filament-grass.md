@@ -2,6 +2,7 @@
 category: flora
 name: Meridian Filament Grass
 region: Aurel Meridian
+origin_frequency: F200
 related:
   - Aurel Meridian
   - Soft-Ray Procession Hall

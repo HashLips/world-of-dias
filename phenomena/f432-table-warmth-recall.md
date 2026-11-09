@@ -1,6 +1,7 @@
 ---
 category: phenomenon
 name: F432 Table-Warmth Recall
+origin_frequency: F432
 region: F432 (frequency realm)
 culture: Softfruit Echo Table Manners
 related:

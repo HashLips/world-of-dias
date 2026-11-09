@@ -2,6 +2,7 @@
 category: inhabitant
 name: The Lean Echo
 region: Dias
+faction: none known
 culture:
 related:
   - Echoforms
@@ -62,3 +63,5 @@ It is the lure and the captor of the Farstock Saga. It uses the real road toward
 Distinct from the Caliburn, which nested in measurement and load-noise. The Lean Echo’s origin is a kept hearttide-leaning stone, unbound by theft, not by a spectrum frame.
 
 Its knowledge of a way remains **unknown**. Do not write a later scene in which it explains the how.
+
+Faction: none. The Lean Echo is a frequency being, not a person of any faction. On the south road some porters whisper that its cold edges are a touch of [the Unweaving](../world/the-unweaving-of-f500.md). Nothing proves it, and it stays a rumour.

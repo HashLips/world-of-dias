@@ -48,7 +48,7 @@ A desert-creature plate for an animal that hides whatever end it uses to think.
 
 ## Lore Connection
 
-Lumira Sands is Wabet's southern desert of pale dunes, hidden oases, and unusual calm. Its arched black animals—called weird animals even by people who see them every week—stand on two bird-clawed legs and plant their other end in the sand, staying still for hours. The plate shows one in its usual pose. Sands folk say the planted end is listening to the dune, and that a weird animal standing near a path means the sand underfoot is settled. Keepers on the silence routes ask travelers not to step through the arch and not to dig around the planted end, however curious they are.
+Lumira Sands is Wabet's southern desert of pale dunes, hidden oases, and unusual calm. Its arched black animals—called weird animals even by people who see them every week—stand on two bird-clawed legs and plant their other end in the sand, staying still for hours. The plate shows one in its usual pose. Sands folk say the planted end is listening to the dune, and that a weird animal standing near a path means the sand underfoot is settled. Route keepers of the [Silent Dune Keep](../cultures/silent-dune-keep.md) on the silence routes ask travelers not to step through the arch and not to dig around the planted end, however curious they are.
 
 ## Notes
 

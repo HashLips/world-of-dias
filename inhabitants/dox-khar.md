@@ -2,6 +2,7 @@
 category: inhabitant
 name: Dox Khar
 region: Calibration Row
+origin_frequency: F432
 culture:
 related:
   - Calibration Row

@@ -51,6 +51,12 @@ Indexed under Landforms of F432. Complements Hollowmere’s cove with the water-
 
 Rim songs warn apprentices: “Banks remember bragging.” Deep-keel lore stays half-myth on purpose.
 
+## Factions Here
+
+The banks are worked by Steward fishers: the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) are primary. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Nauw Outer Rim Seas](nauw-outer-rim-seas.md): Marek Solon, Tide Warden of the Singing Nets Compact, a Steward.
+
 ## Notes
 
 Dangerous class for lone sailors; sacred enough that some lanes are not sold on cheap maps.

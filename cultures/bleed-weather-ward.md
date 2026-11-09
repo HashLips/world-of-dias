@@ -32,7 +32,7 @@ Bleed nights are not only omen; they are logistics. Windows should shut; childre
 
 ## Practices and Traditions
 
-### Faction card
+### Pressure-group card
 
 | Field | Content |
 | --- | --- |
@@ -57,3 +57,5 @@ Selling bruise timing; treating every odd moth as casus belli.
 ## Notes
 
 New niche org per plan Section 21. Hub: [`Organizations of Dias`](../world/organizations-of-dias.md).
+
+Terminology: "faction" above, and the card heading (titled "Faction card" until 2026-11-09), use the older sense of a pressure group. The Ward is a **mixed body** drawing people from every faction, not a frequency faction; see [Frequencies and Factions of Dias](../world/frequencies-and-factions-of-dias.md).

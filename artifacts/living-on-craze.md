@@ -1,6 +1,7 @@
 ---
 category: artifact
 name: Living on Craze
+origin_frequency: F840
 artifact_type: runner buoy harness
 region: F840 (frequency realm)
 culture:

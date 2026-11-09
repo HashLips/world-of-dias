@@ -1,6 +1,7 @@
 ---
 category: myth
 name: The Rain That Asked Your Name Twice
+origin_frequency: F380
 region: The Bloomline Estuary
 culture:
 related:

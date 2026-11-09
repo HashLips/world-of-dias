@@ -37,7 +37,7 @@ Lark Venn sets The Late Bruise down on grass Yarrow Bine only lent. The public l
 
 The plane came over the hedge already committed, and the grass did not get a vote.
 
-Lark felt the wheels bite a heartbeat before she trusted them. The Late Bruise settled with the heavy manners of a thing that had carried crates, not glory. Engines coughed down to a mutter. Peel-green metal ticked as it cooled. Across the strip, rural Wabet went on being itself: leaf-drip in the trees, a ditch of soup-carrot gone half wild, woodsmoke too small to be a town. Then the quiet tore, because quiet out here was used to birds.
+Lark felt the wheels bite a heartbeat before she trusted them. The Late Bruise settled with the heavy manners of a thing that had carried crates, not glory. Engines coughed down to a mutter. Peel-green metal ticked as it cooled. Across the strip, rural Wabet went on being itself: leaf-drip in the trees, a ditch of soup-carrot gone half wild, woodsmoke too small to be a town. It was quiet Steward country, farm households with a few Keeper hearths among them. Then the quiet tore, because quiet out here was used to birds.
 
 Moth Kear had dropped a stick and not picked it up. The child stood bare-ankled at the stake line with both hands over both ears, eyes wide and offended. Yarrow Bine got there first, hat brim low, mallet stuck through his belt as if the morning might still need building.
 

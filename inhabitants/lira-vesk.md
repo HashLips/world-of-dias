@@ -2,6 +2,7 @@
 category: inhabitant
 name: Lira Vesk
 region: Hearthvale
+origin_frequency: F432
 culture:
 related:
   - Hearthvale

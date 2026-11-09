@@ -2,6 +2,7 @@
 category: inhabitant
 name: Aumeri
 region: The Stillmouth
+origin_frequency: F432
 culture: Aumeri Unfound Ethic
 related:
   - The Island Saga
@@ -62,3 +63,4 @@ They are the hidden people with a reasoned refusal. They are not villains (the i
 - Keep them composed of known F432 kinds. Do not name a new race.
 - Their whereabouts after the withdrawal are not disclosed.
 - The killed rower and the small girl at the count-wall stay unnamed.
+- Faction context: the Aumeri are F432 kinds, but they live apart from faction life. Aumere belongs to no faction and is marked unknown on the [F432 Faction Territories Map](../artworks/f432-faction-territories-map.md).

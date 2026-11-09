@@ -2,6 +2,8 @@
 category: world
 name: The Calibration Saga
 related:
+  - Frequencies and Factions of Dias
+  - F432 Faction Distribution of Dias
   - Frequency Contact and Discovery Progression of Dias
   - Dias
   - Orrin Veld
@@ -105,6 +107,22 @@ Plain arc for readers who want the plot without the poetry. Soft limits stay sof
 - Vault latch fails; spool blackens; Caliburn escapes alcove → conduit → Drop Wall noise.
 - Orrin keeps measuring with an intentionally incomplete Frame; Caliburn at large.
 - Optional: ask-again stamps at the Visitor Queue Ledge after escape.
+
+## Factions in This Saga
+
+**Verdict: fits the factions.** The "rumour bands" reading is consistent with canon. Most of the cast are Stewards; the Witnesses of Recurrence are present at the copy desk and the clerk table.
+
+- **Orrin Veld** is a Steward ([Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md), F432) with no craft circle of his own. Calibration Row's benches belong mostly to Steward Kharad circles, his rented alcove is on [Makers of the Unfinished](../cultures/makers-of-the-unfinished.md) ground, and the [Seekers of Coherence](../cultures/seekers-of-coherence.md) set the tone toward the core.
+- **Tam Brinkoil**, **Sera Quillmend**, **Vela Thirdslit**, **Archivist Pellun** and **Captain Ell Ferrylie** are Stewards. **Kesh Lineborn** is Lineborn, a Steward people, carrying for the Drop Wall on Seeker ground.
+- **Bram Inkspan** and **Issa Partial** are [Witnesses of Recurrence](../cultures/witnesses-of-recurrence.md) (F120): Bram keeps every variant at a Witness copy desk, and Issa's partial publish is the Witnesses' old quarrel with sealed House records.
+- **Lune Static** has no known faction or origin, and the Null Curiosity Cell is a pressure group, not a faction.
+- **Halla Wirehum** is Choirglass and F432-born, a Steward. The Choirglass status-singers and Kharad hands of the Operator works are Stewards too.
+- **The Caliburn** is an Echoform. It is not a person of any faction.
+- When Halla says "veil people", she means people trained in F610's timed-truth manners, such as the [Readers of the Veil](../cultures/readers-of-the-veil.md) and the Veil Scribes.
+
+**Reading the "background bands".** When the saga calls F120, F380, F610 and F840 quiet background bands, and F960 "disputed", it means nobody had yet measured those bands with an instrument. It does not mean their peoples are small or unknown. The Rhymekin, Tidehearts, Ashkin, Readers and Draftkin already live in F432 as large, established factions, and the saga itself says Aurel-kind and Draftkin "already belong to the lived world". Orrin's Frame measures bands, not peoples. See "Known and measured" in [Frequencies and Factions of Dias](frequencies-and-factions-of-dias.md).
+
+**The shared dream.** Orrin's work is the kind of research the factions share to understand the Fracture. It is still not a crossing, and it answers nothing about Frequency Zero.
 
 ## Notes
 

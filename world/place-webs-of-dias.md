@@ -67,6 +67,8 @@ A major place file should point to: **who lives or works there**, **whose manner
 | Driftfall Salvage Shore | Rope crews; Salt Ledger folk | Salvage architecture manners | Hull ribs; Salt Ledger | Drift Hour with No Captain |
 | Glasswater / Tubehold fields | Mill families; Drifters | Mirror lull rest; water honesty | Feed channels; Mirror Pool | Glasswater Mirror Lull; sky-raid memory |
 
+**Faction layer:** a full place web can also name the faction at home there. Use [F432 Faction Distribution of Dias](f432-faction-distribution-of-dias.md) (for example, Veloria: every faction; Hearthvale and Aelwyn: Keepers of the Last Warmth; Driftfall and Secondfire: Makers of the Unfinished).
+
 ### Filing habit
 
 When enriching a place, add `related:` links to the people/culture/artifact/story rather than rewriting the place as a biography. Many major place files now carry an in-file **Place web** paragraph. History hubs (Nauw Civic Memory, Sorel Second-Beginning Memory, Wabet Restraint Memory) hold deeper chronology.

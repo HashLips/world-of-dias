@@ -70,3 +70,5 @@ Use the hush players for gentle meadow scenes: a traveler welcomed without speec
 A loose circle, not an organization. Dice: quiet timber from offcuts and fallen wood only. Claps are soft and are never made on Quiet Well approaches. A choir hush stops play.
 
 See also: [`Valhop Origins and Spread`](../cultures/valhop-origins-and-spread.md) (Wabet's claim to the creatures); [`Valhop Gathering Days`](../cultures/valhop-gathering-days.md) (quiet evenings after rain); [`Valhop Side Wagers`](../cultures/valhop-side-wagers.md) (quiet Hares are not bet on); a Wabet driver's soft clap in [`One Circle for the Bear`](../stories/one-circle-for-the-bear.md).
+
+Faction note: "Keepers" above means Wabet's Keepers, the stewardship institution, not the [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md) faction. Players come from every faction on these Steward-led meadows.

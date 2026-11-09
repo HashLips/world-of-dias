@@ -44,6 +44,12 @@ Row tea-cylinder custom made hospitable to visitors who are not yet “colleague
 
 Tea Slit Bench sibling; oil-and-argument pauses.
 
+## Factions Here
+
+The tea house follows the Row: Steward Kharad circles under the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) are primary, with Makers and Seekers secondary. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Veloria City](veloria-city.md): the Ring Council under Ring Regent Oriven Tal, a mixed council.
+
 ## Notes
 
 Parent: Calibration Row. Open question: whether Operators ever pay in anonymous tokens for tea and call it noise.

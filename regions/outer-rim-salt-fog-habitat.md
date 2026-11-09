@@ -58,6 +58,12 @@ Habitat under Ecosystems and Habitats of Dias. Terrain bones: Outer Rim Seas, Ke
 
 First Line Answer seasons thicken this habitat’s social weather.
 
+## Factions Here
+
+The [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) are primary in this habitat, the Singing Fishermen among them. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Nauw Outer Rim Seas](nauw-outer-rim-seas.md): Marek Solon, Tide Warden of the Singing Nets Compact, a Steward.
+
 ## Notes
 
 Dangerous in lone fog; sacred enough that some lanes stay off cheap maps.

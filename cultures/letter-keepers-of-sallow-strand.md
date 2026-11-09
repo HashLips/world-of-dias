@@ -64,3 +64,5 @@ In Brightpass there were eleven daily keepers. They split in Hushlean. Four seek
 ## Notes
 
 Members other than Odile, Maren and Wick stay unnamed: the fisher from Sorel's south shore, two Songripe coasters, a widow of the Outer Rim, the young man from the Basin, and two others.
+
+Name note: despite the name, the Letter-Keepers are not part of the [Keepers of the Last Warmth](keepers-of-the-last-warmth.md) faction. They are a small mixed following drawn from several kinds and places, and the "seekers" above are searchers for the island, not the [Seekers of Coherence](seekers-of-coherence.md).

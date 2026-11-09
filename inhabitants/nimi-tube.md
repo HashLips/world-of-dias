@@ -2,6 +2,7 @@
 category: inhabitant
 name: Nimi Tube
 region: Tubehold
+origin_frequency: F432
 culture:
 related:
   - Tubehold

@@ -2,6 +2,7 @@
 category: inhabitant
 name: Returning Span Echo-Fleas
 region: The Returning Span
+origin_frequency: F120
 culture:
 related:
   - The Returning Span

@@ -2,8 +2,11 @@
 category: inhabitant
 name: Pim Farstock
 region: Veloria City
+origin_frequency: F432
+faction: Stewards of the Living Ground
 culture:
 related:
+  - Stewards of the Living Ground
   - Farstock
   - Veloria City
   - The Farstock Saga
@@ -57,3 +60,5 @@ He is the keeper who will not sell the Heartlean Colorstone, the searcher who do
 ## Notes
 
 Does not know a band crossing. Does not claim the holding-cloth sentence as his own invention. He copied it because it matched the way the stone behaves when someone tries to buy what it does.
+
+Faction: Pim is a Steward ([Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md), F432). Farstock stands on Steward outer-ring ground. The holding-cloth sentence he copied comes from the Weavers of the Hearttide's consent customs; he borrowed it and does not claim to be a Weaver.

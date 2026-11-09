@@ -2,6 +2,7 @@
 category: inhabitant
 name: Brightspine Grazers
 region: F200 (frequency realm)
+origin_frequency: F200
 culture:
 related:
   - F200 (frequency realm)

@@ -1,6 +1,7 @@
 ---
 category: phenomenon
 name: F380 Mood-Colored Shared Recall
+origin_frequency: F380
 region: F380 (frequency realm)
 culture:
 related:

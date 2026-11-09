@@ -1,6 +1,7 @@
 ---
 category: myth
 name: The Last Line Never Drawn
+origin_frequency: F960
 region: F960 (frequency realm)
 culture: The Open Hand of Making
 related:
@@ -36,3 +37,5 @@ The elders say the lesson is simple: a last line can close a page, but it can al
 ## Notes
 
 Often cited in disputes about governance, planning, and identity in F960-influenced communities.
+
+In F432 it is a yard-teaching story among the [Makers of the Unfinished](../cultures/makers-of-the-unfinished.md).

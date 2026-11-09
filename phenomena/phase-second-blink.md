@@ -1,6 +1,7 @@
 ---
 category: phenomenon
 name: Phase Second Blink
+origin_frequency: F610
 region: The Glassfold Ledge
 culture:
 related:

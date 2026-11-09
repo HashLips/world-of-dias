@@ -6,7 +6,7 @@ related:
   - Conflict of Dias
   - Active Conflicts of F432
   - Calibration Row
-  - Open Hand Faction Card
+  - Open Hand Circle Card
   - Resonant Houses
   - The Distant Companies
   - Westfold Toll

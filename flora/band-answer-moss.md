@@ -2,6 +2,7 @@
 category: flora
 name: Band-Answer Moss
 region: F432 (frequency realm)
+origin_frequency: F432
 related:
   - Frequency and Matter of Dias
   - Frequency and Life of Dias

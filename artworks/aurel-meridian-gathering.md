@@ -2,6 +2,7 @@
 category: artwork
 name: Aurel Meridian Gathering
 region: Aurel Meridian
+origin_frequency: F200
 culture:
 related:
   - Aurel Meridian

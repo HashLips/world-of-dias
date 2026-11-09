@@ -2,6 +2,7 @@
 category: inhabitant
 name: Revision Wolves
 region: F960 (frequency realm)
+origin_frequency: F960
 culture:
 related:
   - F960 (frequency realm)

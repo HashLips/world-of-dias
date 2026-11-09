@@ -47,6 +47,8 @@ Stage status for authors: [`Stage Readiness of Dias`](stage-readiness-of-dias.md
 | An artifact | Evidence genre or joy/danger function, a holder’s motive |
 | A rule | Speech soft words, learning path, death/legacy practice |
 
+**Reading note:** the **Faction** rows below name institutions, the older sense of the word. For the frequency communities at each hub (factions in the current sense), see [F432 Faction Distribution of Dias](f432-faction-distribution-of-dias.md) and [Faction Relations and Conflicts of Dias](faction-relations-and-conflicts-of-dias.md).
+
 ---
 
 ## F432 hub webs (affections + tensions)
@@ -129,6 +131,8 @@ Stage status for authors: [`Stage Readiness of Dias`](stage-readiness-of-dias.md
 | Revision / undo | Open Hand Way on F432 | F960 Scaffold / Forced-Final | Seams visible |
 | Bleed weather | Shutters, moths | Lumen-abyss bruise | Mystery card open |
 | Crown silence | Hazard speech | Frequency Zero | Never ordinary reveal |
+
+These threads stay thin **across bands**. Inside F432, faction communities bring several of them close to home. The Keepers of the Last Warmth (F840) live in Hearthvale and Aelwyn Canopy, and the Makers of the Unfinished (F960) live in Driftfall and Secondfire.
 
 ---
 

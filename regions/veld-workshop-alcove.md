@@ -57,6 +57,14 @@ Vault night: apology manners and a latch meant to hold what measurement invited.
 - Twist through escape: [`stories/the-caliburn-asks-about-leaving.md`](../stories/the-caliburn-asks-about-leaving.md) through [`stories/vault-and-break.md`](../stories/vault-and-break.md)
 - Objects: [`artifacts/spectrum-frame.md`](../artifacts/spectrum-frame.md), [`artifacts/vault-latch-that-failed.md`](../artifacts/vault-latch-that-failed.md)
 
+## Factions Here
+
+Rented Row craft space like this is mostly [Makers of the Unfinished](../cultures/makers-of-the-unfinished.md) ground, with Seekers secondary. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Veloria City](veloria-city.md): the Ring Council under Ring Regent Oriven Tal, a mixed council.
+
 ## Notes
+
+"Background bands" and "disputed F960" here mean the Resonant Houses' instrument ledgers, not the peoples: the factions of those bands live in F432 and know them by tradition. See [Known and measured](../world/frequencies-and-factions-of-dias.md#known-and-measured).
 
 Also ordinary rented Row craft space without the saga. Parent: [`regions/calibration-row.md`](../regions/calibration-row.md). Locked limits: no ferry; Zero unresolved; Frederick’s crossing untouched; Frame is method, not door.

@@ -1,6 +1,7 @@
 ---
 category: artifact
 name: Knowledge
+origin_frequency: F120
 artifact_type: measure-stance mat
 region: F120 (frequency realm)
 culture:

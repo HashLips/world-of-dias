@@ -2,6 +2,7 @@
 category: inhabitant
 name: Hearthline Warm-Rats
 region: The Ashen Hearthline
+origin_frequency: F840
 culture:
 related:
   - The Ashen Hearthline

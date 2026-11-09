@@ -1,6 +1,7 @@
 ---
 category: artifact
 name: Reveal Window Chime
+origin_frequency: F610
 artifact_type: timing instrument
 region: Third Window Shelf
 culture:

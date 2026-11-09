@@ -1,6 +1,7 @@
 ---
 category: artifact
 name: Girl with No Horns
+origin_frequency: F200
 artifact_type: airing hang kit
 region: F200 (frequency realm)
 culture:

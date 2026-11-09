@@ -1,6 +1,7 @@
 ---
 category: artifact
 name: Ashen Rest Relay Horn
+origin_frequency: F840
 artifact_type: rest-viability horn
 region: Ashen Rest Relay
 culture:

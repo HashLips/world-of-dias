@@ -1,6 +1,7 @@
 ---
 category: artifact
 name: Looked from
+origin_frequency: F840
 artifact_type: crouch rest kit
 region: F840 (frequency realm)
 culture:

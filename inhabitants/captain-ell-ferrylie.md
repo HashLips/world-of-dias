@@ -2,8 +2,11 @@
 category: inhabitant
 name: Captain Ell Ferrylie
 region: Nauw
+origin_frequency: F432
+faction: Stewards of the Living Ground
 culture:
 related:
+  - Stewards of the Living Ground
   - The Calibration Saga
   - Orrin Veld
   - Veloria City
@@ -57,3 +60,5 @@ Soft-limit comedy and ethics warning across Movement One teaching and Frederick 
 ## Notes
 
 Pier: Ferrylie Joke Pier. Artifact echo: Fake Band Ferry Ticket. Distinct from real Operators and from Null dare sellers.
+
+Faction: Ell is a Steward ([Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md), F432) of the Nauw piers, where Stewards set the tone. The joke tickets sell other bands; Ell has never been to one.

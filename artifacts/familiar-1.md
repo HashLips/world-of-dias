@@ -1,6 +1,7 @@
 ---
 category: artifact
 name: Familiar
+origin_frequency: F960
 artifact_type: recognition portrait token
 region: F960 (frequency realm)
 culture:

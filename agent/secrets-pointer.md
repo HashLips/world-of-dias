@@ -30,3 +30,4 @@ Author staging aid for Section 33. **Not** a spoiler bible—no complete plot an
 2. Kinder lies stay morally legible; weaponized silence stays condemnable.  
 3. Mysteries stay public open doors; secrets stay owned.  
 4. Frequency Zero remains crown mystery—not a secret someone “has in a drawer.”
+5. "Open Hand (F960 / Way)" means the Open Hand ethic and its Way. It overlaps strongly with the Makers of the Unfinished (F960) but is not their government.

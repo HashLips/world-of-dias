@@ -2,6 +2,7 @@
 category: flora
 name: Draftleaf Sprout
 region: F960 (frequency realm)
+origin_frequency: F960
 related:
   - Frequency and Matter of Dias
   - Frequency and Life of Dias

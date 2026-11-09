@@ -1,6 +1,7 @@
 ---
 category: phenomenon
 name: Wall-Eye Drift
+origin_frequency: F610
 region: The Glassfold Ledge
 culture:
 related:

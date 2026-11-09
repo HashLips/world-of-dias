@@ -2,6 +2,7 @@
 category: inhabitant
 name: Sprout Vent Cap-Bats
 region: Sprout Vent
+origin_frequency: F432
 culture:
 related:
   - Sprout Vent

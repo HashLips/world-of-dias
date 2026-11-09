@@ -2,6 +2,7 @@
 category: inhabitant
 name: F120 Loop-Mayflies
 region: F120 (frequency realm)
+origin_frequency: F120
 culture:
 related:
   - F120 (frequency realm)

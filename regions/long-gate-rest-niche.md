@@ -55,6 +55,14 @@ This is not a frequency door. It is ordinary moral geography, which is rarer tha
 
 Evening vignettes: a first bowl planned for Sorel and not yet earned, a letter abandoned at the margin, two people sharing the seat without trading autobiographies. Depictions keep the niche small in the frame so the wind has somewhere to go.
 
+## Factions Here
+
+The niches stay unowned by custom, and no faction claims them. Travellers of every faction rest here. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It belongs to [Long Gate](long-gate.md), a shared crossing that no faction owns.
+
+**Roads here:** [The Exile Road](the-exile-road.md) (no faction, Long Gate to Hearthvale). See [Roads of F432](../world/roads-of-f432.md).
+
 ## Notes
 
 Threshold texture for exile arcs. Wonder and fear without war-as-weather. Do not turn the niche into an inn, a court, or a shrine with a donation bowl.

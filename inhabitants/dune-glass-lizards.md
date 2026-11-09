@@ -2,6 +2,7 @@
 category: inhabitant
 name: Dune-Glass Lizards
 region: Lumira Sands
+origin_frequency: F432
 culture:
 related:
   - Lumira Sands

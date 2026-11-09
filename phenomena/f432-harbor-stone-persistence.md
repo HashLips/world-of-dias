@@ -1,6 +1,7 @@
 ---
 category: phenomenon
 name: F432 Harbor-Stone Persistence
+origin_frequency: F432
 region: F432 (frequency realm)
 culture:
 related:

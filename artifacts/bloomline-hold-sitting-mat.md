@@ -1,6 +1,7 @@
 ---
 category: artifact
 name: Bloomline Hold Sitting Mat
+origin_frequency: F380
 artifact_type: confluence sitting mat
 region: The Bloomline Estuary
 culture:

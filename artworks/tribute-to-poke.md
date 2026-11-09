@@ -2,6 +2,7 @@
 category: artwork
 name: Tribute to Poke
 region: The Bloomline Estuary
+origin_frequency: F380
 culture:
 related:
   - Tribute to Poke

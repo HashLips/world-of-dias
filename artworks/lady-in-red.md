@@ -2,6 +2,7 @@
 category: artwork
 name: Lady in Red
 region: F200 (frequency realm)
+origin_frequency: F200
 culture:
 related:
   - Lady in Red

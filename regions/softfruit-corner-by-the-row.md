@@ -56,6 +56,12 @@ After escape and wrong-tick unease elsewhere, the corner stays a place to buy qu
 - Notes object: [`artifacts/quillmend-softfruit-field-notes.md`](../artifacts/quillmend-softfruit-field-notes.md)
 - Myth: [`myths/the-counted-sky.md`](../myths/the-counted-sky.md)
 
+## Factions Here
+
+The corner's market crowd is mostly [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md), with Makers and Seekers secondary from the Row next door. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Veloria City](veloria-city.md): the Ring Council under Ring Regent Oriven Tal, a mixed council.
+
 ## Notes
 
 Also ordinary market life without the saga. Person: [`inhabitants/sera-quillmend.md`](../inhabitants/sera-quillmend.md). Culture: [`cultures/softfruit-field-interview.md`](../cultures/softfruit-field-interview.md). Flora: [`flora/peel-sweet-herb.md`](../flora/peel-sweet-herb.md).

@@ -2,6 +2,7 @@
 category: inhabitant
 name: Singing Fishermen
 region: Nauw Outer Rim Seas
+origin_frequency: F432
 culture:
 related:
   - Nauw Outer Rim Seas
@@ -40,3 +41,4 @@ The Singing Fishermen personify the unstable boundary between intimacy and neces
 
 ## Notes
 
+In faction terms, the Singing Fishermen are the seafaring heart of the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) on the Outer Rim (see [F432 Faction Distribution](../world/f432-faction-distribution-of-dias.md)). Individual crews can still include people of other factions.

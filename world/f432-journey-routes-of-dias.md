@@ -64,6 +64,8 @@ time_span: ongoing
 | Flagweek / yard paths | Inside Sorel | Allegiance cloth-weather; yard claims |
 | DEB Gate | Into Veloria rings | Clearance wafers; ring manners |
 
+Named faction roads (Ember Thread, Ledger Road, Turncloth Road and more): [Roads of F432](roads-of-f432.md).
+
 ### Sample journey (believable day-chain)
 
 Wabet Softfall orchard → Eastbound Fruit Road → Span Toll → Velorian Basin / DEB Gate → ring markets. Alternate south: Basin → Long Gate → Hearthvale → Driftfall Salvage Shore. West silence: Lumira via Saltwhisper (Keep assent). None of these leave F432.

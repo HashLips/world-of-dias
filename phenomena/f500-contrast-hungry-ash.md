@@ -1,6 +1,7 @@
 ---
 category: phenomenon
 name: F500 Contrast-Hungry Ash
+origin_frequency: F500
 region: F500 (frequency realm)
 culture:
 related:

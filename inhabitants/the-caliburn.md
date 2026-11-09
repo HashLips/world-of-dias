@@ -2,6 +2,7 @@
 category: inhabitant
 name: The Caliburn
 region: Veloria City
+faction: none known
 culture:
 related:
   - Echoforms
@@ -70,3 +71,5 @@ The Calibration Saga’s extraordinary discovery and open threat: measuring the 
 ## Notes
 
 Class parent: [`echoforms.md`](echoforms.md). Saga: [`world/the-calibration-saga.md`](../world/the-calibration-saga.md).
+
+Faction: none. The Caliburn is an Echoform, not a person of any faction.

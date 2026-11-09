@@ -2,6 +2,7 @@
 category: flora
 name: Moodtributary Reed
 region: The Bloomline Estuary
+origin_frequency: F380
 related:
   - The Bloomline Estuary
   - Warm Current Holding Cove

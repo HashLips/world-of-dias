@@ -2,6 +2,7 @@
 category: inhabitant
 name: Estuary Joy-Bees
 region: The Bloomline Estuary
+origin_frequency: F380
 culture:
 related:
   - The Bloomline Estuary

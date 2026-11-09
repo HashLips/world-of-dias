@@ -78,6 +78,8 @@ In comparative lore, F960 is treated as a conceptual counterpoint to both F200 a
 
 F432 does not treat F960 as a practical trade neighbor. Awareness arrives through sketchbook anomalies, recurring "almost-identical" diagrams, and a few disputed records (notably **The Half-Made Atlas**) that seem to redraw themselves between readings.
 
+F960's people living in F432 are the **Makers of the Unfinished** (Draftkin), a large F432-born community at home in Driftfall and Secondfire. The plane itself is still met only through anomalies, and new crossings stay rare. The Open Hand is an ethic that overlaps strongly with the Makers; it is not their government ([Makers of the Unfinished](../cultures/makers-of-the-unfinished.md)).
+
 ## Stories or Depictions
 
 Frontier and artist circles in Nauw and Veloria describe F960 with workshop metaphors: "a world with wet paint that never fully dries." Scholars caution that this is a useful image, not a full model.

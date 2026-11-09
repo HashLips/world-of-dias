@@ -1,6 +1,7 @@
 ---
 category: symbol
 name: Eye Ception
+origin_frequency: F200
 region: F200 (frequency realm)
 related:
   - F200 (frequency realm)

@@ -34,6 +34,7 @@ Stage-building Sections **1–35** are complete (flesh-and-balance done; soft li
 - Secret *pressure* from holder notes / [`secrets-pointer.md`](secrets-pointer.md)—no spoiler bible dumps.  
 - Quiet Unbinding as coincidence of loosened bonds.  
 - Enrichment and new entries that deepen hubs already on stage—prefer quality over category-count chasing.
+- Faction presence: new people, customs, waystations and stories along the [famous roads](../world/roads-of-f432.md) and in each home area. Run the faction check in [`../AGENTS.md`](../AGENTS.md) first. Race plates exist for Humans, Draftkin, Ashkin, Rhymekin, Tidehearts and Aurel-kind (`artworks/*-race-plate.md`); link them from new people of those races.
 
 ## Do not do next without deliberate plan
 
@@ -42,6 +43,7 @@ Stage-building Sections **1–35** are complete (flesh-and-balance done; soft li
 - Rewrite `GUIDED-PATH.md` steps 1–5.  
 - Add a saga to [`SAGAS.md`](../SAGAS.md) until a reading path exists.  
 - Replace wonder with war as default weather.
+- Give the Unweaving dialogue, an army or a fortress; declare reunification achieved; create an F500 faction (see [`canon-safety.md`](canon-safety.md)).
 
 ## Saga status
 

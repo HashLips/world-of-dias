@@ -1,6 +1,7 @@
 ---
 category: artifact
 name: Hearttide Holding Cloth
+origin_frequency: F380
 artifact_type: ritual textile
 region: Warm Current Holding Cove
 culture:

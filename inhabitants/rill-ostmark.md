@@ -2,8 +2,11 @@
 category: inhabitant
 name: Rill Ostmark
 region: Veloria City
+origin_frequency: F432
+faction: Stewards of the Living Ground
 culture:
 related:
+  - Stewards of the Living Ground
   - Farstock
   - Veloria City
   - Long Gate
@@ -55,3 +58,5 @@ She carries the saga’s turn from the inside: accomplice, witness, and the hand
 ## Notes
 
 No special office, no resonant rank. Her listening is attention, not a gift that opens bands.
+
+Faction: Rill is a Steward ([Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md), F432) of the outer ring, running messages between Steward and Maker workshops and the basin slope.

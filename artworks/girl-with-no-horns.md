@@ -2,6 +2,7 @@
 category: artwork
 name: Girl with No Horns
 region: F200 (frequency realm)
+origin_frequency: F200
 culture:
 related:
   - Girl with No Horns

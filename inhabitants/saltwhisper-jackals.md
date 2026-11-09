@@ -2,6 +2,7 @@
 category: inhabitant
 name: Saltwhisper Jackals
 region: Saltwhisper Road
+origin_frequency: F432
 culture:
 related:
   - Saltwhisper Road

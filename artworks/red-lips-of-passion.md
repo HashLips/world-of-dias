@@ -38,13 +38,15 @@ Top and back of the head wear a saturated red wavy shape like hair or tight cove
 
 Asset reference: `assets/red-lips-of-passion.jpg`.
 
+**Rumour framing:** this plate shows F500 as F432 tellings imagine it. Talk of F500 residents and their customs is **rumour**. Entities do exist there, but F500 has **no faction** and stays mostly a mystery (see [the Unweaving](../world/the-unweaving-of-f500.md)).
+
 ## Real-World Role
 
 An artifact plate for F500. Red Lips of Passion is the kept bust-craft of marked quiet heat.
 
 ## Lore Connection
 
-Red Lips of Passion is F500's name for the hour when the orange bust wears the black cross and the small red mouth stays closed under the maroon bun. Local care says passion here is focused presence, not a grab. Resonance is red lips on orange; memory is the cross as gaze-stand-in; wonder is pale pink holding such warm blocks. The plate invents no romance saga. It keeps the craft as a face for contained intensity.
+Tellings say Red Lips of Passion is F500's name for the hour when the orange bust wears the black cross and the small red mouth stays closed under the maroon bun. Local care says passion here is focused presence, not a grab. Resonance is red lips on orange; memory is the cross as gaze-stand-in; wonder is pale pink holding such warm blocks. The plate invents no romance saga. It keeps the craft as a face for contained intensity.
 
 ## Notes
 

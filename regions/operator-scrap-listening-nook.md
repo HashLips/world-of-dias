@@ -44,6 +44,12 @@ Load-noise filing manners made into a place. Bridge between Drop Wall routes and
 
 *What Operators Call Noise*; *Not Tonight Clearance* contrast (here you listen; there you wait).
 
+## Factions Here
+
+The [Seekers of Coherence](../cultures/seekers-of-coherence.md) are primary near this Operator-adjacent nook, with Makers secondary and a small [Readers of the Veil](../cultures/readers-of-the-veil.md) pocket. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Veloria City](veloria-city.md): the Ring Council under Ring Regent Oriven Tal, a mixed council.
+
 ## Notes
 
 Open question: who audits the nook when Houses want the scrap stamped nonactionable before anyone hears it.

@@ -77,5 +77,15 @@ Travelers repeat a rumor that the resilient charms on certain old spans and toll
 
 **Dias** → **F432 (frequency realm)** → **Nauw** → **Brindle March** → roads, bridges, toll-wards, and traveling settlements. March stillness and load-sharing disputes are local phenomena and customs on the road stack; they are not other realms drawn as districts between Veloria and Glasswater.
 
+## Factions Here
+
+Brindle March is the home area of the [Witnesses of Recurrence](../cultures/witnesses-of-recurrence.md): toll chalk, witness chips, road law and records suit them. Stewards are the secondary presence on the roads and farms, and Keepers of the Last Warmth keep pockets at the inns. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Everyday faction life:** [the Copy Stones](the-copy-stones.md) and their [open-book posts](../symbols/open-book-posts.md) line the Ledger Road. The mason [Tobin Twicewell](../inhabitants/tobin-twicewell.md) recuts them each season. Witness binders here make [Twopass Ledgers](../artifacts/twopass-ledgers.md).
+
+**Leadership and faction:** Bren Holloway, Road Marshal, leads the Marchbound Wardens. Bren is Human and [Steward](../cultures/stewards-of-the-living-ground.md)-born, and leading the March has made him one of the [Witnesses of Recurrence](../cultures/witnesses-of-recurrence.md) by adoption. His race and origin do not change. The Witnesses keep the records and toll chalk the Wardens enforce.
+
+**Roads here:** [The Ledger Road](the-ledger-road.md) (Witnesses, Veloria to the Long Gate); [Eastbound Fruit Road](eastbound-fruit-road.md) (Stewards, Wabet orchards to the Basin). See [Roads of F432](../world/roads-of-f432.md).
+
 ## Notes
 

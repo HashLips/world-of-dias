@@ -2,6 +2,7 @@
 category: inhabitant
 name: Calareth Shelf-Snails
 region: Elder Shelf
+origin_frequency: F432
 culture:
 related:
   - Elder Shelf

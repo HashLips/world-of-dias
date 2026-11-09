@@ -2,6 +2,7 @@
 category: artwork
 name: Alignment Before Speech
 region: Aurel Meridian
+origin_frequency: F200
 culture:
 related:
   - Diva One

@@ -2,6 +2,7 @@
 category: artwork
 name: Red Lips
 region: F610 (frequency realm)
+origin_frequency: F610
 culture:
 related:
   - Red Lips

@@ -60,3 +60,5 @@ The themes align with **The Fracture**, **Prime Relics**, and the **frequency-re
 ## Notes
 
 Marginal labels, exact **band status** gradations, and any **dated** survey lines are **artwork flavor** until mirrored in artifacts or stories. Cross-link the **F200–F960** and **F432** map artworks for band-level detail.
+
+For the factions of F432 (each frequency's people as a community in F432, all sharing the dream of reuniting Dias) and where they live, see [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).

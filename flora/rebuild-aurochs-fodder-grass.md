@@ -2,6 +2,7 @@
 category: flora
 name: Rebuild Aurochs Fodder-Grass
 region: F840 (frequency realm)
+origin_frequency: F840
 related:
   - Flora of Dias
   - F840 (frequency realm)

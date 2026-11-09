@@ -2,6 +2,7 @@
 category: artwork
 name: Silent Brightness Arcs
 region: Aurel Meridian
+origin_frequency: F200
 culture: 
 related:
   - Aurel Field-Gazelles

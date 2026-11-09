@@ -2,6 +2,7 @@
 category: inhabitant
 name: Graph-Dust Finches
 region: Calibration Row
+origin_frequency: F432
 related:
   - Calibration Row
   - Veloria City

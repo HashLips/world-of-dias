@@ -53,6 +53,12 @@ Locals who guide seekers do not mark the mountain on friendly maps. Some call it
 
 Rumors of a dark cook in the mountain’s cave are collected under *The One Who Cooks Quiet*. Visual moods tied to the Rise’s hollow appear in artworks linked from Stillhollow and Vorrith Kael.
 
+## Factions Here
+
+No faction community settles here. Keepers of the Last Warmth and Steward peoples of the surrounding canopy pass with care and keep the rise quiet. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Aelwyn Canopy](aelwyn-canopy.md): Oryn Pell, Canopy Elder, a Keeper by adoption.
+
 ## Notes
 
 New landmark. Does not rewrite Map of Wabet’s broad regional layout; it is a named detail inside Aelwyn’s footprint.

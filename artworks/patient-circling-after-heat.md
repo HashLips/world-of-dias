@@ -2,6 +2,7 @@
 category: artwork
 name: Patient Circling After Heat
 region: F840 (frequency realm)
+origin_frequency: F840
 culture:
 related:
   - Afterglow Vultures

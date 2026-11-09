@@ -95,3 +95,5 @@ Visitors from F200 or F960 are welcome at many tables and exoticized at others. 
 ## Notes
 
 Use this entry whenever a scene needs coexistence texture without inventing a new race. Pair with [`Peoples of Dias`](../world/peoples-of-dias.md).
+
+Faction note: the Shared Table also seats F432's large, long-established faction communities, such as Rhymekin, Ashkin, Tidehearts, Draftkin and Aurel-kind, most of them born in F432. "Visitors from F200 or F960" above means people who actually cross, who remain rare. See [Frequencies and Factions of Dias](../world/frequencies-and-factions-of-dias.md).

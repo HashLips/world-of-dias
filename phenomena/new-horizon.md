@@ -1,6 +1,7 @@
 ---
 category: phenomenon
 name: New Horizon
+origin_frequency: F120
 region: F120 (frequency realm)
 culture:
 related:

@@ -48,6 +48,8 @@ A visual record of Lineborn as a dominant near-2D F432 race whose bodies present
 
 The artwork thickens the established Lineborn image from the F432 Major Races Compact and Peoples of Dias. It does not invent new planar physics or civic status—only the ink-cut silhouette, crosshatch frontal plane, and flip already described for the race.
 
+Lineborn are one of the native peoples of the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md), F432's native faction.
+
 ## Notes
 
 The plate is visual only. Do not canonize decorative border ornaments or invented background architecture as facts. No invented race traits. Do not treat the figure as a ghost by default.

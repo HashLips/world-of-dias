@@ -2,6 +2,7 @@
 category: inhabitant
 name: Choirglass
 region: F432 (frequency realm)
+origin_frequency: F432
 culture:
 related:
   - F432 (frequency realm)
@@ -56,3 +57,5 @@ Choirglass are useful in stories about translation, conflict mediation, and how 
 ## Notes
 
 Choirglass are not automatically sages; they occupy the full range of ordinary social roles in F432.
+
+In faction terms, Choirglass are one of the seven native peoples of F432's native faction, the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md).

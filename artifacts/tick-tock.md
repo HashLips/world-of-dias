@@ -1,6 +1,7 @@
 ---
 category: artifact
 name: Tick Tock
+origin_frequency: F610
 artifact_type: reveal-practice disc
 region: The Glassfold Ledge
 culture:

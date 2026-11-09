@@ -1,6 +1,7 @@
 ---
 category: phenomenon
 name: Bleed-Sky Weather
+origin_frequency: unknown
 region: F432 (frequency realm)
 culture:
 related:

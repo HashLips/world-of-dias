@@ -2,6 +2,7 @@
 category: flora
 name: Opacity Aftervine
 region: F610 (frequency realm)
+origin_frequency: F610
 related:
   - Flora of Dias
   - F610 (frequency realm)

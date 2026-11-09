@@ -48,7 +48,7 @@ A desert-route plate about walking softly in pairs, each carrying the other's co
 
 ## Lore Connection
 
-Saltwhisper Road is the main restricted dune route across Lumira Sands, less a highway than a negotiated permission; Keepers treat the wind's whisper over salt crust as useful acoustics. Walkers are expected to go soft-footed and in pairs. Walking shows the soft slip-ons sold at the road's start in complementary colors—mint with a white sole, coral with a green sole—so that each partner wears one color of the other's set. The point is practical and courteous at once: Keepers can see at a distance who is walking with whom, and nobody's heel strikes the crust.
+Saltwhisper Road is the main restricted dune route across Lumira Sands, less a highway than a negotiated permission; the [Silent Dune Keep](../cultures/silent-dune-keep.md)'s route keepers treat the wind's whisper over salt crust as useful acoustics. Walkers are expected to go soft-footed and in pairs. Walking shows the soft slip-ons sold at the road's start in complementary colors—mint with a white sole, coral with a green sole—so that each partner wears one color of the other's set. The point is practical and courteous at once: Keepers can see at a distance who is walking with whom, and nobody's heel strikes the crust.
 
 ## Notes
 

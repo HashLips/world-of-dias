@@ -2,6 +2,7 @@
 category: inhabitant
 name: Outer Rim Keel-Sharks
 region: Nauw Outer Rim Seas
+origin_frequency: F432
 culture:
 related:
   - Nauw Outer Rim Seas

@@ -55,6 +55,12 @@ Habitat under Ecosystems and Habitats of Dias. Wonder icon frogs live here; ordi
 
 Silence-as-storm omen when frogs go quiet.
 
+## Factions Here
+
+The [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) are primary in this habitat, with Weavers of the Hearttide secondary. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Verdant Reach](verdant-reach.md): Maes Thorn, Orchard Warden of the Verdant Stewards, a Steward.
+
 ## Notes
 
 Safe (chosen calm) at evening with manners.

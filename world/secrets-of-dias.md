@@ -8,9 +8,9 @@ related:
   - Who Seals What Mystery
   - The Quiet Unbinding
   - Information of Dias
-  - Resonant Houses Faction Card
-  - Valorian Operators Faction Card
-  - Open Hand Faction Card
+  - Resonant Houses Institution Card
+  - Valorian Operators Vocation Card
+  - Open Hand Circle Card
   - Silent Dune Keep
   - Null Curiosity Cell
 themes:
@@ -56,13 +56,15 @@ Do not keep a single readable spoiler bible in canon. Secrets live distributed i
 
 | Where | Secret weather (not the contents) |
 | --- | --- |
-| [Resonant Houses Faction Card](../cultures/resonant-houses-faction-card.md) | Institutional + sealed research |
-| [Valorian Operators Faction Card](../cultures/valoran-operators-faction-card.md) | Sealed research / load filters |
-| [Open Hand Faction Card](../cultures/open-hand-faction-card.md) | Kinder refusals + unfinished lists |
+| [Resonant Houses Institution Card](../cultures/resonant-houses-institution-card.md) | Institutional + sealed research |
+| [Valorian Operators Vocation Card](../cultures/valorian-operators-vocation-card.md) | Sealed research / load filters |
+| [Open Hand Circle Card](../cultures/open-hand-circle-card.md) | Kinder refusals + unfinished lists |
 | [Silent Dune Keep](../cultures/silent-dune-keep.md) / [Quiet Well](../regions/quiet-well.md) | Kinder lies (path mercy) |
 | [Null Curiosity Cell](../cultures/null-curiosity-cell.md) | Weaponized silence / dare ledgers |
 | [Calareth Watch](../cultures/calareth-watch.md) | Institutional belonging cuts |
 | [The Quiet Unbinding](../cultures/the-quiet-unbinding.md) | Atmospheric rhyme—not a mastermind dump |
+
+These cards were titled "Faction Card" until 2026-11-09, an older label for institution, circle and vocation cards. The frequency communities (factions in the current sense) hold secrets too; see [Frequencies and Factions of Dias](frequencies-and-factions-of-dias.md).
 
 Author pointer (agent-only): [`agent/secrets-pointer.md`](../agent/secrets-pointer.md).
 

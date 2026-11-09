@@ -50,6 +50,7 @@ time_span: ongoing
 | Travel feel | Crowded roads, tolls, ring clearance | Softfall walks, silence routes, fruit eastbound | Exile bridges, yard claims, Flagweek chaos |
 | Joy / pressure | Ring-fair / Concord judgment | Softfall / conquest temptation | Roof-raising / wolves and vents |
 | Architecture | Layered rings and gates | Low listening timber | Salvage and smoke |
+| Faction tone | Stewards; Witnesses in Brindle March; every faction in Veloria | Keepers of the Last Warmth (Aelwyn), Stewards (Verdant Reach), Weavers (Lumira, coasts, isles) | Makers (Driftfall), Keepers of the Last Warmth (Hearthvale) |
 
 ### Borders (plain)
 
@@ -61,6 +62,8 @@ time_span: ongoing
 ## Global Lore
 
 Region files of record: Nauw, Wabet, Sorel. Charts: Map of Nauw / Wabet / Sorel and F432 Map V2. Teaching: Regional Distinction Teaching.
+
+Faction home territories: [F432 Faction Distribution of Dias](f432-faction-distribution-of-dias.md) and the [F432 Faction Territories Map](../artworks/f432-faction-territories-map.md).
 
 ## Notes
 

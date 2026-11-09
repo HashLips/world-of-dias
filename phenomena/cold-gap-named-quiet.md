@@ -47,3 +47,5 @@ Post-crisis F840 practice, Ashen viable rests, Hearthvale storm nights without V
 ## Notes
 
 Recovery phenomenon. Soft limits: naming ≠ ferry.
+
+In F432 this naming habit is kept most widely by the [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md), whose shelters and cold-gap kits carry F840 recovery custom into Sorel and beyond.

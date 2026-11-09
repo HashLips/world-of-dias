@@ -2,8 +2,12 @@
 category: inhabitant
 name: Aurel-kind
 region: F200 (frequency realm)
+origin_frequency: F200
 culture:
 related:
+  - Aurel-kind Race Plate
+  - Seekers of Coherence
+  - Frequencies and Factions of Dias
   - Aurel Meridian Gathering
   - F200 (frequency realm)
   - Aurel Meridian
@@ -53,6 +57,18 @@ Rare guests more often than settlers. Shared Table etiquette: ask their name bef
 
 Aurel-kind function as a **lived proof** that Dias supports **ecologies of light** and **high-coherence personhood** outside material biology. Banded as **energy-kind** in [`Peoples of Dias`](../world/peoples-of-dias.md).
 
+## Aurel-kind as an F432 Faction Community
+
+*(Added under owner direction 2026-11-09.)* "Rare guests more often than settlers" describes Aurel-kind who actually cross from F200, and that **remains true**. Separately, F432 has a **large, long-established Aurel-kind community**, F432-born for many generations: the core of the faction called the [Seekers of Coherence](../cultures/seekers-of-coherence.md).
+
+- **Where they live:** large and concentrated in Veloria near the core, the Valorian Operators' districts and Calibration Row. They are established in Nauw's instrument trades and few in Wabet and Sorel.
+- **What they are known for:** calibration, measurement, resonance instruments, and the research and resonance side of the work to make Dias whole.
+- **In F432 they need light:** dim seasons are hard on them. F432-born Aurel-kind are often slightly dimmer than visitors from the Meridian.
+- **Arrival:** how the lineages first came to F432 is argued. The Stranding is the most widely held theory and is not established (see [Frequencies and Factions of Dias](../world/frequencies-and-factions-of-dias.md)).
+- The note above that records do not yet specify "governments, rites, or true population counts" still holds for F200. In F432, the faction has elders and halls, not a government, and no census.
+
 ## Notes
 
 Contrast **Aurel-kind** with the **rumored** F500 **Unraveled** when building moral or visual binaries (peace vs. absence; clarity vs. negation).
+
+Race plate: [Aurel-kind Race Plate](../artworks/aurel-kind-race-plate.md), a field-guide sheet showing this people as a group, with variants and male and female forms.

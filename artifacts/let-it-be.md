@@ -1,6 +1,7 @@
 ---
 category: artifact
 name: Let It Be
+origin_frequency: F380
 artifact_type: shore V peg set
 region: F380 (frequency realm)
 culture:

@@ -45,7 +45,7 @@ A transformation diagram in flat color: many become one different.
 
 ## Lore Connection
 
-Glassfold readers treat the pink pane as **mirror that keeps you** until you exit changed. The black trailing leg is the unread echo that follows even after attunement. Sometimes compared to Averra veil talk without equating the places.
+Glassfold glass-readers (an F610 craft word, not the [Readers of the Veil](../cultures/readers-of-the-veil.md) faction) treat the pink pane as **mirror that keeps you** until you exit changed. The black trailing leg is the unread echo that follows even after attunement. Sometimes compared to Averra veil talk without equating the places.
 
 ## Notes
 

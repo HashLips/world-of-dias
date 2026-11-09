@@ -1,6 +1,7 @@
 ---
 category: artifact
 name: Gaze
+origin_frequency: F120
 artifact_type: point-and-look kit
 region: F120 (frequency realm)
 culture:

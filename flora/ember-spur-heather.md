@@ -2,6 +2,7 @@
 category: flora
 name: Ember-Spur Heather
 region: Kindle Spur Rest Nook
+origin_frequency: F840
 related:
   - Kindle Spur Rest Nook
   - The Ashen Hearthline

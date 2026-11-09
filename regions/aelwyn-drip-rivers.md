@@ -50,6 +50,12 @@ Indexed under Landforms of F432. Complements Lumira sand silence and Verdant Rea
 
 Softfall beauty is primary; bark-wolf and Listener caution still apply off-path.
 
+## Factions Here
+
+Faction life along the drip rivers follows the canopy: the [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md) are primary, with Steward farmer camps and skiff households secondary. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Aelwyn Canopy](aelwyn-canopy.md): Oryn Pell, Canopy Elder, a Keeper by adoption.
+
 ## Notes
 
 Safe (chosen calm) on Softfall day walks with manners; restricted where Keepers have not assented to cutting.

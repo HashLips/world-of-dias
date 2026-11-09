@@ -2,6 +2,7 @@
 category: artwork
 name: Transparent in the Window, No Face
 region: F610 (frequency realm)
+origin_frequency: F610
 culture:
 related:
   - Reveal-Veil Laceleaf

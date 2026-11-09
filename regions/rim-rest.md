@@ -56,6 +56,14 @@ Rim-Rest teaches that community can be buoyant and still strict: a missed storm 
 
 *Friend 1* is used locally as a gentle emblem of bay loyalty.
 
+## Factions Here
+
+The [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) are primary in Rim-Rest. Some raft rings host [unknown factions](../world/unknown-factions-of-f432.md). See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Nauw Outer Rim Seas](nauw-outer-rim-seas.md): Marek Solon, Tide Warden of the Singing Nets Compact, a Steward.
+
+**Roads here:** [The Concord Road](the-concord-road.md) (Stewards, Basin to the Outer Rim). See [Roads of F432](../world/roads-of-f432.md).
+
 ## Notes
 
 Saga hook: a secret that crosses every gangplank before dawn.

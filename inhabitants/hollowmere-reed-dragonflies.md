@@ -2,6 +2,7 @@
 category: inhabitant
 name: Hollowmere Reed-Dragonflies
 region: Hollowmere
+origin_frequency: F432
 culture:
 related:
   - Hollowmere

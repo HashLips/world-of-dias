@@ -2,6 +2,7 @@
 category: flora
 name: Softfruit Ladle Mint
 region: Softfruit Ladle Court
+origin_frequency: F432
 related:
   - Softfruit Ladle Court
   - Softfruit Second-Ladle Shelf

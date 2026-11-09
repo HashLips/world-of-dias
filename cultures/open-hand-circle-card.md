@@ -1,6 +1,7 @@
 ---
 category: culture
-name: Open Hand Faction Card
+name: Open Hand Circle Card
+origin_frequency: not_applicable
 region: F960 (frequency realm)
 related:
   - Organizations of Dias
@@ -9,7 +10,7 @@ related:
   - Open Hand Way
   - Politics of Dias
 themes:
-  - faction card
+  - circle card
   - open hand
   - revision ethics
 status: canonical
@@ -17,11 +18,11 @@ time_era: present
 time_span: ongoing
 ---
 
-# Open Hand Faction Card
+# Open Hand Circle Card
 
 ## Overview
 
-Faction card for **The Open Hand of Making**—revision ethics as political force wherever unfinished tools matter.
+Circle card for **The Open Hand of Making**—revision ethics as political force wherever unfinished tools matter.
 
 | Field | Content |
 | --- | --- |
@@ -38,3 +39,5 @@ Culture: [`The Open Hand of Making`](the-open-hand-of-making.md).
 ### Secret note
 
 **Type:** kinder refusal / unfinished institutional list. Hands know Forced-Final shops and seal jobs they have not yet named in public—waiting for craft leverage, not applause. Motive: keep undo alive without starting a war of attribution. See [`Secrets of Dias`](../world/secrets-of-dias.md).
+
+Terminology: this is a **circle card**. Until 2026-11-09 it was titled "Open Hand Faction Card", in the older sense of "faction". Open Hand circles are mixed and are not a frequency faction. The [Makers of the Unfinished](makers-of-the-unfinished.md), F432's Draftkin-led faction, carry the Open Hand maker-ethic widely, but the Open Hand is not their government.

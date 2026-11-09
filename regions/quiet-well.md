@@ -70,6 +70,14 @@ The guiding tension: the land provides for those who respect its silence—and s
 
 **Dias** → **F432 (frequency realm)** → **Wabet** → **Lumira Sands** → **Quiet Well**. Desert quiet around the Well is place manners and law-touching weather, not evidence that the Well is its own realm.
 
+## Factions Here
+
+The well lies in the Weavers' home area: the [Weavers of the Hearttide](../cultures/weavers-of-the-hearttide.md) are primary, with Keepers of the Last Warmth secondary. Silent Dune Keep is a mixed institution. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Lumira Sands](lumira-sands.md): Iskar Lüm, Dune Keeper of the Silent Dune Keep, a Weaver by adoption.
+
+**Roads here:** [The Tidewalk](the-tidewalk.md) (Weavers, Lumira to the Fruit Road). See [Roads of F432](../world/roads-of-f432.md).
+
 ## Notes
 
 Desert saga hook independent of Verdant orchard plots and Calen’s Wabet chapter.

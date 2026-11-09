@@ -1,6 +1,7 @@
 ---
 category: artifact
 name: Little Things
+origin_frequency: F610
 artifact_type: arrangement teaching set
 region: F610 (frequency realm)
 culture:

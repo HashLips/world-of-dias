@@ -2,6 +2,7 @@
 category: inhabitant
 name: Wabet Sandstorm Aspics
 region: Lumira Sands
+origin_frequency: F432
 culture:
 related:
   - Lumira Sands

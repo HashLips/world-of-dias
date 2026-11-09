@@ -41,6 +41,7 @@ Veloria is handmade capital: crooked, talkative, wary of core glow ownership.
 | Zone feel | Entry |
 | --- | --- |
 | City hub | [Veloria City](../regions/veloria-city.md) |
+| Factions | Every faction lives in Veloria. The Seekers of Coherence cluster near the core approaches. See [F432 Faction Distribution of Dias](f432-faction-distribution-of-dias.md) |
 | Clearance | [Veloria ring clearance rule](../rules/veloria-ring-clearance-rule.md); [Ring-Pass Wafer](../artifacts/ring-pass-wafer.md) |
 | Mid-ring lean / gossip | [Why the Third Ring Leans](../myths/why-the-third-ring-leans.md); [Leaning Ring Streets](../artworks/leaning-ring-streets.md); [Pot-Signal Array Court](../regions/pot-signal-array-court.md) |
 | Tea cooling | [Third-Ring Tea House](../regions/third-ring-tea-house.md); [The Tea That Cooled Three Rings](../myths/the-tea-that-cooled-three-rings.md) |

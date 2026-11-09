@@ -44,6 +44,12 @@ Sacred-soft useful landmark: rest after migration, early hazard detection, rumor
 
 Glasswater night-watch rule; Still Pool Vigil myth/story cousins.
 
+## Factions Here
+
+The pool lies in Steward farm country: the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) are primary, with Weavers of the Hearttide secondary on calm days. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Glasswater Fields](glasswater-fields.md): Leora Finn, Harvest Warden of the Field Circles, a Steward.
+
 ## Notes
 
 Open question: what a wrong reflection means—sky weather, or someone standing where they should not.

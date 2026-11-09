@@ -2,6 +2,7 @@
 category: artwork
 name: Take My Advice
 region: F380 (frequency realm)
+origin_frequency: F380
 culture:
 related:
   - Take My Advice

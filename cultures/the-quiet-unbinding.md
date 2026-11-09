@@ -10,7 +10,8 @@ related:
   - Null Curiosity Cell
   - Bleed Weather Ward
   - Frequency Zero
-  - Open Hand Faction Card
+  - Open Hand Circle Card
+  - The Unweaving
 themes:
   - slow dark throughline
   - unbinding
@@ -63,3 +64,5 @@ Turning Quiet Unbinding into a spoiler-complete lore dump.
 ## Notes
 
 Hub: [`Conflict of Dias`](../world/conflict-of-dias.md). Pattern cousin: [`Unmaking Pattern Rumors`](unmaking-pattern-rumors.md).
+
+**Unweaving caveat:** every faction senses [the Unweaving](../world/the-unweaving-of-f500.md), a presence in F500 that works against wholeness, and some people read the Quiet Unbinding as its work. That link is **not established**. The Unweaving's nature stays open, and these pressures may have ordinary causes.

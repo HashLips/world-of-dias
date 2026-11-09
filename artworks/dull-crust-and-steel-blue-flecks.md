@@ -2,6 +2,7 @@
 category: artwork
 name: Dull Crust and Steel-Blue Flecks
 region: Third Window Shelf
+origin_frequency: F610
 culture:
 related:
   - Reveal-Shelf Lichen

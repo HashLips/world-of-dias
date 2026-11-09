@@ -2,6 +2,7 @@
 category: inhabitant
 name: Verdant Choir-Frogs
 region: Verdant Reach
+origin_frequency: F432
 culture:
 related:
   - Verdant Reach

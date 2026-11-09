@@ -2,6 +2,7 @@
 category: inhabitant
 name: Unripe Orchard Slugs
 region: Songripe Isles
+origin_frequency: F432
 culture:
 related:
   - Songripe Isles

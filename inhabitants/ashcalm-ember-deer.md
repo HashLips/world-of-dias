@@ -2,6 +2,7 @@
 category: inhabitant
 name: Ashcalm Ember-Deer
 region: Ashcalm Rise
+origin_frequency: F432
 culture:
 related:
   - Ashcalm Rise

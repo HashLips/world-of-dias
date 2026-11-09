@@ -89,5 +89,15 @@ Calareth functions as Wabet's major eastern offshore island and a recurring dest
 
 See **The Warden Who Closed the Reefs** and **Coris Vale** for mythic/character contrast with the day-scale **Rope Tree** rite; **Map of Wabet** for offshore placement in regional art.
 
+## Factions Here
+
+Calareth is part of the Weavers' home area: the [Weavers of the Hearttide](../cultures/weavers-of-the-hearttide.md) are primary, suiting an isle of healers and students of restraint. Stewards are secondary, and Keepers of the Last Warmth form a pocket among the healers. Calareth Watch is a mixed institution. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Everyday faction life:** island fibre is spun into [Calareth Promise-Cord](../artifacts/calareth-promise-cord.md), which goes north through [Ribbon Landing](ribbon-landing.md). Lotus is painted on island stones where they already lie, and stones are never moved ([Lotus Stones](../symbols/lotus-stones.md)).
+
+**Leadership and faction:** Coris Vale, Isle Warden, leads the Calareth Watch. Coris is Human and [Steward](../cultures/stewards-of-the-living-ground.md)-born, and leading the isle has made her one of the [Weavers of the Hearttide](../cultures/weavers-of-the-hearttide.md) by adoption. Her race and origin do not change. The Watch stays a mixed institution, and its wardenship is open to any faction.
+
+**Roads here:** [The Hearttide Lane](the-hearttide-lane.md) (Weavers, sea lane of the isles); [The Tidewalk](the-tidewalk.md) (Weavers, Lumira to the Fruit Road). See [Roads of F432](../world/roads-of-f432.md).
+
 ## Notes
 

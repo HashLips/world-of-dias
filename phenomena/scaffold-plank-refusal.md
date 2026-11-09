@@ -1,6 +1,7 @@
 ---
 category: phenomenon
 name: Scaffold Plank Refusal
+origin_frequency: F960
 region: Unfinished Scaffold Mile
 culture:
 related:

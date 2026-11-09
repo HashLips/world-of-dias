@@ -2,6 +2,7 @@
 category: artwork
 name: Thrive
 region: Warm Current Holding Cove
+origin_frequency: F380
 culture:
 related:
   - Thrive

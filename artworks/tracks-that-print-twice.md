@@ -2,6 +2,7 @@
 category: artwork
 name: Tracks That Print Twice
 region: F120 (frequency realm)
+origin_frequency: F120
 culture:
 related:
   - Echo-Band Elk

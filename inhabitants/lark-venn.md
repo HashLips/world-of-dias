@@ -2,8 +2,11 @@
 category: inhabitant
 name: Lark Venn
 region: Veloria City
+origin_frequency: F432
+faction: Stewards of the Living Ground
 culture:
 related:
+  - Stewards of the Living Ground
   - The Vitrin Saga
   - The Late Bruise
   - Dain Mercer
@@ -54,3 +57,5 @@ Pilot of The Vitrin Saga. She carries the secret, flies the revenge, and then re
 ## Notes
 
 Does not solve band passage. Her hire with Mercer ends in the open, with the plane on the ground and the orchard no longer secret.
+
+Faction: Lark is a Steward ([Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md), F432), born in Veloria's Steward outer ring and licensed in the third ring.

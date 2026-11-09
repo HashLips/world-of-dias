@@ -48,6 +48,8 @@ A visual record of Veyrin as a human-like F432 race distinguished by one innate 
 
 The artwork thickens the established Veyrin image from the F432 Major Races Compact and Peoples of Dias. It does not invent new trait catalogs or power scales—only the courier framing and the mirrored-iris, vein-light, and hand-halo markers already described as possible persistent signs.
 
+Veyrin are one of the native peoples of the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md), F432's native faction.
+
 ## Notes
 
 The plate is visual only. Do not canonize decorative border ornaments or invented background architecture as facts. No invented race traits. Trait discipline matters more than trait spectacle.

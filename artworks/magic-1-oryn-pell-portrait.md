@@ -43,3 +43,4 @@ Linked to mediation stories where Oryn resolves canopy corridor disputes.
 ## Notes
 
 Frequently used in references to inter-tribe peace assemblies.
+In the Aelwyn Canopy, "tribes" are the canopy's kin-groups and path-holders, not factions. The canopy is the home area of the [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md), and tribe membership crosses faction lines.

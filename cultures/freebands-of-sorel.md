@@ -35,7 +35,7 @@ Belonging is earned. Concord rank is not currency. Freedom without contribution 
 
 ## Practices and Traditions
 
-### Faction card
+### Grouping card
 
 | Field | Content |
 | --- | --- |
@@ -68,3 +68,7 @@ Exile-within; claim fraud; mask destiny used to silence dissent.
 ## Notes
 
 Compact: [`Sorel Exile Compact`](sorel-exile-compact.md). Hub: [`Organizations of Dias`](../world/organizations-of-dias.md).
+
+Terminology: the "Grouping card" above (headed "Faction card" until 2026-11-09) uses the older sense of a political grouping. The Freebands are **mixed crews and pacts**, not a frequency faction. Driftfall is Maker country and Hearthvale is Keeper country, so the [Makers of the Unfinished](makers-of-the-unfinished.md) and the [Keepers of the Last Warmth](keepers-of-the-last-warmth.md) are both strong among them; see [F432 Faction Distribution](../world/f432-faction-distribution-of-dias.md).
+
+Leader and faction: Carrow Vale, the First Exile, is the Freebands' best-known voice. Carrow is recorded as Human and is a special case: rumour, never confirmed, gives Carrow one [Maker](makers-of-the-unfinished.md) parent and one [Keeper](keepers-of-the-last-warmth.md) parent, and both of Sorel's home factions claim the First Exile. The Free-Captains Vexra Coil of Driftfall and Garen Scar of Claimscar Yard are Steward-born and [Makers](makers-of-the-unfinished.md) by adoption, captaining mostly Maker crews. The Freebands stay mixed.

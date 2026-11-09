@@ -2,6 +2,7 @@
 category: inhabitant
 name: Fruitrail Foxes
 region: Eastbound Fruit Road
+origin_frequency: F432
 culture:
 related:
   - Eastbound Fruit Road

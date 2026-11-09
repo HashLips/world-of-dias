@@ -88,3 +88,5 @@ Refuse honorifics that launder harm (“Steward” used to silence a witness). C
 ## Notes
 
 Pairs with [`Multi-Kind Speech Etiquette`](multi-kind-speech-etiquette.md). Staging: [`Speech Etiquette and Naming of Dias`](../world/speech-etiquette-and-naming-of-dias.md).
+
+Faction note: the titles **Steward** and **Keeper** are offices, not faction names. A High Steward of the Concord is not speaking for the [Stewards of the Living Ground](stewards-of-the-living-ground.md), and a Lumira Keeper is not a member of the [Keepers of the Last Warmth](keepers-of-the-last-warmth.md) by title. When the faction is meant, say it in full.

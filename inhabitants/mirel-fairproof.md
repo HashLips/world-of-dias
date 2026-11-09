@@ -2,6 +2,7 @@
 category: inhabitant
 name: Mirel Fairproof
 region: Veloria City
+origin_frequency: F432
 culture: F432 Domestic and Play
 related:
   - Lineborn

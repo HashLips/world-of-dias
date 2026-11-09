@@ -50,6 +50,12 @@ Architectural proof of [`F432 Shared Table`](../cultures/f432-shared-table.md). 
 
 **Dias** → **F432 (frequency realm)** → **Nauw** → **Veloria City** → **Softfruit Table Hall**. The hall is a local place of shared-table manners inside the capital stack. Table warmth and ladle customs are local resonance practice—not a frequency realm of their own.
 
+## Factions Here
+
+Steward hosts set the hall's manners, Axiomorph and Palewind among them, so the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) are primary. Every faction sits at the benches. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Veloria City](veloria-city.md): the Ring Council under Ring Regent Oriven Tal, a mixed council.
+
 ## Notes
 
 Use for scenes of ordinary multi-kind mealtime.

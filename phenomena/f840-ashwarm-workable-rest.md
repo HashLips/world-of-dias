@@ -1,6 +1,7 @@
 ---
 category: phenomenon
 name: F840 Ashwarm Workable Rest
+origin_frequency: F840
 region: F840 (frequency realm)
 culture:
 related:

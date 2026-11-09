@@ -5,7 +5,7 @@ region: Veloria City
 culture:
 related:
   - Resonant Houses
-  - Resonant Houses Faction Card
+  - Resonant Houses Institution Card
   - Resonant House echo classification codes
   - Houses and Operators of Dias
   - Golden Beta Emblem
@@ -34,7 +34,7 @@ Institutional identity and echo authority claims. Does not automatically equal m
 
 ## Usage
 
-- Resonant Houses Faction Card headers.
+- Resonant Houses Institution Card headers.
 - Echo classification boards and study hall lintels.
 - Market comedy: fake crests on clearance scams.
 - Teaching: crest width vs Operator thin wedge.
@@ -46,3 +46,5 @@ Resonant Houses and echo classification codes. Houses and Operators primer for p
 ## Notes
 
 Faction crest. Keep broader than Operator-Faction Wedge on purpose.
+
+"Faction" here is the older, loose use of the word. The Resonant Houses are a mixed, realm-wide institution, not a frequency faction. See [Frequencies and Factions of Dias](../world/frequencies-and-factions-of-dias.md).

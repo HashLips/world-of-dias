@@ -2,8 +2,12 @@
 category: inhabitant
 name: Vexra Coil
 region: Driftfall
+origin_frequency: F432
+faction: Makers of the Unfinished (by adoption)
 culture:
 related:
+  - Stewards of the Living Ground
+  - Makers of the Unfinished
   - Driftfall
   - Sorel
   - Name of It (Vexra Coil Portrait)
@@ -43,3 +47,5 @@ Vexra represents Driftfall's unstable freedom economy, where power flows fastest
 ## Notes
 
 Her network influence spans salvage routes, boat crews, and temporary port markets.
+
+Faction: Vexra is an Axiomorph and Steward-born (origin F432), part of Sorel's exile community. As Free-Captain of the Drift Crews in Driftfall, the home area of the [Makers of the Unfinished](../cultures/makers-of-the-unfinished.md), she has taken up Maker ways and counts as a Maker by adoption. Her race and origin do not change. The captaincy is a crew office.

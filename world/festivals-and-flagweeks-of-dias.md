@@ -51,6 +51,7 @@ Festival magnificence needs sugar and salt before slogans. Forced-Final cheer me
 | First fruit glut | [First Fruit Arrival Customs](../cultures/first-fruit-arrival-customs.md) |
 | Scene-ready matrix | [Cultures Customs and Expectations of Dias](cultures-customs-and-expectations-of-dias.md) |
 | Calendar feel | [F432 Civic Time](../cultures/f432-civic-time.md) |
+| Faction festivals | [Doorstone Day](../cultures/doorstone-day.md) (Stewards); [The Week of Open Seams](../cultures/the-week-of-open-seams.md) (Makers); [Coalpass Night](../cultures/coalpass-night.md) (Keepers); [The Day of Two Readings](../cultures/the-day-of-two-readings.md) (Witnesses); [Namesinging](../cultures/namesinging.md) (Weavers); [The Lamp Lattice](../cultures/the-lamp-lattice.md) (Seekers); [The Closing of the Window](../cultures/the-closing-of-the-window.md) (Readers) |
 
 ### Must-do / must-not (quick)
 

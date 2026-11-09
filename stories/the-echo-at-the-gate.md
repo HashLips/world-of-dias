@@ -36,7 +36,7 @@ Calen Brink arrives in Veloria during echo-rise season and, at the DEB Gate, hea
 
 ## Story
 
-Calen had walked six days from Brindle March with a notebook full of crossing weights and a pocket of copper VEL marks converted at the last honest board. They knew Veloria would be large. They did not know it would be **layered**—that the same sunrise could look medieval on one street and glass-bright two rings inward, as if the city were teaching you a lesson with every step.
+Calen had walked six days from Brindle March with a notebook full of crossing weights and a pocket of copper VEL marks converted at the last honest board. They knew Veloria would be large. They did not know it would be **layered**—that the same sunrise could look medieval on one street and glass-bright two rings inward, as if the city were teaching you a lesson with every step. Brindle March was Witness country, all toll chalk and road law, and Calen came from the Steward households that worked its roads alongside them.
 
 At the DEB Gate, they copied the local custom without thinking: two fingers to the stone frame, a breath, then through.
 

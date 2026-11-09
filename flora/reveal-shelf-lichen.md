@@ -2,6 +2,7 @@
 category: flora
 name: Reveal-Shelf Lichen
 region: Third Window Shelf
+origin_frequency: F610
 related:
   - Third Window Shelf
   - The Glassfold Ledge

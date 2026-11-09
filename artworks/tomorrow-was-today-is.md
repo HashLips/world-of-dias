@@ -2,6 +2,7 @@
 category: artwork
 name: Tomorrow Was Today Is
 region: Difference Mark Wayside
+origin_frequency: F120
 culture:
 related:
   - Tomorrow Was Today Is

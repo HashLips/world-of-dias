@@ -2,8 +2,11 @@
 category: inhabitant
 name: Zephan Quell
 region: The Sketchy Gallery
+origin_frequency: F432
+faction: Stewards of the Living Ground
 culture:
 related:
+  - Stewards of the Living Ground
   - The Sketchy Gallery
   - Veloria City
   - Fight or Flight (Zephan Quell Portrait)
@@ -43,3 +46,5 @@ Zephan represents soft cultural authority built from taste, gathering, and aesth
 ## Notes
 
 He is strongly associated with high visitor engagement and social vitality in the gallery district.
+
+Faction: Zephan is Choirglass, so one of the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md), like most of the Gallery Custodians.

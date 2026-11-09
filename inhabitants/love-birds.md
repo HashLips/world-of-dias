@@ -2,6 +2,7 @@
 category: inhabitant
 name: Love Birds
 region: Aelwyn Canopy
+origin_frequency: F432
 culture:
 related:
   - Aelwyn Canopy

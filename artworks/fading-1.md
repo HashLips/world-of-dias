@@ -2,6 +2,7 @@
 category: artwork
 name: Fading
 region: F610 (frequency realm)
+origin_frequency: F610
 culture:
 related:
   - Fading

@@ -55,6 +55,12 @@ Blind Eyes vigil cousins are told with the ruin as a silent witness, which flatt
 
 Squall-wait vignettes: ropes, a pale notch in cloud, someone choosing not to speak a plan aloud. Studio studies that fail the light honestly. Charts that mark a crown-shape and refuse an interior.
 
+## Factions Here
+
+No faction is confirmed at Crown Ash. Mainland talk credits [unknown factions](../world/unknown-factions-of-f432.md). See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Averra Isle](averra-isle.md): Sael Corvin, Veil Keeper of the Quiet Cloister, a Steward.
+
 ## Notes
 
 Visible anchor, not a solved interior. Do not merge its myth-smoke with F840’s Ashen Hearthline. Same family of metaphor, different band, different isle.

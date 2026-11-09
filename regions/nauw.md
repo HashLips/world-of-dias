@@ -182,6 +182,14 @@ Heart triad with Wabet (chosen calm) and Sorel (second beginning): see also [`St
 
 **Dias** → **F432 (frequency realm)** → **Nauw** → places such as **Veloria City**, Long Gate, Brindle March, and Hollowmere. Nauw is major-region geography inside the home band; omens that bruise its sky remain local phenomena, not other frequencies redrawn as districts.
 
+## Factions Here
+
+The [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) set the tone across most of Nauw: the Velorian Basin, the Glasswater Fields, the Outer Rim ports and the Concord's civic life. Brindle March is the home area of the [Witnesses of Recurrence](../cultures/witnesses-of-recurrence.md), and Veloria City holds every faction. Weavers are established in the tranquil east and on the rim, [Readers of the Veil](../cultures/readers-of-the-veil.md) keep light pockets, and Averra Isle stays unknown. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership and faction:** Serik Dovant, High Steward, leads the Nauw Concord. Serik is Human, a [Steward](../cultures/stewards-of-the-living-ground.md), the faction that sets the tone across most of Nauw. "High Steward" is a Concord office, not a faction title.
+
+**Roads here:** [The Concord Road](the-concord-road.md) (Stewards, Basin to the Outer Rim); [The Ledger Road](the-ledger-road.md) (Witnesses, Veloria to the Long Gate); [Eastbound Fruit Road](eastbound-fruit-road.md) (Stewards, Wabet orchards to the Basin); [The Canopy Road](the-canopy-road.md) (Keepers, Aelwyn Canopy to Veloria); [The Exile Road](the-exile-road.md) (no faction, Long Gate to Hearthvale). See [Roads of F432](../world/roads-of-f432.md).
+
 ## Notes
 
 Country-of-the-heart test: if a scene could be “generic fantasy market,” add fruit rank, stylized neighbors, or a gate that remembers.

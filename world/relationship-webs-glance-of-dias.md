@@ -41,6 +41,7 @@ Factions share streets. Softfruit, Houses, Open Hand, and Operators argue by too
 | Maker voice | [Open Hand Ways of Dias](open-hand-ways-of-dias.md) |
 | Cold pressure | [Cold Conflict and Soft Pressure of Dias](cold-conflict-and-soft-pressure-of-dias.md) |
 | Org list | [Organizations of Dias](organizations-of-dias.md) |
+| Frequency communities (factions in the current sense) | [Faction Relations and Conflicts of Dias](faction-relations-and-conflicts-of-dias.md) |
 
 ## Notes
 

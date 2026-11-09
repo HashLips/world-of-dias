@@ -2,6 +2,8 @@
 category: world
 name: The Island Saga
 related:
+  - Frequencies and Factions of Dias
+  - F432 Faction Distribution of Dias
   - Dias
   - F432 (frequency realm)
   - Sorel
@@ -141,6 +143,18 @@ Background sightings only. None is a plot dependency.
 | Calibration | An Operator on the instrument detail says Calibration Row would want the Stillmouth graphed; she files it as noise. |
 | Farstock | A child on the Veloria market loop clicks a Farstock click-bird while a copy of the letter is read aloud. |
 | Vitrin | The Late Bruise passes over the Eastbound Fruit Road; the Peel and Bell's board picks up "blue island" beside older chalk. |
+
+## Factions in This Saga
+
+**Verdict: fits the factions.** Nothing in the saga contradicts faction canon.
+
+- **Maren Kestry** and the Saltjaw crew (Dorrit Vash, Bastien Crale, Brann Oake, Tamsy Kell) are F432-born [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md). Dorrit is Kharad. Saltjaw's mining families are mostly Stewards, even though Driftfall is the home area of the [Makers of the Unfinished](../cultures/makers-of-the-unfinished.md). The mine's Claimscar backers are Makers, and the Axiomorph agent who speaks for them is simply their agent.
+- **Ansel Kestry**'s home frequency stays **unknown**. Driftfall legend leans toward F120. If that were true, his people would be among the [Witnesses of Recurrence](../cultures/witnesses-of-recurrence.md), but no one has shown it, and his feathered body matches no catalogued Rhymekin trait. He has **no faction**: Saltjaw simply counts him as its own.
+- **Odile Brask** (Lineborn) and **Severin Ault** (Choirglass, a Resonant Houses envoy) are Stewards. The Letter House of Sallow Strand stands in a [Weavers of the Hearttide](../cultures/weavers-of-the-hearttide.md) hamlet on Wabet's Lumira coast, with Steward families as a secondary presence. Low Bell Cove is on the Weavers' coast too.
+- **The Aumeri** are known F432 kinds (humans, Kharad-like and Choirglass-like people) who withdrew from contact. Aumere belongs to no faction and is marked unknown on the territories map.
+- **Places:** Driftfall is Maker country, Westfold Toll is a shared crossing, and the Houses' table sits in Veloria, which holds every faction. See [F432 Faction Distribution of Dias](f432-faction-distribution-of-dias.md).
+
+**The shared dream.** The saga is about a marriage and a refusal, not about reunification. Ordinary lives in Dias do not need a faction mission. The one armed clash is a failure, not a faction war.
 
 ## Notes
 

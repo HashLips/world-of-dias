@@ -66,6 +66,8 @@ Every major culture here has a **kindness practice** and a **hard edge**. Stance
 
 Cross-cutting manners: [F432 Hospitality, Gift, and Insult](../cultures/f432-hospitality-gift-and-insult.md), [F432 Mourning and Celebration](../cultures/f432-mourning-and-celebration.md).
 
+**Factions:** the packs above are regional and stance cultures. F432's frequency communities (Stewards, Makers, Keepers, Witnesses, Weavers, Seekers, Readers and unknown factions) have their own dossiers; start at [Frequencies and Factions of Dias](frequencies-and-factions-of-dias.md).
+
 **Scene-ready customs / celebrations / expectations:** [Cultures Customs and Expectations of Dias](cultures-customs-and-expectations-of-dias.md). Festival tempo: [Festivals and Flagweeks of Dias](festivals-and-flagweeks-of-dias.md).
 
 Speech texture: [Languages of Dias](languages-of-dias.md). Meals: [Food of Dias](food-of-dias.md). Learning: [Knowledge of Dias](knowledge-of-dias.md). Meaning: [Belief of Dias](belief-of-dias.md).

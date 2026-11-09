@@ -2,6 +2,7 @@
 category: inhabitant
 name: Solven Wetch
 region: Driftfall
+origin_frequency: F432
 culture:
 related:
   - Driftfall
@@ -59,3 +60,5 @@ Solven Wetch embodies Driftfall's witness culture made physical: freedom claimed
 Not to be confused with **The Artist** of Veloria City—a different tradition of making and erasure. Wetch's work is additive, sequential, and meant to leave the grid with someone else.
 
 Saga canon: completes a listening-week grid for Calen Brink—[`stories/the-grid-the-echo-built.md`](../stories/the-grid-the-echo-built.md).
+
+Faction context: "witness culture" above means Driftfall's habit of looking, not the [Witnesses of Recurrence](../cultures/witnesses-of-recurrence.md) faction. Solven is Human, of the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md), living on Maker country's salvage shore.

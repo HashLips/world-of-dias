@@ -2,6 +2,7 @@
 category: artwork
 name: Moving Window of Afternoon
 region: Aurel Meridian
+origin_frequency: F200
 culture:
 related:
   - Meridian Soft-Rays

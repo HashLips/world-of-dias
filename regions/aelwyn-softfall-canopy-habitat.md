@@ -57,6 +57,12 @@ Habitat under Ecosystems and Habitats of Dias. Wonder creature Soft-Bears live h
 
 *When Trees Sing* and Softfall phenomena color this habitat.
 
+## Factions Here
+
+This habitat lies in the Keepers' home area. The [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md) are primary and Steward peoples secondary; both keep the canopy's take-only-what-is-needed manners. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Aelwyn Canopy](aelwyn-canopy.md): Oryn Pell, Canopy Elder, a Keeper by adoption.
+
 ## Notes
 
 Safe (chosen calm) with silence manners; still wild.

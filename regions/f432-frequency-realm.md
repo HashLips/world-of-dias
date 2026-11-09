@@ -7,6 +7,17 @@ parent_region: Dias
 region: Dias
 culture:
 related:
+  - F432 Faction Territories Map
+  - Frequencies and Factions of Dias
+  - Stewards of the Living Ground
+  - Makers of the Unfinished
+  - Keepers of the Last Warmth
+  - Witnesses of Recurrence
+  - Weavers of the Hearttide
+  - Seekers of Coherence
+  - Readers of the Veil
+  - Unknown Factions of F432
+  - The Unweaving
   - Frequency Contact and Discovery Progression of Dias
   - Dias
   - F200 (frequency realm)
@@ -160,11 +171,28 @@ F432 is a high-contact realm with many visiting and minority races, but seven ar
 
 Other frequencies are known or suspected to host additional races not yet fully indexed in this repository.
 
+### Factions of F432 (owner direction 2026-11-09)
+
+F432 is **the hub of Dias**, and it consists mainly of **factions**: frequency communities, large and established, living side by side. See [Frequencies and Factions of Dias](../world/frequencies-and-factions-of-dias.md).
+
+- **Native:** [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md), made up of Humans and the six other native major races above. They are the largest community and live everywhere.
+- **Frequency factions:** [Makers of the Unfinished](../cultures/makers-of-the-unfinished.md) (F960, Draftkin), [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md) (F840, Ashkin), [Witnesses of Recurrence](../cultures/witnesses-of-recurrence.md) (F120, Rhymekin), [Weavers of the Hearttide](../cultures/weavers-of-the-hearttide.md) (F380, Tidehearts), [Seekers of Coherence](../cultures/seekers-of-coherence.md) (F200, Aurel-kind), and the minor [Readers of the Veil](../cultures/readers-of-the-veil.md) (F610).
+- **Unknown factions:** many small communities of unrecorded origin. See [Unknown Factions of F432](../world/unknown-factions-of-f432.md).
+- **Faction map:** [F432 Faction Territories Map](../artworks/f432-faction-territories-map.md) shows where each faction mostly sets the tone.
+
+Every faction shares the dream of [upholding what remains and making Dias whole](../world/preservation-and-reunification-of-dias.md). They argue often ([Faction Relations and Conflicts of Dias](../world/faction-relations-and-conflicts-of-dias.md)) and stand together against [The Unweaving](../world/the-unweaving-of-f500.md) sensed in F500. For where each faction lives, see [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+The "exceptional visitors" named in the Description are people who actually cross from F200 or F960, and that rarity holds. The F432-born Seeker and Maker communities are separate and large.
+
+Likewise, the "quieter background bands" in the Description sat in supplemental ledgers because tradition is not instrument proof. Their peoples, the Keepers, Witnesses, Weavers and Readers, have long lived in F432 and know their own ancestry.
+
 ### Leadership Structure
 
 | Governance Style | Influence Tier | Governing Group | Leadership Seat |
 |---|---:|---|---|
 | Structured | 1 | Resonant Houses | Vailor Quentin, High Resonant of F432 |
+
+**Leadership and faction:** Vailor Quentin is Human, a [Steward](../cultures/stewards-of-the-living-ground.md). The Resonant Houses are mixed and are not any faction's government. Each region's own leader and faction are listed in its "Factions Here" section and in [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
 
 ## Stories or Depictions
 

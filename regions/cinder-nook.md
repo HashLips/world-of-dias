@@ -45,6 +45,14 @@ Cinder Nook supplies preserved protein when Bright Inshore glory fades. Its poli
 
 *Meal 1* is sometimes hung in mending rooms as a joke about hunger that still insists on manners.
 
+## Factions Here
+
+Cinder Nook is a [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md) pocket on the Steward rim: a wind-sheltered place of smoke, charcoal and slow racks that suits them. Stewards are the secondary presence. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Nauw Outer Rim Seas](nauw-outer-rim-seas.md): Marek Solon, Tide Warden of the Singing Nets Compact, a Steward.
+
+**Roads here:** [The Concord Road](the-concord-road.md) (Stewards, Basin to the Outer Rim). See [Roads of F432](../world/roads-of-f432.md).
+
 ## Notes
 
 Good setting for craft-and-weather stories; pairs with Hollowmere’s louder ritual life.

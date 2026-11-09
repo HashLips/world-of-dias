@@ -2,6 +2,7 @@
 category: inhabitant
 name: Pot Lane Steam-Cats
 region: Pot Signal Lane
+origin_frequency: F432
 culture:
 related:
   - Pot Signal Lane

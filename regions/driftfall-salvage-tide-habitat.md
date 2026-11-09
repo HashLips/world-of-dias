@@ -57,6 +57,12 @@ Habitat under Ecosystems and Habitats of Dias. Mixed safety—social first.
 
 Drift Hour with No Captain walks this tide’s manners.
 
+## Factions Here
+
+The [Makers of the Unfinished](../cultures/makers-of-the-unfinished.md) are primary in this habitat, with [unknown factions](../world/unknown-factions-of-f432.md) secondary. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Driftfall](driftfall.md): Vexra Coil, Free-Captain of the Drift Crews, a Maker by adoption.
+
 ## Notes
 
 Ordinary shore animals + peoples; not a dungeon brand.

@@ -2,8 +2,11 @@
 category: inhabitant
 name: Yarrow Bine
 region: Wabet
+origin_frequency: F432
+faction: Stewards of the Living Ground
 culture:
 related:
+  - Stewards of the Living Ground
   - The Vitrin Saga
   - Lent Strip
   - Lark Venn
@@ -46,3 +49,5 @@ Owner of the courtesy the secret used. The cost of publicity sits on his field.
 ## Notes
 
 Not the grower of Vitrin. He did not know the mix. He knew the wheels.
+
+Faction: Yarrow is a Steward ([Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md), F432), holder of the Lent Strip in Steward Wabet.

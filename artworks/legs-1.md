@@ -36,13 +36,15 @@ The figure searches or creeps—one hand planted left, one reaching right, joint
 
 Asset reference: `assets/legs-1.jpg`.
 
+**Rumour framing:** this plate shows F500 as F432 tellings imagine it. Talk of F500 residents and their customs is **rumour**. Entities do exist there, but F500 has **no faction** and stays mostly a mystery (see [the Unweaving](../world/the-unweaving-of-f500.md)).
+
 ## Real-World Role
 
 A body plate for moving through labeled zones on claw-tipped care.
 
 ## Lore Connection
 
-F500 rooms that already know Label’s harnesses also know Legs: the white crouch that crosses orange floors without scraping mosaics. Local rule: black tips mean soft contact—wipe grit before you plant a hand on the grid. Resonance prefers low quiet moves. Standing tall to show off mid-crouch zone empties the plate into strut.
+Tellings say that F500 rooms that already know Label’s harnesses also know Legs: the white crouch that crosses orange floors without scraping mosaics. Local rule: black tips mean soft contact—wipe grit before you plant a hand on the grid. Resonance prefers low quiet moves. Standing tall to show off mid-crouch zone empties the plate into strut.
 
 ## Notes
 

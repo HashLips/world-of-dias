@@ -2,6 +2,7 @@
 category: inhabitant
 name: Lira Pot
 region: Pot Signal Lane
+origin_frequency: F432
 culture:
 related:
   - Pot Signal Lane

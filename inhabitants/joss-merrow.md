@@ -2,8 +2,11 @@
 category: inhabitant
 name: Joss Merrow
 region: Veloria City
+origin_frequency: F432
+faction: Stewards of the Living Ground
 culture:
 related:
+  - Stewards of the Living Ground
   - Farstock
   - Veloria City
   - Velorian Basin
@@ -55,3 +58,5 @@ He is the want that moves the theft. On the road he is the one who believes long
 ## Notes
 
 He does not gain a method, a ferry, or a frequency rank. What he brings home is a click-bird and the knowledge that a color that worked on him was never his.
+
+Faction: Joss is a Steward ([Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md), F432), raised in Veloria's outer ring, which is Steward ground with Maker workshops at the back.

@@ -2,6 +2,7 @@
 category: artwork
 name: Amber-Rose Lean Over Water
 region: The Bloomline Estuary
+origin_frequency: F380
 culture:
 related:
   - Moodtributary Reed

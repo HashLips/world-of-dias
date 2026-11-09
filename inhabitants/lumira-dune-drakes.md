@@ -2,6 +2,7 @@
 category: inhabitant
 name: Lumira Dune-Drakes
 region: Lumira Sands
+origin_frequency: F432
 culture:
 related:
   - Lumira Sands

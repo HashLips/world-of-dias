@@ -2,6 +2,7 @@
 category: artwork
 name: Counted Moth Panes
 region: F200 (frequency realm)
+origin_frequency: F200
 culture: 
 related:
   - Champagne Glass-Moths

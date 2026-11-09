@@ -51,6 +51,12 @@ Indexed under Landforms of F432. Civic bone on land—landform plus festival wea
 
 Flagweek songs treat dust as confetti and as warning. Freeband manners decide whether the Reach feels like table or teeth.
 
+## Factions Here
+
+Like the strip, the Reach has no primary faction: Makers and Keepers of the Last Warmth share it. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Flagweek Strip](flagweek-strip.md): Mir Weekly, mayor, a Steward.
+
 ## Notes
 
 Safe when breakfast rules hold; Dangerous when allegiance weather turns and you are alone without a Freeband name.

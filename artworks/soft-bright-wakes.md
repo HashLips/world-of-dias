@@ -2,6 +2,7 @@
 category: artwork
 name: Soft Bright Wakes
 region: F200 (frequency realm)
+origin_frequency: F200
 culture: 
 related:
   - Brightspine Grazers

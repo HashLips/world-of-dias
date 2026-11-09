@@ -2,6 +2,7 @@
 category: inhabitant
 name: Secondfire Ash-Crows
 region: Secondfire
+origin_frequency: F432
 culture:
 related:
   - Secondfire

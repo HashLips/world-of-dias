@@ -36,13 +36,15 @@ Deep royal-blue upper field. Dark charcoal platform with a brown mottled mound l
 
 Asset reference: `assets/feeding-time.jpg`.
 
+**Rumour framing:** this plate shows F500 as F432 tellings imagine it. Talk of F500 residents and their customs is **rumour**. Entities do exist there, but F500 has **no faction** and stays mostly a mystery (see [the Unweaving](../world/the-unweaving-of-f500.md)).
+
 ## Real-World Role
 
 A frequency feed plate: approach the rail; prefer the fallen fruit; leave the hanging count honest.
 
 ## Lore Connection
 
-In F500, **Feeding Time** names the agreed hour when white path-beasts (or their stand-ins) may take from the yellow crescent tree. Rail marks the structured boundary. Wonder is patient hunger. Strip the crown for boast and the hour closes early.
+Tellings say that in F500, **Feeding Time** names the agreed hour when white path-beasts (or their stand-ins) may take from the yellow crescent tree. Rail marks the structured boundary. Wonder is patient hunger. Strip the crown for boast and the hour closes early.
 
 ## Notes
 

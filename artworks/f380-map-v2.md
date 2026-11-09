@@ -52,3 +52,5 @@ Prior pass: [*F380 Map*](f380-map.md) (`assets/f380-map.jpg`). Soft limit: heart
 ## Notes
 
 Cove names in image are artwork flavor until mirrored in text.
+
+In F432, F380's people live as the [Weavers of the Hearttide](../cultures/weavers-of-the-hearttide.md), with homes in Lumira Sands, the Isle of Calareth and the Songripe Isles. This chart shows the home realm, not their F432 lands. See [Frequencies and Factions of Dias](../world/frequencies-and-factions-of-dias.md).

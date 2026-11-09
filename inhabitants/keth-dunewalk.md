@@ -2,6 +2,7 @@
 category: inhabitant
 name: Keth Dunewalk
 region: Quiet Well
+origin_frequency: F432
 culture:
 related:
   - Quiet Well

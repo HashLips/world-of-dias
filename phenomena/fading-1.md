@@ -1,6 +1,7 @@
 ---
 category: phenomenon
 name: Fading
+origin_frequency: F610
 region: F610 (frequency realm)
 related:
   - F610 (frequency realm)

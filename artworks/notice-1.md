@@ -40,13 +40,15 @@ No net hauls a crowd. The plate is the notice: one hook, one face, while the hea
 
 Asset reference: `assets/notice-1.jpg`.
 
+**Rumour framing:** this plate shows F500 as F432 tellings imagine it. Talk of F500 residents and their customs is **rumour**. Entities do exist there, but F500 has **no faction** and stays mostly a mystery (see [the Unweaving](../world/the-unweaving-of-f500.md)).
+
 ## Real-World Role
 
 A phenomenon plate for F500. Notice is selective attention made visible.
 
 ## Lore Connection
 
-Notice is how F500 names the hour when a surface fisher casts into the blue depth and the hook stops before one orange profile among many. The headless crossed sitter is local care in the deep—waiting without grabbing every face. Resonance is the thin black line between boat and chosen head; memory is the rows that remain unhooked; wonder is the yellow surface sitting so calmly above a crowded blue. The plate invents no harvest festival. It keeps the singling-out as manners: look, choose carefully, leave the rest of the chorus unclaimed.
+Tellings say Notice is how F500 names the hour when a surface fisher casts into the blue depth and the hook stops before one orange profile among many. The headless crossed sitter is local care in the deep—waiting without grabbing every face. Resonance is the thin black line between boat and chosen head; memory is the rows that remain unhooked; wonder is the yellow surface sitting so calmly above a crowded blue. The plate invents no harvest festival. It keeps the singling-out as manners: look, choose carefully, leave the rest of the chorus unclaimed.
 
 ## Notes
 

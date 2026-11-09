@@ -149,7 +149,7 @@ Locals use most plants. A minority are watched, feared, sung about, or refused. 
 | 47 | [**Stillhollow Mouth-Fern**](../flora/stillhollow-mouth-fern.md) | Stillhollow entrance | observed / rumor | observed only | Greener than it should be in ash wind |
 | 48 | [**Vorrith Broth-Herb (rumor)**](../flora/vorrith-broth-herb.md) | Stillhollow talk | rumor | alleged pot herb | Never confirmed; do not catalogue as recipe |
 | 49 | [**Westfold Toll Nettles**](../flora/westfold-toll-nettles.md) | Westfold Toll | ordinary | fiber / sting lesson | Queue-side; children learn once |
-| 50 | [**Rim Rest Glow-Lichen**](../flora/rim-rest-glow-lichen.md) | Rim Rest cliffs | ordinary→craft | path mark | Faint night mark with fireflies |
+| 50 | [**Rim-Rest Glow-Lichen**](../flora/rim-rest-glow-lichen.md) | Rim-Rest cliffs | ordinary→craft | path mark | Faint night mark with fireflies |
 | 51 | [**Fellgrove Stitch-Silkweed**](../flora/fellgrove-stitch-silkweed.md) | Fellgrove | ordinary | observed / spider ally | Host for stitch-spider webs |
 | 52 | [**Verdant Third-Chair Moss**](../flora/verdant-third-chair-moss.md) | Verdant hospitality spots | ordinary+culture | soft seat custom | Third-chair rule companion green |
 | 53 | [**Aelwyn Seven-Path Moss**](../flora/aelwyn-seven-path-moss.md) | Aelwyn routes | ordinary | trail mark | Season-rotated path tags |

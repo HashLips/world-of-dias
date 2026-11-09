@@ -1,6 +1,7 @@
 ---
 category: artifact
 name: Lady in Red
+origin_frequency: F200
 artifact_type: leap dress and green shoe
 region: F200 (frequency realm)
 culture:

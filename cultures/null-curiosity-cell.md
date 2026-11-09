@@ -33,7 +33,7 @@ They claim bravery or scholarship. Streets claim they thin rooms. Houses claim h
 
 ## Practices and Traditions
 
-### Faction card
+### Pressure-group card
 
 | Field | Content |
 | --- | --- |
@@ -62,3 +62,5 @@ New niche org per plan Section 21—edge faith, not dominant culture. Hub: [`Org
 ### Secret note
 
 **Type:** weaponized silence / personal dare ledger. Cells hide who they recruit and which Bleed nights they treat as invitation. Motive: touch absence—bravery cosplay that can thin a room. See [`Secrets of Dias`](../world/secrets-of-dias.md).
+
+Terminology: the "Pressure-group card" above (headed "Faction card" until 2026-11-09) uses the older sense of a pressure group. Null Curiosity Cells are small **mixed circles**, not a frequency faction (F500 has no faction in F432), and they are not [the Unweaving](../world/the-unweaving-of-f500.md), the F500 force that opposes the dream of reuniting Dias.

@@ -2,8 +2,11 @@
 category: inhabitant
 name: Maes Thorn
 region: Verdant Reach
+origin_frequency: F432
+faction: Stewards of the Living Ground
 culture:
 related:
+  - Stewards of the Living Ground
   - Verdant Reach
   - Wabet
   - Miles Away (Maes Thorn Portrait)
@@ -43,3 +46,5 @@ Maes represents productive order held by a leader who is both respected and unne
 ## Notes
 
 A persistent rumor claims she can fully read minds during negotiation.
+
+Her "unclear origin" is personal history: where and to whom she was born is not recorded. It does not contradict her F432 race record (Human), and as a Human she counts among the Stewards, whose home area she leads. Verdant Reach is the home area of the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md).

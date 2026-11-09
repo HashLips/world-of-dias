@@ -2,6 +2,7 @@
 category: inhabitant
 name: Glasswater Field-Herons
 region: Glasswater Fields
+origin_frequency: F432
 culture:
 related:
   - Glasswater Fields

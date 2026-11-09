@@ -2,6 +2,7 @@
 category: inhabitant
 name: Saltwhisper Sand-Fleas
 region: Saltwhisper Road
+origin_frequency: F432
 culture:
 related:
   - Saltwhisper Road

@@ -2,6 +2,7 @@
 category: artwork
 name: Hare Ahead and Beside
 region: F120 (frequency realm)
+origin_frequency: F120
 culture:
 related:
   - Echotrail Hares

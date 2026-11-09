@@ -48,3 +48,5 @@ The Prime Realm ended with an event now called **The Fracture**, after which rea
 ## Notes
 
 Descriptions of the Prime Realm are reconstructed, not witnessed.
+
+The F432 factions share a dream of making Dias whole again. Whether that means restoring this unity or making something new is argued. See [Preservation and Reunification of Dias](preservation-and-reunification-of-dias.md).

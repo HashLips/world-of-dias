@@ -2,6 +2,7 @@
 category: artwork
 name: Softer Air in the Prints
 region: F380 (frequency realm)
+origin_frequency: F380
 culture:
 related:
   - F380 Grief-Mammoths

@@ -2,6 +2,7 @@
 category: artwork
 name: Familiar
 region: F960 (frequency realm)
+origin_frequency: F960
 culture:
 related:
   - Familiar

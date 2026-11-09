@@ -46,3 +46,5 @@ Open Hand and Ember Teaching. Wabet and Reciprocity primer for warmth as method.
 ## Notes
 
 Teaching glyph. Spark is care, not arson pride.
+
+"Open Hand Faction" here is the older, loose use of the word. The Open Hand of Making is a mixed craft institution, not a frequency faction, though it overlaps strongly with the [Makers of the Unfinished](../cultures/makers-of-the-unfinished.md). See [Frequencies and Factions of Dias](../world/frequencies-and-factions-of-dias.md).

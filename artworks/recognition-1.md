@@ -2,6 +2,7 @@
 category: artwork
 name: Recognition
 region: F380 (frequency realm)
+origin_frequency: F380
 culture:
 related:
   - Recognition

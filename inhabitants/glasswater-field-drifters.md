@@ -1,6 +1,7 @@
 ---
 category: inhabitant
 name: Glasswater Field Drifters
+origin_frequency: F432
 region: Glasswater Fields
 culture:
 related:
@@ -41,3 +42,5 @@ They embody one of Dias's core social patterns: calm rituals that preserve publi
 ## Notes
 
 Local identity around the drifters is strong, but naming traditions for sub-groups and lineages remain only partially recorded.
+
+Most Drifters are F432-born Humans of Glasswater Fields, the home country of the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md). When the distribution notes unknown factions "in some Drifter camps" near Tubehold, it means a few travellers of unrecorded origin who drift with them, not the Drifters as a whole.

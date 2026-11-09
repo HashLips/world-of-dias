@@ -59,6 +59,12 @@ The bar became the room where the hull-gossip about Dain Mercer's freight had to
 
 The Vitrin Saga uses the bar as the place the secret becomes public, not as a temple of the fruit.
 
+## Factions Here
+
+The bar is Steward outer-ring ground: the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) are primary, with Makers of the Unfinished secondary among the wagon crews. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Veloria City](veloria-city.md): the Ring Council under Ring Regent Oriven Tal, a mixed council.
+
 ## Notes
 
 Parent is Veloria City. The building stays outer-ring even when third-ring money walks in. Drinks are catalogued as their own artifacts. Sky Drifters visible from the window do not descend and are not hailed by Sky-Salt.

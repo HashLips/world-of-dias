@@ -55,6 +55,14 @@ After escape, some tokens arrive humming wrong. Kesh does not explain. Post-esca
 - Operator scrap / noise lessons in Movement One (`what-operators-call-noise` and related chapters)
 - Token object: [`artifacts/anonymous-load-scrap-token.md`](../artifacts/anonymous-load-scrap-token.md)
 
+## Factions Here
+
+The wall sits on paths toward the core, where the [Seekers of Coherence](../cultures/seekers-of-coherence.md) set the tone. Makers and Steward couriers are secondary. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Veloria City](veloria-city.md): the Ring Council under Ring Regent Oriven Tal, a mixed council.
+
+**Roads here:** [The Core Way](the-core-way.md) (Seekers, DEB Gate to the core). See [Roads of F432](../world/roads-of-f432.md).
+
 ## Notes
 
 Also ordinary Veloria life without the saga. Related manners: [`cultures/load-noise-filing-manners.md`](../cultures/load-noise-filing-manners.md). Person: [`inhabitants/kesh-lineborn.md`](../inhabitants/kesh-lineborn.md). Soft limits unchanged here: drops are not ferries; Frequency Zero is not in the niche.

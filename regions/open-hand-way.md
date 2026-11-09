@@ -49,6 +49,14 @@ Named for Wabet’s Open Hand ethic (*take what sustains, leave what continues*)
 
 Scene plates for the Way should show canopy, public table, crates, shared knives, sheds, and children at the fruit before a price is spoken—not a convoy verdict, a stamp, or a portrait of Tomas Share. Road arguments that belong in sagas can start from this table. They should not pretend a picture already judged them.
 
+## Factions Here
+
+Convoys of the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) set the tone on this stretch of the Fruit Road, with Keepers of the Last Warmth secondary in waystation care. The Open Hand ethic here is Wabet's own, not a Maker custom. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Wabet](wabet.md): Elyra Mossen, First Keeper of the Wabet Keepers, a Steward.
+
+**Roads here:** [Eastbound Fruit Road](eastbound-fruit-road.md) (Stewards, Wabet orchards to the Basin); [The Tidewalk](the-tidewalk.md) (Weavers, Lumira to the Fruit Road). See [Roads of F432](../world/roads-of-f432.md).
+
 ## Notes
 
 Natural first chapter location for fruit-road sagas.

@@ -2,6 +2,7 @@
 category: inhabitant
 name: Pell Rim
 region: Rim-Rest
+origin_frequency: F432
 culture:
 related:
   - Rim-Rest

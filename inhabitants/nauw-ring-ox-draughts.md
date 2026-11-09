@@ -2,6 +2,7 @@
 category: inhabitant
 name: Nauw Ring-Ox Draughts
 region: Veloria City
+origin_frequency: F432
 culture:
 related:
   - Veloria City

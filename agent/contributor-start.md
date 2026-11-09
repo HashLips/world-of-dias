@@ -64,6 +64,11 @@ Canon must support book writing without guessing. Lead with **plain operational 
 - [ ] Entry hand-authored (no Python/shell bulk generation of lore files)
 - [ ] Plain definition present (not poetry-as-physics); claim grade clear where relevant
 - [ ] `time_era` + `time_span` set ([`timeline-metadata.md`](timeline-metadata.md); canon: [`../world/timeline-metadata-of-dias.md`](../world/timeline-metadata-of-dias.md))
+- [ ] `origin_frequency` set (`F432`, `F200`, `F500`, `F960`, `F120`, `F380`, `F610`, `F840`, `unknown`, `disputed`, `not_applicable`). See [`../world/frequencies-and-factions-of-dias.md`](../world/frequencies-and-factions-of-dias.md)
+- [ ] `faction` (people only, optional): usually matches origin, but may differ by adoption, as in `faction: Keepers of the Last Warmth (by adoption)`. Race and `origin_frequency` never change. See Joining a faction in [`../world/frequencies-and-factions-of-dias.md`](../world/frequencies-and-factions-of-dias.md)
+- [ ] **Faction check done** (full list in [`../AGENTS.md`](../AGENTS.md)): faction by origin or adoption, or no faction / unknown / shared; `origin_frequency`; the region's prominent factions ([`../world/f432-faction-distribution-of-dias.md`](../world/f432-faction-distribution-of-dias.md)); who leads there; nearby road ([`../world/roads-of-f432.md`](../world/roads-of-f432.md)); any faction conflict or reunification work; F500 kept as rumour, with no faction; links to the dossier, banner, race plate, region and road where they help
+- [ ] Factions considered, not forced: which F432 faction communities are present, whether the shared dream of making Dias whole touches the piece, and whether the F500 presence (the Unweaving) is felt. Use it sparingly
+- [ ] If a faction is placed somewhere, its home territories checked in [`../world/f432-faction-distribution-of-dias.md`](../world/f432-faction-distribution-of-dias.md) (map: [`../artworks/f432-faction-territories-map.md`](../artworks/f432-faction-territories-map.md))
 - [ ] `related:` names match other entries’ `name:` fields exactly (dashboard links by exact name)
 - [ ] Soft limits respected ([`canon-safety.md`](canon-safety.md))
 - [ ] If a place/inhabitant should appear on the Map tab: pin in [`../dashboard/map-registry.yaml`](../dashboard/map-registry.yaml), then `python3 scripts/build_story_dashboard.py`

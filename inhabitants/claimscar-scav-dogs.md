@@ -2,6 +2,7 @@
 category: inhabitant
 name: Claimscar Scav-Dogs
 region: Claimscar Yard
+origin_frequency: F432
 culture:
 related:
   - Claimscar Yard

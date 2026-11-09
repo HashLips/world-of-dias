@@ -1,6 +1,7 @@
 ---
 category: phenomenon
 name: Wall-Eye Cap Heat
+origin_frequency: F610
 region: The Glassfold Ledge
 culture:
 related:

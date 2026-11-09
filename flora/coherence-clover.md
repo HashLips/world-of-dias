@@ -2,6 +2,7 @@
 category: flora
 name: Coherence Clover
 region: F200 (frequency realm)
+origin_frequency: F200
 related:
   - Flora of Dias
   - F200 (frequency realm)

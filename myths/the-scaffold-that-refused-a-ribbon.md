@@ -1,6 +1,7 @@
 ---
 category: myth
 name: The Scaffold That Refused a Ribbon
+origin_frequency: F960
 region: Unfinished Scaffold Mile
 culture:
 related:

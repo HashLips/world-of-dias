@@ -55,6 +55,14 @@ Driftfall runners sometimes carry stew-news between Circle and Ring and are not 
 
 Side journeys of runners between Circle and Ring. Depictions show two fires, not one, and people whose shoulders have different errands. Freeband rivalry stays in the frame without turning Driftfall into a campaign map.
 
+## Factions Here
+
+The ring follows the yard: the [Makers of the Unfinished](../cultures/makers-of-the-unfinished.md) are primary, with [unknown factions](../world/unknown-factions-of-f432.md) secondary. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Claimscar Yard](claimscar-yard.md): Garen Scar, Free-Captain, a Maker by adoption.
+
 ## Notes
 
 Dirt-and-rope texture. Wonder, manners, and claim-craft over war as default weather.
+
+Name note: "secondfire" here is the yard word for the evening fire. The ring stands in Claimscar Yard, in Driftfall's Maker country, and is not part of [Secondfire](secondfire.md), the Maker kiln town in Hearthvale. The two share fire-talk, not a place.

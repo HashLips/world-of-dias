@@ -93,6 +93,16 @@ Child-accessible vigilance epic: a town that survives by listening to infrastruc
 
 *The Child Who Inherited a Tube* begins here. *Find the Goldfish* is used as a teaching image about looking twice. Dam Walk Sketch is the settlement-level plate.
 
+## Factions Here
+
+The [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) are primary in Tubehold, with Witnesses of Recurrence secondary in the night-watch logs. Drifters camped outside the wall include [unknown factions](../world/unknown-factions-of-f432.md). See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Everyday faction life:** the Kharad bell-founder [Teodor Vask](../inhabitants/teodor-vask.md) makes [Concord Bell-Strings](../artifacts/concord-bell-strings.md) below the dam, and his neighbour, the Seeker lens-grinder [Pria Coldglow](../inhabitants/pria-coldglow.md), makes [coherence lenses](../artifacts/coherence-lenses.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Glasswater Fields](glasswater-fields.md): Leora Finn, Harvest Warden of the Field Circles, a Steward.
+
+**Roads here:** [The Concord Road](the-concord-road.md) (Stewards, Basin to the Outer Rim). See [Roads of F432](../world/roads-of-f432.md).
+
 ## Notes
 
 Independent from Veloria romance and Long Gate exile chapters.

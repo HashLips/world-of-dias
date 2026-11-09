@@ -53,3 +53,5 @@ Orrin nodded. Thanking Noro would have been another clearance level. Outside, Br
 ## Notes
 
 Chapter 14 of **The Calibration Saga** (Movement Three).
+
+Issa is a [Witness of Recurrence](../cultures/witnesses-of-recurrence.md), the faction of record-keepers who often quarrel with the Houses over sealed records.

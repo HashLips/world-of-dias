@@ -133,6 +133,16 @@ The contrast between the craft-era rim and the realm-powering core is central to
 
 **Dias** → **F432 (frequency realm)** → **Nauw** → **Velorian Basin** → **Veloria City** → rings, Softfruit halls, Calibration Row, and gates. The city can host bleed weather and measurement seams; those events do not promote Veloria into another frequency.
 
+## Factions Here
+
+Veloria is the one place where every faction lives in strength, and no single faction governs it; the Ring Council does. The [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) are largest in the outer and second rings. Steward Kharad circles work beside [Makers of the Unfinished](../cultures/makers-of-the-unfinished.md), [Seekers of Coherence](../cultures/seekers-of-coherence.md) and [Witnesses of Recurrence](../cultures/witnesses-of-recurrence.md) in the third ring and on Calibration Row, and Seekers set the tone nearest the core. The [Readers of the Veil](../cultures/readers-of-the-veil.md) keep small, established pockets here. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership and faction:** Oriven Tal, Ring Regent, chairs the Ring Council. Oriven is recorded as Lineborn, a [Steward](../cultures/stewards-of-the-living-ground.md), though his true nature stays open. The Ring Council is mixed: it governs a city where every faction lives, and no faction governs it.
+
+**Faction halls:** each faction keeps one hall or quarter in the city. Outer ring: [Hostward Hall](hostward-hall.md) (Stewards). Second ring: [Lastwarm House](lastwarm-house.md) (Keepers), [Twopass Hall](twopass-hall.md) (Witnesses) and [Lowvoice House](lowvoice-house.md) (Weavers). Third ring: [the Seamyards](the-seamyards.md) (Makers) and [the Unnamed Rooms](the-unnamed-rooms.md) (Readers, unsigned). Core seam: [the Lattice Court](the-lattice-court.md) (Seekers). All of them answer to the Ring Council.
+
+**Roads here:** [The Core Way](the-core-way.md) (Seekers, DEB Gate to the core); [The Ledger Road](the-ledger-road.md) (Witnesses, Veloria to the Long Gate); [The Canopy Road](the-canopy-road.md) (Keepers, Aelwyn Canopy to Veloria); [Eastbound Fruit Road](eastbound-fruit-road.md) (Stewards, Wabet orchards to the Basin). See [Roads of F432](../world/roads-of-f432.md).
+
 ## Notes
 
 Ring-layered city where frequency-adjacent tech and craft-era rim share one circle—place identity from how resonance is *lived*, not from a single skyline trick. Doctrine: [`CORE-PILLARS.md`](../CORE-PILLARS.md).

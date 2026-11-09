@@ -8,6 +8,7 @@ related:
   - F840 (frequency realm)
   - The Ashen Hearthline
   - Coal-Orange Path Marks
+  - Keepers of the Last Warmth
 themes:
   - small light
   - hope
@@ -22,7 +23,7 @@ time_span: ongoing
 
 ## Overview
 
-Cinder-Nook Lantern Beetles glow a soft coal-orange at night, marking safe footpaths between shelters in muted F840 dark.
+Cinder-Nook Lantern Beetles glow a soft coal-orange at night, marking safe footpaths between shelters in the muted, F840-style dark that the [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md) keep at night in Cinder Nook, an F432 place on Nauw's Outer Rim.
 
 ## Description
 

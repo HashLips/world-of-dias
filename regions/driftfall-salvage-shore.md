@@ -51,6 +51,12 @@ Indexed under Landforms of F432. Piers and Salt Ledger sit on or above this shor
 
 Drift Hour stories walk this shore when no captain owns the weather. Claimscar cookfires light the inland edge at dusk.
 
+## Factions Here
+
+The salvage shore lies at the heart of the Makers' home area: the [Makers of the Unfinished](../cultures/makers-of-the-unfinished.md) are primary, with [unknown factions](../world/unknown-factions-of-f432.md) secondary. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Driftfall](driftfall.md): Vexra Coil, Free-Captain of the Drift Crews, a Maker by adoption.
+
 ## Notes
 
 Sacred to remakers as work-ground; dangerous to lone new arrivals after dark—inhabitant-facing, not a combat table.

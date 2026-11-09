@@ -65,6 +65,7 @@ Indexes alone are not enough; the table points into living rules, myths, and sym
 | Anti-stare / timed truth | Endless reveal windows | F610 Anti-Stare Manners; The Window That Would Not Blink |
 | Frequency Zero unanswered | Crown absence solved as policy | Frequency Zero; Cosmology of Dias |
 | Distant Companies unsettled | Taxonomy stamp on rumor | The Distant Companies; Mysteries of Dias |
+| The Unweaving felt, not seen | Turning the F500 pressure into a villain with dialogue, an army or a fortress | [The Unweaving of F500](the-unweaving-of-f500.md) |
 | No wish engine | Desire sold as resonant physics | Resonance does not grant wishes; Why the Ladle Refused the Wish |
 
 ---

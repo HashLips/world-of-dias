@@ -46,3 +46,5 @@ In canon framing, this is a clarity pass for established Sorel geography and not
 ## Notes
 
 Useful when discussing leadership and cultural divergence between Hearthvale and Driftfall.
+
+Hearthvale is a home of the [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md), and Driftfall is a home of the [Makers of the Unfinished](../cultures/makers-of-the-unfinished.md). Their divergence is cultural, not war. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).

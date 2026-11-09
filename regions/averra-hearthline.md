@@ -52,6 +52,12 @@ Veloria taverns hold kiln-or-hearth arguments that never land. Landing would req
 
 Cool-month watch logs with the line drawn as a single restrained stroke. Arguments in taverns. Studio talk that places damp work “behind the breath” and then, if it is good talk, changes the subject.
 
+## Factions Here
+
+Whoever keeps the Hearthline is unconfirmed. Mainland talk credits [unknown factions](../world/unknown-factions-of-f432.md), and the Ember Keepers who flinch at the name are not claiming it. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Averra Isle](averra-isle.md): Sael Corvin, Veil Keeper of the Quiet Cloister, a Steward.
+
 ## Notes
 
 Do not merge with F840’s The Ashen Hearthline. Same metaphor family, different band and isle. Do not inventory the heat sources into a solved industry.

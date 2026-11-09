@@ -102,6 +102,8 @@ These pressures are real enough to feel in weather, rumor, and sealed talk. They
 
 Joy still outnumbers dread in lived F432. The unsettled layer is the knowledge that the music has a wrong string somewhere in the instrument.
 
+Every F432 faction names one such sensed pressure **the Unweaving**, felt as coming from F500. That it is sensed is shared; what it is stays open. See [The Unweaving of F500](the-unweaving-of-f500.md).
+
 ### Open questions (saga fuel; do not close early)
 
 - What caused the Fracture—and does “cause” even apply?

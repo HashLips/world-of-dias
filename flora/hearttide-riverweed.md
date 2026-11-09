@@ -2,6 +2,7 @@
 category: flora
 name: Hearttide Riverweed
 region: The Bloomline Estuary
+origin_frequency: F380
 related:
   - Flora of Dias
   - The Bloomline Estuary

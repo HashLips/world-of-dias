@@ -2,6 +2,7 @@
 category: artwork
 name: Hairloss
 region: F840 (frequency realm)
+origin_frequency: F840
 culture:
 related:
   - Hairloss

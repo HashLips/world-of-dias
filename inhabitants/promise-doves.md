@@ -2,6 +2,7 @@
 category: inhabitant
 name: Promise Doves
 region: Hallow Bay
+origin_frequency: F432
 culture:
 related:
   - Hallow Bay

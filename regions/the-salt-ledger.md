@@ -56,6 +56,14 @@ Driftfall crews treat the Ledger as neutral ground: not a court, not a crew hall
 
 **The Week He Handed It Back** is the most cited Ledger story tied to **Solven Wetch** and the artwork *Workday*.
 
+## Factions Here
+
+The Ledger is neutral ground with no primary faction. Makers and [unknown factions](../world/unknown-factions-of-f432.md) share its benches, and Witnesses of Recurrence feel at home in a room that records what happened in talk. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no single leader. The keeper's seat rotates to the longest-present regular, whatever their faction.
+
+**Roads here:** [The Unlit Way](the-unlit-way.md) (unknown factions, eastern Sorel). See [Roads of F432](../world/roads-of-f432.md).
+
 ## Notes
 
 Often named in the same breath as Driftfall's salt hang-about shore culture—slow afternoons, sharp evenings, danger never fully out of the room.

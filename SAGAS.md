@@ -10,6 +10,8 @@ World identity behind all sagas: [`CORE-PILLARS.md`](CORE-PILLARS.md)
 
 **Stage note:** World expansion plan Sections 1–35 are stage-ready. See [`world/stage-readiness-of-dias.md`](world/stage-readiness-of-dias.md) and [`world/relationships-of-dias.md`](world/relationships-of-dias.md).
 
+**Sagas and the factions.** Every saga takes place in F432, the hub where the factions live (see [`START-HERE.md`](START-HERE.md)). Most named saga characters are Humans or other native peoples, the [Stewards of the Living Ground](cultures/stewards-of-the-living-ground.md). A few, such as Bram Inkspan and Issa Partial, are Witnesses of Recurrence, and a few, such as Vorrith Kael and Ansel Kestry, belong to no known faction. Each saga's spine has a short "Factions in This Saga" section that says who comes from where, which faction's home area each place is, and how the story sits beside the shared dream of making Dias whole.
+
 ---
 
 ## Available sagas

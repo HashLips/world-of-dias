@@ -2,8 +2,12 @@
 category: inhabitant
 name: Coris Vale
 region: Isle of Calareth
+origin_frequency: F432
+faction: Weavers of the Hearttide (by adoption)
 culture: Calareth Watch
 related:
+  - Stewards of the Living Ground
+  - Weavers of the Hearttide
   - Isle of Calareth
   - Wabet
   - Calareth Watch
@@ -56,3 +60,5 @@ Coris represents uncompromising boundary authority in an ecologically fragile is
 ## Notes
 
 Her deterrence reputation often resolves conflict before enforcement is required.
+
+Faction: Coris is Human and Steward-born (origin F432). As Isle Warden of Calareth, a home area of the [Weavers of the Hearttide](../cultures/weavers-of-the-hearttide.md), she has taken up the isle's ways and counts as a Weaver by adoption. Her race and origin do not change. The Calareth Watch stays a mixed institution, and its wardenship is open to any faction.

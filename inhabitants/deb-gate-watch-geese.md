@@ -2,6 +2,7 @@
 category: inhabitant
 name: Deb Gate Watch-Geese
 region: Deb Gate of Veloria
+origin_frequency: F432
 culture:
 related:
   - Deb Gate of Veloria

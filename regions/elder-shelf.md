@@ -41,6 +41,12 @@ Elder Shelf is Calareth’s pressure valve—space to feel the island’s differ
 
 ## Stories or Depictions
 
+## Factions Here
+
+The shelf lies in Calareth's Weaver country: the [Weavers of the Hearttide](../cultures/weavers-of-the-hearttide.md) are primary, with Stewards secondary. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Isle of Calareth](isle-of-calareth.md): Coris Vale, Isle Warden of the Calareth Watch, a Weaver by adoption.
+
 ## Notes
 
 Useful for adult reckonings after Coral Strand’s childhood brightness.

@@ -1,6 +1,7 @@
 ---
 category: artifact
 name: Reincarnation
+origin_frequency: F840
 artifact_type: echo carry craft
 region: F840 (frequency realm)
 culture:

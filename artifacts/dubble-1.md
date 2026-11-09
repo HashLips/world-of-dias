@@ -1,6 +1,7 @@
 ---
 category: artifact
 name: Double Echo
+origin_frequency: F200
 artifact_type: double-measure vessel
 region: F200 (frequency realm)
 culture:

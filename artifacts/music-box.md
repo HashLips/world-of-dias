@@ -1,6 +1,7 @@
 ---
 category: artifact
 name: Music Box
+origin_frequency: F120
 artifact_type: kept craft
 region: F120 (frequency realm)
 culture:

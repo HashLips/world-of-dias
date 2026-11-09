@@ -2,8 +2,11 @@
 category: inhabitant
 name: Issa Partial
 region: Veloria City
+origin_frequency: F120
+faction: Witnesses of Recurrence
 culture:
 related:
+  - Witnesses of Recurrence
   - The Calibration Saga
   - Issa Partial Packet
   - Partial Publish Courtesy
@@ -57,3 +60,5 @@ Publish ally and Movement Three civic victory. Turns measurement ethics into doc
 ## Notes
 
 Artifact: Issa Partial Packet. Customs: Partial Publish Courtesy; No-Ferry Mark language. Path: Partial Truth for the Basin, Widening as Gift.
+
+Faction: Issa belongs to the [Witnesses of Recurrence](../cultures/witnesses-of-recurrence.md) (F120), the record-keepers and auditors who often quarrel with the Houses over sealed records. Her partial publish is that quarrel at desk scale. Her race is not recorded; most Witnesses are Rhymekin.

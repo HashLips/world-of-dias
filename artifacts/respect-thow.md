@@ -1,6 +1,7 @@
 ---
 category: artifact
 name: Respect Thrown
+origin_frequency: F960
 artifact_type: bell and spike set
 region: F960 (frequency realm)
 culture:

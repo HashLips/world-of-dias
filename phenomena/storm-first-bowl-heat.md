@@ -46,3 +46,5 @@ Storm nights at First-Bowl Hall; honest shelter-first; after Ashen viable arriva
 ## Notes
 
 Shelter joy atmosphere.
+
+First-Bowl Hall in Hearthvale is the heart of the [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md), and its storm-night line is open to everyone, whatever their faction.

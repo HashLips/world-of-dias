@@ -2,6 +2,7 @@
 category: flora
 name: Twice-Bell Reed
 region: F120 (frequency realm)
+origin_frequency: F120
 related:
   - Flora of Dias
   - F120 (frequency realm)

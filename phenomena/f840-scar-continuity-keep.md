@@ -1,6 +1,7 @@
 ---
 category: phenomenon
 name: F840 Scar Continuity Keep
+origin_frequency: F840
 region: F840 (frequency realm)
 culture:
 related:

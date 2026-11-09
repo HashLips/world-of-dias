@@ -1,6 +1,7 @@
 ---
 category: artifact
 name: The Witness-Line Panel
+origin_frequency: F960
 artifact_type: carved observation panel
 region: The Unfinished
 culture: The Open Hand of Making

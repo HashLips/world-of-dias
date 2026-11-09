@@ -66,7 +66,7 @@ Ribbon broken → belonging revoked; threshold hospitality is not tourism extrac
 
 Coris Vale seats the Watch; juniors like Yara Moss carry first contact. The culture can host child-friendly openings that harden into adult threshold drama.
 
-### Faction card
+### Institution card
 
 | Field | Content |
 | --- | --- |
@@ -83,3 +83,7 @@ Do not occult into a secret order; keep public and strict. Org hub: [`Organizati
 ### Secret note
 
 **Type:** institutional. Watch keeps quiet ribbon cuts and bed refusals that never become Strip theater. Motive: island peace—fairness without scandal-as-sport. Still public culture, not a cult. See [`Secrets of Dias`](../world/secrets-of-dias.md).
+
+Terminology: the "Institution card" above (headed "Faction card" until 2026-11-09) uses the older sense of an institution. The Watch is an island **institution** with mixed membership, not a frequency faction. Calareth lies in the home area of the [Weavers of the Hearttide](weavers-of-the-hearttide.md), and the Watch serves people of every faction; see [F432 Faction Distribution](../world/f432-faction-distribution-of-dias.md).
+
+Leader and faction: the Watch is led by Isle Warden Coris Vale. She is Human and [Steward](stewards-of-the-living-ground.md)-born, and a [Weaver](weavers-of-the-hearttide.md) by adoption through leading the isle. The Watch itself stays mixed, and its wardenship is open to any faction.

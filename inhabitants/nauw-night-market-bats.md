@@ -2,6 +2,7 @@
 category: inhabitant
 name: Nauw Night-Market Bats
 region: Veloria City
+origin_frequency: F432
 culture:
 related:
   - Veloria City

@@ -40,6 +40,8 @@ The face is peaceful—eyes shut, mouth soft. It does not look lost. It looks li
 
 Asset reference: `assets/tangled-1.jpg`.
 
+**Rumour framing:** this plate shows F500 as F432 tellings imagine it. Talk of F500 residents and their customs is **rumour**. Entities do exist there, but F500 has **no faction** and stays mostly a mystery (see [the Unweaving](../world/the-unweaving-of-f500.md)).
+
 ## Real-World Role
 
 A plate about coming apart without harm and the patient work of re-counting a self.

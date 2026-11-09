@@ -91,3 +91,5 @@ Census houses prefer stable tags; poets prefer true ones. F432 lives in the argu
 ## Notes
 
 When inventing a new character, pick a regional pattern first, then the syllable music. Hub: [`Languages of Dias`](../world/languages-of-dias.md). Staging: [`Speech Etiquette and Naming of Dias`](../world/speech-etiquette-and-naming-of-dias.md).
+
+Faction note: "Draftkin (visiting)" above is older wording. Most F432 Draftkin are born in F432, in the large faction community of the [Makers of the Unfinished](makers-of-the-unfinished.md), and many keep the revision-tolerant naming habit anyway. Only actual crossers from F960 are visitors.

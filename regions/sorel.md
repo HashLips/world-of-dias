@@ -157,6 +157,14 @@ Comparison sheet: [`F432 Major Regions of Dias`](../world/f432-major-regions-of-
 
 **Dias** → **F432 (frequency realm)** → **Sorel** → Hearthvale, Driftfall, Flagweek country, and mountain yards. Sorel shares one home frequency with Nauw and Wabet; harbor cold and wrong maps do not make null into an island off its coast.
 
+## Factions Here
+
+Sorel is hot, working country, and many of its people arrived as exiles. The [Makers of the Unfinished](../cultures/makers-of-the-unfinished.md) set the tone in Driftfall's yards and salvage shores, and the [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md) in Hearthvale's rebuild towns. Stewards exiled from Nauw are a large secondary presence, and [unknown factions](../world/unknown-factions-of-f432.md) lineages are common. Weavers and Witnesses keep pockets. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership and faction:** Carrow Vale, First Exile, leads through the Freebands of Sorel. Carrow is recorded as Human, and is a special case: rumour, never confirmed, makes Carrow the child of a [Maker](../cultures/makers-of-the-unfinished.md) and a [Keeper of the Last Warmth](../cultures/keepers-of-the-last-warmth.md), and both of Sorel's home factions claim the First Exile. The Freebands are mixed, and Makers and Keepers set the tone in Sorel's two home areas.
+
+**Roads here:** [The Turncloth Road](the-turncloth-road.md) (contested, Hearthvale to Driftfall); [The Kilnway](the-kilnway.md) (Makers, Hearthvale to Secondfire); [The Exile Road](the-exile-road.md) (no faction, Long Gate to Hearthvale); [The Unlit Way](the-unlit-way.md) (unknown factions, eastern Sorel); [The Ember Thread](the-ember-thread.md) (Keepers, Aelwyn Canopy to Hearthvale); [Westfold Toll](westfold-toll.md) (unowned crossing, Hearthvale to Wabet). See [Roads of F432](../world/roads-of-f432.md).
+
 ## Notes
 
 Country-of-the-heart test: if a scene could be “generic wasteland,” add laughter week, salvage ingenuity, or a breakfast that refuses to become a weapon.

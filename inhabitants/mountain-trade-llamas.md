@@ -2,6 +2,7 @@
 category: inhabitant
 name: Mountain Trade Llamas
 region: Mountain of Majestic Good Trade
+origin_frequency: F432
 culture:
 related:
   - Mountain of Majestic Good Trade

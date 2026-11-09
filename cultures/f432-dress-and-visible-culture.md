@@ -75,3 +75,5 @@ Architecture dialects and marks complete the visual sentence. Brief pack: [`Visu
 ## Notes
 
 Illustrators: pick weather first, then kind body tell, then one mark max unless the scene is about marks.
+
+The kind-body table covers F432's native peoples. Courtesies for the large faction peoples who also live in F432, such as Rhymekin, Ashkin, Tidehearts, Draftkin and Aurel-kind, are set out in each people's own entry; see [Frequencies and Factions of Dias](../world/frequencies-and-factions-of-dias.md).

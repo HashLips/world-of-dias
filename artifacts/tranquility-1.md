@@ -1,6 +1,7 @@
 ---
 category: artifact
 name: Tranquility
+origin_frequency: F120
 artifact_type: four-hat stillness set
 region: The Returning Span
 culture:

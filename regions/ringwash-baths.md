@@ -41,6 +41,14 @@ Smell: soap-citrus and wet stone. Sound: low talk, ladle clink, one stubborn sin
 
 A Veloria week without Ringwash feels unfinished to locals. Arguments started in Pot Signal Lane are sometimes cooled here on purpose.
 
+## Factions Here
+
+The baths are mixed second-ring ground. The [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) are largest, and every faction shares the steam. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Veloria City](veloria-city.md): the Ring Council under Ring Regent Oriven Tal, a mixed council.
+
+**Roads here:** [The Core Way](the-core-way.md) (Seekers, DEB Gate to the core). See [Roads of F432](../world/roads-of-f432.md).
+
 ## Notes
 
 Happiness infrastructure for capital life—pair with Softfruit Table Hall.

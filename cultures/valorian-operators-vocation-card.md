@@ -1,6 +1,7 @@
 ---
 category: culture
-name: Valorian Operators Faction Card
+name: Valorian Operators Vocation Card
+origin_frequency: not_applicable
 region: Veloria City
 related:
   - Organizations of Dias
@@ -9,7 +10,7 @@ related:
   - Resonant Houses
   - Politics of Dias
 themes:
-  - faction card
+  - vocation card
   - operators
   - load discipline
 status: canonical
@@ -17,11 +18,11 @@ time_era: present
 time_span: ongoing
 ---
 
-# Valorian Operators Faction Card
+# Valorian Operators Vocation Card
 
 ## Overview
 
-Faction card for **Valorian Operators**—core keepers whose vocation is continuity, not applause.
+Vocation card for **Valorian Operators**—core keepers whose vocation is continuity, not applause.
 
 | Field | Content |
 | --- | --- |
@@ -38,3 +39,5 @@ People: [`Valorian Operators`](../inhabitants/valorian-operators.md). Tech: [`Va
 ### Secret note
 
 **Type:** sealed research. Operators know load lines where civic wonder is filed as nonactionable noise unless the core fails. Motive: continuity—lights stay on—even when outer rings feel abandoned by silence. See [`Secrets of Dias`](../world/secrets-of-dias.md).
+
+Terminology: this is a **vocation card**. Until 2026-11-09 it was titled "Valorian Operators Faction Card", in the older sense of "faction". The Operators are a role drawn from many kinds, not a frequency faction; see [Frequencies and Factions of Dias](../world/frequencies-and-factions-of-dias.md).

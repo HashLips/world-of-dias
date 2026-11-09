@@ -46,3 +46,5 @@ Every person deserves a second beginning. Not every person wants one on the Comp
 Warm reconstruction identity for Sorel’s west—saga-ready without replaying Long Gate crossing as Calen’s chapter.
 
 ## Notes
+
+Faction context: Hearthvale is the home country of the [Keepers of the Last Warmth](keepers-of-the-last-warmth.md), and Secondfire is a kiln town of the [Makers of the Unfinished](makers-of-the-unfinished.md) inside it. The craft itself is open to everyone; see [F432 Faction Distribution](../world/f432-faction-distribution-of-dias.md).

@@ -2,6 +2,7 @@
 category: inhabitant
 name: Tavi Corran
 region: The Stillmouth
+origin_frequency: F432
 culture: Aumeri Unfound Ethic
 related:
   - The Island Saga

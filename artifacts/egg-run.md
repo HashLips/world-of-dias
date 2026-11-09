@@ -1,6 +1,7 @@
 ---
 category: artifact
 name: Egg Run
+origin_frequency: F120
 artifact_type: first-contact grasp kit
 region: F120 (frequency realm)
 culture:

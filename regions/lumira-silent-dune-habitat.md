@@ -59,6 +59,12 @@ Habitat under Ecosystems and Habitats of Dias. Hazard creatures teach Silence La
 
 Pale Rope myths and Map That Must Stay Wrong sit in this habitat’s ethics.
 
+## Factions Here
+
+The [Weavers of the Hearttide](../cultures/weavers-of-the-hearttide.md) are primary in this habitat, with Keepers of the Last Warmth secondary in the dune shelters. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Lumira Sands](lumira-sands.md): Iskar Lüm, Dune Keeper of the Silent Dune Keep, a Weaver by adoption.
+
 ## Notes
 
 Restricted without assent; Listening Heat is weather and manners together.

@@ -2,6 +2,7 @@
 category: flora
 name: Sketchleaf
 region: The Unfinished
+origin_frequency: F960
 related:
   - Flora of Dias
   - The Unfinished

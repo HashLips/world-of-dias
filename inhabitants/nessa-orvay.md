@@ -2,6 +2,7 @@
 category: inhabitant
 name: Nessa Orvay
 region: The Stillmouth
+origin_frequency: F432
 culture: Aumeri Unfound Ethic
 related:
   - The Island Saga

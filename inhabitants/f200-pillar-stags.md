@@ -2,6 +2,7 @@
 category: inhabitant
 name: F200 Pillar-Stags
 region: F200 (frequency realm)
+origin_frequency: F200
 culture:
 related:
   - F200 (frequency realm)

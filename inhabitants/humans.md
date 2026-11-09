@@ -2,8 +2,10 @@
 category: inhabitant
 name: Humans
 region: F432 (frequency realm)
+origin_frequency: F432
 culture:
 related:
+  - Humans Race Plate
   - F432 (frequency realm)
   - F432 Major Races Compact
   - F432 Shared Table
@@ -57,3 +59,7 @@ Humans provide a flexible baseline for stories that need familiar social framing
 ## Notes
 
 Human-majority settlements in F432 do not imply species monopoly; the realm remains broadly mixed and migration-active.
+
+In faction terms, Humans are the flagship people of F432's native faction, the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md), alongside the six other native major races.
+
+Race plate: [Humans Race Plate](../artworks/humans-race-plate.md), a field-guide sheet showing this people as a group, with variants and male and female forms.

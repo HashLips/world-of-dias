@@ -2,8 +2,11 @@
 category: inhabitant
 name: Dain Mercer
 region: Veloria City
+origin_frequency: F432
+faction: Stewards of the Living Ground
 culture:
 related:
+  - Stewards of the Living Ground
   - The Vitrin Saga
   - Mercer Shed
   - Lark Venn
@@ -51,3 +54,5 @@ The businessman of The Vitrin Saga. He stages the glow and then tries to put the
 ## Notes
 
 Not redeemed by a speech. Not erased. The astronomical bids he set in motion do not settle cleanly, because a hand the room cannot find cannot sign.
+
+Faction: Dain is a Steward ([Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md), F432) with a second-ring house. Mercer Shed stands on Steward outer-ring ground, with Maker hands at the third-ring tools.

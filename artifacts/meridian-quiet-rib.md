@@ -1,6 +1,7 @@
 ---
 category: artifact
 name: Meridian Quiet Rib
+origin_frequency: F200
 artifact_type: luminous fixture
 region: Soft-Ray Procession Hall
 culture:

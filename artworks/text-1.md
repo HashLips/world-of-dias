@@ -2,6 +2,7 @@
 category: artwork
 name: Text
 region: The Unfinished
+origin_frequency: F960
 culture:
 related:
   - Text

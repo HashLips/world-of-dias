@@ -31,7 +31,7 @@ In Driftfall’s salvage night, a parentless boy named Frederick Lumens learns t
 
 Frederick learned early that Sorel does not owe you a bloodline.
 
-He slept where crews had room: loft boards above net sheds, a cousin’s floor that was not a cousin, the warm side of a salvage wall when rain made the beaches mean. What he had instead of parents was firelight—circles of older faces who talked because silence left too much room for the wind.
+He slept where crews had room: loft boards above net sheds, a cousin’s floor that was not a cousin, the warm side of a salvage wall when rain made the beaches mean. What he had instead of parents was firelight—circles of older faces who talked because silence left too much room for the wind. They were Driftfall's usual mix, Makers of the Unfinished from the yards and Steward crews from the decks, and they fed him without asking whose he was.
 
 They spoke of bands the way some people speak of weather.
 

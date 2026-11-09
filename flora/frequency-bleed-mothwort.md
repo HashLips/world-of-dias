@@ -2,6 +2,7 @@
 category: flora
 name: Frequency-Bleed Mothwort
 region: F432 (frequency realm)
+origin_frequency: F432
 related:
   - Flora of Dias
   - F432 (frequency realm)

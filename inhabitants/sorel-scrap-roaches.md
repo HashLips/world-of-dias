@@ -2,6 +2,7 @@
 category: inhabitant
 name: Sorel Scrap-Roaches
 region: Sorel
+origin_frequency: F432
 culture:
 related:
   - Sorel

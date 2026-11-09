@@ -46,6 +46,16 @@ Practical signature of second-beginning right. Breakfast continuity cousins Flag
 
 Long Gate south arrivals; shelter-first rule in action.
 
+## Factions Here
+
+The hall's shelter-first order is [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md) practice made into a room, and they are primary here. Weavers of the Hearttide are secondary among the volunteers. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Everyday faction life:** the horn-caller [Fenn Ashby](../inhabitants/fenn-ashby.md) blows one note per arriving walker so the kitchen knows how many bowls. The door is under a [green lintel](../symbols/green-lintels.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Hearthvale](hearthvale.md): Alwen Rusk, Second-Beginning Keeper of the Hearth Compact, a Keeper by adoption.
+
+**Roads here:** [The Ember Thread](the-ember-thread.md) (Keepers, Aelwyn Canopy to Hearthvale); [The Exile Road](the-exile-road.md) (no faction, Long Gate to Hearthvale). See [Roads of F432](../world/roads-of-f432.md).
+
 ## Notes
 
 Parent: Hearthvale. Open question: when the Hall is full, who sleeps outside without becoming “judged first.”

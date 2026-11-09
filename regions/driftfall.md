@@ -109,5 +109,15 @@ Inland of the hang-about beaches, **Mountain of Majestic Good Trade** marks Drif
 
 **Dias** → **F432 (frequency realm)** → **Sorel** → **Driftfall**. Harbor geography under Sorel. Beautiful wrong maps may paint null as an island beyond the piers; Driftfall itself stays a place in F432.
 
+## Factions Here
+
+Driftfall is the home area of the [Makers of the Unfinished](../cultures/makers-of-the-unfinished.md): salvage shores, Freeband yards, claim lines and kilns suit them. [unknown factions](../world/unknown-factions-of-f432.md) are a very large secondary presence in its shifting enclaves. Weavers keep pockets on the salt-ledger coast. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Everyday faction life:** the Maker carter [Saro Halfline](../inhabitants/saro-halfline.md) runs salvage west from here. Along the Unlit Way to the east live [the Lanternless](../cultures/the-lanternless-of-the-unlit-way.md), such as the water-keeper [Wenna of the Way](../inhabitants/wenna-of-the-way.md) (unknown faction).
+
+**Leadership and faction:** Vexra Coil, Free-Captain, leads the Drift Crews. Vexra is Axiomorph and [Steward](../cultures/stewards-of-the-living-ground.md)-born, one of Sorel's exile community, and leading Driftfall has made her one of the [Makers of the Unfinished](../cultures/makers-of-the-unfinished.md) by adoption. Her race and origin do not change. The Drift Crews are mixed and mostly Maker, and the captaincy is a crew office.
+
+**Roads here:** [The Turncloth Road](the-turncloth-road.md) (contested, Hearthvale to Driftfall); [The Unlit Way](the-unlit-way.md) (unknown factions, eastern Sorel). See [Roads of F432](../world/roads-of-f432.md).
+
 ## Notes
 

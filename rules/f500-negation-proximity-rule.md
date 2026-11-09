@@ -45,3 +45,5 @@ Does not solve Frequency Zero. It explains why abyss geography stays warning, no
 ## Notes
 
 Keep Unraveled / Distant Companies partial. Open question: whether any “safe distance” exists, or only safer delays.
+
+The pressure every F432 faction senses as coming from F500 is called **the Unweaving**. This rule covers approach; it does not explain what the Unweaving is. See [The Unweaving of F500](../world/the-unweaving-of-f500.md).

@@ -1,6 +1,7 @@
 ---
 category: symbol
 name: Reveal Timing Icon
+origin_frequency: F610
 region: F610 (frequency realm)
 culture: Ledge Minute Timing Guild Manners
 related:

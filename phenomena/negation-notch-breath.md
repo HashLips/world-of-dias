@@ -1,6 +1,7 @@
 ---
 category: phenomenon
 name: Negation-Notch Breath
+origin_frequency: F500
 region: F500 (frequency realm)
 culture:
 related:

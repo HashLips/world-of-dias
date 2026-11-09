@@ -1,6 +1,7 @@
 ---
 category: artifact
 name: War
+origin_frequency: F840
 artifact_type: relay carer's hood
 region: Ashen Rest Relay
 culture:
@@ -8,7 +9,7 @@ related:
   - Ashen Rest Relay
   - The Ashen Hearthline
   - F840 Recovery Ethics
-  - Ember Keepers Faction Card
+  - Ember Keepers Order Card
   - F840 recovery continuity rule
 themes:
   - aftermath care

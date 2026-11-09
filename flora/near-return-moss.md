@@ -2,6 +2,7 @@
 category: flora
 name: Near-Return Moss
 region: The Returning Span
+origin_frequency: F120
 related:
   - Flora of Dias
   - The Returning Span

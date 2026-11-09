@@ -2,6 +2,7 @@
 category: artwork
 name: Slow Calligraphy in Brightness
 region: F200 (frequency realm)
+origin_frequency: F200
 culture:
 related:
   - Lumen Filament-Fish
@@ -39,7 +40,7 @@ Asset reference: `assets/lumen-filament-fish.jpg`.
 
 ## Real-World Role
 
-A visual record of F200 light ecology: Aurel-kind fish, not angels.
+A visual record of F200 light ecology: F200 light-fish, not angels, and not the [Aurel-kind](../inhabitants/aurel-kind.md) people.
 
 ## Lore Connection
 
@@ -47,4 +48,4 @@ The artwork thickens Lumen Filament-Fish without adding angelic doctrine or inve
 
 ## Notes
 
-F432 visitors calling them angels is corrected in lore, not endorsed by the plate. Border framing only.
+F432 tellings (crossings to F200 are rare and dangerous) that call them angels are corrected in lore, not endorsed by the plate. Border framing only.

@@ -58,6 +58,12 @@ A few canopy locals know the cave is occupied. They do not lead children there. 
 
 *Never Love Darkness* is read as a seeker-audience at Vorrith’s table. *Soup in Bed* and *Pot of Greatfullness* are tied to the Still Pot’s presence in the hollow.
 
+## Factions Here
+
+No faction community lives in Stillhollow. The surrounding Aelwyn Canopy is Keepers of the Last Warmth country, and visitors from there keep their distance. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Aelwyn Canopy](aelwyn-canopy.md): Oryn Pell, Canopy Elder, a Keeper by adoption.
+
 ## Notes
 
 Landmark nested under Ashcalm Rise. Canonical seeker visit in The Lumen Saga: Frederick Lumens enters after orchard refusals name Vorrith—see [`stories/come-into-stillhollow.md`](../stories/come-into-stillhollow.md). Keep broader pilgrimage traffic rumor-grade outside that arc.

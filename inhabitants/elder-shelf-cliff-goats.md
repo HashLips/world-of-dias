@@ -2,6 +2,7 @@
 category: inhabitant
 name: Elder Shelf Cliff-Goats
 region: Elder Shelf
+origin_frequency: F432
 culture:
 related:
   - Elder Shelf

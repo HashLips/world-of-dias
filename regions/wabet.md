@@ -197,6 +197,14 @@ Comparison sheet: [`F432 Major Regions of Dias`](../world/f432-major-regions-of-
 
 **Dias** → **F432 (frequency realm)** → **Wabet** → canopy, sands, isles, and roads (including approaches to **Quiet Well**). Wabet’s silence laws and reciprocity customs live on the place rung under F432; they are not a separate band.
 
+## Factions Here
+
+Wabet holds three faction home areas. The [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md) set the tone in the Aelwyn Canopy, the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) in the Verdant Reach, and the [Weavers of the Hearttide](../cultures/weavers-of-the-hearttide.md) across Lumira Sands, the coast hamlets and the isles. Makers, Witnesses and Seekers are light here, and some wild places have no settled faction. The Wabet Keepers are a mixed institution, not the F840 faction; see [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership and faction:** Elyra Mossen, First Keeper, leads the Wabet Keepers, a mixed stewardship institution. Elyra is Human, a [Steward](../cultures/stewards-of-the-living-ground.md). Wabet holds three faction home areas, so its First Keeper answers to all of them.
+
+**Roads here:** [The Ember Thread](the-ember-thread.md) (Keepers, Aelwyn Canopy to Hearthvale); [The Canopy Road](the-canopy-road.md) (Keepers, Aelwyn Canopy to Veloria); [The Tidewalk](the-tidewalk.md) (Weavers, Lumira to the Fruit Road); [The Hearttide Lane](the-hearttide-lane.md) (Weavers, sea lane of the isles); [Eastbound Fruit Road](eastbound-fruit-road.md) (Stewards, Wabet orchards to the Basin); [Saltwhisper Road](saltwhisper-road.md) (Weavers, across Lumira); [Westfold Toll](westfold-toll.md) (unowned crossing, Hearthvale to Wabet). See [Roads of F432](../world/roads-of-f432.md).
+
 ## Notes
 
 **Pillar exemplar (Iconic locations):** the west that chose calm—frequency-tinged serenity as culture and landscape together. Companion stress-test: Blue Litter Underwood / That Forest.

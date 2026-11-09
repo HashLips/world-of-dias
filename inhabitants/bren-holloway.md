@@ -2,8 +2,12 @@
 category: inhabitant
 name: Bren Holloway
 region: Brindle March
+origin_frequency: F432
+faction: Witnesses of Recurrence (by adoption)
 culture:
 related:
+  - Stewards of the Living Ground
+  - Witnesses of Recurrence
   - Brindle March
   - Nauw
   - Cube Face (Bren Holloway Portrait)
@@ -45,3 +49,5 @@ Bren represents infrastructural heroism: leadership defined by keeping systems a
 ## Notes
 
 His command legitimacy is strongest at bridges, spans, and contested crossings.
+
+Faction: Bren is Human and Steward-born (origin F432). As Road Marshal of Brindle March, the home area of the [Witnesses of Recurrence](../cultures/witnesses-of-recurrence.md), he keeps the March's record and toll-chalk ways and counts as a Witness by adoption. His race and origin do not change.

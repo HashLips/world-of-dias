@@ -2,6 +2,11 @@
 category: world
 name: Life Kinds of Dias
 related:
+  - Ashkin
+  - Rhymekin
+  - Aurel-kind
+  - Ember Keepers
+  - Frequencies and Factions of Dias
   - Animals of Dias
   - Creatures of Dias
   - Peoples of Dias
@@ -74,10 +79,15 @@ time_span: ongoing
 | Human-Eyed Whales | Extraordinary (wonder) + kinship tension | Not “people,” but ethics treat them near-kin |
 | Softfruit hosts / Velorians / Keepers | Peoples | Table, craft, law |
 | Tidehearts / Draftkin / Ember Keepers | Peoples (band-native kinds) | Persons with band habit—not tickets |
+| Ashkin / Rhymekin / Aurel-kind | Peoples (band-native kinds) | Flagship peoples of F840, F120 and F200; large F432-born faction communities |
+| Ember Keepers (clarified) | **Order**, not a people | A hearthline stewardship order drawn mostly from Ashkin. It is listed with peoples above only loosely, because membership is earned, not born |
 | Sky Drifters | Ambiguous | Always above Veloria; never landed; `nature: unknown` |
 | Forest Listeners | Ambiguous / rumor creature | Trail ethics real; taxonomy thin |
 | Sketchshade Cats | Ambiguous / rumor | Ordinary stray vs gallery-kept uncanny |
 | Echoforms | Ambiguous / special class | Resonance bodies—not farm fauna |
+
+
+**Factions (owner direction 2026-11-09):** a *people* is a kind of being, an *order* or *discipline* (Ember Keepers, Refrain Walkers, Veil Scribes) is something you join, and a *faction* is a frequency community in F432 (see [Frequencies and Factions of Dias](frequencies-and-factions-of-dias.md)). A Tideheart is a person, the Weavers of the Hearttide are their faction, and a Tideheart lead is a role.
 
 ### What this taxonomy refuses
 

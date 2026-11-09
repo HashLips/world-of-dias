@@ -2,6 +2,7 @@
 category: inhabitant
 name: Aurel Field-Gazelles
 region: Aurel Meridian
+origin_frequency: F200
 culture:
 related:
   - Aurel Meridian

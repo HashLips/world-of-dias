@@ -47,3 +47,5 @@ Central to [`stories/the-open-hand-and-the-rose.md`](../stories/the-open-hand-an
 ## Notes
 
 Do not merge with Open Hand of Making faction seals. Open question: what the gesture means when the rose field is already dying and leaving more will not save it.
+
+"Faction seals" here uses the word loosely. The Open Hand of Making is a mixed craft institution that overlaps strongly with the [Makers of the Unfinished](../cultures/makers-of-the-unfinished.md), not a frequency faction. See [Frequencies and Factions of Dias](../world/frequencies-and-factions-of-dias.md).

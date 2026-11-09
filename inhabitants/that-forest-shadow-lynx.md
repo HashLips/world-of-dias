@@ -2,6 +2,7 @@
 category: inhabitant
 name: That-Forest Shadow-Lynx
 region: That Forest
+origin_frequency: F432
 culture:
 related:
   - That Forest

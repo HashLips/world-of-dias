@@ -1,6 +1,7 @@
 ---
 category: artifact
 name: Tee Time
+origin_frequency: F840
 artifact_type: relay pouring jug
 region: The Ashen Hearthline
 culture:

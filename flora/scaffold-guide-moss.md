@@ -2,6 +2,7 @@
 category: flora
 name: Scaffold Guide-Moss
 region: Ghost Quarter Foundation Court
+origin_frequency: F960
 related:
   - Ghost Quarter Foundation Court
   - The Unfinished

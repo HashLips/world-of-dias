@@ -2,6 +2,8 @@
 category: world
 name: The Vitrin Saga
 related:
+  - Frequencies and Factions of Dias
+  - F432 Faction Distribution of Dias
   - Dias
   - Veloria City
   - Nauw
@@ -59,6 +61,14 @@ The road keeps hauling ordinary fruit by wagon, pony, and ox. The plane is a hir
 Frequencies in this saga stay where F432 already keeps them: gossip, toll chalk, and sky. Nothing here is a ferry between bands. Sky Drifters remain high and unlanded; they are not craft. The slow train in the third-ring spur is a real train with soot and a depot. It is not the joke rail that sells the platform you already left.
 
 The breed is **Vitrin**. It was grown in Wabet by mixing certain fruits. Which fruits, in what order, and why the unseen sticks to one eater and only feathers another, are not settled by the auction or the stew.
+
+## Factions in This Saga
+
+**Verdict: fits the factions.** Nothing in the saga contradicts faction canon.
+
+- **Lark Venn, Dain Mercer, Sella Orrow** and **Yarrow Bine** are [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) (F432). Lark was born in the Steward outer ring, Dain keeps a second-ring house, and Sella and Yarrow farm Steward Wabet. The saga stays with ordinary F432 work: fields, wagons, a hired plane and a bar.
+- **Places:** the Lent Strip in Wabet is Steward country, with [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md) nearby. The Peel and Bell is Steward outer-ring ground, with [Makers of the Unfinished](../cultures/makers-of-the-unfinished.md) among the wagon crews. Veloria holds every faction. See [F432 Faction Distribution of Dias](f432-faction-distribution-of-dias.md).
+- **Vitrin** is a Wabet fruit. It is not a faction craft, and nothing here links it to a frequency people.
 
 ## Notes
 

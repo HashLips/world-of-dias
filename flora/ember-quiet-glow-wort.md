@@ -2,6 +2,7 @@
 category: flora
 name: Ember-Quiet Glow-Wort
 region: F840 (frequency realm)
+origin_frequency: F840
 related:
   - Flora of Dias
   - F840 (frequency realm)

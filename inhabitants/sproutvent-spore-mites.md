@@ -2,6 +2,7 @@
 category: inhabitant
 name: Sproutvent Spore-Mites
 region: Sprout Vent
+origin_frequency: F432
 culture:
 related:
   - Sprout Vent

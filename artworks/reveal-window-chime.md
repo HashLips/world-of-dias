@@ -2,6 +2,7 @@
 category: artwork
 name: Soft Close of the Reveal Chime
 region: Third Window Shelf
+origin_frequency: F610
 culture:
 related:
   - Reveal Window Chime

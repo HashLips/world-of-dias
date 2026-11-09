@@ -1,6 +1,7 @@
 ---
 category: artifact
 name: Traffic
+origin_frequency: F960
 artifact_type: dusk load-lamp rule
 region: Ghost Quarter Foundation Court
 culture:

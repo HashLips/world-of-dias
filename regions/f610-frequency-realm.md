@@ -72,6 +72,8 @@ The key internal region is **The Glassfold Ledge**, where reveal intervals are m
 
 In F432, F610 is mostly referenced in investigative circles and cautionary myths: "you may see truly, but not for long."
 
+F610's people living in F432 are the **Readers of the Veil**, a small, minor faction of discreet inspectors in Veloria and Nauw ([Readers of the Veil](../cultures/readers-of-the-veil.md)).
+
 ## Stories or Depictions
 
 Art and diagrams represent F610 with layered panes, split reflections, and brief alignment notches rather than broad territorial borders.

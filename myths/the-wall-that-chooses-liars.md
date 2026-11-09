@@ -1,6 +1,7 @@
 ---
 category: myth
 name: The Wall That Chooses Liars
+origin_frequency: F610
 region: The Glassfold Ledge
 culture:
 related:

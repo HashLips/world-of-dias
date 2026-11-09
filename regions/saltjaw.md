@@ -64,6 +64,12 @@ Saltjaw children send festival notes off the point in old bottles on the Shelf S
 - [The Island Saga](../world/the-island-saga.md): chapters 1–6, 16–17, 22–23, 27.
 - Maren rings the sea-call for *The Patient Lead*, and later for a Ward oarsman Saltjaw never knew.
 
+## Factions Here
+
+Saltjaw's mining families are mostly [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md), and the Claimscar backers are Makers of the Unfinished. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Driftfall](driftfall.md): Vexra Coil, Free-Captain of the Drift Crews, a Maker by adoption.
+
 ## Notes
 
 Pinned on the map just seaward of Sprout Vent on Sorel's south-east coast. The hull-rib house with its unfinished second room is on the slope above the settlement.

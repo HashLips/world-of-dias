@@ -1,6 +1,7 @@
 ---
 category: phenomenon
 name: F960 Draft-Timber Hold
+origin_frequency: F960
 region: F960 (frequency realm)
 culture: The Open Hand of Making
 related:

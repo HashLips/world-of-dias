@@ -51,3 +51,5 @@ Other frequencies host peoples not yet fully named in F432 civic records. F432 i
 ## Notes
 
 Use this entry as a hub reference when introducing new race-focused inhabitants, stories, or migration events in F432. Personhood spectrum: [`Peoples of Dias`](../world/peoples-of-dias.md). Daily coexistence: [`F432 Shared Table`](f432-shared-table.md).
+
+Faction note: the seven compact races are F432's native peoples, together the [Stewards of the Living Ground](stewards-of-the-living-ground.md). F432 also holds large, long-established faction communities, mostly born in F432: Rhymekin, Ashkin, Tidehearts, Draftkin and Aurel-kind, plus the smaller Readers of the Veil and unknown factions. "Minority pockets" above means newer arrivals and small groups, not those factions. See [Frequencies and Factions of Dias](../world/frequencies-and-factions-of-dias.md).

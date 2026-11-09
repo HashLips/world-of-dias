@@ -2,6 +2,7 @@
 category: inhabitant
 name: Wabet Canopy Elk
 region: Aelwyn Canopy
+origin_frequency: F432
 culture:
 related:
   - Aelwyn Canopy

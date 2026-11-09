@@ -54,6 +54,12 @@ Lending is not selling. Yarrow says so every season, and the fruit road's rule a
 
 Opening field of The Vitrin Saga. The public story was Softfruit and market fruit lifting for Nauw. The field itself only knew weight, noise, and a woman at the tree-line who did not wave.
 
+## Factions Here
+
+The sparse Lent Strip is Steward country: the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) are primary, with Keepers of the Last Warmth secondary. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Wabet](wabet.md): Elyra Mossen, First Keeper of the Wabet Keepers, a Steward.
+
 ## Notes
 
 Not a frequency platform. Not a replacement for the Eastbound Fruit Road. Rural Wabet around it stays sparsely settled and mostly unmechanized.

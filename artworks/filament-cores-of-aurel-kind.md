@@ -2,6 +2,7 @@
 category: artwork
 name: Filament Cores of Aurel-kind
 region: F200 (frequency realm)
+origin_frequency: F200
 culture:
 related:
   - Aurel-kind
@@ -48,6 +49,8 @@ A visual record of Aurel-kind as energy life of F200: filament cores and calm co
 ## Lore Connection
 
 The artwork thickens established Aurel-kind visual language and Soft-Ray Procession Hall manners without inventing governments, rites, population counts, or a ferry out of F200.
+
+In F432, Aurel-kind are the flagship people of the [Seekers of Coherence](../cultures/seekers-of-coherence.md), the F200 community, which is concentrated in Veloria near the core.
 
 ## Notes
 

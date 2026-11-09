@@ -45,6 +45,12 @@ Reciprocity made geographic. Fruit-Road Ethics gets shouted here daily. Not a fe
 
 *The Restoration Before the Pick* is Wabet-side; Seven is the road’s teaching porch.
 
+## Factions Here
+
+The [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md) are the primary faction at the waystation, keeping shelter for passing convoys of Stewards. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Wabet](wabet.md): Elyra Mossen, First Keeper of the Wabet Keepers, a Steward.
+
 ## Notes
 
 Open question: who renumbers waystations when a washout moves the road.

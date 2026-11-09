@@ -1,10 +1,10 @@
 ---
 category: flora
-name: Rim Rest Glow-Lichen
-region: Rim Rest
+name: Rim-Rest Glow-Lichen
+region: Rim-Rest
 related:
   - Flora of Dias
-  - Rim Rest
+  - Rim-Rest
   - Outer Rim Salt Fog Habitat
   - Plant Use Classes of Dias
   - Field Guide Pattern of Dias
@@ -19,11 +19,11 @@ time_span: ongoing
 
 ---
 
-# Rim Rest Glow-Lichen
+# Rim-Rest Glow-Lichen
 
 ## Name
 
-Rim Rest Glow-Lichen
+Rim-Rest Glow-Lichen
 
 ## Overview
 

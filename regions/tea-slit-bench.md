@@ -55,6 +55,14 @@ After helpful amber, cyan half-digit lies, refused widen temptation, partial pub
 - Flora/custom: [`flora/cylinder-mint.md`](../flora/cylinder-mint.md), [`cultures/row-tea-cylinder-custom.md`](../cultures/row-tea-cylinder-custom.md)
 - Symbol chalk: [`symbols/no-ferry-mark.md`](../symbols/no-ferry-mark.md)
 
+## Factions Here
+
+The bench follows the Row: Steward Kharad circles under the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) are primary, with Makers and Seekers secondary. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Veloria City](veloria-city.md): the Ring Council under Ring Regent Oriven Tal, a mixed council.
+
 ## Notes
+
+"Background bands" and "disputed F960" here mean the Resonant Houses' instrument ledgers, not the peoples: the factions of those bands live in F432 and know them by tradition. See [Known and measured](../world/frequencies-and-factions-of-dias.md#known-and-measured).
 
 Also ordinary Row rest life without the saga. Parent texture: [`regions/calibration-row.md`](../regions/calibration-row.md). Locked soft limits taught here in public ink and chalk.

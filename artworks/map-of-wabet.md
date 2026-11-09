@@ -44,3 +44,5 @@ In canon framing, this artwork refines visibility of already established Wabet g
 ## Notes
 
 Best read as a regional zoom derived from F432-level mapping continuity.
+
+Faction homes on this map: Aelwyn Canopy is a home of the [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md), and Lumira Sands and the Isle of Calareth are homes of the [Weavers of the Hearttide](../cultures/weavers-of-the-hearttide.md). See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).

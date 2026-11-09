@@ -1,6 +1,7 @@
 ---
 category: phenomenon
 name: F960 Revised Recollection Habit
+origin_frequency: F960
 region: F960 (frequency realm)
 culture: Open Hand Ways of Dias
 related:

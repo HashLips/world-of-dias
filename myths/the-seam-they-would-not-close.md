@@ -1,6 +1,7 @@
 ---
 category: myth
 name: The Seam They Would Not Close
+origin_frequency: F960
 region: F960 (frequency realm)
 culture: The Open Hand of Making
 related:

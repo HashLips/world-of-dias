@@ -1,6 +1,7 @@
 ---
 category: artifact
 name: Tv
+origin_frequency: F840
 artifact_type: route slate and wind strings
 region: Kindle Spur Rest Nook
 culture:

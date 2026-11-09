@@ -2,6 +2,7 @@
 category: inhabitant
 name: Basin Yard-Chickens
 region: Velorian Basin
+origin_frequency: F432
 culture:
 related:
   - Velorian Basin

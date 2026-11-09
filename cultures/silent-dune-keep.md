@@ -34,7 +34,7 @@ Noise is advertisement. Accurate public water charts are extraction technology. 
 
 ## Practices and Traditions
 
-### Faction card
+### Authority card
 
 | Field | Content |
 | --- | --- |
@@ -71,3 +71,7 @@ Law: [`Lumira Silence Law`](lumira-silence-law.md). Hub: [`Organizations of Dias
 ### Secret note
 
 **Type:** kinder lie. Keep holders know true paths while wrong maps stay public mercy. Motive: water survival—secrecy as care, not vanity. The oasis is real; the published route is the lie. See [`Secrets of Dias`](../world/secrets-of-dias.md).
+
+Terminology: the "Authority card" above (headed "Faction card" until 2026-11-09) uses the older sense of an authority card. The Keep is a **regional authority** with mixed staff, not a frequency faction, and "Keeper" here is a Keep title, not membership of the [Keepers of the Last Warmth](keepers-of-the-last-warmth.md). Lumira lies in the home area of the [Weavers of the Hearttide](weavers-of-the-hearttide.md), and the Keep governs it by law, not by faction.
+
+Leader and faction: the Keep is led by Dune Keeper Iskar Lüm. Iskar is an Axiomorph and [Steward](stewards-of-the-living-ground.md)-born, and a [Weaver](weavers-of-the-hearttide.md) by adoption through keeping Lumira. Its staff stays mixed.

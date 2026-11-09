@@ -2,8 +2,11 @@
 category: inhabitant
 name: Archivist Pellun
 region: Veloria City
+origin_frequency: F432
+faction: Stewards of the Living Ground
 culture:
 related:
+  - Stewards of the Living Ground
   - The Calibration Saga
   - Resonant Houses
   - Partial Publish Courtesy
@@ -56,3 +59,5 @@ Institutional antagonist-with-reasons across leaf, graphs, classification, and p
 ## Notes
 
 Culture link: Partial Publish Courtesy; story Nonactionable. See The Leaf That Won’t Stay Quiet, Graphs That Agree, Partial Truth for the Basin.
+
+Faction: Pellun is a Steward ([Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md), F432) serving the Resonant Houses, which are mixed and are not any faction's government. His stamp habits are House manners, not Steward ones.

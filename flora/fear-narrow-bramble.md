@@ -2,6 +2,7 @@
 category: flora
 name: Fear-Narrow Bramble
 region: F380 (frequency realm)
+origin_frequency: F380
 related:
   - Flora of Dias
   - F380 (frequency realm)

@@ -2,8 +2,11 @@
 category: inhabitant
 name: Havren Pike
 region: DEB Gate of Veloria
+origin_frequency: F432
+faction: Stewards of the Living Ground
 culture:
 related:
+  - Stewards of the Living Ground
   - DEB Gate of Veloria
   - Veloria City
   - Without Shade (Havren Pike Portrait)
@@ -43,3 +46,7 @@ Havren represents armored civic order: the figure who turns symbolic architectur
 ## Notes
 
 Traditions state he previously served as a knight in the Lorien army before rising to Gate Lord.
+
+"Lorien" is known only from gate tradition (see [The Ring Blades of the Gate Knight](../myths/the-ring-blades-of-the-gate-knight.md)). Read it as an older armed service, an institution and not one of the factions of F432; where it served and whether it still exists are not recorded. Gate Lord is an office open to any faction.
+
+Faction: Havren is Kharad, so one of the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md), like most of the Gate Ward.

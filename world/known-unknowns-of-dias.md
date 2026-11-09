@@ -49,6 +49,7 @@ time_span: ongoing
 | **Fracture cause** | Myths and theories quarrel | Courtroom final culprit as Law |
 | **Complete frequency catalog** | Add Observation; keep Theory-open | Claim final complete list |
 | **Bleed source** | Weather manners, moths, shutter habits | Single neat villain without saga plan |
+| **The Unweaving's nature** (F500; see [The Unweaving of F500](the-unweaving-of-f500.md)) | Every faction senses it; readings quarrel | Revealing what it is; giving it an army, a voice or a fortress |
 | **Horizon-Nulls / Distant Companies / Unraveled nature** | Rumor pressure; soft words | Promote to confirmed taxonomy casually |
 | **Who seals what (ultimate authority)** | Ethics fights; House/Operator/Open Hand | One office owns all seals forever |
 | **Whether any safe ferry exists** | Exceptional costly stories | Infrastructure / ticket product |

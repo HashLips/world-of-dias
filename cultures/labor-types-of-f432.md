@@ -67,3 +67,5 @@ Pretending Watch/Keep work is unpaid hobby; stealing song-route memory as privat
 ## Notes
 
 Subculture files deepen clerk, sailor, orchard-kid, vent-crew days.
+
+Faction note: "Maker" in the labor map is a trade open to anyone. The faction called the [Makers of the Unfinished](makers-of-the-unfinished.md) is a large F432 community, mostly F432-born Draftkin, whose home country is Driftfall's salvage shore; it is not limited to "F960 visits".

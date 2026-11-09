@@ -2,8 +2,11 @@
 category: inhabitant
 name: Serik Dovant
 region: Nauw
+origin_frequency: F432
+faction: Stewards of the Living Ground
 culture: Nauw Concord
 related:
+  - Stewards of the Living Ground
   - Nauw
   - Brindle March
   - Nauw Concord
@@ -58,3 +61,5 @@ Serik embodies middle-layer governance where peace depends on negotiation more t
 ## Notes
 
 His authority is strongest along contested transit and distribution corridors.
+
+Faction context: "High Steward" is a Nauw Concord office. As a Human, Serik also belongs to F432's native faction, the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md), but the office governs people of every faction in Nauw.

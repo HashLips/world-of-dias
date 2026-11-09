@@ -4,6 +4,7 @@ name: F432 Map V2
 region: F432 (frequency realm)
 culture:
 related:
+  - F432 Faction Territories Map
   - F432 (frequency realm)
   - Early F432 Survey Map
   - F432 Map V1
@@ -57,3 +58,5 @@ Lineage: Early survey (`assets/f432-map.jpg`) → *F432 Map V1* (`assets/f432-ma
 ## Notes
 
 Does not invent band ferries or close Frequency Zero. Label density may outpace some older prose; prefer enriching place entries over rewriting the map away.
+
+See also: [*F432 Faction Territories Map*](f432-faction-territories-map.md), this chart with faction home territories tinted over it.

@@ -1,6 +1,7 @@
 ---
 category: artifact
 name: Glassfold Wall-Eye Cap
+origin_frequency: F610
 artifact_type: wall-eye shutter cap
 region: The Glassfold Ledge
 culture:

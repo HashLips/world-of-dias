@@ -2,6 +2,8 @@
 category: inhabitant
 name: Lune Static
 region: Veloria City
+origin_frequency: unknown
+faction: none known
 culture:
 related:
   - The Calibration Saga
@@ -55,3 +57,5 @@ Method-theft pressure across Movements Two and Three. Keeps Null hunger present 
 ## Notes
 
 Null Curiosity Cell texture, not a full Quiet Unbinding campaign. See Wrong by Half a Digit and Widening as Gift.
+
+Faction: none known. Lune keeps no faction openly, and Lune's origin is not recorded. The Null Curiosity Cell is a pressure group, not a faction. Leave this open.

@@ -2,6 +2,7 @@
 category: inhabitant
 name: Lineborn
 region: F432 (frequency realm)
+origin_frequency: F432
 culture:
 related:
   - F432 (frequency realm)
@@ -56,3 +57,5 @@ Lineborn provide a visual and conceptual bridge between cartography, drawing met
 ## Notes
 
 Do not treat Lineborn as ghosts by default; they are living participants in F432 civic life.
+
+In faction terms, Lineborn are one of the seven native peoples of F432's native faction, the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md).

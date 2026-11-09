@@ -56,6 +56,14 @@ Careful Operators still say calibration weather. Careful storytellers refuse to 
 - Myth: [`myths/the-number-that-walked-away.md`](../myths/the-number-that-walked-away.md)
 - People: [`inhabitants/jori-sweepgate.md`](../inhabitants/jori-sweepgate.md), [`inhabitants/dott-gildhour.md`](../inhabitants/dott-gildhour.md)
 
+## Factions Here
+
+Core-approach staff here are mostly [Seekers of Coherence](../cultures/seekers-of-coherence.md), and the queue holds visitors of every faction. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Veloria City](veloria-city.md): the Ring Council under Ring Regent Oriven Tal, a mixed council.
+
+**Roads here:** [The Core Way](the-core-way.md) (Seekers, DEB Gate to the core). See [Roads of F432](../world/roads-of-f432.md).
+
 ## Notes
 
 Also ordinary visitor queue life without the saga. Soft limits hold: ask-again ≠ band passage; Frederick’s crossing outcome untouched; haunt without Zero answer.

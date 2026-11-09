@@ -47,6 +47,12 @@ Authority floats (floating-flag rule). Rescue manners from Outer Rim cousins vis
 - Floating-flag politics; Salt Ledger gossip after dock work
 - Nested: [`no-captain-hour-pier.md`](no-captain-hour-pier.md)
 
+## Factions Here
+
+The piers are Maker ground: the [Makers of the Unfinished](../cultures/makers-of-the-unfinished.md) are primary, [unknown factions](../world/unknown-factions-of-f432.md) secondary, and Steward fishers keep a pocket. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Driftfall](driftfall.md): Vexra Coil, Free-Captain of the Drift Crews, a Maker by adoption.
+
 ## Notes
 
 Parent: [`driftfall.md`](driftfall.md). Open question: who paints the pier numbers when Freebands disagree on names.

@@ -2,6 +2,7 @@
 category: inhabitant
 name: Salt-Ledger Fish
 region: The Salt Ledger
+origin_frequency: F432
 culture:
 related:
   - The Salt Ledger

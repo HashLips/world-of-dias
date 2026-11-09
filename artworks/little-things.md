@@ -2,6 +2,7 @@
 category: artwork
 name: Little Things
 region: F610 (frequency realm)
+origin_frequency: F610
 culture:
 related:
   - Little Things

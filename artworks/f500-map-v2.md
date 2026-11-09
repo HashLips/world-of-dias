@@ -54,3 +54,5 @@ Prior pass: [*F500 Map*](f500-map.md) (`assets/f500-map.jpg`). Contrast cousin: 
 ## Notes
 
 Do not treat dashed ovals as boarding doors.
+
+F500 has no faction in F432. Folk name its opposing presence the [Unweaving](../world/the-unweaving-of-f500.md). See [Frequencies and Factions of Dias](../world/frequencies-and-factions-of-dias.md).

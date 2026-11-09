@@ -94,6 +94,7 @@ When enriching a named person:
 2. Keep kind record consistent with Peoples Physical Traits.  
 3. Prefer additive relationships over overwriting origin.  
 4. Frame conflicts as contested belief, not silent rewrite.
+5. Add `origin_frequency` (and a faction mention) only where the entry already makes the origin clear; see [Frequencies and Factions of Dias](frequencies-and-factions-of-dias.md).
 
 ## Global Lore
 

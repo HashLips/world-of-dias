@@ -2,6 +2,7 @@
 category: inhabitant
 name: Brindle Rest-Sheep
 region: Brindle March
+origin_frequency: F432
 culture:
 related:
   - Brindle March

@@ -1,6 +1,7 @@
 ---
 category: phenomenon
 name: Lane Offset Hush
+origin_frequency: F120
 region: The Returning Span
 culture:
 related:

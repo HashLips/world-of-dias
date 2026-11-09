@@ -123,3 +123,5 @@ Calen slept that night to the thrum and did not flinch.
 Chapter 2 of **The Harmonic Saga**. Introduces [`rules/core-harmonic-classification-rule.md`](../rules/core-harmonic-classification-rule.md). Oriven Tal remains off-page but operative. The unnamed Kharad calibrator is intentional—no portrait anchor yet.
 
 Does not resolve whether N-band classification is morally sufficient; Calen's anger and gratitude remain in tension for later chapters.
+
+The Operators shown here (Kharad, Choirglass, Lineborn and Human) are F432 native peoples, the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md). The Operators are a vocation, not a faction.

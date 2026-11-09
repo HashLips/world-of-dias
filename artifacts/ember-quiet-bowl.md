@@ -1,6 +1,7 @@
 ---
 category: artifact
 name: Ember Quiet Bowl
+origin_frequency: F840
 artifact_type: shared vessel
 region: Kindle Spur Rest Nook
 culture:

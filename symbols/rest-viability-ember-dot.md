@@ -1,6 +1,7 @@
 ---
 category: symbol
 name: Rest-Viability Ember Dot
+origin_frequency: F840
 region: The Ashen Hearthline
 culture: Rest-Viability Hospitality
 related:

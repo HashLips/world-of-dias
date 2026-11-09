@@ -52,6 +52,12 @@ That Forest can host dark local horror without rewriting Harmonic Wabet chapters
 
 *The Bottle That Cleared Itself* is the cautionary tale extractors hate. Artwork *When Trees Sing* is the safer sister mood outside the litter core.
 
+## Factions Here
+
+No faction settles That Forest. Stewards and Keepers of the Last Warmth from the Verdant Reach watch its edges, and crews who enter come from every faction. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Verdant Reach](verdant-reach.md): Maes Thorn, Orchard Warden of the Verdant Stewards, a Steward.
+
 ## Notes
 
 Place-file for a phenomenon that already existed as atmosphere.

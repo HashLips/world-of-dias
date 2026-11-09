@@ -67,6 +67,7 @@ Veloria is a **four-ring circle** around a **power core**, set in the **Velorian
 - **Velorian Basin** — caravan and river corridors around the capital  
 - Fruit and march traffic toward Brindle / Glasswater  
 - Ring-fair weeks thicken joy and pickpocket pressure  
+- Every F432 faction has neighbourhoods somewhere in the rings, and the Seekers of Coherence cluster toward the core approaches ([F432 Faction Distribution of Dias](f432-faction-distribution-of-dias.md))
 
 ## Global Lore
 

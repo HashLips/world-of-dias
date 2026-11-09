@@ -48,6 +48,8 @@ A visual record of Kharad as a dominant F432 race known for dense, materially st
 
 The artwork thickens the established Kharad image from the F432 Major Races Compact and Peoples of Dias. It stays with broad frame, granite-and-copper-patina surface, and forge-side stance already described for the race, without inventing new material powers or civic ranks.
 
+Kharad are one of the native peoples of the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md), F432's native faction.
+
 ## Notes
 
 The plate is visual only. Do not canonize decorative border ornaments or invented background architecture as facts. No invented race traits.

@@ -2,6 +2,7 @@
 category: inhabitant
 name: Open-Hand Mule-Deer
 region: Open Hand Way
+origin_frequency: F432
 culture:
 related:
   - Open Hand Way

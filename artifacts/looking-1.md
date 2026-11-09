@@ -1,6 +1,7 @@
 ---
 category: artifact
 name: Looking
+origin_frequency: F960
 artifact_type: dual-sight lens set
 region: F960 (frequency realm)
 culture:

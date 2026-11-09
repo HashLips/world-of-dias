@@ -127,6 +127,8 @@ Internal icons (not separate realms): **Aurel Meridian** (F200 spine), **Returni
 
 **F432 partial knowledge protocol** is the civic spine of this split: witnessed fact, copied claim, and symbolic reading must stay labeled. That is why F432 can feel cosmically aware and still refuse to govern F500 as a neighbor state.
 
+The **factions** are a separate matter. They are F432 communities, not foreign bands, and they deal with one another through ordinary F432 civic life. Their ancestral bands sat in supplemental ledgers only because lineage and song are not instrument proof. See [Frequencies and Factions of Dias](frequencies-and-factions-of-dias.md).
+
 ### Travel rarity (between realms)
 
 F432's high-contact character includes genuine Aurel-kind and Draftkin visitors, not only weather and rumor. Vorrith Kael's other-realm arrival is real but not general public knowledge. The channel table describes uneven awareness, not a denial of these encounters. Orrin's later reproducible graphs establish a method of measurement rather than the first existence of other realms.

@@ -71,6 +71,12 @@ The Aumeri remember **the Clearing**. In a clear year, when the blue was thin, a
 - [The Shore Appears Again](../stories/the-shore-appears-again.md) and [The Resonance](../stories/the-resonance.md): seen by the fleet, then gone.
 - Road paintings and the seekers' myth [The Shore Nobody Charts](../myths/the-shore-nobody-charts.md) are false depictions: they show doors and gold.
 
+## Factions Here
+
+The Aumeri, about two hundred people, have no recorded faction. They are made up of known F432 kinds (see [Aumeri](../inhabitants/aumeri.md)), so they are **not** an unknown faction; the distribution lists them as "none recorded" until canon says which factions, if any, they belong to. [Unknown factions](../world/unknown-factions-of-f432.md) are communities of unrecorded origin. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no leader is recorded. The Aumeri keep apart from mainland authority; elders such as Nessa Orvay carry the island's count.
+
 ## Notes
 
 - **Deliberately not pinned** on the map registry. Its approach, The Stillmouth, has an approximate pin in open sea.

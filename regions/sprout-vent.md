@@ -54,6 +54,12 @@ Where contagious overflow has landed in past cycles, the landscape now carries *
 
 No dedicated artwork entry yet. Southeastern Driftfall maps and oral charts usually mark the vent cluster with multiple tick-marks around one core symbol.
 
+## Factions Here
+
+No one settles the vent. The claim crews who work its runoff are mostly [Makers of the Unfinished](../cultures/makers-of-the-unfinished.md), with [unknown factions](../world/unknown-factions-of-f432.md) among them. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Driftfall](driftfall.md): Vexra Coil, Free-Captain of the Drift Crews, a Maker by adoption.
+
 ## Notes
 
 Not to be confused with ordinary wildfire or tar seeps common elsewhere in Sorel; Sprout Vent is the only known site in Driftfall where eruption behavior includes **vent-sprout spread**.

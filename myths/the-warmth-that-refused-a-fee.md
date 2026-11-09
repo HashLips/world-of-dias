@@ -1,6 +1,7 @@
 ---
 category: myth
 name: The Warmth That Refused a Fee
+origin_frequency: F840
 region: Kindle Spur Rest Nook
 culture:
 related:
@@ -40,3 +41,5 @@ The story sharpens a cousin tale. Staying is not the same as being for sale. Ign
 ## Notes
 
 Recovery culture myth. Status **myth**. Anti-fee-trap, not a ban on every exchange. Air is not a product.
+
+In F432 the [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md) retell it in their campaigns against fee-traps at inns, tolls and shelters.

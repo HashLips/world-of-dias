@@ -2,6 +2,7 @@
 category: artwork
 name: Lady with a Green Hat
 region: F380 (frequency realm)
+origin_frequency: F380
 culture:
 related:
   - Lady with a Green Hat

@@ -50,6 +50,14 @@ Visitors often describe walking between the rows as a mental reset before enteri
 
 Commonly associated with the artwork *Green Garden*.
 
+## Factions Here
+
+The lanes are Steward country: the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) are primary, with Weavers of the Hearttide secondary. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership and faction:** Neris Hale, Bloom Warden, leads the Garden Lanes Circle. Neris is Human, a [Steward](../cultures/stewards-of-the-living-ground.md), the primary faction here.
+
+**Roads here:** [The Canopy Road](the-canopy-road.md) (Keepers, Aelwyn Canopy to Veloria); [Eastbound Fruit Road](eastbound-fruit-road.md) (Stewards, Wabet orchards to the Basin). See [Roads of F432](../world/roads-of-f432.md).
+
 ## Notes
 
 Although the landmark sits within Brindle March jurisdiction, its daily visitor flow is strongly shaped by traffic between Veloria City and Glasswater Fields.

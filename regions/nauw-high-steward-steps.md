@@ -45,6 +45,12 @@ Civic theater without becoming a throne room tourist trap. Continuity outranks d
 
 Concord politics; corridor priority rule.
 
+## Factions Here
+
+The steps are Steward civic ground: the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) are primary, with Witnesses of Recurrence secondary among the clerks. Petitioners come from every faction. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** the Steps are the public seat of Serik Dovant, High Steward of the Nauw Concord ([Nauw](nauw.md)), a Steward.
+
 ## Notes
 
 Parent: Nauw. Open question: whether a speech on the steps counts as law before the stamp dries.

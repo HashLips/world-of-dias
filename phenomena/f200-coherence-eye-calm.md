@@ -1,6 +1,7 @@
 ---
 category: phenomenon
 name: F200 Coherence Eye Calm
+origin_frequency: F200
 region: F200 (frequency realm)
 culture:
 related:

@@ -2,8 +2,12 @@
 category: inhabitant
 name: Garen Scar
 region: Claimscar Yard
+origin_frequency: F432
+faction: Makers of the Unfinished (by adoption)
 culture: Freebands of Sorel
 related:
+  - Stewards of the Living Ground
+  - Makers of the Unfinished
   - Claimscar Yard
   - Driftfall
   - Claimscar Vent-Claim Rule
@@ -56,3 +60,5 @@ Dark Driftfall antagonist or hard protagonist—away from Good Trade/Delci paths
 | **Soft limit** | Hard law ≠ Concord boots; paint is not breakfast |
 
 ## Notes
+
+Faction: Garen is Human and Steward-born (origin F432), part of Sorel's Steward community. Captaining a mostly Maker crew in Claimscar Yard, in [Maker](../cultures/makers-of-the-unfinished.md) home country, Garen counts as a Maker by adoption. Race and origin do not change.

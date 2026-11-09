@@ -64,5 +64,13 @@ Lore in this file often leans to **commerce**; a parallel strand celebrates **jo
 
 **Dias** → **F432 (frequency realm)** → **Nauw** → **Velorian Basin** → **Veloria City** and basin towns. The basin is regional geography around the capital—not a frequency and not a skip-parent for Veloria.
 
+## Factions Here
+
+The [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) are the primary faction in the Basin, and every other faction is a visible secondary presence close to Veloria. Seekers and small [Readers of the Veil](../cultures/readers-of-the-veil.md) pockets cluster nearest the city. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership and faction:** Tamsin Vor, Market Steward, leads the Basin Exchange Ward. She is Human, a [Steward](../cultures/stewards-of-the-living-ground.md), the primary faction in the Basin.
+
+**Roads here:** [The Ledger Road](the-ledger-road.md) (Witnesses, Veloria to the Long Gate); [The Concord Road](the-concord-road.md) (Stewards, Basin to the Outer Rim); [Eastbound Fruit Road](eastbound-fruit-road.md) (Stewards, Wabet orchards to the Basin); [The Canopy Road](the-canopy-road.md) (Keepers, Aelwyn Canopy to Veloria). See [Roads of F432](../world/roads-of-f432.md).
+
 ## Notes
 

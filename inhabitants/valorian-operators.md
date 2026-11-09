@@ -53,3 +53,5 @@ The Calibration Saga pressures the same wonder-as-noise manners when Orrin Veld 
 
 
 **Pillar exemplar (Factions):** load-discipline worldview—keep systems legible; some truths stay filed so the core stays alive. Stance map: [`cultures/echo-interpretation-stances.md`](../cultures/echo-interpretation-stances.md).
+
+Terminology: "Factions" above uses the older sense of a worldview or pressure group. The Operators are a **role**, not a frequency faction. See [Frequencies and Factions of Dias](../world/frequencies-and-factions-of-dias.md).

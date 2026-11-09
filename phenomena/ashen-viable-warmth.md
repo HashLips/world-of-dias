@@ -1,6 +1,7 @@
 ---
 category: phenomenon
 name: Ashen Viable Warmth
+origin_frequency: F840
 region: Ashen Rest Relay
 culture:
 related:

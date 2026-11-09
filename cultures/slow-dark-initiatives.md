@@ -9,7 +9,7 @@ related:
   - Restricted and Taboo Tech
   - Null Curiosity Cell
   - Resonant Houses
-  - Open Hand Faction Card
+  - Open Hand Circle Card
   - Bleed Weather Ward
 themes:
   - slow dark

@@ -2,6 +2,7 @@
 category: inhabitant
 name: Maren Kestry
 region: Driftfall
+origin_frequency: F432
 culture: Letter-Keepers of Sallow Strand
 related:
   - The Island Saga

@@ -57,6 +57,12 @@ Keep teaching holds that the lantern arrived with the Fracture’s separation of
 - Historical fragment: **Disappearance of the Glasswake**
 - Visual plate: **Lantern in the Stone**
 
+## Factions Here
+
+No one settles the rock. It sits in Weaver country, and the [Weavers of the Hearttide](../cultures/weavers-of-the-hearttide.md) set the manners of those who stop to listen. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Lumira Sands](lumira-sands.md): Iskar Lüm, Dune Keeper of the Silent Dune Keep, a Weaver by adoption.
+
 ## Notes
 
 Pin for atlas Map tab under Lumira’s southern coastal edge. Do not invent a ferry, salvage claim, or confirmed wreck coordinates from this landmark alone.

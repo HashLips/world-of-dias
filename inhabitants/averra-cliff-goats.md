@@ -2,6 +2,7 @@
 category: inhabitant
 name: Averra Cliff-Goats
 region: Averra Isle
+origin_frequency: F432
 culture:
 related:
   - Averra Isle

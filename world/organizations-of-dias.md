@@ -51,10 +51,10 @@ Individual cards live as culture/inhabitant entries linked below—indexes alone
 
 | Org | Card | Stance lean |
 | --- | --- | --- |
-| Resonant Houses | [Resonant Houses](../inhabitants/resonant-houses.md) + [Resonant Houses Faction Card](../cultures/resonant-houses-faction-card.md) | File and stabilize |
-| Valorian Operators | [Valorian Operators](../inhabitants/valorian-operators.md) + [Valorian Operators Faction Card](../cultures/valoran-operators-faction-card.md) | Load discipline |
-| Open Hand | [The Open Hand of Making](../cultures/the-open-hand-of-making.md) + [Open Hand Faction Card](../cultures/open-hand-faction-card.md) | Make and leave open |
-| Ember Keepers | [Ember Keepers](../inhabitants/ember-keepers.md) + [Ember Keepers Faction Card](../cultures/ember-keepers-faction-card.md) | Continuity care (hearth) |
+| Resonant Houses | [Resonant Houses](../inhabitants/resonant-houses.md) + [Resonant Houses Institution Card](../cultures/resonant-houses-institution-card.md) | File and stabilize |
+| Valorian Operators | [Valorian Operators](../inhabitants/valorian-operators.md) + [Valorian Operators Vocation Card](../cultures/valorian-operators-vocation-card.md) | Load discipline |
+| Open Hand | [The Open Hand of Making](../cultures/the-open-hand-of-making.md) + [Open Hand Circle Card](../cultures/open-hand-circle-card.md) | Make and leave open |
+| Ember Keepers | [Ember Keepers](../inhabitants/ember-keepers.md) + [Ember Keepers Order Card](../cultures/ember-keepers-order-card.md) | Continuity care (hearth) |
 | Calareth Watch | [Calareth Watch](../cultures/calareth-watch.md) (enriched) | Stewardship / assent |
 | Nauw Concord | [Nauw Concord](../cultures/nauw-concord.md) | Civic order / trade |
 | Freebands of Sorel | [Freebands of Sorel](../cultures/freebands-of-sorel.md) | Exile compact autonomy |
@@ -92,6 +92,8 @@ Distant Companies … rumor at the edge of every ledger
 ```
 
 Rivalries soft-form: Houses vs witness-share street; Keep vs fruit-money map pressure; Freebands vs Concord boots; Open Hand vs forced-final seals; Ward vs Null Cell (containment vs curiosity).
+
+**Reading note (current canon):** on this page, "faction" means **institutions** with mixed membership, and the cards linked above (titled "Faction Card" until 2026-11-09) are institution, vocation, circle and order cards. A faction in the primary sense is a frequency community in F432; see [Frequencies and Factions of Dias](frequencies-and-factions-of-dias.md). The sketch's "Ember Keepers (F840) … rare direct contact" line is older wording. The Ember Keepers are an order drawn mostly from Ashkin. F840's community, the Keepers of the Last Warmth, lives in F432 (Aelwyn Canopy and Hearthvale) in everyday contact with its neighbours.
 
 ## Notes
 

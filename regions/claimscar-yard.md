@@ -89,6 +89,16 @@ Claimscar vent-claim rule governs how long a mark holds and what happens when tw
 
 *Hungry Dogs* fits the yard’s appetite mood.
 
+## Factions Here
+
+Claimscar is Maker ground: the [Makers of the Unfinished](../cultures/makers-of-the-unfinished.md) are primary among its crews, with [unknown factions](../world/unknown-factions-of-f432.md) secondary. Keepers of the Last Warmth keep a pocket at the kettles. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Everyday faction life:** the Seeker consultant [Teyl Amberring](../inhabitants/teyl-amberring.md) tests finds before they are moved, and Maker carters such as [Saro Halfline](../inhabitants/saro-halfline.md) leave from here along the Turncloth Road. [Bare posts](../symbols/bare-posts.md) mark where the Unlit Way leaves the yards' claims.
+
+**Leadership and faction:** Garen Scar, Free-Captain, leads the yard's dominant crew. Garen is Human and [Steward](../cultures/stewards-of-the-living-ground.md)-born, one of Sorel's Steward community, and captaining a mostly Maker yard has made Garen one of the [Makers of the Unfinished](../cultures/makers-of-the-unfinished.md) by adoption. Race and origin do not change.
+
+**Roads here:** [The Turncloth Road](the-turncloth-road.md) (contested, Hearthvale to Driftfall); [The Unlit Way](the-unlit-way.md) (unknown factions, eastern Sorel). See [Roads of F432](../world/roads-of-f432.md).
+
 ## Notes
 
 Dark coastal-adjacent saga space separate from Harmonic side journeys.

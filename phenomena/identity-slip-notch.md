@@ -1,6 +1,7 @@
 ---
 category: phenomenon
 name: Identity Slip Notch
+origin_frequency: F500
 region: Forget-Texture Margin
 culture:
 related:
@@ -49,3 +50,5 @@ Null-edge approaches. Prolonged staring at forget-texture ground. Stories also b
 ## Notes
 
 Status **rumor**. Does not solve Frequency Zero. Partial testimony is the whole honest yield.
+
+"Seekers of Zero" here means people drawn to hunt Frequency Zero. They are not the [Seekers of Coherence](../cultures/seekers-of-coherence.md), the F200 faction in F432.

@@ -47,6 +47,14 @@ Teaches ring clearance emotionally: you may look; you may not assume a door. Lea
 
 *Not Tonight Clearance*; Visitor Queue Ledge downstream toward seams.
 
+## Factions Here
+
+Visitors of every faction share the overlook, and [Seekers of Coherence](../cultures/seekers-of-coherence.md) set the tone nearer the core. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Veloria City](veloria-city.md): the Ring Council under Ring Regent Oriven Tal, a mixed council.
+
+**Roads here:** [The Core Way](the-core-way.md) (Seekers, DEB Gate to the core). See [Roads of F432](../world/roads-of-f432.md).
+
 ## Notes
 
 Open question: whether Operators watch the overlook as much as visitors watch the core.

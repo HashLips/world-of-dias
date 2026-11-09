@@ -2,6 +2,7 @@
 category: flora
 name: Ashwarm Latchvine
 region: F840 (frequency realm)
+origin_frequency: F840
 related:
   - Frequency and Matter of Dias
   - Frequency and Life of Dias

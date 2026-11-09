@@ -8,7 +8,7 @@ related:
   - Resonant Houses
   - Valorian Operators
   - Silent Dune Keep
-  - Open Hand Faction Card
+  - Open Hand Circle Card
   - Echo interpretation stances
 themes:
   - censorship

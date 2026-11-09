@@ -40,3 +40,5 @@ Soft limits stay soft. Distant Companies, Horizon-Nulls, and the Unraveled are n
 ## Notes
 
 Manners, not a solved abyss. Zero remains open on purpose.
+
+The factions' shared name **the Unweaving** fits this ban. It names a felt pressure, not a place or a species, and its nature stays open ([The Unweaving of F500](../world/the-unweaving-of-f500.md)).

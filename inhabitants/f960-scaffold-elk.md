@@ -2,6 +2,7 @@
 category: inhabitant
 name: F960 Scaffold-Elk
 region: F960 (frequency realm)
+origin_frequency: F960
 culture:
 related:
   - F960 (frequency realm)

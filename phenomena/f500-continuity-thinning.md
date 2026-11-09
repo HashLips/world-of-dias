@@ -1,6 +1,7 @@
 ---
 category: phenomenon
 name: F500 Continuity Thinning
+origin_frequency: F500
 region: F500 (frequency realm)
 culture:
 related:

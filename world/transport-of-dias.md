@@ -97,6 +97,8 @@ Cross-frequency: rare intervals, sealed talk, Returning Span / Glassfold / Heart
 
 [Eastbound Fruit Road](../regions/eastbound-fruit-road.md) · [Span Toll](../regions/span-toll.md) · [Westfold Toll](../regions/westfold-toll.md) · [Saltwhisper Road](../regions/saltwhisper-road.md) · [Open Hand Way](../regions/open-hand-way.md) · [DEB Gate](../regions/deb-gate-of-veloria.md)
 
+Famous roads by faction, and who uses each most: [Roads of F432](roads-of-f432.md).
+
 
 ## Craft from the Vitrin roads
 

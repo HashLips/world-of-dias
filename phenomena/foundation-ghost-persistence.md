@@ -1,6 +1,7 @@
 ---
 category: phenomenon
 name: Foundation Ghost Persistence
+origin_frequency: F960
 region: Ghost Quarter Foundation Court
 culture: The Open Hand of Making
 related:

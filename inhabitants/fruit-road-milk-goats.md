@@ -2,6 +2,7 @@
 category: inhabitant
 name: Fruit-Road Milk-Goats
 region: Eastbound Fruit Road
+origin_frequency: F432
 culture:
 related:
   - Eastbound Fruit Road

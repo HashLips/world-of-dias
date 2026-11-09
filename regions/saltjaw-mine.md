@@ -60,6 +60,12 @@ Miners say the mountain with many mouths breathes through the strata on bad days
 - [The Offshore Proposal](../stories/the-offshore-proposal.md): the backers' drift and the survey.
 - [An Empty Sea](../stories/an-empty-sea.md): the drift is shelved; two tag hooks stay empty.
 
+## Factions Here
+
+The mine's crews are mostly [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md), and its Claimscar buyers and backers are Makers of the Unfinished. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Driftfall](driftfall.md): Vexra Coil, Free-Captain of the Drift Crews, a Maker by adoption.
+
 ## Notes
 
 The ores are ordinary. Do not make the mine a source of rare or frequency-active material.

@@ -2,6 +2,7 @@
 category: inhabitant
 name: Veyrin
 region: F432 (frequency realm)
+origin_frequency: F432
 culture:
 related:
   - F432 (frequency realm)
@@ -56,3 +57,5 @@ Veyrin support character-driven storytelling where personal difference matters w
 ## Notes
 
 Veyrin traits vary person-to-person and should be treated as specific competencies with limits, costs, and training.
+
+In faction terms, Veyrin are one of the seven native peoples of F432's native faction, the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md).

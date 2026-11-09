@@ -2,6 +2,7 @@
 category: artwork
 name: Dots of Color
 region: The Bloomline Estuary
+origin_frequency: F380
 culture:
 related:
   - The Bloomline Estuary

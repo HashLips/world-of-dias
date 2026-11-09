@@ -61,3 +61,5 @@ Companion to Place-Type Vocabulary of Dias (geography) and Life Kinds of Dias (l
 ## Notes
 
 Volume III authors: set or clarify `nature` when creating new species; do not bulk-rewrite hundreds of legacy labels in one pass.
+
+Frequency origin is a separate field. Where it is clearly known, it goes in `origin_frequency` (see [Frequencies and Factions of Dias](frequencies-and-factions-of-dias.md)), never in `nature:`.

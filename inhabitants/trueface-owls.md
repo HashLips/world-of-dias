@@ -2,6 +2,7 @@
 category: inhabitant
 name: Trueface Owls
 region: F610 (frequency realm)
+origin_frequency: F610
 culture:
 related:
   - F610 (frequency realm)

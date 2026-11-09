@@ -2,6 +2,7 @@
 category: flora
 name: Ash-Hardy Moss
 region: The Ashen Hearthline
+origin_frequency: F840
 related:
   - Flora of Dias
   - The Ashen Hearthline

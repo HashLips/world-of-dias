@@ -1,6 +1,7 @@
 ---
 category: symbol
 name: Curious Arch
+origin_frequency: F120
 region: The Returning Span
 culture:
 related:

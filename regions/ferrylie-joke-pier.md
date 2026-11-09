@@ -59,6 +59,12 @@ The Calibration Saga uses the pier as soft-limit stage, especially when teaching
 - Myth: [`myths/ferry-ticket-to-nowhere.md`](../myths/ferry-ticket-to-nowhere.md)
 - Aftermath joke-hardening in [`stories/still-measuring.md`](../stories/still-measuring.md)
 
+## Factions Here
+
+The pier is Steward ground: the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) are primary, and visitors from every faction buy the joke. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Nauw](nauw.md): Serik Dovant, High Steward of the Nauw Concord, a Steward.
+
 ## Notes
 
 Also ordinary Nauw pier life without the saga. Person: [`inhabitants/captain-ell-ferrylie.md`](../inhabitants/captain-ell-ferrylie.md). Custom: [`cultures/no-ferry-disclaimer-custom.md`](../cultures/no-ferry-disclaimer-custom.md). Symbol: [`symbols/no-ferry-mark.md`](../symbols/no-ferry-mark.md).

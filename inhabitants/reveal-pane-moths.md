@@ -2,6 +2,7 @@
 category: inhabitant
 name: Reveal-Pane Moths
 region: F610 (frequency realm)
+origin_frequency: F610
 culture:
 related:
   - F610 (frequency realm)

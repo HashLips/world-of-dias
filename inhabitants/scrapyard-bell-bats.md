@@ -2,6 +2,7 @@
 category: inhabitant
 name: Scrapyard Bell-Bats
 region: Sorel
+origin_frequency: F432
 culture:
 related:
   - Sorel

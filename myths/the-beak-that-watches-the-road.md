@@ -1,6 +1,7 @@
 ---
 category: myth
 name: The Beak That Watches the Road
+origin_frequency: F840
 region: The Ashen Hearthline
 culture:
 related:

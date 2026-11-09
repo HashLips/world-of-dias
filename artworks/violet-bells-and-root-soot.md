@@ -2,6 +2,7 @@
 category: artwork
 name: Violet Bells and Root Soot
 region: Kindle Spur Rest Nook
+origin_frequency: F840
 culture:
 related:
   - Ember-Spur Heather

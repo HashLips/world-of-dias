@@ -2,6 +2,7 @@
 category: flora
 name: Near-Return Reed
 region: F120 (frequency realm)
+origin_frequency: F120
 related:
   - Frequency and Matter of Dias
   - Frequency and Memory of Dias

@@ -2,6 +2,7 @@
 category: inhabitant
 name: Yara Moss
 region: Hallow Bay
+origin_frequency: F432
 culture: Calareth Watch
 related:
   - Hallow Bay

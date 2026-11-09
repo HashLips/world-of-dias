@@ -1,6 +1,7 @@
 ---
 category: phenomenon
 name: Unfinished edge drift
+origin_frequency: F960
 region: The Unfinished
 culture: The Open Hand of Making
 related:

@@ -53,3 +53,5 @@ Prior pass: [*F840 Map*](f840-map.md) (`assets/f840-map.jpg`). Soft limit: recov
 ## Notes
 
 Clamp-as-mercy still fails beside cold-gap honesty.
+
+In F432, F840's people live as the [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md), with homes in Hearthvale and the Aelwyn Canopy. This chart shows the home realm, not their F432 lands. See [Frequencies and Factions of Dias](../world/frequencies-and-factions-of-dias.md).

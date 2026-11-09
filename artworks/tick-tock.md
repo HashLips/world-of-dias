@@ -2,6 +2,7 @@
 category: artwork
 name: Tick Tock
 region: The Glassfold Ledge
+origin_frequency: F610
 culture:
 related:
   - Tick Tock

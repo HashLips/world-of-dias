@@ -71,6 +71,8 @@ The internal map anchor is **The Bloomline Estuary**, where flow boundaries betw
 
 F432 references F380 when trying to explain why some gatherings "change a place" without obvious physical cause. Most mentions remain in poet logs, healer notes, and performance communities.
 
+F380's people living in F432 are the **Weavers of the Hearttide** (Tidehearts), a large F432-born community at home in Lumira Sands, Calareth and the Songripe Isles. The band itself sat for generations in supplemental, low-confidence ledgers because tradition is not instrument proof ([Weavers of the Hearttide](../cultures/weavers-of-the-hearttide.md)).
+
 ## Stories or Depictions
 
 Depictions emphasize color drifts and atmospheric transitions rather than fixed walls or nation-style borders.

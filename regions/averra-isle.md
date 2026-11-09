@@ -91,5 +91,11 @@ Another active myth names seven cloaked figures as an unseen council on Averra, 
 
 **Dias** → **F432 (frequency realm)** → **Nauw** → **Averra Isle**. The isle is regional geography inside the home band—obscure on purpose, not a separate frequency painted as an island. Offshore Pass lamps and mainland answering windows are local rites; they do not nest Averra above F432.
 
+## Factions Here
+
+No faction is confirmed on Averra. Mainland rumour credits [unknown factions](../world/unknown-factions-of-f432.md), and some Veloria talk claims a [Readers of the Veil](../cultures/readers-of-the-veil.md) link. Neither is confirmed. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership and faction:** Sael Corvin, Veil Keeper, heads the Quiet Cloister. Sael is Veyrin, a [Steward](../cultures/stewards-of-the-living-ground.md). The Cloister's head is known; the faction of the isle's own people is not.
+
 ## Notes
 

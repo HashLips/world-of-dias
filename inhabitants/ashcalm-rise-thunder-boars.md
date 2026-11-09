@@ -2,6 +2,7 @@
 category: inhabitant
 name: Ashcalm Rise Thunder-Boars
 region: Ashcalm Rise
+origin_frequency: F432
 culture:
 related:
   - Ashcalm Rise

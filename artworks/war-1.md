@@ -2,13 +2,14 @@
 category: artwork
 name: War
 region: Ashen Rest Relay
+origin_frequency: F840
 culture:
 related:
   - War
   - Ashen Rest Relay
   - The Ashen Hearthline
   - F840 Recovery Ethics
-  - Ember Keepers Faction Card
+  - Ember Keepers Order Card
 themes:
   - pale hood
   - tired carer

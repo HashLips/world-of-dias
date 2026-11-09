@@ -2,6 +2,7 @@
 category: inhabitant
 name: Palewind Swarms
 region: F432 (frequency realm)
+origin_frequency: F432
 culture:
 related:
   - F432 (frequency realm)
@@ -56,3 +57,5 @@ Palewind Swarms support stories about collective agency, memory distribution, an
 ## Notes
 
 Partitioned units are functional extensions, not separate citizens by default unless a lineage-specific split rite says otherwise.
+
+In faction terms, Palewind Swarms are one of the seven native peoples of F432's native faction, the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md).

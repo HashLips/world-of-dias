@@ -2,6 +2,7 @@
 category: inhabitant
 name: The Blue Litter Husk
 region: Wabet
+origin_frequency: F432
 culture:
 related:
   - Blue Litter Husk

@@ -49,6 +49,8 @@ time_span: ongoing
 
 **Contact is not universally hypothetical.** F200 Aurel-kind and F960 Draftkin can visit F432; Vorrith Kael's exceptional arrival precedes his life in Wabet. Their existence is distinct from public understanding of their home conditions or how passage occurs. A city host, a remote resident, and a sealed researcher need not possess the same knowledge. The categories below describe channels of interaction, not grounds for downgrading every visitor to rumor.
 
+The F432 factions are not crossings in progress. They are large communities, long settled in F432, whose peoples trace their origins to other bands, and they share a dream of making Dias whole. See [Frequencies and Factions of Dias](frequencies-and-factions-of-dias.md).
+
 1. **Bleed / wrong-sky weather** — another band’s pressure visits a place as event weather (Bleed-Sky Weather; Distant lumen-abyss bleed)
 2. **Residual measurement** — instruments and Houses file partial harmonics; catalogs stay incomplete (F432 partial knowledge protocol)
 3. **Metaphor and omen speech** — Frequency Speech Metaphors; Cross-Frequency Omenspeak

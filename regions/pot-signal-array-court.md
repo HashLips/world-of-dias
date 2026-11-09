@@ -44,6 +44,12 @@ Everyday Resonant Tech made spatial. Crooked and leaning ring streets nearby mak
 
 Culture: Pot Signal Customs. Artwork cousin: Leaning Ring Streets (city silhouette of mid-ring oddity).
 
+## Factions Here
+
+The court's households are mostly [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md), with pockets of [unknown factions](../world/unknown-factions-of-f432.md). See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Veloria City](veloria-city.md): the Ring Council under Ring Regent Oriven Tal, a mixed council.
+
 ## Notes
 
 Parent: Veloria City. Open question: whether a forged pot arrangement counts as fraud under Basin ledger manners.

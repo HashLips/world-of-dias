@@ -2,6 +2,7 @@
 category: inhabitant
 name: Coral Lantern-Fish
 region: Coral Strand
+origin_frequency: F432
 culture:
 related:
   - Coral Strand

@@ -10,6 +10,7 @@ related:
   - Frequency Zero
   - Myth Cycles of Fracture and Kin
   - Unsettled Faith Edges
+  - The Unweaving
 themes:
   - unmaking
   - historical pattern
@@ -58,3 +59,5 @@ Recruiting from unmaking fear into Null Curiosity Cells.
 ## Notes
 
 Politics twin: [`Slow Dark Initiatives`](slow-dark-initiatives.md). Hub: [`History of Dias`](../world/history-of-dias.md).
+
+**Unweaving caveat:** many people hear these whispers as signs of [the Unweaving](../world/the-unweaving-of-f500.md), the F500 presence every faction senses and refuses. That reading is **rumour, not established canon**. What the Unweaving is, and whether it has anything to do with these patterns, stays unknown.

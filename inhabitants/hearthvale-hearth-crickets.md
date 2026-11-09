@@ -2,6 +2,7 @@
 category: inhabitant
 name: Hearthvale Hearth-Crickets
 region: Hearthvale
+origin_frequency: F432
 culture:
 related:
   - Hearthvale

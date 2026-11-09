@@ -2,6 +2,7 @@
 category: artwork
 name: Coat That Takes the Mood
 region: The Bloomline Estuary
+origin_frequency: F380
 culture: 
 related:
   - Bloomline Heart-Deer

@@ -2,6 +2,7 @@
 category: inhabitant
 name: Twice-Bell Crickets
 region: F120 (frequency realm)
+origin_frequency: F120
 culture:
 related:
   - F120 (frequency realm)

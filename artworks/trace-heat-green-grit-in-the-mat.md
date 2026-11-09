@@ -2,6 +2,7 @@
 category: artwork
 name: Trace-Heat Green, Grit in the Mat
 region: The Ashen Hearthline
+origin_frequency: F840
 culture:
 related:
   - Ash-Hardy Moss

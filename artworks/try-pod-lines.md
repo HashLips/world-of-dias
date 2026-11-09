@@ -2,6 +2,7 @@
 category: artwork
 name: Try Pod Lines
 region: Third Window Shelf
+origin_frequency: F610
 culture:
 related:
   - Try Pod Lines

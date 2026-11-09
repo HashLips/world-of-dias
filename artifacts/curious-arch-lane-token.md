@@ -1,6 +1,7 @@
 ---
 category: artifact
 name: Curious Arch Lane Token
+origin_frequency: F120
 artifact_type: crossing token
 region: The Returning Span
 culture:

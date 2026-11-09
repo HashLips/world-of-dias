@@ -52,3 +52,5 @@ Prior pass: [*F200 Map*](f200-map.md) (`assets/f200-map.jpg`). Contrast cousin: 
 ## Notes
 
 Spelling variants in any marginal text remain presentation flavor unless elevated.
+
+In F432, F200's people live as the [Seekers of Coherence](../cultures/seekers-of-coherence.md), strongest on Veloria's core approaches. This chart shows the home realm, not their F432 lands. See [Frequencies and Factions of Dias](../world/frequencies-and-factions-of-dias.md).

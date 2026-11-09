@@ -80,3 +80,5 @@ Correct public speech that denies personhood; Shared Table halls post manners fo
 ## Notes
 
 Companion: [`F432 Shared Table`](f432-shared-table.md), [`Peoples of Dias`](../world/peoples-of-dias.md).
+
+Faction note: "rare guests" and "visitors" in the table are older wording. Most Aurel-kind and Draftkin in F432 are F432-born members of large faction communities, the [Seekers of Coherence](seekers-of-coherence.md) and the [Makers of the Unfinished](makers-of-the-unfinished.md); only actual crossers from F200 or F960 are rare guests. Speech courtesies for Rhymekin, Ashkin and Tidehearts are in their own people entries.

@@ -37,6 +37,7 @@ Access waits on mend. Understanding is not a ticket; neither is a bottled hazard
 | Practice | Entry |
 | --- | --- |
 | Region hub | [Wabet](../regions/wabet.md) |
+| Faction homes | Keepers of the Last Warmth (Aelwyn Canopy), Stewards (Verdant Reach), Weavers of the Hearttide (Lumira, Calareth, Songripe). See [F432 Faction Distribution of Dias](f432-faction-distribution-of-dias.md) |
 | Harvest rule | [Wabet reciprocity harvest rule](../rules/wabet-reciprocity-harvest-rule.md) |
 | Markers | [Wired Bloom Markers](../artifacts/wired-bloom-markers.md); [Wired Blooms](../artworks/wired-blooms.md) |
 | Ban craft | [Blue Litter bottling ban](../rules/blue-litter-bottling-ban.md); [Blue Litter Warning Cork](../artifacts/blue-litter-warning-cork.md) |

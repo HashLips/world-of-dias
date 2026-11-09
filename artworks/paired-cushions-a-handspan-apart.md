@@ -2,6 +2,7 @@
 category: artwork
 name: Paired Cushions a Handspan Apart
 region: The Returning Span
+origin_frequency: F120
 culture:
 related:
   - Twice-Lane Moss

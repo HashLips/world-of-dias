@@ -2,6 +2,7 @@
 category: inhabitant
 name: Pollen Needle-Midges
 region: Velorian Basin
+origin_frequency: F432
 culture:
 related:
   - Velorian Basin

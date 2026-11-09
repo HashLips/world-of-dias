@@ -54,6 +54,12 @@ Fishers never worked past the edge. "Nothing out there but water and the set," t
 
 - [The Sea Crew](../stories/the-sea-crew.md), [The Strike](../stories/the-strike.md), [Her First Failed Voyage](../stories/her-first-failed-voyage.md), [The Wife's Warning](../stories/the-wifes-warning.md).
 
+## Factions Here
+
+The survey was a Saltjaw affair, so its people were mostly [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md), with Maker backers behind the plan. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Driftfall](driftfall.md): Vexra Coil, Free-Captain of the Drift Crews, a Maker by adoption.
+
 ## Notes
 
 Ribs and stations are in the ledger; positions past the edge are not. Do not publish a bearing for Aumere from this line.

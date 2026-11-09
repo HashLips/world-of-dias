@@ -56,5 +56,13 @@ Design reference for canonical silhouette: `assets/deb-logo.svg`.
 
 Gate-culture depictions include **Before I Kneel** and the training myth **The Before-I-Kneel Oath**, both emphasizing lawful restraint over brute display.
 
+## Factions Here
+
+The Gate Ward's watch is mostly [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md), and every faction passes through when the leaves open. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership and faction:** Havren Pike, Gate Lord, commands the Gate Ward. He is Kharad, a [Steward](../cultures/stewards-of-the-living-ground.md), like most of the watch.
+
+**Roads here:** [The Core Way](the-core-way.md) (Seekers, DEB Gate to the core); [The Ledger Road](the-ledger-road.md) (Witnesses, Veloria to the Long Gate); [The Canopy Road](the-canopy-road.md) (Keepers, Aelwyn Canopy to Veloria); [Eastbound Fruit Road](eastbound-fruit-road.md) (Stewards, Wabet orchards to the Basin). See [Roads of F432](../world/roads-of-f432.md).
+
 ## Notes
 

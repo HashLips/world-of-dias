@@ -48,6 +48,8 @@ A visual record of Choirglass as a dominant F432 race whose bodies and signaling
 
 The artwork thickens the established Choirglass image from the F432 Major Races Compact and Peoples of Dias. It does not invent new resonance powers, mediation roles, or facial anatomy beyond translucent facets, color bands, and a smooth multi-paneled face.
 
+Choirglass are one of the native peoples of the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md), F432's native faction.
+
 ## Notes
 
 The plate is visual only. Do not canonize decorative border ornaments or invented background architecture as facts. No invented race traits.

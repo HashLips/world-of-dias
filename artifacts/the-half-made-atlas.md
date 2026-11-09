@@ -1,6 +1,7 @@
 ---
 category: artifact
 name: The Half-Made Atlas
+origin_frequency: F960
 artifact_type: mutable cartographic codex
 region: F960 (frequency realm)
 culture: The Open Hand of Making

@@ -35,6 +35,7 @@ Corridors have manners. Priority is not Forced-Final ownership of every lane.
 | Thread | Entry |
 | --- | --- |
 | Realm hub | [Nauw](../regions/nauw.md) |
+| Faction homes | Stewards of the Living Ground across most of Nauw; Witnesses of Recurrence in Brindle March; every faction in Veloria. See [F432 Faction Distribution of Dias](f432-faction-distribution-of-dias.md) |
 | Concord | [Nauw Concord](../cultures/nauw-concord.md) |
 | Steward steps | [Nauw High Steward Steps](../regions/nauw-high-steward-steps.md) |
 | Corridor priority | [Nauw corridor priority rule](../rules/nauw-corridor-priority-rule.md) |

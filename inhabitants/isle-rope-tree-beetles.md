@@ -2,6 +2,7 @@
 category: inhabitant
 name: Isle Rope-Tree Beetles
 region: The Rope Tree
+origin_frequency: F432
 culture:
 related:
   - The Rope Tree

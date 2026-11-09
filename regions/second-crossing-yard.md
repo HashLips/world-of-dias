@@ -45,6 +45,14 @@ Embodied joy geography. Despise Dancer lore anchors here. Masks may watch from t
 
 [`stories/the-rose-at-second-crossing.md`](../stories/the-rose-at-second-crossing.md); artworks *Despise Me*, *Lean After the Sneer*.
 
+## Factions Here
+
+The yard has no primary faction. Makers and Keepers of the Last Warmth meet here, and [unknown factions](../world/unknown-factions-of-f432.md) watch from the edge. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Sorel](sorel.md): Carrow Vale, First Exile, through the Freebands of Sorel, a Steward.
+
+**Roads here:** [The Turncloth Road](the-turncloth-road.md) (contested, Hearthvale to Driftfall). See [Roads of F432](../world/roads-of-f432.md).
+
 ## Notes
 
 Parent: Sorel. Open question: whether the rose is left as vow or taken as trophy—and which reading starts a fight.

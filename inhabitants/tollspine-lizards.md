@@ -2,6 +2,7 @@
 category: inhabitant
 name: Tollspine Lizards
 region: Span Toll
+origin_frequency: F432
 culture:
 related:
   - Span Toll

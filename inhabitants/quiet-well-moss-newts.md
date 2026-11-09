@@ -2,6 +2,7 @@
 category: inhabitant
 name: Quiet Well Moss-Newts
 region: Quiet Well
+origin_frequency: F432
 culture:
 related:
   - Quiet Well

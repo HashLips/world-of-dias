@@ -2,6 +2,7 @@
 category: artwork
 name: Reed Flat, Color at the Edge
 region: The Bloomline Estuary
+origin_frequency: F380
 culture:
 related:
   - Bloomline Hold Sitting Mat

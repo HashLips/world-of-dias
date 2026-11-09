@@ -2,6 +2,7 @@
 category: artwork
 name: Double Echo
 region: F200 (frequency realm)
+origin_frequency: F200
 culture:
 related:
   - Double Echo

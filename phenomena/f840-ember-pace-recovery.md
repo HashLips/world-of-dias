@@ -1,6 +1,7 @@
 ---
 category: phenomenon
 name: F840 Ember Pace Recovery
+origin_frequency: F840
 region: F840 (frequency realm)
 culture:
 related:

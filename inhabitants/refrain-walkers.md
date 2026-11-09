@@ -7,6 +7,7 @@ related:
   - F120 (frequency realm)
   - The Returning Span
   - The Bell That Rings Twice Differently
+  - Rhymekin
 themes:
   - pattern literacy
   - route memory
@@ -38,3 +39,5 @@ Useful bridge characters for stories involving echoes, legacy, and near-repetiti
 ## Notes
 
 Their authority comes from comparative memory, not prophecy.
+
+Many Refrain Walkers are [Rhymekin](rhymekin.md), the flagship people of F120, but not all are: the discipline is trained and open to any kind.

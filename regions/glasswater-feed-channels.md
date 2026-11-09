@@ -50,6 +50,12 @@ Indexed under Landforms of F432. Terrain bone for eastern Nauw food-heart. Not O
 
 Mirror Lull lore and Tubehold vigilance both walk these banks. Banana Draft barges use deeper cords; feed channels are the farm capillaries.
 
+## Factions Here
+
+The channels belong to Steward farm country: the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) are primary. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Glasswater Fields](glasswater-fields.md): Leora Finn, Harvest Warden of the Field Circles, a Steward.
+
 ## Notes
 
 Safe (watchful) on lull days with company; dangerous alone in fog after bad mill nights.

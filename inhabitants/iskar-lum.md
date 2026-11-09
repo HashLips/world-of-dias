@@ -2,8 +2,12 @@
 category: inhabitant
 name: Iskar Lüm
 region: Lumira Sands
+origin_frequency: F432
+faction: Weavers of the Hearttide (by adoption)
 culture: Silent Dune Keep
 related:
+  - Stewards of the Living Ground
+  - Weavers of the Hearttide
   - Lumira Sands
   - Wabet
   - Silent Dune Keep
@@ -56,3 +60,5 @@ Iskar represents desert stewardship through altered embodiment and disciplined s
 ## Notes
 
 His water-route maps are treated as oath-protected knowledge.
+
+Faction: Iskar is an Axiomorph and Steward-born (origin F432). As Dune Keeper of Lumira, the home area of the [Weavers of the Hearttide](../cultures/weavers-of-the-hearttide.md), Iskar has taken up the ways of the sands and counts as a Weaver by adoption. Race and origin do not change. The Dune Keeper is an office of the Silent Dune Keep and governs by law.

@@ -72,6 +72,8 @@ time_span: ongoing
 | Draftkin visiting | Do not flinch at revision seams; keep accountability talk |
 | Echoforms | Case-by-case—kin, hazard, or rumor; never default monster |
 
+"Rare guests" and "visiting" above describe **new crossings**. F432 also has large, settled, F432-born communities of Aurel-kind, Draftkin, Ashkin, Rhymekin and Tidehearts: the factions. Their homelands and contact zones are in [F432 Faction Distribution of Dias](f432-faction-distribution-of-dias.md); see also [Frequencies and Factions of Dias](frequencies-and-factions-of-dias.md).
+
 ## Global Lore
 
 Daily practice detail: F432 Shared Table. Physical tells: Peoples Physical Traits of Dias. Region hearts: F432 Major Regions / Regional Distinction Teaching.

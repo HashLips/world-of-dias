@@ -1,6 +1,7 @@
 ---
 category: culture
-name: Ember Keepers Faction Card
+name: Ember Keepers Order Card
+origin_frequency: not_applicable
 region: F840 (frequency realm)
 related:
   - Organizations of Dias
@@ -11,7 +12,7 @@ related:
   - F840 Recovery Ethics
   - Death and Legacy of Dias
 themes:
-  - faction card
+  - order card
   - ember keepers
   - hearth stewardship
 status: canonical
@@ -19,11 +20,11 @@ time_era: present
 time_span: ongoing
 ---
 
-# Ember Keepers Faction Card
+# Ember Keepers Order Card
 
 ## Overview
 
-Faction card for **Ember Keepers**—infrastructural care on F840’s Hearthline; F432 meets them mostly as metaphor cousins (Secondfire) and rare contact.
+Order card for **Ember Keepers**—infrastructural care on F840’s Hearthline; F432 meets them mostly as metaphor cousins (Secondfire) and rare contact.
 
 | Field | Content |
 | --- | --- |
@@ -36,3 +37,5 @@ Faction card for **Ember Keepers**—infrastructural care on F840’s Hearthline
 ## Notes
 
 People: [`Ember Keepers`](../inhabitants/ember-keepers.md).
+
+Terminology: this is an **order** card. Until 2026-11-09 it was titled "Ember Keepers Faction Card", in the older sense of "faction". The Ember Keepers are an F840 order, not a frequency faction. In F432, Ember Keeper customs live on in many households of the [Keepers of the Last Warmth](keepers-of-the-last-warmth.md), the large Ashkin-led faction; "rare contact" above means actual crossings from F840, which remain rare.

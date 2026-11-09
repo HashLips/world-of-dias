@@ -50,6 +50,12 @@ The house stayed lit the night Dain Mercer came back with the kept fruit. What t
 
 Movement Three of The Vitrin Saga. The lamp is a practical light, not a signal to any other frequency.
 
+## Factions Here
+
+Orrow House sits in rural Steward country: the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) are primary around it, with Keepers of the Last Warmth secondary. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Wabet](wabet.md): Elyra Mossen, First Keeper of the Wabet Keepers, a Steward.
+
 ## Notes
 
 Architecture matches Wabet quiet timber: low, listening, no tower.

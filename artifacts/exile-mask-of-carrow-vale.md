@@ -37,7 +37,7 @@ In Sorel speech, the mask signifies irreversibility. To followers it marks survi
 
 ## Usage
 
-The mask is invoked in oath language, faction rhetoric, and legitimacy claims tied to exile lineage.
+The mask is invoked in oath language, the rhetoric of Sorel's political groupings, and legitimacy claims tied to exile lineage.
 
 ## Notes
 

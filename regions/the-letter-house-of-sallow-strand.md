@@ -52,6 +52,12 @@ After the saga the House adds Odile's rules for the Kestry Letter: sittings of a
 
 Chapters 14–15, 19–21, 23, and 28–30 of [The Island Saga](../world/the-island-saga.md).
 
+## Factions Here
+
+The Letter House belongs to a Weaver hamlet: the [Weavers of the Hearttide](../cultures/weavers-of-the-hearttide.md) are primary, with Steward families secondary. Witnesses of Recurrence sometimes visit to admire its record habits. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Lumira Sands](lumira-sands.md): Iskar Lüm, Dune Keeper of the Silent Dune Keep, a Weaver by adoption.
+
 ## Notes
 
 Pinned at the top of Sallow Strand. The Houses requested the original twice, in chapters 21 and 30, and were refused both times.

@@ -2,6 +2,7 @@
 category: flora
 name: Bleed-Sky Nightbloom
 region: F432 (frequency realm)
+origin_frequency: F432
 related:
   - Flora of Dias
   - Plant Use Classes of Dias

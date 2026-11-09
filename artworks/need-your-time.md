@@ -2,6 +2,7 @@
 category: artwork
 name: Need Your Time
 region: F200 (frequency realm)
+origin_frequency: F200
 culture:
 related:
   - Need Your Time

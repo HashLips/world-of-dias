@@ -2,6 +2,7 @@
 category: artwork
 name: Traffic
 region: Ghost Quarter Foundation Court
+origin_frequency: F960
 culture:
 related:
   - Traffic

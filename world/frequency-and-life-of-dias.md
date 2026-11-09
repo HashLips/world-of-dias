@@ -53,6 +53,8 @@ time_span: ongoing
 
 Home-band F432 peoples carry ordinary resonance as mixed civic load. Visitors toward luminosity or null learn strain that Softfruit and Houses can name without inventing subways.
 
+Peoples of other bands also live in F432 as large, long-settled communities, the factions. See [Frequencies and Factions of Dias](frequencies-and-factions-of-dias.md).
+
 ### Band life habits (working expectations)
 
 | Band | Life habit | Lived tell |

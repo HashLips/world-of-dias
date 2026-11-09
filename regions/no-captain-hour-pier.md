@@ -53,6 +53,12 @@ Ignore the hour and you do not get a duel. You get a harbor that routes around y
 
 Parent piers: [`driftfall-piers.md`](driftfall-piers.md).
 
+## Factions Here
+
+The pier is Maker ground: the [Makers of the Unfinished](../cultures/makers-of-the-unfinished.md) are primary, with [unknown factions](../world/unknown-factions-of-f432.md) secondary. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Driftfall](driftfall.md): Vexra Coil, Free-Captain of the Drift Crews, a Maker by adoption.
+
 ## Notes
 
 Open question: who declares the hour when two crews both need it for opposite reasons.

@@ -53,6 +53,12 @@ Indexed under Landforms of F432. The Banana Draft and other market barges use th
 
 Road songs sometimes call the cords “the March’s wet twin.” Stillness lore treats river hush and road hush as cousins, not the same event.
 
+## Factions Here
+
+The [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) are primary among the barge crews, with Witnesses of Recurrence secondary as toll clerks. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Brindle March](brindle-march.md): Bren Holloway, Road Marshal of the Marchbound Wardens, a Witness by adoption.
+
 ## Notes
 
 Journey writers can route freight by water here without inventing a new sea.

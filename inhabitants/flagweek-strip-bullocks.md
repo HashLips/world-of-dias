@@ -2,6 +2,7 @@
 category: inhabitant
 name: Flagweek Strip Bullocks
 region: Flagweek Strip
+origin_frequency: F432
 culture:
 related:
   - Flagweek Strip

@@ -63,9 +63,21 @@ Convoy stewards like **Tomas Share** time rest to fruit bruising and heat, not t
 
 Reciprocity harvest ethics travel with the wagons. A convoy that takes without restoring loses more than cargo—it loses future waystation welcome.
 
+**Along the road:** convoy stewards such as [Hanne Corlew](../inhabitants/hanne-corlew.md) lead the fruit wagons, and Steward inns set out [doorstones](../symbols/doorstones.md). Travellers keep the [Road Courtesy of F432](../rules/road-courtesy-of-f432.md).
+
 ## Stories or Depictions
 
 *The Perfect Fruit That Split a Convoy* is the standing cautionary story taught at **Open Hand Way**.
+
+## Factions Here
+
+The road is Steward convoy country: the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) are primary, and Keepers of the Last Warmth are secondary at the waystations. Witnesses of Recurrence appear near the Brindle tolls. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Wabet](wabet.md): Elyra Mossen, First Keeper of the Wabet Keepers, a Steward.
+
+**Who uses it most:** the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md), hauling Verdant Reach and orchard fruit east to the Basin markets. Keepers keep many of its waystations, and Witnesses run the tolls near Brindle. The Canopy Road and the Tidewalk join it, so Keepers and Weavers bound for Veloria ride it for its last stretch.
+
+**Roads here:** [The Canopy Road](the-canopy-road.md) (Keepers, Aelwyn Canopy to Veloria); [The Tidewalk](the-tidewalk.md) (Weavers, Lumira to the Fruit Road); [The Ledger Road](the-ledger-road.md) (Witnesses, Veloria to the Long Gate). See [Roads of F432](../world/roads-of-f432.md).
 
 ## Notes
 

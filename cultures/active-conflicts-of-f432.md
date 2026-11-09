@@ -59,3 +59,5 @@ Declaring total war for what is still a season argument.
 ## Notes
 
 Hub: [`Conflict of Dias`](../world/conflict-of-dias.md).
+
+Terminology: "Faction stakes" above uses the older sense of institutions and pressure groups, all of mixed membership. The frequency factions of F432 share the dream of reuniting Dias and have their own smaller quarrels; see [Faction Relations and Conflicts of Dias](../world/faction-relations-and-conflicts-of-dias.md).

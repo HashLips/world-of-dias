@@ -1,6 +1,7 @@
 ---
 category: artifact
 name: Text
+origin_frequency: F960
 artifact_type: Draftkin lettering sheet
 region: The Unfinished
 culture:

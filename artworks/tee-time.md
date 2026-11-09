@@ -2,6 +2,7 @@
 category: artwork
 name: Tee Time
 region: The Ashen Hearthline
+origin_frequency: F840
 culture:
 related:
   - Tee Time

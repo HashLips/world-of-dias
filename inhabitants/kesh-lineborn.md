@@ -2,8 +2,11 @@
 category: inhabitant
 name: Kesh Lineborn
 region: Veloria City
+origin_frequency: F432
+faction: Stewards of the Living Ground
 culture:
 related:
+  - Stewards of the Living Ground
   - The Calibration Saga
   - Valorian Operators
   - Anonymous Drop Wall
@@ -56,3 +59,5 @@ Courier bridge between Orrin and Operator load-noise policy; vault scrap supplie
 ## Notes
 
 Places/artifacts: Anonymous Drop Wall; Anonymous Load Scrap Token. Works beside Vela Thirdslit. Not a sealed Operator spotlight character.
+
+Faction: Kesh is Lineborn, one of F432's native peoples, so a Steward ([Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md)). The Anonymous Drop Wall sits on Seeker ground near the core, and Steward couriers like Kesh carry for it.

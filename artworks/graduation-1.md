@@ -2,6 +2,7 @@
 category: artwork
 name: Graduation
 region: F610 (frequency realm)
+origin_frequency: F610
 culture:
 related:
   - Graduation

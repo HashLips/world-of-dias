@@ -48,6 +48,12 @@ The lane’s code is folk infrastructure. Guild collectors hate it. Children lea
 
 Street-flower lore from *Veloria Street Flower Pot* and *Twelve Flowers* feeds the lane’s grammar.
 
+## Factions Here
+
+The lane's households are mostly [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md), and [unknown factions](../world/unknown-factions-of-f432.md) keep pockets among people who avoid official filing. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Veloria City](veloria-city.md): the Ring Council under Ring Regent Oriven Tal, a mixed council.
+
 ## Notes
 
 Urban underbelly saga space that stays off the Harmonic gate/core spine.

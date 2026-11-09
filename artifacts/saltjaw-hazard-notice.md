@@ -3,7 +3,7 @@ category: artifact
 name: Saltjaw Hazard Notice
 artifact_type: official notice
 region: Nauw
-culture: Resonant Houses Faction Card
+culture: Resonant Houses Institution Card
 related:
   - The Island Saga
   - Resonant Houses
@@ -61,3 +61,5 @@ Posted, and filed in Maren's notebook in the "told" column. After the expedition
 ## Notes
 
 It is a model of truthful omission. Use it when a House document must be accurate and still mislead.
+
+This entry's culture line names the Resonant Houses Institution Card (titled "Faction Card" until 2026-11-09). The Resonant Houses are a mixed institution, not one of the factions of F432. See [Frequencies and Factions of Dias](../world/frequencies-and-factions-of-dias.md).

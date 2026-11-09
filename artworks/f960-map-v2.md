@@ -55,3 +55,5 @@ Prior pass: [*F960 Map*](f960-map.md) (`assets/f960-map.jpg`). Soft limit: scaff
 ## Notes
 
 Do not crown unfinished sectors as Forced-Final finished truth.
+
+In F432, F960's people live as the [Makers of the Unfinished](../cultures/makers-of-the-unfinished.md), with homes in Driftfall and the kiln town of Secondfire. This chart shows the home realm, not their F432 lands. See [Frequencies and Factions of Dias](../world/frequencies-and-factions-of-dias.md).

@@ -2,6 +2,7 @@
 category: artwork
 name: New Path
 region: F200 (frequency realm)
+origin_frequency: F200
 culture:
 related:
   - New Path

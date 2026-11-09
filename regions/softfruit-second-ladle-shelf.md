@@ -53,6 +53,12 @@ Ignore the shelf and you can eat, if you are loud. You eat as a person the court
 
 Morning queue stories. Chapbook sketches of the shelf as a small throne. A token in a child’s hand, not as a prize, as a job.
 
+## Factions Here
+
+The [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) keep the shelf's manners, and every faction is served by them. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Veloria City](veloria-city.md): the Ring Council under Ring Regent Oriven Tal, a mixed council.
+
 ## Notes
 
 Extends Softfruit places without franchising them into every district. Joy manners, not a brand.

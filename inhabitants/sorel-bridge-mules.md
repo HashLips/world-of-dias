@@ -2,6 +2,7 @@
 category: inhabitant
 name: Sorel Bridge-Mules
 region: Sorel
+origin_frequency: F432
 culture:
 related:
   - Sorel

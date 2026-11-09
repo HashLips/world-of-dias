@@ -55,6 +55,14 @@ After partial publish, some buyers want “ferry-ready” leaf readings. Bram’
 - Artifact: [`artifacts/supplemental-harmonic-ledger-leaf.md`](../artifacts/supplemental-harmonic-ledger-leaf.md)
 - Myth: [`myths/the-leaf-with-five-ghosts.md`](../myths/the-leaf-with-five-ghosts.md)
 
+## Factions Here
+
+Copy-desk life on the Row is mostly [Witnesses of Recurrence](../cultures/witnesses-of-recurrence.md), with Stewards secondary. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Veloria City](veloria-city.md): the Ring Council under Ring Regent Oriven Tal, a mixed council.
+
 ## Notes
+
+"Background bands" and "disputed F960" here mean the Resonant Houses' instrument ledgers, not the peoples: the factions of those bands live in F432 and know them by tradition. See [Known and measured](../world/frequencies-and-factions-of-dias.md#known-and-measured).
 
 Also ordinary Row archive life without the saga. Distinct from Fellgrove namesakes. Soft limits: leaf argument ≠ band ferry; Zero unresolved.

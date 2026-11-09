@@ -2,6 +2,7 @@
 category: artwork
 name: Coal Sparks on the Micro-Path
 region: F840 (frequency realm)
+origin_frequency: F840
 culture:
 related:
   - Ember Quiet Glow-Ants

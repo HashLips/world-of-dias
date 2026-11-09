@@ -37,6 +37,8 @@ time_span: ongoing
 
 Nauw civic/gate authority, Wabet stewardship/restraint, and Sorel anti-authority/earned belonging are three political weathers in one realm. Soft power (galleries, ledgers, watches, tolls, song calendars) often bites harder than crowns. Cross-frequency politics is mostly rumor diplomacy. **Slow dark initiatives** exist as pressures—not full war canon.
 
+Politics *between bands* stays rumor diplomacy. Politics between F432's frequency communities (the factions) is local and everyday: quarrels over method, records, safety and money, and no wars. See [Faction Relations and Conflicts of Dias](faction-relations-and-conflicts-of-dias.md).
+
 Full entries below.
 
 ---

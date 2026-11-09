@@ -1,6 +1,7 @@
 ---
 category: symbol
 name: Meridian Frame-in-Frame
+origin_frequency: F200
 region: Aurel Meridian
 culture: Meridian Soft Gathering Manners
 related:

@@ -2,6 +2,7 @@
 category: flora
 name: Meridian Soft-Ray Kelp
 region: Aurel Meridian
+origin_frequency: F200
 related:
   - Flora of Dias
   - Aurel Meridian

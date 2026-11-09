@@ -1,6 +1,7 @@
 ---
 category: phenomenon
 name: Null-Margin Hush Remainder
+origin_frequency: F500
 region: F500 (frequency realm)
 culture:
 related:
@@ -46,3 +47,5 @@ Caution cultures: respect hush. Null-curious factions: temptation. Softfruit: se
 ## Notes
 
 Keeps “everything leaves an echo” true without making null cozy.
+
+"Null-curious factions" uses the word loosely for pressure groups such as the [Null Curiosity Cell](../cultures/null-curiosity-cell.md). F500 has no faction of its own. See [Frequencies and Factions of Dias](../world/frequencies-and-factions-of-dias.md).

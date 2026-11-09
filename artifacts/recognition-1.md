@@ -1,6 +1,7 @@
 ---
 category: artifact
 name: Recognition
+origin_frequency: F380
 artifact_type: hall count board
 region: F380 (frequency realm)
 culture:

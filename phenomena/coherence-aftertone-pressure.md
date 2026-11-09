@@ -1,6 +1,7 @@
 ---
 category: phenomenon
 name: Coherence Aftertone Pressure
+origin_frequency: F200
 region: F200 (frequency realm)
 culture:
 related:

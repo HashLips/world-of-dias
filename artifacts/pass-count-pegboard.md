@@ -1,6 +1,7 @@
 ---
 category: artifact
 name: Pass-Count Pegboard
+origin_frequency: F120
 artifact_type: wayfinding board
 region: First Lane Milestone Rest
 culture:
@@ -47,3 +48,5 @@ Milestone rests, waysides, anywhere the Span expects you to sleep between almost
 ## Notes
 
 Craft against loop-prison storytelling. The board does not rewind you. It records that you are not owed a rewind.
+
+In F432 the pegboard habit travels with the [Witnesses of Recurrence](../cultures/witnesses-of-recurrence.md), whose pegboard notation is used at ledgers and copy desks. The "Keepers" here are the Span's lane keepers, not the Keepers of the Last Warmth.

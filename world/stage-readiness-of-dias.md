@@ -40,6 +40,7 @@ Author detail: [`agent/stage-readiness.md`](../agent/stage-readiness.md).
 | F432 hubs (Veloria, Hollowmere, Calareth, Wabet/Lumira, Sorel/Secondfire, Averra/Strip) | Yes | Settlement + daily + org + evidence webs |
 | Soft conflict / cold conflict | Yes | Happiness zones preserved |
 | Quiet Unbinding as atmosphere | Yes | Perforated; no final army dump |
+| F432 factions and the Unweaving as felt pressure | Yes | [Frequencies and Factions of Dias](frequencies-and-factions-of-dias.md); the Unweaving's nature stays open |
 | Active mysteries (clues only) | Yes | Menu in Mysteries of Dias |
 | Distributed secrets (motives) | Yes | Holder notes + agent pointer |
 | Paper/song investigation | Yes | Evidence genres live |

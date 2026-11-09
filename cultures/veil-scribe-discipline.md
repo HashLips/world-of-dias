@@ -59,3 +59,5 @@ False certainty; using a reveal to humiliate; teaching window-forcing as sport.
 ## Notes
 
 People: [`Veil Scribes`](../inhabitants/veil-scribes.md). Place: [`The Glassfold Ledge`](../regions/the-glassfold-ledge.md).
+
+Faction note: in F432, Scribe habits also survive as the craft of the [Readers of the Veil](readers-of-the-veil.md), the small F610-origin faction settled mostly in Veloria, and are taught to anyone. "Visiting Scribes (rare)" above means people who actually cross from F610.

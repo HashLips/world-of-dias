@@ -64,6 +64,8 @@ Claim grade for “these eight exist as named layers” sits between observation
 
 F432 institutions treat F200/F500 as older named poles and F120/F380/F610/F840 as quieter ledger arrivals. Folk speech often knew the feelings before the numbers. Softfruit and Houses both warn against drawing any of them as islands on fruit-road charts.
 
+"Ledger arrival" refers to measurement. The F432 communities descended from these bands (the factions) are known by tradition and long settled; only the instrument designation came late. See [Frequencies and Factions of Dias](frequencies-and-factions-of-dias.md).
+
 ## Notes
 
 Structure of Dias keeps roles and anomalies. This sheet keeps the roster honest and teachable.

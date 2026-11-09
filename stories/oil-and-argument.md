@@ -33,7 +33,7 @@ Orrin Veld argues that honest frequency measurement belongs in graphs, not House
 
 ## Story
 
-The Row smelled of warm metal, orange peel from someone else's lunch, and the particular pride of people who fix what Houses only name.
+The Row smelled of warm metal, orange peel from someone else's lunch, and the particular pride of people who fix what Houses only name. Steward Kharad craft circles ran most of its benches, Makers rented the back alcoves, and Seekers came down from the core approaches to argue with both; Orrin, a Steward with no circle of his own, rented one of the alcoves anyway.
 
 Orrin Veld's alcove was not large enough for a destiny. It was large enough for a workbench, a rented floor with chalk ghosts of furniture that had moved on, and a graduated cylinder that held tea because Orrin trusted lines more than cups. The tea had gone lukewarm. The lines had not lied about that either.
 

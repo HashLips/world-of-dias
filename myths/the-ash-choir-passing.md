@@ -1,6 +1,7 @@
 ---
 category: myth
 name: The Ash Choir Passing
+origin_frequency: F840
 region: The Ashen Hearthline
 culture:
 related:
@@ -36,3 +37,5 @@ A Hearthvale child asked whether ash whales are F840’s apology. An elder said:
 ## Notes
 
 Folklore family: ash whales. Hunting framed as cultural obscenity.
+
+In F432 the tale is carried by [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md) households, who know the Ashen Hearthline mostly through inherited song.

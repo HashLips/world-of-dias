@@ -56,6 +56,12 @@ Habitat file under Ecosystems and Habitats of Dias. Nesting: Dias → F432 → N
 
 Gilding hour phenomena paint the same mist gold Softfruit remembers as permission light.
 
+## Factions Here
+
+The orchards are Steward country: the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) are primary here. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Velorian Basin](velorian-basin.md): Tamsin Vor, Market Steward of the Basin Exchange Ward, a Steward.
+
 ## Notes
 
 Ordinary animal life is primary here; Sky Drifters are sky-ambiguous above, not orchard fauna.

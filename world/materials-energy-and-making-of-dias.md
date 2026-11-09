@@ -55,6 +55,8 @@ A maker’s chapter needs **material manners**, **energy weather**, and **worksh
 
 Plant uses: [Plant Use Classes of Dias](plant-use-classes-of-dias.md). Craft ethic: [Echo-Aware Craft](../cultures/echo-aware-craft.md).
 
+"Rare guests" above means new arrivals from F200. F200's long-settled community in F432, the Seekers of Coherence, works such materials more often. See [Frequencies and Factions of Dias](frequencies-and-factions-of-dias.md).
+
 ---
 
 ## Energy weather (not Earth grid)

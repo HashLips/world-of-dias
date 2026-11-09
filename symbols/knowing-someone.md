@@ -1,6 +1,7 @@
 ---
 category: symbol
 name: Knowing Someone
+origin_frequency: F120
 region: F120 (frequency realm)
 related:
   - F120 (frequency realm)

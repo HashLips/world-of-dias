@@ -73,6 +73,8 @@ The most cited internal region is **The Returning Span**, where recurrence patte
 
 In F432, F120 is usually discussed in story circles and road folklore: "the same road, not the same day." Formal institutions treat it as plausible but low-confidence compared to F200/F500 documentation.
 
+F120's people living in F432 are the **Witnesses of Recurrence** (Rhymekin), a large F432-born community at home in Brindle March and Nauw's record rooms. Institutions grade the band itself low-confidence because tradition is not instrument proof, not because its people are rare ([Frequencies and Factions of Dias](../world/frequencies-and-factions-of-dias.md), [Witnesses of Recurrence](../cultures/witnesses-of-recurrence.md)).
+
 ## Stories or Depictions
 
 F120 often appears as ring motifs with slight breaks, doubled landmarks, and paired notes in ledgers.

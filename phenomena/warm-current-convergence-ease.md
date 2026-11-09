@@ -1,6 +1,7 @@
 ---
 category: phenomenon
 name: Warm Current Convergence Ease
+origin_frequency: F380
 region: Warm Current Holding Cove
 culture:
 related:

@@ -2,6 +2,8 @@
 category: world
 name: The Harmonic Saga
 related:
+  - Frequencies and Factions of Dias
+  - F432 Faction Distribution of Dias
   - Dias
   - The Fracture
   - The Present Age
@@ -146,6 +148,22 @@ Each chapter is designed to **close emotionally** while **opening cosmically**. 
 ## Repository Role
 
 Readers who finish a chapter and want more should find **deeper contradiction, not final answers** in the lore folders. The Harmonic Saga is a **path through** the archive, not a replacement for it.
+
+## Factions in This Saga
+
+**Verdict: fits the factions.** Nothing in the saga contradicts faction canon. This section says who comes from where, so readers can place the cast.
+
+- **Calen Brink** is Human, from Brindle March, so she belongs to the native [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) (F432). Brindle March is the home area of the [Witnesses of Recurrence](../cultures/witnesses-of-recurrence.md), with Stewards on its roads and farms.
+- **Stewards (F432)** make up nearly all of the named cast: Tamsin Vor, Harold, Marek Solon, Oriven Tal (as recorded; his true nature stays open), Vailor Quentin, Sael Corvin, Solven Wetch and Carrow Vale.
+- **The Operators** in the core are Kharad, Choirglass, Lineborn and Human workers. These are F432 native peoples, so they are Stewards too. The [Valorian Operators](../inhabitants/valorian-operators.md) are a vocation, not a faction.
+- **F200** appears only as a glimpse in *Luminance Line*, together with Diva One of the Aurel Meridian. The F200 community in F432 is the [Seekers of Coherence](../cultures/seekers-of-coherence.md) (Aurel-kind), whose home area is Veloria's core approaches.
+- **Places:** Veloria City holds every faction. The Velorian Basin and Verdant Reach are mostly Steward ground, Driftfall is Maker country, Hearthvale is Keeper country, and Averra Isle belongs to no known faction. See [F432 Faction Distribution of Dias](f432-faction-distribution-of-dias.md).
+
+**Words to read carefully.** Calen's "witness network" and Driftfall's "witness culture" mean people who look and testify. They are not the Witnesses of Recurrence. The "factions" named in *House Schism* are the H-11 and H-19 blocs inside the Resonant Houses, not frequency factions.
+
+**The shared dream.** Calen is not trying to restore the Prime Realm. She wants to know whether the frequencies are drifting toward alignment or toward a second breaking. That fits the factions' open argument about what "whole" means. The saga keeps reunification unresolved, as canon does ([Preservation and Reunification of Dias](preservation-and-reunification-of-dias.md)).
+
+**F500.** The null margin in *Null on the Horizon* and the rumoured Unraveled stay rumour. Whether either has anything to do with [the Unweaving](the-unweaving-of-f500.md) is not established.
 
 ## Notes
 

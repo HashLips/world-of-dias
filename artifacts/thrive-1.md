@@ -1,6 +1,7 @@
 ---
 category: artifact
 name: Thrive
+origin_frequency: F380
 artifact_type: tone-share shawl
 region: Warm Current Holding Cove
 culture:

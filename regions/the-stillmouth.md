@@ -54,6 +54,12 @@ Salt Ledger talk tells it as a door, a grave, a mirage, and a sunken island. The
 
 - [The Shore Appears Again](../stories/the-shore-appears-again.md), [The Shot Nobody Owns](../stories/the-shot-nobody-owns.md), [The Resonance](../stories/the-resonance.md), [An Empty Sea](../stories/an-empty-sea.md).
 
+## Factions Here
+
+The Stillmouth is the sea approach to the Aumeri's island. The Aumeri are known F432 kinds whose faction ties are not recorded, so the distribution lists the approach as "none recorded" rather than as an [unknown faction](../world/unknown-factions-of-f432.md). See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no leader is recorded. These waters are no one's seat.
+
 ## Notes
 
 Map pin is approximate and deliberately unlabelled as to bearing: open sea off Sorel's south coast. No House or Concord document prints a position.

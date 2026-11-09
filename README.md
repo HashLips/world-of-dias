@@ -34,6 +34,31 @@ Across Nauw, Wabet, and Sorel, every road, orchard, bridge, and tide seems to re
 
 If you follow the entries long enough, Dias begins to read like a living archive: part myth, part witness, part warning.
 
+## The Big Picture
+
+**Dias was once one world.** Long ago, Dias was a single, unified reality called the **Prime Realm**. Then something broke it. That break is called **the Fracture**, and nobody knows what caused it. Ruins and relics such as **the Prime Bridge** are what remain of the world before.
+
+**The Fracture split Dias into frequencies.** Reality did not end. It separated into layers called **frequencies**. Each frequency is its own plane, with its own physics, mood and life. Everything in them resonates, and everything leaves an echo. Eight frequencies are known:
+
+- **F432**: solid ground, trade and daily life. The hub of Dias, where most stories happen.
+- **F200**: luminous, coherent light.
+- **F960**: becoming and revision. Nothing there is ever quite finished.
+- **F120**: echo. Places and days that nearly return.
+- **F380**: hearttide. Feeling and weather move together.
+- **F610**: the reveal veil. Brief windows onto hidden structure.
+- **F840**: ember quiet. Aftermath, recovery and carrying on.
+- **F500**: the null band. Mostly a mystery.
+
+Beyond these, **Frequency Zero** names a complete absence of resonance. Nobody has explained it. It is the world's central open question.
+
+**F432 is where the peoples meet.** Crossing between frequencies is rare and dangerous. Even so, F432 has been home to peoples from many frequencies for generations. Their descendants live there in large communities called **factions**. Each faction is one frequency's people, and F432's own native peoples form one too. Most of the known frequencies have a faction in F432 (F500 has none), and some communities have an origin nobody knows.
+
+**One shared goal.** All the factions work toward the same dream: **keep what remains, and make Dias whole again.** They pursue it together through research, building and resonance, even though they often disagree about how. It has not worked yet, and nobody knows whether it is even possible.
+
+**A shadow in F500.** Something deep in F500, which people call **the Unweaving**, seems not to want Dias made whole. Nobody knows what it is.
+
+**Go deeper.** To meet the factions, see where they live, and learn what divides and unites them, continue to [`START-HERE.md`](START-HERE.md).
+
 ## Sharing
 
 This repository is open for reading and sharing.  

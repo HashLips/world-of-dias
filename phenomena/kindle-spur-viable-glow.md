@@ -1,6 +1,7 @@
 ---
 category: phenomenon
 name: Kindle Spur Viable Glow
+origin_frequency: F840
 region: Kindle Spur Rest Nook
 culture:
 related:

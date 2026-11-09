@@ -96,6 +96,14 @@ Tide Warden Marek Solon’s Compact uses Hollowmere as a coordination hub, not a
 
 *The Loft* and *Boat in a Bottle* carry Hollowmere’s mood. The rumor-myth *The First Line That Failed* is told quietly after bad winters. Cove Walk Sketch is the settlement-level plate for book atlas chapters.
 
+## Factions Here
+
+The [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) are primary in Hollowmere, with Weavers of the Hearttide secondary in the loft songs. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Nauw Outer Rim Seas](nauw-outer-rim-seas.md): Marek Solon, Tide Warden of the Singing Nets Compact, a Steward.
+
+**Roads here:** [The Concord Road](the-concord-road.md) (Stewards, Basin to the Outer Rim). See [Roads of F432](../world/roads-of-f432.md).
+
 ## Notes
 
 Independent coastal saga space: First Line Answer crisis, apprentice politics, whale ethics—without requiring Veloria’s core plot.

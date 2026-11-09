@@ -34,7 +34,7 @@ Bram Inkspan sells Orrin a Supplemental Leaf that names the quiet background ban
 
 ## Story
 
-Bram Inkspan's copy desk smelled of ink and oranges. Not Fellgrove's Bram—different ledger, different sins, same name drifting through Dias like a joke the world had not finished telling.
+Bram Inkspan's copy desk smelled of ink and oranges. Not Fellgrove's Bram—different ledger, different sins, same name drifting through Dias like a joke the world had not finished telling. Copy-desk life on the Row was mostly Witnesses of Recurrence, and Bram was one of them: he kept every variant and trusted none of them to be the last.
 
 "Supplemental leaf," Bram said, sliding a transcription under the blotter the way other people hid love letters. "Four background bands. Echo, heart, reveal, ember. Some copies add unfinished. Some strike it through like the cataloguer lost nerve. I sell the argument, not the verdict. Verdicts are House business and House business gives me hives."
 

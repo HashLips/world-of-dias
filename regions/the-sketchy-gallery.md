@@ -56,6 +56,12 @@ The Sketchy Gallery is often described as a cultural bridge between Veloria's ph
 
 Corridor panels and custodian talk keep the collection's living inventory in-world. Outside the gallery, an external ownership ledger is sometimes cited for the same panel set.
 
+## Factions Here
+
+The gallery's custodians are mostly [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md), with Makers and Seekers secondary from the third ring. Artists from [unknown factions](../world/unknown-factions-of-f432.md) show here too. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership and faction:** Zephan Quell, Curator-Lord, leads the Gallery Custodians. Zephan is Choirglass, a [Steward](../cultures/stewards-of-the-living-ground.md), like most of the custodians.
+
 ## Notes
 
 External ledger bridge (optional discovery): [SABC collection on Etherscan](https://etherscan.io/address/0xadc28cac9c1d53cc7457b11cc9423903dc09dddc).

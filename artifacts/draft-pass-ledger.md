@@ -1,6 +1,7 @@
 ---
 category: artifact
 name: Draft Pass Ledger
+origin_frequency: F960
 artifact_type: working ledger
 region: Ghost Quarter Foundation Court
 culture: The Open Hand of Making

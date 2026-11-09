@@ -32,7 +32,7 @@ One bowl before paint. Second beginnings without costume. Aid that captures debt
 
 ## Practices and Traditions
 
-### Faction card
+### Organization card
 
 | Field | Content |
 | --- | --- |
@@ -57,3 +57,5 @@ Expose fake aid that double-paints newcomers.
 ## Notes
 
 New niche org per plan Section 21. Hub: [`Organizations of Dias`](../world/organizations-of-dias.md).
+
+Terminology: the "Organization card" above (headed "Faction card" until 2026-11-09) uses the older sense of an organization card. The Mutual Table is a **mixed network**, not a frequency faction. The [Keepers of the Last Warmth](keepers-of-the-last-warmth.md) are among its pillars.

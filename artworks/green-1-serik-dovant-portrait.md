@@ -43,6 +43,7 @@ Leadership concept art for Nauw's central steward figure.
 Associated with route balance and civic continuity in Nauw.
 
 The portrait is often paired with the myth of the "crossing tables," where rival factions were said to sign peace terms under Serik's watch.
+In the myth those rivals are road houses, caravan captains and basin factors, not the F432 factions, which do not make war on each other. See [Faction Relations and Conflicts of Dias](../world/faction-relations-and-conflicts-of-dias.md).
 
 ## Notes
 

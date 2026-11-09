@@ -2,6 +2,7 @@
 category: inhabitant
 name: Brindle March Line-Oxen
 region: Brindle March
+origin_frequency: F432
 culture:
 related:
   - Brindle March

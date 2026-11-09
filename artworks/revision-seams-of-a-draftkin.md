@@ -2,6 +2,7 @@
 category: artwork
 name: Revision Seams of a Draftkin
 region: F960 (frequency realm)
+origin_frequency: F960
 culture: The Open Hand of Making
 related:
   - Draftkin
@@ -44,6 +45,8 @@ A visual record of Draftkin as process-native F960 inhabitants whose identity st
 ## Lore Connection
 
 The artwork thickens established Draftkin guidance (elegant deliberate iteration, visible line-memory, revision seams) without inventing prophecy powers, failed-form myths, or Axiomorph lattice morphology.
+
+In F432, Draftkin are the flagship people of the [Makers of the Unfinished](../cultures/makers-of-the-unfinished.md), the F960 community, whose homes are Driftfall and Secondfire.
 
 ## Notes
 

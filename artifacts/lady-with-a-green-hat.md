@@ -1,6 +1,7 @@
 ---
 category: artifact
 name: Lady with a Green Hat
+origin_frequency: F380
 artifact_type: sweeping green listen-hat
 region: F380 (frequency realm)
 culture:

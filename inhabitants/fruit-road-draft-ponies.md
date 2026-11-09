@@ -2,6 +2,7 @@
 category: inhabitant
 name: Fruit-Road Draft-Ponies
 region: Eastbound Fruit Road
+origin_frequency: F432
 culture:
 related:
   - Eastbound Fruit Road

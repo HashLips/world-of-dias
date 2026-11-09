@@ -2,6 +2,7 @@
 category: inhabitant
 name: Gilding Bees
 region: Velorian Basin
+origin_frequency: F432
 culture:
 related:
   - Velorian Basin

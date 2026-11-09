@@ -39,6 +39,7 @@ Pressure should thin happiness zones carefully. Wonder outranks war-as-default. 
 | Rumor companies | Unsettled taxonomy | [The Distant Companies](../inhabitants/the-distant-companies.md) |
 | Toll / ledger pressure | Paper as force | [Span Toll](../regions/span-toll.md); [Velorian Basin open-ledger rule](../rules/velorian-basin-open-ledger-rule.md) |
 | Filing as violence-lite | Smile stamped quiet | [Load-Noise Filing Manners](../cultures/load-noise-filing-manners.md); [The Clerk Who Filed a Smile](../myths/the-clerk-who-filed-a-smile.md) |
+| Faction quarrels | Method, records, safety and money; no wars | [Faction Relations and Conflicts of Dias](faction-relations-and-conflicts-of-dias.md) |
 
 ---
 

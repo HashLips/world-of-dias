@@ -2,8 +2,11 @@
 category: inhabitant
 name: Oriven Tal
 region: Veloria City
+origin_frequency: F432
+faction: Stewards of the Living Ground
 culture: Velorian Ring Protocol
 related:
+  - Stewards of the Living Ground
   - Veloria City
   - Vailor Quentin
   - Named Inhabitant Profiles of Dias
@@ -63,3 +66,5 @@ Oriven represents invisible governance and the fear that power can be strongest 
 Rumors describe Vailor Quentin as cautious around Oriven's shadow influence.
 
 Saga canon: private audience with Calen Brink—[`stories/familiar-face.md`](../stories/familiar-face.md). Echo-read returns static; identity unresolved. Calen's original notebook **archived**, not destroyed.
+
+Faction: Oriven is recorded as Lineborn, so one of the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md), though his true nature stays open. The Ring Council he chairs is mixed.

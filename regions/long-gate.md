@@ -79,6 +79,18 @@ Open question: whose “yes” finally made the span walkable—and who still pr
 
 **Dias** → **F432 (frequency realm)** → **Nauw** → **Long Gate**. A threshold landmark inside the home band. Travelers who name other frequencies as road destinations are corrected toward places, not ferries.
 
+## Factions Here
+
+No faction owns Long Gate. By custom it is shared ground. [Witnesses of Recurrence](../cultures/witnesses-of-recurrence.md) scribes keep records at the north mouth, and [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md) meet arrivals at the south mouth. Exiles of every faction cross it, [unknown factions](../world/unknown-factions-of-f432.md) among them. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Everyday faction life:** at the north mouth, [Aster Dulmarch](../inhabitants/aster-dulmarch.md), a Witness, keeps the crossing book, and names are written only when given. An [open-book post](../symbols/open-book-posts.md) stands by the booth.
+
+**Leadership:** no single leader is recorded. Long Gate is a shared crossing that no faction owns.
+
+**Who uses it most:** no faction owns the Gate. Exiles of every faction cross it, most of them Steward-born. Witness clerks keep the north mouth, where the Ledger Road ends, and Keepers welcome arrivals at the south mouth, where the Exile Road begins.
+
+**Roads here:** [The Ledger Road](the-ledger-road.md) (Witnesses, Veloria to the Long Gate); [The Exile Road](the-exile-road.md) (no faction, Long Gate to Hearthvale). See [Roads of F432](../world/roads-of-f432.md).
+
 ## Notes
 
 Distinct from Westfold. Keep Frequency Zero and band-ferries out of this geography—Long Gate is F432 road politics.

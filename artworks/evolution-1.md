@@ -36,13 +36,15 @@ Salmon-pink upper field; dark forest-green ground. Four humanoids left to right:
 
 Asset reference: `assets/evolution-1.jpg`.
 
+**Rumour framing:** this plate shows F500 as F432 tellings imagine it. Talk of F500 residents and their customs is **rumour**. Entities do exist there, but F500 has **no faction** and stays mostly a mystery (see [the Unweaving](../world/the-unweaving-of-f500.md)).
+
 ## Real-World Role
 
 A frequency path plate: grow through readable stages; keep the white shadow of what light you already cast.
 
 ## Lore Connection
 
-In F500, **Evolution** names paced densification of a form—red practice bodies before the black finished stance. Blue orb is the watching cycle; yellow band is the boundary you pass behind, not smash. Wonder is progression with afterimage. Dias frequency name, not an Earth biology sermon.
+Tellings say that in F500, **Evolution** names paced densification of a form—red practice bodies before the black finished stance. Blue orb is the watching cycle; yellow band is the boundary you pass behind, not smash. Wonder is progression with afterimage. Dias frequency name, not an Earth biology sermon.
 
 ## Notes
 

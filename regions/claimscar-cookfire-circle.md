@@ -43,6 +43,12 @@ Smell: smoke, tar, peppers. Sound: ladle arguments that resolve into second bowl
 
 Shared Table culture under frontier law: the kettle is peace; the paint-mark is war. Garen Scar eats here when he wants to be seen as captain, not only scar.
 
+## Factions Here
+
+The circle follows the yard: the [Makers of the Unfinished](../cultures/makers-of-the-unfinished.md) are primary, with [unknown factions](../world/unknown-factions-of-f432.md) secondary and Keepers of the Last Warmth among the kettle-keepers. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Claimscar Yard](claimscar-yard.md): Garen Scar, Free-Captain, a Maker by adoption.
+
 ## Notes
 
 Hard-week Sorel texture without inventing a new town.

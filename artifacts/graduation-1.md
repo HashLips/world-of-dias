@@ -1,6 +1,7 @@
 ---
 category: artifact
 name: Graduation
+origin_frequency: F610
 artifact_type: passage cage crown
 region: F610 (frequency realm)
 culture:

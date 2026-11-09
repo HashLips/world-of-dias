@@ -53,6 +53,14 @@ After the Caliburn escapes into Veloria load-noise, late mutters in the pipes ga
 - Related voice: [`inhabitants/halla-wirehum.md`](../inhabitants/halla-wirehum.md)
 - Phenomenon cousins: [`phenomena/late-mutter-echo.md`](../phenomena/late-mutter-echo.md), load-noise filing manners
 
+## Factions Here
+
+The cafe's core-seam techs are mostly [Seekers of Coherence](../cultures/seekers-of-coherence.md), with Makers secondary. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Veloria City](veloria-city.md): the Ring Council under Ring Regent Oriven Tal, a mixed council.
+
+**Roads here:** [The Core Way](the-core-way.md) (Seekers, DEB Gate to the core). See [Roads of F432](../world/roads-of-f432.md).
+
 ## Notes
 
 Also ordinary cafe life without the saga. Soft limits: bitter tea ≠ band ticket; core approach clearances remain costly; Frederick’s crossing untouched by napkin doodles.

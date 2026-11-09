@@ -57,6 +57,12 @@ Habitat under Ecosystems and Habitats of Dias. Ambiguous life (Listeners) stays 
 
 *When Trees Sing*; Blue Litter lore; bottling bans.
 
+## Factions Here
+
+No faction community lives in the Blue Underwood. Stewards and Keepers of the Last Warmth from the surrounding Verdant Reach treat it as wild ground. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Verdant Reach](verdant-reach.md): Maes Thorn, Orchard Warden of the Verdant Stewards, a Steward.
+
 ## Notes
 
 Dangerous / restricted for careless harvest. Beauty does not cancel teeth.

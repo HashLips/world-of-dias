@@ -35,6 +35,7 @@ Leave a warm seat. Garden one honest minute; then stop the stare.
 | Thread | Entry |
 | --- | --- |
 | Hub | [Verdant Reach](../regions/verdant-reach.md) |
+| Faction home | [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) (F432 native faction). See [F432 Faction Distribution of Dias](f432-faction-distribution-of-dias.md) |
 | Third chair | [Verdant Reach third-chair rule](../rules/verdant-reach-third-chair-rule.md); [Verdant Third-Chair Mark](../artifacts/verdant-third-chair-mark.md); [Third-Chair Token](../artifacts/third-chair-token.md) |
 | Green garden | [Green Garden minute discipline rule](../rules/green-garden-minute-discipline-rule.md); [Green Garden Minute Sand](../artifacts/green-garden-minute-sand.md) |
 | Folklore cousin | [The Chair Left Warm](../myths/the-chair-left-warm.md) |

@@ -2,6 +2,7 @@
 category: inhabitant
 name: Green-Garden Border Ants
 region: Green Garden Border Lanes
+origin_frequency: F432
 culture:
 related:
   - Green Garden Border Lanes

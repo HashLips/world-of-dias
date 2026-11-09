@@ -55,6 +55,8 @@ time_span: ongoing
 - **Softfruit hosts** — table safety vs rumor  
 - **Operators** — core glow is work, not tourism  
 
+"Keepers" here means the Silent Dune Keep and its hush guides. It does not mean the **Keepers of the Last Warmth**, the F840 faction ([Frequencies and Factions of Dias](frequencies-and-factions-of-dias.md)).
+
 ### Representative grid (F432)
 
 | Place | Class | Reason (short) |

@@ -2,6 +2,7 @@
 category: artwork
 name: Porch Horn at Ashen Rest
 region: Ashen Rest Relay
+origin_frequency: F840
 culture:
 related:
   - Ashen Rest Relay Horn

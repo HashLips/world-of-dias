@@ -2,6 +2,7 @@
 category: inhabitant
 name: Glasswater Mirror-Koi
 region: Glasswater Fields
+origin_frequency: F432
 culture:
 related:
   - Glasswater Fields

@@ -1,6 +1,7 @@
 ---
 category: symbol
 name: Happy Now
+origin_frequency: F960
 region: F960 (frequency realm)
 related:
   - F960 (frequency realm)

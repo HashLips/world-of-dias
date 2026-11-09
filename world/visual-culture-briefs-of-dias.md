@@ -53,6 +53,8 @@ An illustration brief answers: **who** (body tell), **what they wear** (region +
 
 Full: [Peoples Physical Traits of Dias](peoples-physical-traits-of-dias.md).
 
+Faction flagship peoples (Aurel-kind, Draftkin, Ashkin, Rhymekin, Tidehearts) are large F432 communities too. Their body tells are on the same sheet. Where each faction lives: [F432 Faction Territories Map](../artworks/f432-faction-territories-map.md).
+
 ---
 
 ## Clothing — regional / labor cues
@@ -104,6 +106,7 @@ Orientation: [Symbols and Marks Orientation of Dias](symbols-and-marks-orientati
 | Diagram need | Where to look |
 | --- | --- |
 | Faction tug | [Authorities and Factions of Dias](authorities-and-factions-of-dias.md); [Organizations of Dias](organizations-of-dias.md) |
+| Frequency communities (factions, current sense) | [Frequencies and Factions of Dias](frequencies-and-factions-of-dias.md); [Faction Relations and Conflicts of Dias](faction-relations-and-conflicts-of-dias.md) |
 | Soft-power venues | [Soft Power Venues](../cultures/soft-power-venues.md) |
 | Living relationship glance | [Relationship Webs Glance of Dias](relationship-webs-glance-of-dias.md) |
 | Named seats | [Named Inhabitant Profiles of Dias](named-inhabitant-profiles-of-dias.md) |

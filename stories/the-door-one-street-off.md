@@ -44,7 +44,7 @@ The market loop was doing what it always did at midmorning: shouting prices as i
 
 Harl Fenlow held up a waxed cord, offended that it existed. "A man sold me this for a half-mark and told me it goes slack at a door. If it goes slack at a wall I am getting my half-mark."
 
-They took the street anyway. The loop's noise turned a corner and became footsteps. Stone here was older, wet in the seam, flower pots on two sills and none of the guild banners that made the loop feel official. No sign. An old door in a frame that had been replaced around it, iron straps, a step worn down on the left as if hesitation had a favorite foot.
+They took the street anyway. The loop's noise turned a corner and became footsteps. Stone here was older, wet in the seam, flower pots on two sills and none of the guild banners that made the loop feel official. It was old outer-ring ground, Steward lanes with a few Maker workshops at the back, the kind of street the three of them had grown up beside. No sign. An old door in a frame that had been replaced around it, iron straps, a step worn down on the left as if hesitation had a favorite foot.
 
 A bell the size of a thumb gave one small ring as Rill's boot found the step. She looked up. Draft, she decided, because the alternative was that the street had noticed her.
 

@@ -78,3 +78,5 @@ This matrix does not invent new factions. It organizes how existing groups alrea
 ## Notes
 
 When adding a new institution, state which stance cluster it leans toward and which pillar disagreements it intensifies. See [`CORE-PILLARS.md`](../CORE-PILLARS.md).
+
+Terminology: these stance clusters cut across the frequency factions of F432. "Witness and share" is a stance, not the [Witnesses of Recurrence](witnesses-of-recurrence.md) faction, and "Make and leave open" is not the [Makers of the Unfinished](makers-of-the-unfinished.md), though members of each often lean that way. See [Frequencies and Factions of Dias](../world/frequencies-and-factions-of-dias.md).

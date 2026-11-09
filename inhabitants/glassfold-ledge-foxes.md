@@ -2,6 +2,7 @@
 category: inhabitant
 name: Glassfold Ledge Foxes
 region: The Glassfold Ledge
+origin_frequency: F610
 culture:
 related:
   - The Glassfold Ledge

@@ -41,3 +41,5 @@ Houses and sealed channels use colder language—“null pressure,” “absence
 ## Notes
 
 Pairs with existential fauna entries. Do not confirm that naming summons; keep the wound social and atmospheric.
+
+Some listeners hear in it the thinning that F432's factions attribute to [the Unweaving](../world/the-unweaving-of-f500.md). That link is theory, not record.

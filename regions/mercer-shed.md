@@ -53,6 +53,12 @@ Publicly the shed is how Wabet fruit becomes Nauw distribution. Privately, for a
 
 The Vitrin Saga's auction floor. Wagons still queued outside while the cloth came off. The shed did not replace the road. It bought from it and, that day, showed off beside it.
 
+## Factions Here
+
+The shed's floor is Steward outer-ring ground: the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) are primary, with Makers of the Unfinished secondary at the third-ring tools. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Veloria City](veloria-city.md): the Ring Council under Ring Regent Oriven Tal, a mixed council.
+
 ## Notes
 
 Layered Veloria on purpose: outer-ring doors, third-ring tools in the same room. Not a core hypertech site. Valorian Operators are not involved.

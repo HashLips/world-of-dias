@@ -45,6 +45,8 @@ A visual record of Cinder Nook night footpath custom.
 
 The artwork thickens Lantern Beetles as path markers. Crushing them is socially scolded in lore and not shown as sport.
 
+Cinder Nook is in F432, on the Nauw rim: a pocket of the [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md), the F840 community, which keeps these nights ember-quiet.
+
 ## Notes
 
 Steady glow, not blinking. Border framing only.

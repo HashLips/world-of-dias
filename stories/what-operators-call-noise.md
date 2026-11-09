@@ -54,3 +54,5 @@ Orrin thought of Softfruit lunch and of Harold's multi-day run and of children w
 ## Notes
 
 Chapter 5 of **The Calibration Saga** (Movement One).
+
+Kesh is Lineborn, one of F432's native peoples, so a [Steward](../cultures/stewards-of-the-living-ground.md). The Drop Wall sits on Seeker ground near the core.

@@ -2,6 +2,7 @@
 category: inhabitant
 name: Exile Road Wolves
 region: Sorel
+origin_frequency: F432
 culture:
 related:
   - Sorel

@@ -53,6 +53,14 @@ Eastbound Fruit Road traffic teaches the lean to newcomers by doing it where the
 
 Three thank-yous before a shared cart axle. A chalk tally. A stag in the hedge that does not come closer. Depictions resist heroism; the interesting moment is the second thank-you, when the speaker has to find a true thing to say.
 
+## Factions Here
+
+The lean sits in Witness country: the [Witnesses of Recurrence](../cultures/witnesses-of-recurrence.md) are primary. Chalk that marks a crossing as seen suits them. Stewards are secondary. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Brindle March](brindle-march.md): Bren Holloway, Road Marshal of the Marchbound Wardens, a Witness by adoption.
+
+**Roads here:** [The Ledger Road](the-ledger-road.md) (Witnesses, Veloria to the Long Gate). See [Roads of F432](../world/roads-of-f432.md).
+
 ## Notes
 
 Wonder and craft over war weather. The lean is a custom, not a toll you can buy off.

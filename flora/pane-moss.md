@@ -2,6 +2,7 @@
 category: flora
 name: Pane-Moss
 region: The Glassfold Ledge
+origin_frequency: F610
 related:
   - Flora of Dias
   - The Glassfold Ledge

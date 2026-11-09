@@ -2,6 +2,7 @@
 category: inhabitant
 name: Velorian Basin Storm-Horses
 region: Velorian Basin
+origin_frequency: F432
 culture:
 related:
   - Velorian Basin

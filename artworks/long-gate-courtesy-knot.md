@@ -50,7 +50,7 @@ A still life for threshold manners. Dignity is a cord you can loosen, not a tick
 
 ## Lore Connection
 
-At the Long Gate a courtesy knot asks the holder to yield once before stamp arguments get loud. Stewards, drivers, and exile families use the honest version. Sellers of skip-the-gate knots are a known scam, and this plate refuses that reading: there is no queue to jump and no official to bribe, only a slack twist that has already done, or not done, its single polite job. It sits beside the Long Gate Argument as comedy's straight object. Frequency politics stay off the wood. Nauw and Sorel colors can be argued from the hemp and the ribbon; the picture does not label them, and it does not turn the cord into clearance.
+At the Long Gate a courtesy knot asks the holder to yield once before stamp arguments get loud. Gate stewards, drivers, and exile families use the honest version. Sellers of skip-the-gate knots are a known scam, and this plate refuses that reading: there is no queue to jump and no official to bribe, only a slack twist that has already done, or not done, its single polite job. It sits beside the Long Gate Argument as comedy's straight object. Frequency politics stay off the wood. Nauw and Sorel colors can be argued from the hemp and the ribbon; the picture does not label them, and it does not turn the cord into clearance.
 
 ## Notes
 

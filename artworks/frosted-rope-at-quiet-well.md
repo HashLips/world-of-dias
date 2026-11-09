@@ -2,7 +2,7 @@
 category: artwork
 name: Frosted Rope at Quiet Well
 region: Quiet Well
-culture: Wabet
+culture: Silent Dune Keep
 related:
   - Quietwell Serpents
 themes:

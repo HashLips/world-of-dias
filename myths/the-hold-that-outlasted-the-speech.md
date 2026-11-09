@@ -1,6 +1,7 @@
 ---
 category: myth
 name: The Hold That Outlasted the Speech
+origin_frequency: F380
 region: The Bloomline Estuary
 culture:
 related:

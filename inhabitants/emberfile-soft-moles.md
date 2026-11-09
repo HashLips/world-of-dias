@@ -2,6 +2,7 @@
 category: inhabitant
 name: Emberfile Soft-Moles
 region: Emberfile Workshops
+origin_frequency: F840
 culture:
 related:
   - Emberfile Workshops

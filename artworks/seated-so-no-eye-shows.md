@@ -2,6 +2,7 @@
 category: artwork
 name: Seated So No Eye Shows
 region: The Glassfold Ledge
+origin_frequency: F610
 culture:
 related:
   - Glassfold Wall-Eye Cap

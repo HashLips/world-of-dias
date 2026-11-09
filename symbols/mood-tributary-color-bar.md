@@ -1,6 +1,7 @@
 ---
 category: symbol
 name: Mood Tributary Color Bar
+origin_frequency: F380
 region: The Bloomline Estuary
 culture: Holding Cove Tone-Share Custom
 related:

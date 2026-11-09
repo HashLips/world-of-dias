@@ -62,3 +62,5 @@ Calen wrote:
 ## Notes
 
 Chapter 16, Movement Three. Individual Houses remain mostly unnamed—schism is **code war**, not full political encyclopedia. Calen not arrested; social pressure remains.
+
+The "factions" here are the H-11 and H-19 blocs inside the Resonant Houses, not the frequency factions described in [Frequencies and Factions of Dias](../world/frequencies-and-factions-of-dias.md).

@@ -2,8 +2,12 @@
 category: inhabitant
 name: Alwen Rusk
 region: Hearthvale
+origin_frequency: F432
+faction: Keepers of the Last Warmth (by adoption)
 culture:
 related:
+  - Stewards of the Living Ground
+  - Keepers of the Last Warmth
   - Hearthvale
   - Sorel
   - Red Light (Alwen Rusk Portrait)
@@ -45,3 +49,5 @@ Alwen represents restorative authority in a region born from rejection.
 ## Notes
 
 Her practical legitimacy is strongest in cooperative workshop and food-network zones.
+
+Faction: Alwen is Human and Steward-born (origin F432). As Second-Beginning Keeper of Hearthvale, a home area of the [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md), she has taken up its ways and counts as a Keeper by adoption. Her race and origin do not change. "Second-Beginning Keeper" is still a Hearthvale office, and the Hearth Compact stays mixed.

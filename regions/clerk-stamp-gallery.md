@@ -46,6 +46,12 @@ Where ring protocol becomes muscle memory. Partial knowledge tags get taught as 
 
 *Not Tonight Clearance* cousin texture; Calibration publish courtesy nearby in story-space.
 
+## Factions Here
+
+The [Witnesses of Recurrence](../cultures/witnesses-of-recurrence.md) are primary among the clerks who practise here, with Stewards secondary. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Veloria City](veloria-city.md): the Ring Council under Ring Regent Oriven Tal, a mixed council.
+
 ## Notes
 
 Open question: who owns a stamp face when a House and a Concord office both claim the design.

@@ -71,6 +71,16 @@ Locals treat Westfold as proof that calm has a price at the border. People who c
 
 Appears in The Lumen Saga when Frederick tries—and fails—to buy official passage before taking quiet water.
 
+## Factions Here
+
+No faction owns the toll. Keepers of the Last Warmth are strongest on the Hearthvale side, and Weavers and Stewards on the Wabet side. Clerks at the shed are often [Witnesses of Recurrence](../cultures/witnesses-of-recurrence.md). See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no single leader. A rotating toll master and clerks from both sides run the shed; no faction owns it.
+
+**Who uses it most:** no faction owns the Toll. Keepers on the Ember Thread cross it more than anyone, travelling between Aelwyn and Hearthvale. Hearthvale carters, fruit runners and walkers looking for work in Wabet use it too.
+
+**Roads here:** [The Ember Thread](the-ember-thread.md) (Keepers, Aelwyn Canopy to Hearthvale). See [Roads of F432](../world/roads-of-f432.md).
+
 ## Notes
 
 Distinct from the **Long Gate** (Nauw–Hearthvale). Westfold is the Sorel–Wabet supervised door.

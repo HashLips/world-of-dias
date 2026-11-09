@@ -56,6 +56,12 @@ Habitat under Ecosystems and Habitats of Dias. Seasons and Regional Weather mark
 
 Vent-claim rules and Hungry Dogs mood sit adjacent.
 
+## Factions Here
+
+The claim crews in this habitat are mostly [Makers of the Unfinished](../cultures/makers-of-the-unfinished.md), with [unknown factions](../world/unknown-factions-of-f432.md) among them. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Driftfall](driftfall.md): Vexra Coil, Free-Captain of the Drift Crews, a Maker by adoption.
+
 ## Notes
 
 Dangerous in haze weeks; still a lived habitat with work, not a combat map icon.

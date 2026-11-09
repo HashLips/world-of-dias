@@ -2,11 +2,11 @@
 category: rule
 name: House unfound-shore protocol
 region: Nauw
-culture: Resonant Houses Faction Card
+culture: Resonant Houses Institution Card
 related:
   - The Island Saga
   - Resonant Houses
-  - Resonant Houses Faction Card
+  - Resonant Houses Institution Card
   - F432 partial knowledge protocol
   - Exceptional crossing is not infrastructure
   - No-ferry disclaimer publish rule

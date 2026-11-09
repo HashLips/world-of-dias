@@ -1,6 +1,7 @@
 ---
 category: symbol
 name: Glassfold Phase-Stamp
+origin_frequency: F610
 region: F610 (frequency realm)
 culture:
 related:

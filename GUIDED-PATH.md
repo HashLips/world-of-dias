@@ -3,6 +3,8 @@
 This path is intentionally stable.  
 As canon grows, these steps do not change.
 
+Reading order: [`README.md`](README.md) for the big picture, then [`START-HERE.md`](START-HERE.md), where the factions are introduced, then the steps below. The Factions path further down goes deeper.
+
 ## Step 1 - Core World Premise
 
 Read:
@@ -61,6 +63,22 @@ Pick one interest and continue directly:
 - Symbols: when symbol entries are introduced, browse [`symbols/`](symbols/)
 
 Goal: go deeper without losing orientation.
+
+## Optional - Factions of F432
+
+To understand **who lives in F432 and why they work together**, follow this short path. A faction is a frequency's people living as a community in F432:
+
+1. [`world/frequencies-and-factions-of-dias.md`](world/frequencies-and-factions-of-dias.md): the ground rules, all eight frequencies and every faction
+2. One or two faction dossiers in `cultures/`: [`Stewards of the Living Ground`](cultures/stewards-of-the-living-ground.md), [`Makers of the Unfinished`](cultures/makers-of-the-unfinished.md), [`Keepers of the Last Warmth`](cultures/keepers-of-the-last-warmth.md), [`Witnesses of Recurrence`](cultures/witnesses-of-recurrence.md), [`Weavers of the Hearttide`](cultures/weavers-of-the-hearttide.md), [`Seekers of Coherence`](cultures/seekers-of-coherence.md), [`Readers of the Veil`](cultures/readers-of-the-veil.md)
+3. [`world/preservation-and-reunification-of-dias.md`](world/preservation-and-reunification-of-dias.md): the shared dream of making Dias whole
+4. [`world/faction-relations-and-conflicts-of-dias.md`](world/faction-relations-and-conflicts-of-dias.md): rivalries, alliances, trade
+5. [`world/the-unweaving-of-f500.md`](world/the-unweaving-of-f500.md): the presence all factions stand against
+
+Also: [`world/f432-faction-distribution-of-dias.md`](world/f432-faction-distribution-of-dias.md) · [`world/unknown-factions-of-f432.md`](world/unknown-factions-of-f432.md)
+
+Map: [`artworks/f432-faction-territories-map.md`](artworks/f432-faction-territories-map.md) shows every faction's home territory on the F432 map.
+
+Note for newcomers: Step 5's `inhabitants/` folder holds people and creatures. The faction dossiers are in `cultures/`, and older entries called "faction cards" describe institutions (such as the Resonant Houses), not frequency factions.
 
 ## Optional - Sagas
 

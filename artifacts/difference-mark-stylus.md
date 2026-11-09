@@ -1,6 +1,7 @@
 ---
 category: artifact
 name: Difference Mark Stylus
+origin_frequency: F120
 artifact_type: marking tool
 region: Difference Mark Wayside
 culture:
@@ -45,3 +46,5 @@ Wayside walls, sealed difference envelopes, personal pass books that are not dia
 ## Notes
 
 A tool of attention. Not a key, not a weapon, not a loop-needle.
+
+In F432 the stylus travels with the [Witnesses of Recurrence](../cultures/witnesses-of-recurrence.md), who use it at ledgers and copy desks. The "Keepers" above are the Span's lane keepers, not the Keepers of the Last Warmth.

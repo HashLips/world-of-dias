@@ -1,6 +1,7 @@
 ---
 category: artifact
 name: Red Lips
+origin_frequency: F610
 artifact_type: profile board
 region: F610 (frequency realm)
 culture:

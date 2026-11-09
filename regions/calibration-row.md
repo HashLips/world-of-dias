@@ -65,6 +65,14 @@ This is craft politics: who owns the right to name a frequency event. Saga fuel 
 
 Primary stage for [`The Calibration Saga`](../world/the-calibration-saga.md) and Orrin Veld’s Spectrum Frame work.
 
+## Factions Here
+
+The Row's primary community is its Kharad craft circles, Steward peoples under the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md). [Makers of the Unfinished](../cultures/makers-of-the-unfinished.md) and [Seekers of Coherence](../cultures/seekers-of-coherence.md) are the secondary presence, Witnesses keep the copy desks, and the [Readers of the Veil](../cultures/readers-of-the-veil.md) hold a small pocket. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Veloria City](veloria-city.md): the Ring Council under Ring Regent Oriven Tal, a mixed council.
+
+**Roads here:** [The Core Way](the-core-way.md) (Seekers, DEB Gate to the core). See [Roads of F432](../world/roads-of-f432.md).
+
 ## Notes
 
 Kharad and allied craft enclave inside Veloria’s tech band—House refusal politics and load-tuning manners, not a census label.

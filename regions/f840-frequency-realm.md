@@ -71,6 +71,8 @@ The principal internal region is **The Ashen Hearthline**, a mapped corridor of 
 
 F432 storytellers invoke F840 as proof that endings and injuries are not the final phase of a worldline. Official institutions mention it rarely but respectfully.
 
+F840's people living in F432 are the **Keepers of the Last Warmth** (Ashkin), a large F432-born community at home in the Aelwyn Canopy and Hearthvale. The band sat for generations in the Houses' supplemental ledgers because tradition is not instrument proof. The Ember Keepers are an order drawn mostly from Ashkin ([Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md)).
+
 ## Stories or Depictions
 
 F840 depictions emphasize sheltered routes, durable materials, and quiet communal continuity rather than conflict fronts.

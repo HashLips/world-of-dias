@@ -2,6 +2,7 @@
 category: inhabitant
 name: Filament Snails
 region: Calibration Row
+origin_frequency: F432
 related:
   - Calibration Row
   - Veloria City

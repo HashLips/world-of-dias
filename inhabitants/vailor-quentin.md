@@ -2,8 +2,11 @@
 category: inhabitant
 name: Vailor Quentin
 region: F432 (frequency realm)
+origin_frequency: F432
+faction: Stewards of the Living Ground
 culture: Resonant Houses
 related:
+  - Stewards of the Living Ground
   - F432 (frequency realm)
   - Resonant Houses
   - Named Inhabitant Profiles of Dias
@@ -63,3 +66,5 @@ Vailor represents centralized realm power and the constant tension between unity
 ## Notes
 
 The red-sail crown claim is culturally significant but unresolved as established fact.
+
+Faction: Vailor is Human, so one of the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md). The Resonant Houses are mixed and are not any faction's government.

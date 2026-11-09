@@ -2,6 +2,7 @@
 category: flora
 name: Echo-Lichen
 region: The Returning Span
+origin_frequency: F120
 related:
   - Flora of Dias
   - The Returning Span

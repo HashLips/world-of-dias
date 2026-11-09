@@ -1,6 +1,7 @@
 ---
 category: phenomenon
 name: Take My Advice
+origin_frequency: F380
 region: F380 (frequency realm)
 related:
   - F380 (frequency realm)

@@ -38,6 +38,8 @@ This orientation distinguishes **contact, measurement, controlled crossing, and 
 
 F432 supports established diverse communities and exceptional cross-frequency guests. Aurel-kind from F200 and Draftkin from F960 are genuine visitors. Vorrith Kael reached Nauw from another frequency condition and later settled in Wabet; neither his home-band nor the precise explanation is settled here. These examples do not give all F432 peoples foreign origins or make every resident aware of every visitor.
 
+The F432 factions are part of these established communities. They are large and long settled, made of peoples whose origins trace to other bands. What stays exceptional is a **new** crossing, such as the visitors above. See [Frequencies and Factions of Dias](frequencies-and-factions-of-dias.md).
+
 A host may know a guest exists without knowing the physics of their home, how they arrived, or whether they can return. Researchers may possess measurements unavailable to that host. Sealed testimony, direct acquaintance, public rumor, and independently checked evidence remain distinct. A visitor is a person before being a research opportunity.
 
 ### Relative progression, not new eras

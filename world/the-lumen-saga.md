@@ -2,6 +2,8 @@
 category: world
 name: The Lumen Saga
 related:
+  - Frequencies and Factions of Dias
+  - F432 Faction Distribution of Dias
   - Dias
   - Frederick Lumens
   - Calen Brink
@@ -76,6 +78,17 @@ Final chapters: *Too Costly to Cross* → *Ask the Cook Again* → *No More Appl
 - Apple Touch no longer arrives for Bram’s harvests.
 - Crossing success or failure is **not** decided here.
 - Remnant: [`artifacts/letter-to-myself-at-the-crossing.md`](../artifacts/letter-to-myself-at-the-crossing.md) (`DIAS-271c0632-d8aa-4cc7-bf9b-358dafbb9019`).
+
+## Factions in This Saga
+
+**Verdict: fits the factions.** Nothing in the saga contradicts faction canon.
+
+- **Frederick Lumens** is recorded as F432-born, so he belongs to the native [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md). He grows up on Driftfall's orphan decks, in the home area of the [Makers of the Unfinished](../cultures/makers-of-the-unfinished.md), and makes his life in Wabet.
+- **Bram Orlen** and **Jorin Fell** are Stewards (F432) of the Verdant Reach and Fellgrove.
+- **Vorrith Kael** belongs to **no faction**, and his origin is disputed. He calls himself an exile who "fled ending". Tellings say he comes through F500, which fits the saga, but what he is stays open.
+- **Places:** the Verdant Reach is Steward country. Stillhollow has no faction community and sits in Aelwyn Canopy, which is [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md) country. Fellgrove has Stewards and Keepers at its edges. See [F432 Faction Distribution of Dias](f432-faction-distribution-of-dias.md).
+
+**The shared dream.** Frederick's search for a crossing is his own hunger, not a faction mission. Crossings stay rare, costly and unproven, as canon requires, and the saga leaves his crossing open.
 
 ## Notes
 

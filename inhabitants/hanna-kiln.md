@@ -2,6 +2,7 @@
 category: inhabitant
 name: Hanna Kiln
 region: Secondfire
+origin_frequency: F432
 culture: Sorel Exile Compact
 related:
   - Secondfire

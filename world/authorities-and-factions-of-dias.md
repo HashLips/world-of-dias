@@ -11,10 +11,10 @@ related:
   - Freebands of Sorel
   - Silent Dune Keep
   - Calareth Watch
-  - Resonant Houses Faction Card
-  - Valoran Operators Faction Card
-  - Open Hand Faction Card
-  - Ember Keepers Faction Card
+  - Resonant Houses Institution Card
+  - Valorian Operators Vocation Card
+  - Open Hand Circle Card
+  - Ember Keepers Order Card
   - Bleed Weather Ward
   - Exile Mutual Table
   - Null Curiosity Cell
@@ -66,7 +66,7 @@ Every major settlement needs: **who decides**, **where they sit**, **what habit 
 | **Hollowmere / Rim** | Tide Warden lean; loft leaders | Answer First Line; catch restraint | Cannot miss check-in without make-good |
 | **Open Hand Way** | Workshop stewards; revision teachers | Visible bands; clean undo | Cannot seal “perfection” that hides harm |
 
-Faction cards + org map: [Organizations of Dias](organizations-of-dias.md). Weather contrast: [Regional Power Weathers](../cultures/regional-power-weathers.md).
+Institution cards + org map: [Organizations of Dias](organizations-of-dias.md). Weather contrast: [Regional Power Weathers](../cultures/regional-power-weathers.md).
 
 ---
 
@@ -83,14 +83,16 @@ Faction cards + org map: [Organizations of Dias](organizations-of-dias.md). Weat
 
 ---
 
-## Faction card index (lean)
+## Institution card index (lean)
+
+In current canon, **faction** first means a frequency's people living as a community in F432 (see [Frequencies and Factions of Dias](frequencies-and-factions-of-dias.md)). The cards below describe **institutions and orders** with mixed membership. Read them as institution cards.
 
 | Org | Lean | Card |
 | --- | --- | --- |
-| Resonant Houses | File / stabilize | [Resonant Houses Faction Card](../cultures/resonant-houses-faction-card.md) |
-| Valorian Operators | Load discipline | [Valoran Operators Faction Card](../cultures/valoran-operators-faction-card.md) |
-| Open Hand | Make / leave open | [Open Hand Faction Card](../cultures/open-hand-faction-card.md) |
-| Ember Keepers | Hearth continuity (F840) | [Ember Keepers Faction Card](../cultures/ember-keepers-faction-card.md) |
+| Resonant Houses | File / stabilize | [Resonant Houses Institution Card](../cultures/resonant-houses-institution-card.md) |
+| Valorian Operators | Load discipline | [Valorian Operators Vocation Card](../cultures/valorian-operators-vocation-card.md) |
+| Open Hand | Make / leave open | [Open Hand Circle Card](../cultures/open-hand-circle-card.md) |
+| Ember Keepers | Hearth continuity (F840) | [Ember Keepers Order Card](../cultures/ember-keepers-order-card.md) |
 | Nauw Concord | Civic order | [Nauw Concord](../cultures/nauw-concord.md) |
 | Freebands | Exile autonomy | [Freebands of Sorel](../cultures/freebands-of-sorel.md) |
 | Silent Dune Keep | Silence / water | [Silent Dune Keep](../cultures/silent-dune-keep.md) |

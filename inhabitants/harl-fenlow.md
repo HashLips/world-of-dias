@@ -2,8 +2,11 @@
 category: inhabitant
 name: Harl Fenlow
 region: Veloria City
+origin_frequency: F432
+faction: Stewards of the Living Ground
 culture:
 related:
+  - Stewards of the Living Ground
   - Farstock
   - Veloria City
   - Brindle March
@@ -55,3 +58,5 @@ He is the saga’s skeptic until the echo makes skepticism a luxury. He tries to
 ## Notes
 
 He never buys a crossing and never finds one hiding in the toll books. His usefulness on the road is ordinary: water, direction, the sentence “this is not the hearth.”
+
+Faction: Harl is a Steward ([Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md), F432) of the outer ring. His toll-clerk neatness looks like a Witness habit, but it is his own habit, not a sign of Witness kin.

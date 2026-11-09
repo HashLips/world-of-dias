@@ -1,6 +1,7 @@
 ---
 category: myth
 name: The Warmth That Stayed
+origin_frequency: F840
 region: F840 (frequency realm)
 culture:
 related:
@@ -29,3 +30,5 @@ The tale says the ember survived not through miracle fuel, but rotation: every h
 ## Notes
 
 Frequently cited as a cultural origin myth for Ember Keeper stewardship norms.
+
+In F432 it is also a household story among the [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md), whose shelter rotas follow Ember Keeper custom.

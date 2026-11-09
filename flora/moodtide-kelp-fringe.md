@@ -2,6 +2,7 @@
 category: flora
 name: Moodtide Kelp Fringe
 region: F380 (frequency realm)
+origin_frequency: F380
 related:
   - Frequency and Environments of Dias
   - Frequency and Life of Dias

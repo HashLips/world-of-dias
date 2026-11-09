@@ -2,6 +2,7 @@
 category: inhabitant
 name: Ashen Relay Ponies
 region: The Ashen Hearthline
+origin_frequency: F840
 culture:
 related:
   - The Ashen Hearthline

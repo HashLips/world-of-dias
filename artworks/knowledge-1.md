@@ -2,6 +2,7 @@
 category: artwork
 name: Knowledge
 region: F120 (frequency realm)
+origin_frequency: F120
 culture:
 related:
   - Knowledge

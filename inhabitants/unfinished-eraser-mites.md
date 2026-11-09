@@ -2,6 +2,7 @@
 category: inhabitant
 name: Unfinished Eraser-Mites
 region: The Unfinished
+origin_frequency: F960
 culture:
 related:
   - The Unfinished

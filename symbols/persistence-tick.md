@@ -1,6 +1,7 @@
 ---
 category: symbol
 name: Persistence Tick
+origin_frequency: F960
 region: Ghost Quarter Foundation Court
 culture: Persistence Naming Custom
 related:

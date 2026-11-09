@@ -1,6 +1,7 @@
 ---
 category: phenomenon
 name: F610 Interval-Visible Grain
+origin_frequency: F610
 region: F610 (frequency realm)
 culture:
 related:

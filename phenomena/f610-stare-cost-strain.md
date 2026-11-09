@@ -1,6 +1,7 @@
 ---
 category: phenomenon
 name: F610 Stare-Cost Strain
+origin_frequency: F610
 region: F610 (frequency realm)
 culture:
 related:

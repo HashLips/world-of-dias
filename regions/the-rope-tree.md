@@ -43,6 +43,12 @@ The tree is ceremony that behaves like a contract. Saga fuel: a ribbon cut, a st
 
 ## Stories or Depictions
 
+## Factions Here
+
+The Rope Tree stands in Calareth's Weaver country: the [Weavers of the Hearttide](../cultures/weavers-of-the-hearttide.md) are primary, with Stewards secondary. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Isle of Calareth](isle-of-calareth.md): Coris Vale, Isle Warden of the Calareth Watch, a Weaver by adoption.
+
 ## Notes
 
 Keep the rite open and strict; do not occult it into a secret order.

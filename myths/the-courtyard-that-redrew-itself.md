@@ -1,6 +1,7 @@
 ---
 category: myth
 name: The Courtyard That Redrew Itself
+origin_frequency: F960
 region: Ghost Quarter Foundation Court
 culture: The Open Hand of Making
 related:

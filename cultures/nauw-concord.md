@@ -34,7 +34,7 @@ Order lets difference share tables. Order also creates exile roads. Concord clai
 
 ## Practices and Traditions
 
-### Faction card
+### Institution card
 
 | Field | Content |
 | --- | --- |
@@ -71,3 +71,7 @@ Leadership seat: Serik Dovant, High Steward of Nauw (per regional structure).
 ## Notes
 
 Hub: [`Organizations of Dias`](../world/organizations-of-dias.md). Politics: [`Politics of Dias`](../world/politics-of-dias.md).
+
+Terminology: the "Institution card" above (headed "Faction card" until 2026-11-09) uses the older sense of an institution card. The Concord is a **civic institution** governing people of every faction in Nauw, not a frequency faction, and its "Steward hierarchy" of offices is not the [Stewards of the Living Ground](stewards-of-the-living-ground.md), though Stewards set the tone across most of Nauw.
+
+Leader and faction: the Concord is led by High Steward Serik Dovant, who is Human, one of the [Stewards of the Living Ground](stewards-of-the-living-ground.md). Its members come from every faction in Nauw, with Stewards the largest share, as they are across Nauw.

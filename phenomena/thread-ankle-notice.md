@@ -46,3 +46,5 @@ Dawn-strung threads; Flagweek crowd repairs; Softfruit teaching days. Missing wh
 ## Notes
 
 Gate atmosphere. Rule: DEB Gate threshold-thread rule.
+
+The "Keepers" here are DEB Gate's threshold keepers, not the [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md).

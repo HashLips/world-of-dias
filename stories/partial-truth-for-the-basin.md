@@ -33,7 +33,7 @@ Issa and Orrin publish a partial spectrum packet that teaches the basin the stac
 
 ## Story
 
-Issa Partial met them at a clerk table with courage disguised as paperwork.
+Issa Partial met them at a clerk table with courage disguised as paperwork. She was a Witness of Recurrence, and like many Witnesses she thought a sealed record was a slower kind of lie.
 
 Orrin insisted the packet include Softfruit first, then loud dramas, then background bands, then soft limits, then the explicit refusal of Zero-as-answer. Issa arranged the order like a meal. "People eat better when joy arrives before dread," she said.
 

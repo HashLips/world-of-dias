@@ -2,6 +2,7 @@
 category: artwork
 name: Mended Ember Quiet Bowl
 region: Kindle Spur Rest Nook
+origin_frequency: F840
 culture:
 related:
   - Ember Quiet Bowl

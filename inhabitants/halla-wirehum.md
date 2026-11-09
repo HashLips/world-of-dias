@@ -2,6 +2,7 @@
 category: inhabitant
 name: Halla Wirehum
 region: Veloria City
+origin_frequency: F432
 culture:
 related:
   - The Calibration Saga

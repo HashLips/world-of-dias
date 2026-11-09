@@ -50,6 +50,14 @@ Flagweek Breakfast Rule: allegiance may rotate; the morning table must not becom
 
 *The Town That Changes Flags* is both myth and municipal minutes.
 
+## Factions Here
+
+No faction holds the strip, and allegiance rotates with the flags. Makers and Keepers of the Last Warmth meet here in about equal measure, and [unknown factions](../world/unknown-factions-of-f432.md) households keep pockets. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership and faction:** Mir Weekly is the strip's mayor. Mir is Human, a [Steward](../cultures/stewards-of-the-living-ground.md), from neither of the two factions that meet here, which suits a mayor who refuses permanent sides.
+
+**Roads here:** [The Turncloth Road](the-turncloth-road.md) (contested, Hearthvale to Driftfall). See [Roads of F432](../world/roads-of-f432.md).
+
 ## Notes
 
 Borderland saga fuel with humor and knives in the same drawer. **Perrin Cale**’s waystation and Frederick Lumens’s toll-short labor appear in The Lumen Saga’s westbound flight.

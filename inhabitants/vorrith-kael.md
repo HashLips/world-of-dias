@@ -2,6 +2,8 @@
 category: inhabitant
 name: Vorrith Kael
 region: Stillhollow
+origin_frequency: disputed
+faction: none known
 culture:
 related:
   - Stillhollow
@@ -87,3 +89,5 @@ Vorrith is a **hidden pressure node** under Wabet’s serenity: a dark exile who
 ## Notes
 
 Not an Echoform. Not confirmed Unraveled biology. Not a Wabet Keeper. Do not merge with the Blue Litter Husk. Origin details beyond “other-realm exile via Nauw into Wabet” remain intentionally soft. First visit: [`stories/come-into-stillhollow.md`](../stories/come-into-stillhollow.md). Second visit / open end: [`stories/ask-the-cook-again.md`](../stories/ask-the-cook-again.md).
+
+Name note: the "Seekers" who come for his brew are pilgrims and thrill-seekers, not the [Seekers of Coherence](../cultures/seekers-of-coherence.md) faction. His origin stays disputed; he belongs to no known faction.

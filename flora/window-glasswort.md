@@ -2,6 +2,7 @@
 category: flora
 name: Window-Glasswort
 region: F610 (frequency realm)
+origin_frequency: F610
 related:
   - Frequency and Perception of Dias
   - Frequency and Matter of Dias

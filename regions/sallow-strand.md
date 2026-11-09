@@ -57,6 +57,14 @@ Under the Lumira Silence Law people here walk softly, never shout at the sea, an
 
 - [Found in Wabet](../stories/found-in-wabet.md), [A Following, Not a Cult](../stories/a-following-not-a-cult.md), [A New Home for the Search](../stories/a-new-home-for-the-search.md), [Two Versions of the Truth](../stories/two-versions-of-the-truth.md), [The Price of the Search](../stories/the-price-of-the-search.md), [The Wrong Kind of Map](../stories/the-wrong-kind-of-map.md).
 
+## Factions Here
+
+Sallow Strand is a Lumira coast hamlet in the Weavers' home area. The [Weavers of the Hearttide](../cultures/weavers-of-the-hearttide.md) are primary, Steward fishing families secondary, and Keepers of the Last Warmth form a pocket. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Lumira Sands](lumira-sands.md): Iskar Lüm, Dune Keeper of the Silent Dune Keep, a Weaver by adoption.
+
+**Roads here:** [The Hearttide Lane](the-hearttide-lane.md) (Weavers, sea lane of the isles). See [Roads of F432](../world/roads-of-f432.md).
+
 ## Notes
 
 Pinned on the Wabet coast east of Glasswake Rock. It is a hamlet, not a port.

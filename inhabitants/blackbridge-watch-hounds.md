@@ -2,6 +2,7 @@
 category: inhabitant
 name: Blackbridge Watch-Hounds
 region: Sorel
+origin_frequency: F432
 culture:
 related:
   - Sorel

@@ -2,6 +2,7 @@
 category: inhabitant
 name: Ribbon Gulls
 region: Hallow Bay
+origin_frequency: F432
 culture:
 related:
   - Hallow Bay

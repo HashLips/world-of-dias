@@ -1,6 +1,7 @@
 ---
 category: myth
 name: The Minute That Would Not Stay
+origin_frequency: F610
 region: Third Window Shelf
 culture:
 related:

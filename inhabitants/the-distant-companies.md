@@ -34,7 +34,7 @@ No agreed roster, charter, or embassy. Mentions cluster around harmonic index fr
 
 Clerks use the name to explain gaps. Sailors use it to name weather that feels intentional. Houses dislike uncontrolled Distant Company talk almost as much as Null sport—different hazard, same dislike of unowned narrative.
 
-## Faction card (rumor-grade)
+## Company card (rumor-grade)
 
 | Field | Content |
 | --- | --- |

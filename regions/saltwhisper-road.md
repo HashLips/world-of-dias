@@ -32,7 +32,7 @@ Saltwhisper Road
 
 ## Overview
 
-Saltwhisper Road is the main restricted dune route across Lumira Sands—less a highway than a negotiated permission. Wind over salt crust is said to “whisper” warnings before mirage hours; Keepers treat that folk line as useful acoustics, not prophecy.
+Saltwhisper Road is the main restricted dune route across Lumira Sands—less a highway than a negotiated permission. Wind over salt crust is said to “whisper” warnings before mirage hours; the [Silent Dune Keep](../cultures/silent-dune-keep.md)'s route keepers treat that folk line as useful acoustics, not prophecy.
 
 ## Description
 
@@ -55,6 +55,16 @@ The road appears and vanishes with dune creep. Official markers are sparse on pu
 Saltwhisper Road is where Lumira’s calm becomes policy. The conflict is not banditry first—it is whether fruit-money from Nauw may rewrite desert ethics.
 
 ## Stories or Depictions
+
+## Factions Here
+
+The road crosses the Weavers' home area: the [Weavers of the Hearttide](../cultures/weavers-of-the-hearttide.md) are primary, with Keepers of the Last Warmth secondary. Steward carters form a passing pocket. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Lumira Sands](lumira-sands.md): Iskar Lüm, Dune Keeper of the Silent Dune Keep, a Weaver by adoption.
+
+**Who uses it most:** the [Weavers of the Hearttide](../cultures/weavers-of-the-hearttide.md), whose home area Lumira is, travelling with Silent Dune Keep assent. Keepers keep dune shelters, and Steward carters cross with permission. At its northern edge it meets the Tidewalk.
+
+**Roads here:** [The Tidewalk](the-tidewalk.md) (Weavers, Lumira to the Fruit Road). See [Roads of F432](../world/roads-of-f432.md).
 
 ## Notes
 

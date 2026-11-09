@@ -51,6 +51,12 @@ Indexed under Landforms of F432. Terrain bone for southern Wabet desert—distin
 
 Listening Heat phenomena; Silence Law manners; Map That Must Stay Wrong cousins near shelter water.
 
+## Factions Here
+
+The flats lie in Weaver country: the [Weavers of the Hearttide](../cultures/weavers-of-the-hearttide.md) are primary, with Keepers of the Last Warmth secondary. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Lumira Sands](lumira-sands.md): Iskar Lüm, Dune Keeper of the Silent Dune Keep, a Weaver by adoption.
+
 ## Notes
 
 Restricted without Keep assent; Dangerous at noon alone; Sacred at Quiet Well approaches.

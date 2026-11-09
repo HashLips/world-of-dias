@@ -73,5 +73,13 @@ A respected inhabitant role in the region is the Glasswater Field Drifters: nigh
 
 *The Sky-Raid Memory of Glasswater Fields* remains a major narrative of vigilance. **The Glasswater Mirror Lull** widens the tone—mythic still nights tied to the mirror dams and **Nauw**-wide lull. **Brindle March stillness** is sometimes reported the same evening, linking east fields to the central road network.
 
+## Factions Here
+
+Glasswater is Nauw's tranquil side. The [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) are primary, the [Weavers of the Hearttide](../cultures/weavers-of-the-hearttide.md) are established secondary in the mirror-lull country, and Witnesses keep a pocket at Tubehold. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership and faction:** Leora Finn, Harvest Warden, leads the Field Circles. She is Human, a [Steward](../cultures/stewards-of-the-living-ground.md), the primary faction here.
+
+**Roads here:** [The Concord Road](the-concord-road.md) (Stewards, Basin to the Outer Rim). See [Roads of F432](../world/roads-of-f432.md).
+
 ## Notes
 

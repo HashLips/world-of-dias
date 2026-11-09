@@ -2,6 +2,7 @@
 category: inhabitant
 name: Calen Brink
 region: Brindle March
+origin_frequency: F432
 culture:
 related:
   - Brindle March
@@ -116,3 +117,5 @@ Calen proves a protagonist can open the world without shrinking it—echo-readin
 ## Notes
 
 Primary portrait: [`artworks/calen-and-the-shard.md`](../artworks/calen-and-the-shard.md) (`assets/calen-and-shard.jpg`). Thematic companions in early canon: [`stories/the-echo-at-the-gate.md`](../stories/the-echo-at-the-gate.md), [`stories/first-day-in-veloria.md`](../stories/first-day-in-veloria.md). Early shard lesson: [`artifacts/basin-rail-shard.md`](../artifacts/basin-rail-shard.md). Approach True Blue: [`artifacts/roadglow-shard.md`](../artifacts/roadglow-shard.md) · [`stories/roadglow-on-the-approach.md`](../stories/roadglow-on-the-approach.md). Later bridge gift to Frederick Lumens: [`stories/the-gift-he-would-not-take.md`](../stories/the-gift-he-would-not-take.md) (The Lumen Saga). Doctrine: [`CORE-PILLARS.md`](../CORE-PILLARS.md).
+
+Faction context: Calen is Human, of the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md), raised in Brindle March, the home area of the [Witnesses of Recurrence](../cultures/witnesses-of-recurrence.md). The "witness network" of her saga is her own circle of echo-witnesses, not that faction.

@@ -55,3 +55,5 @@ Institutions notice, seal, and schedule. Softfruit and Open Hand answer them wit
 ## Notes
 
 Politics / Organizations hold wider faction webs; this sheet is Veloria institutional texture.
+
+There, "faction" in the older sense means institutions. For F432's frequency communities, see [Frequencies and Factions of Dias](frequencies-and-factions-of-dias.md).

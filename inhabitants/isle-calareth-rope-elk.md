@@ -2,6 +2,7 @@
 category: inhabitant
 name: Isle Calareth Rope-Elk
 region: Isle of Calareth
+origin_frequency: F432
 culture:
 related:
   - Isle of Calareth

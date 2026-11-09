@@ -2,6 +2,7 @@
 category: artwork
 name: Champagne Dim Pass
 region: F200 (frequency realm)
+origin_frequency: F200
 culture: 
 related:
   - Bandwidth Sky-Mantas

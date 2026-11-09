@@ -51,8 +51,11 @@ Frequency realms (cross-band caution, not ferries): `regions/f120-frequency-real
 | Exile / second beginning | [`../world/exile-and-second-beginning-of-dias.md`](../world/exile-and-second-beginning-of-dias.md) |
 | Gates / thresholds | [`../world/gates-and-thresholds-of-dias.md`](../world/gates-and-thresholds-of-dias.md) |
 | Relationships glance | [`../world/relationships-of-dias.md`](../world/relationships-of-dias.md) |
+| Frequency factions (peoples of each frequency in F432) | [`../world/frequencies-and-factions-of-dias.md`](../world/frequencies-and-factions-of-dias.md); home territories: [`../world/f432-faction-distribution-of-dias.md`](../world/f432-faction-distribution-of-dias.md) and [`../artworks/f432-faction-territories-map.md`](../artworks/f432-faction-territories-map.md); dossiers in `cultures/` |
 
 If a primer path 404s, search `world/` by theme—do not invent a duplicate primer.
+
+"Faction cards" in the table above are the older word for institutions and threads (Houses, Open Hand, Softfruit); those cards were relabelled as institution, order, circle or vocation cards on 2026-11-09. Frequency factions are the communities in the last row.
 
 ## How to navigate without drowning
 

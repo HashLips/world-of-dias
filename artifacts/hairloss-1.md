@@ -1,6 +1,7 @@
 ---
 category: artifact
 name: Hairloss
+origin_frequency: F840
 artifact_type: transition portrait token
 region: F840 (frequency realm)
 culture:

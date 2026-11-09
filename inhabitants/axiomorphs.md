@@ -2,6 +2,7 @@
 category: inhabitant
 name: Axiomorphs
 region: F432 (frequency realm)
+origin_frequency: F432
 culture:
 related:
   - F432 (frequency realm)
@@ -56,3 +57,5 @@ Axiomorphs let stories stretch beyond human assumptions of body, gesture, and co
 ## Notes
 
 Not all Axiomorphs are abstract in behavior; many are practical traders, engineers, and archivists with long local residency in F432.
+
+In faction terms, Axiomorphs are one of the seven native peoples of F432's native faction, the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md).

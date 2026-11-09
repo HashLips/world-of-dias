@@ -2,6 +2,7 @@
 category: inhabitant
 name: Gatewarden Rams
 region: Deb Gate of Veloria
+origin_frequency: F432
 culture:
 related:
   - Deb Gate of Veloria

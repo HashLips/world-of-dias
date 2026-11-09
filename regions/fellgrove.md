@@ -51,6 +51,14 @@ Indexed under Landforms of F432. Complements Aelwyn Canopy (fruit-soft canopy) a
 
 Bark-wolf howls in road talk are usually “stay on the path,” not monster catalogs. Softfall beauty still applies; beauty does not cancel teeth.
 
+## Factions Here
+
+No faction settles Fellgrove. Stewards and Keepers of the Last Warmth from the Verdant Reach live at its edges. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Verdant Reach](verdant-reach.md): Maes Thorn, Orchard Warden of the Verdant Stewards, a Steward.
+
+**Roads here:** [The Ember Thread](the-ember-thread.md) (Keepers, Aelwyn Canopy to Hearthvale). See [Roads of F432](../world/roads-of-f432.md).
+
 ## Notes
 
 Sacred/restricted feeling for casual timber crews; Keepers say who may linger.

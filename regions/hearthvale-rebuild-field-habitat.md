@@ -56,6 +56,12 @@ Habitat under Ecosystems and Habitats of Dias. Peoples primary; ordinary animals
 
 Hearth Laughter Week banners lean over the same fields.
 
+## Factions Here
+
+The rebuild farms are Keeper country: the [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md) are primary, with Steward neighbours secondary. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Hearthvale](hearthvale.md): Alwen Rusk, Second-Beginning Keeper of the Hearth Compact, a Keeper by adoption.
+
 ## Notes
 
 Safe with belonging; Dangerous alone on approach roads.

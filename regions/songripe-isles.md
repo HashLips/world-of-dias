@@ -52,6 +52,16 @@ These isles fill Wabet’s blank western ocean edge. They can host gentle or eer
 
 *The Isles Where Fruit Will Not Ripen* is the standing explanation-myth.
 
+## Factions Here
+
+The isles are the western reach of the Weavers' home area: the [Weavers of the Hearttide](../cultures/weavers-of-the-hearttide.md) are primary, close kin in manner to the tide-song cousins. Stewards are secondary, and [unknown factions](../world/unknown-factions-of-f432.md) keep rotating enclaves. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Everyday faction life:** the boat-string singer [Sefa Brightwater](../inhabitants/sefa-brightwater.md) works the Hearttide Lane here. The rotating enclaves are described in [the Turning Enclaves of Songripe](../cultures/the-turning-enclaves-of-songripe.md) (unknown faction). Moorings are marked with [lotus stones](../symbols/lotus-stones.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Wabet](wabet.md): Elyra Mossen, First Keeper of the Wabet Keepers, a Steward.
+
+**Roads here:** [The Hearttide Lane](the-hearttide-lane.md) (Weavers, sea lane of the isles). See [Roads of F432](../world/roads-of-f432.md).
+
 ## Notes
 
 Coastal blank filled; keep distinct from Outer Rim whale culture.

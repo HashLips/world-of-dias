@@ -53,6 +53,14 @@ Ignore the slowing and the consequence is thirst with an audience. You will be w
 
 Walker-day cousins. Map-wrongness jokes told softly, the softness being the joke’s license. Depictions show glitter, two cairns, and a mouth closed.
 
+## Factions Here
+
+The approach runs through Weaver country: the [Weavers of the Hearttide](../cultures/weavers-of-the-hearttide.md) are primary, with Keepers of the Last Warmth secondary. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Lumira Sands](lumira-sands.md): Iskar Lüm, Dune Keeper of the Silent Dune Keep, a Weaver by adoption.
+
+**Roads here:** [The Tidewalk](the-tidewalk.md) (Weavers, Lumira to the Fruit Road); [Saltwhisper Road](saltwhisper-road.md) (Weavers, across Lumira). See [Roads of F432](../world/roads-of-f432.md).
+
 ## Notes
 
 Do not solve the well’s location. Manners only. Silence is a practice, not a puzzle reward.

@@ -70,3 +70,5 @@ Refuse sealed “perfection” that hides harm; call out attribution theft in th
 In Dias comparisons, this culture is frequently contrasted with F500's null pressure and F200's coherence ideals.
 
 **Pillar exemplar (Factions):** make-and-leave-open worldview—revision over final sealing. Stance map: [`cultures/echo-interpretation-stances.md`](../cultures/echo-interpretation-stances.md).
+
+Terminology: "Pillar exemplar (Factions)" above uses the older sense of a worldview group. The Open Hand is a maker-ethic with mixed circles, not a frequency faction. In F432 it is carried most widely by the [Makers of the Unfinished](makers-of-the-unfinished.md), the Draftkin-led faction, though it is not their government.

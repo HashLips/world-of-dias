@@ -73,6 +73,12 @@ Farstock is not the Sketchy Gallery, not a Softfruit hall, not Pot Signal Lane, 
 
 The Farstock Saga is the first long telling. Before it, the shop lived as loop gossip and as a door children dared each other to find.
 
+## Factions Here
+
+Farstock sits in the Steward outer ring: the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) are primary, with Makers secondary among the workshops. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Veloria City](veloria-city.md): the Ring Council under Ring Regent Oriven Tal, a mixed council.
+
 ## Notes
 
 Stock is wonder with a limit. Do not treat the shelves as a catalog of roads, ferries, or purchasable hearttide. The Heartlean Colorstone is kept, not offered. After the saga it is kept again, and the door is no longer only a children’s dare.

@@ -1,6 +1,7 @@
 ---
 category: artifact
 name: Tomorrow Was Today Is
+origin_frequency: F120
 artifact_type: wayside cutout set
 region: Difference Mark Wayside
 culture:

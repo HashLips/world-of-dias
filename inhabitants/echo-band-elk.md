@@ -2,6 +2,7 @@
 category: inhabitant
 name: Echo-Band Elk
 region: F120 (frequency realm)
+origin_frequency: F120
 culture:
 related:
   - F120 (frequency realm)

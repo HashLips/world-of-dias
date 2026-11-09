@@ -2,6 +2,7 @@
 category: artwork
 name: Tranquility
 region: The Returning Span
+origin_frequency: F120
 culture:
 related:
   - Tranquility

@@ -1,6 +1,7 @@
 ---
 category: symbol
 name: Difference-Mark Glyph
+origin_frequency: F120
 region: Difference Mark Wayside
 culture: Outer Lane Discipline Customs
 related:
@@ -42,3 +43,5 @@ Outer lane discipline lives in the mark more cheaply than in a speech. Keepers c
 ## Notes
 
 Not a loop sigil, not a ward, not a ticket. A small offset is the whole theology.
+
+In F432 the glyph is a working mark of the [Witnesses of Recurrence](../cultures/witnesses-of-recurrence.md), whose pegboards, copy desks and Difference Mark Styluses carry it far from the Span.

@@ -2,6 +2,7 @@
 category: artwork
 name: Respect Thrown
 region: F960 (frequency realm)
+origin_frequency: F960
 culture:
 related:
   - Respect Thrown

@@ -2,6 +2,7 @@
 category: artwork
 name: Antlers as Light Pillars
 region: F200 (frequency realm)
+origin_frequency: F200
 culture:
 related:
   - F200 Pillar-Stags

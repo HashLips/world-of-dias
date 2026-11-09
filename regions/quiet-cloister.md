@@ -47,6 +47,12 @@ In *Veil of Averra*, Calen Brink meets Sael here without procession and receives
 - [`stories/veil-of-averra.md`](../stories/veil-of-averra.md)
 - Inhabitant: [`inhabitants/sael-corvin.md`](../inhabitants/sael-corvin.md)
 
+## Factions Here
+
+The cloister's faction make-up is unconfirmed. Mainland talk credits [unknown factions](../world/unknown-factions-of-f432.md), and some Veloria talk links it to the [Readers of the Veil](../cultures/readers-of-the-veil.md). Neither is confirmed. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** the Cloister is the seat of Sael Corvin, Veil Keeper of [Averra Isle](averra-isle.md), a Steward.
+
 ## Notes
 
 Parent: [`regions/averra-isle.md`](averra-isle.md). Do not map as a tourist dock.

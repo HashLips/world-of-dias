@@ -54,6 +54,12 @@ Old Masters remain rumor near the cliffs. The Post does not confirm them. It con
 
 Waiting-week stories: captains who practiced manners until the Post returned, and one who did not and still tells it as a betrayal by timber. Myth-talk of tide permission. Deck sketches that leave the far end of the pier unfinished on purpose, because finishing it would be a lie about what the eye held.
 
+## Factions Here
+
+Like the rest of Averra, the Post has no confirmed faction. Mainland talk credits [unknown factions](../world/unknown-factions-of-f432.md). See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Averra Isle](averra-isle.md): Sael Corvin, Veil Keeper of the Quiet Cloister, a Steward.
+
 ## Notes
 
 Not a frequency ferry. Ordinary-band maritime mystery. Do not map a path from the Post into the isle’s private work.

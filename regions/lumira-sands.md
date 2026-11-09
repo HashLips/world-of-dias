@@ -65,6 +65,14 @@ Named pressure points now include **Quiet Well** (a protected oasis that public 
 
 *The Map That Must Stay Wrong* is the desert’s standing warning-myth. Route and oasis landmarks are Quiet Well and Saltwhisper Road. Coastal scar landmark: Glasswake Rock and the Lantern in the Stone folklore (*The Captain Who Reaches*).
 
+## Factions Here
+
+Lumira Sands is a home area of the [Weavers of the Hearttide](../cultures/weavers-of-the-hearttide.md): silence law, soft voices and shared assent suit them. Keepers of the Last Warmth are the secondary presence in the dune shelters, where the heat suits Ashkin. Steward households form pockets. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership and faction:** Iskar Lüm, Dune Keeper, leads the Silent Dune Keep. Iskar is Axiomorph and [Steward](../cultures/stewards-of-the-living-ground.md)-born, and keeping the sands has made Iskar one of the [Weavers of the Hearttide](../cultures/weavers-of-the-hearttide.md) by adoption. Race and origin do not change. The Keep is an institution and governs by law.
+
+**Roads here:** [Saltwhisper Road](saltwhisper-road.md) (Weavers, across Lumira); [The Tidewalk](the-tidewalk.md) (Weavers, Lumira to the Fruit Road); [The Hearttide Lane](the-hearttide-lane.md) (Weavers, sea lane of the isles). See [Roads of F432](../world/roads-of-f432.md).
+
 ## Notes
 
 Desert saga space independent of Verdant orchard plots and Calen’s Wabet chapter.

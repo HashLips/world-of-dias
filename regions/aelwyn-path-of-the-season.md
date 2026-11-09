@@ -43,6 +43,14 @@ Seven-paths rule made walkable and temporary. Truce politics with moss underfoot
 
 Canopy truce tellings; Oryn Pell mediation beats.
 
+## Factions Here
+
+The path runs through the Keepers' home area: the [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md) are primary, with Steward peoples secondary. Weavers sometimes help settle junction disputes. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Aelwyn Canopy](aelwyn-canopy.md): Oryn Pell, Canopy Elder, a Keeper by adoption.
+
+**Roads here:** [The Ember Thread](the-ember-thread.md) (Keepers, Aelwyn Canopy to Hearthvale). See [Roads of F432](../world/roads-of-f432.md).
+
 ## Notes
 
 Parent: Aelwyn Canopy. The “name” moves with the season—file stays; priority walks. Open question: how strangers find “this season’s” path without a permanent map.

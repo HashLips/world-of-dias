@@ -2,6 +2,7 @@
 category: inhabitant
 name: Span Recurrence Foxes
 region: The Returning Span
+origin_frequency: F120
 culture:
 related:
   - The Returning Span

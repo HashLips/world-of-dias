@@ -2,12 +2,13 @@
 category: inhabitant
 name: Severin Ault
 region: Nauw
-culture: Resonant Houses Faction Card
+origin_frequency: F432
+culture: Resonant Houses Institution Card
 related:
   - The Island Saga
   - Choirglass
   - Resonant Houses
-  - Resonant Houses Faction Card
+  - Resonant Houses Institution Card
   - House unfound-shore protocol
   - F432 partial knowledge protocol
   - Saltjaw Hazard Notice
@@ -61,3 +62,5 @@ He is the face of the Houses' first reaction, classification rather than conques
 ## Notes
 
 He knocked twice on a jetty post on leaving Saltjaw and did not whistle, because he did not know how.
+
+Faction context: the "Sealing bloc" and "Witness bloc" are voting blocs inside the Resonant Houses, not the [Witnesses of Recurrence](../cultures/witnesses-of-recurrence.md) faction. Severin is Choirglass, of the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md).

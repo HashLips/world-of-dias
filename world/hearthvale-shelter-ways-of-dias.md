@@ -35,6 +35,7 @@ Warmth is infrastructure. Forced-Final “no room” speeches fail here first.
 | Thread | Entry |
 | --- | --- |
 | Hub | [Hearthvale](../regions/hearthvale.md) |
+| Faction home | Keepers of the Last Warmth (F840 community); see [F432 Faction Distribution of Dias](f432-faction-distribution-of-dias.md) |
 | First bowl | [Hearthvale First-Bowl Hall](../regions/hearthvale-first-bowl-hall.md); [First-Bowl Stew Mark](../artifacts/first-bowl-stew-mark.md) |
 | Shelter rule | [Hearthvale shelter-first rule](../rules/hearthvale-shelter-first-rule.md) |
 | Kiln joy | [Kiln Laughter Yard](../regions/kiln-laughter-yard.md); [Kiln Laughter Firing Token](../artifacts/kiln-laughter-firing-token.md) |

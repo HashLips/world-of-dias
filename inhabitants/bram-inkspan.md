@@ -2,8 +2,11 @@
 category: inhabitant
 name: Bram Inkspan
 region: Calibration Row
+origin_frequency: F120
+faction: Witnesses of Recurrence
 culture:
 related:
+  - Witnesses of Recurrence
   - The Calibration Saga
   - Supplemental Harmonic Ledger Leaf
   - Inkspan Copy Desk
@@ -54,3 +57,5 @@ Leaf access and archive beat for Movement One. Opens the evidence economy that l
 ## Notes
 
 Distinct from Bram Orlen of Fellgrove—state that whenever the name appears in new text. Desk: Inkspan Copy Desk.
+
+Faction: Bram belongs to the [Witnesses of Recurrence](../cultures/witnesses-of-recurrence.md) (F120). Copy-desk life on the Row is mostly Witness ground, and keeping every variant while refusing to pick a verdict is the Witnesses' habit of record. His race is not recorded; most Witnesses are Rhymekin.

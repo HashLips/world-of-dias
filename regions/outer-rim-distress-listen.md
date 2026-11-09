@@ -46,6 +46,12 @@ Mutual rescue rule made into a place. *Distress Before Debt* could have begun wi
 
 [`stories/distress-before-debt.md`](../stories/distress-before-debt.md); [`stories/horn-for-the-night-breeze.md`](../stories/horn-for-the-night-breeze.md).
 
+## Factions Here
+
+The lookout is Steward ground: the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) are primary. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Nauw Outer Rim Seas](nauw-outer-rim-seas.md): Marek Solon, Tide Warden of the Singing Nets Compact, a Steward.
+
 ## Notes
 
 Parent: Rim-Rest. Open question: whether a false distress to bait rivals voids a captain forever—or only until the next real one.

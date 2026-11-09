@@ -1,6 +1,7 @@
 ---
 category: phenomenon
 name: Shelf-Minute Clarity
+origin_frequency: F610
 region: Third Window Shelf
 culture:
 related:

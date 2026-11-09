@@ -41,7 +41,7 @@ A visual anchor for Driftfall's eastern coastal mood, balancing humor, tension, 
 
 ## Lore Connection
 
-In-world, the piece is read as a normal Driftfall moment rather than an extreme event. On Sorel's eastern side, beach activity is common: people hang on lines, throw frisbee, and idle in the sun while avoiding the water because of persistent shark danger. The image also reflects Driftfall's Baltic-leaning coastal mood, where edgy frontier energy and lazy, unhurried hanging-about coexist.
+In-world, the piece is read as a normal Driftfall moment rather than an extreme event. On Sorel's eastern side, beach activity is common: people hang on lines, throw frisbee, and idle in the sun while avoiding the water because of persistent shark danger. The image also reflects Driftfall's grey-sea, salt-wind coastal mood, where edgy frontier energy and lazy, unhurried hanging-about coexist.
 
 ## Notes
 

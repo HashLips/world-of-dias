@@ -44,3 +44,5 @@ In canon framing, this is not a new territorial revision; it is a close-up repre
 ## Notes
 
 Use alongside *F432 Map V2* (current macro chart; V1 remains prior) for macro-to-regional context transitions.
+
+Faction homes on this map: Brindle March is home to the [Witnesses of Recurrence](../cultures/witnesses-of-recurrence.md), and the core approaches of Veloria City are home to the [Seekers of Coherence](../cultures/seekers-of-coherence.md). The [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) live throughout. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).

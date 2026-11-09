@@ -2,6 +2,7 @@
 category: artwork
 name: Filaments That Barely Shadow
 region: Aurel Meridian
+origin_frequency: F200
 culture:
 related:
   - Meridian Filament Grass

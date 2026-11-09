@@ -66,6 +66,14 @@ Hallow Bay encodes Calareth’s mean—open, gentle, and strict. The Ribbon rite
 
 *Calm 1* fits the bay’s arrival weather. See also culture entry **Calareth Watch**.
 
+## Factions Here
+
+Hallow Bay follows Calareth: the [Weavers of the Hearttide](../cultures/weavers-of-the-hearttide.md) are primary, with Stewards secondary. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Isle of Calareth](isle-of-calareth.md): Coris Vale, Isle Warden of the Calareth Watch, a Weaver by adoption.
+
+**Roads here:** [The Hearttide Lane](the-hearttide-lane.md) (Weavers, sea lane of the isles); [The Tidewalk](the-tidewalk.md) (Weavers, Lumira to the Fruit Road). See [Roads of F432](../world/roads-of-f432.md).
+
 ## Notes
 
 Child-friendly entry that can harden into strict threshold drama for a saga.

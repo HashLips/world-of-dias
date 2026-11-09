@@ -2,6 +2,7 @@
 category: artwork
 name: Rain-Dark Wrap and a Stained Tip
 region: Difference Mark Wayside
+origin_frequency: F120
 culture:
 related:
   - Difference Mark Stylus
@@ -52,6 +53,8 @@ A tool plate for near-return marking. The wrap is rain-dark. The tip is stained.
 The Difference Mark Stylus is F120's pen against the sentence "I have seen this before." Comparison is a courtesy to the person you will be tomorrow. Certainty without marks is bravado, and the wayside is tired of hosting that kind of litter. The stylus does not make anyone wise. It makes the difference portable. Softfruit hands take to it quickly. Hands trained to stamp take longer, because a stylus does not close anything.
 
 Wayside walls, sealed difference envelopes, and personal pass books that are arguments with yesterday are where it works. A careful user cuts the Difference-Mark Glyph first, paired stroke and offset tick, before trusting themselves with sentences. When the Lane Offset Hush arrives, the stylus is often already in the hand. This plate does not show the hush, the second stylus, or a pouch scene. It shows bone or darkwood, the rain-darkened soft wrap, and the stained tip. Refrain Walkers and the Pass-Count Pegboard belong to the same wayside. They are not performing here.
+
+In F432 the stylus travels with the [Witnesses of Recurrence](../cultures/witnesses-of-recurrence.md), who use it at ledgers and copy desks. The "Keepers" in the description are the Span's lane keepers, not the Keepers of the Last Warmth.
 
 ## Notes
 

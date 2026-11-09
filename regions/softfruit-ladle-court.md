@@ -48,6 +48,12 @@ Joy counterweight to core slots and clerk stamps. Softfruit Field Interview colu
 
 Softfruit as Witness cousin place; Softfruit Corner stays Row-adjacent while this court lives Hall-side.
 
+## Factions Here
+
+The [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) set the court's manners, and every faction shares its tables. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Leadership:** no local leader is recorded. It falls within the wider authority of [Veloria City](veloria-city.md): the Ring Council under Ring Regent Oriven Tal, a mixed council.
+
 ## Notes
 
 Parent: Softfruit Table Hall. Open question: whether ladle fees ever become allegiance weapons (Flagweek breakfast would say no).

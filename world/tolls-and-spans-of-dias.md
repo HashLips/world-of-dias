@@ -39,6 +39,7 @@ A toll is speech with a price. Equal numbers can still tip unfair—see fairness
 | Span Toll | [Span Toll](../regions/span-toll.md); [Span Toll Book](../artifacts/span-toll-book.md); [Toll Talk Token](../artifacts/toll-talk-token.md); [Span Toll Witness Chip](../artifacts/span-toll-witness-chip.md) |
 | Returning Span | [The Returning Span](../regions/the-returning-span.md); [Returning Span lane discipline rule](../rules/returning-span-lane-discipline-rule.md) |
 | Westfold | [Westfold Toll](../regions/westfold-toll.md) |
+| Faction at the tolls | [Witnesses of Recurrence](../cultures/witnesses-of-recurrence.md) (F120 community), strong in Nauw record rooms and tolls. Westfold itself is unowned. See [F432 Faction Distribution of Dias](f432-faction-distribution-of-dias.md) |
 | Fairness cousin | [Nineteen-Nineteen Fairness Cards](../artifacts/nineteen-nineteen-fairness-cards.md) |
 
 ## Notes

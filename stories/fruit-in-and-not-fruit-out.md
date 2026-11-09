@@ -35,7 +35,7 @@ At Mercer Shed, Kett Rind watches the freighter unload. Fruit had gone into the 
 
 Kett Rind knew the shed by its bruises.
 
-Mercer Shed at lamp-time was a sweet, vinegary room: outer-ring doors open on stone and on the last ox of somebody else's day, inner wall bright with third-ring lamps and the loader arm waiting on its rail like a polite insect. She had been sorting Softfruit since the gilding faded. Her scarf was losing. Her eyes were not. A Softfruit either slumped honestly or it had been packed by a liar. She put the liars in a different crate and did not give them speeches.
+Mercer Shed at lamp-time was a sweet, vinegary room: outer-ring doors open on stone and on the last ox of somebody else's day, inner wall bright with third-ring lamps and the loader arm waiting on its rail like a polite insect. The shed floor was Steward outer-ring ground, with Maker hands at the third-ring tools. She had been sorting Softfruit since the gilding faded. Her scarf was losing. Her eyes were not. A Softfruit either slumped honestly or it had been packed by a liar. She put the liars in a different crate and did not give them speeches.
 
 The Late Bruise landed on the hired pad beyond the doors, not on a street, because even Dain Mercer could not ask Veloria to be a field. Opal Mire came in first with the public count. Crates. Labels. The smell of Wabet grass still in the rope. The loader arm took what it was allowed to take, metal hand careful, more careful than some men. Ordinary fruit became distribution. That part was so normal Kett could have done it in her sleep, and some nights did, dreaming in tallies.
 

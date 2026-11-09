@@ -2,8 +2,11 @@
 category: inhabitant
 name: Marek Solon
 region: Nauw Outer Rim Seas
+origin_frequency: F432
+faction: Stewards of the Living Ground
 culture: Tide-Song Custodianship
 related:
+  - Stewards of the Living Ground
   - Named Inhabitant Profiles of Dias
   - Tide-Song Custodianship
   - Nauw Outer Rim Seas
@@ -63,3 +66,5 @@ Marek represents living continuity between maritime governance and unresolved fr
 Marek is also associated with efforts to document pre-fracture remnants as an active side mission.
 
 Saga canon: dual-form encounter with Calen Brink at outer rim seas—[`stories/the-atlas-that-rewrites.md`](../stories/the-atlas-that-rewrites.md). Fracture echo felt as **paired grief**, not explained.
+
+Faction: Marek is of Palewind Swarm lineage, so one of the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md), the primary faction on the Outer Rim.

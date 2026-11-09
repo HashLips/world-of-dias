@@ -116,6 +116,16 @@ The guiding law of Hearthvale is: "Every person deserves a second beginning."
 
 **The Long Gate Argument** (shared with Nauw and Sorel lore) frames the main bridge to Hearthvale as a negotiated gate for exile and return. **Second-Beginning Slate fragment** and **The Kiln Fires of Second Beginning** anchor the territory’s *second chance* identity in object and oral tradition.
 
+## Factions Here
+
+Hearthvale is a home area of the [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md): first bowls, shelter first and rebuild farms suit them. Stewards from Nauw and Makers are the secondary presence, Secondfire is a Maker kiln town inside Keeper country, and [unknown factions](../world/unknown-factions-of-f432.md) and Weaver relief workers keep pockets. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Everyday faction life:** kilns here fire [Ash-Bricks of Hearthvale](../artifacts/ash-bricks-of-hearthvale.md). The horn-caller [Fenn Ashby](../inhabitants/fenn-ashby.md) meets walkers at the First-Bowl Hall. Shelters are marked by [green lintels](../symbols/green-lintels.md) and keep the [Fair Bed Rule](../rules/fair-bed-rule.md).
+
+**Leadership and faction:** Alwen Rusk, Second-Beginning Keeper, leads the Hearth Compact. Alwen is Human and [Steward](../cultures/stewards-of-the-living-ground.md)-born, and leading Hearthvale has made her one of the [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md) by adoption. Her race and origin do not change. The Compact stays mixed.
+
+**Roads here:** [The Ember Thread](the-ember-thread.md) (Keepers, Aelwyn Canopy to Hearthvale); [The Exile Road](the-exile-road.md) (no faction, Long Gate to Hearthvale); [The Turncloth Road](the-turncloth-road.md) (contested, Hearthvale to Driftfall); [The Kilnway](the-kilnway.md) (Makers, Hearthvale to Secondfire). See [Roads of F432](../world/roads-of-f432.md).
+
 ## Notes
 
 Country-of-the-heart test: if a scene could be “generic refugee camp,” add first-bowl dignity, kiln metaphor-as-craft, or Emberslope dust that is not doom.

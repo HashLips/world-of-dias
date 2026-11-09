@@ -1,6 +1,7 @@
 ---
 category: phenomenon
 name: Confluence Color Lean
+origin_frequency: F380
 region: The Bloomline Estuary
 culture:
 related:

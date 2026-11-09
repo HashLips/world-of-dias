@@ -71,5 +71,15 @@ Most large-cycle cultivation and supply stewardship is carried by Verdant Farmer
 
 Domestic lore in Verdant Reach often appears through meal-table rituals rather than grand ceremony. **Breakfast 1** and **The Third-Chair Breakfast** are commonly used to frame reconciliation through routine hospitality.
 
+## Factions Here
+
+The Verdant Reach is the home area of the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md): the Verdant Farmers and the orchards set its tone. Keepers of the Last Warmth are the secondary presence in restoration orchards, and Weavers gather at the meadows. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
+
+**Everyday faction life:** [Tinlight Lodge](tinlight-lodge.md), the Keepers' halfway hearth on the Ember Thread, stands among the Steward orchards. It is kept by [Marta Coalgrave](../inhabitants/marta-coalgrave.md) and lights the first coal of [Coalpass Night](../cultures/coalpass-night.md).
+
+**Leadership and faction:** Maes Thorn, Orchard Warden, leads the Verdant Stewards. She is Human, a [Steward](../cultures/stewards-of-the-living-ground.md), in the Stewards' own home area. Who her family was is not recorded.
+
+**Roads here:** [The Ember Thread](the-ember-thread.md) (Keepers, Aelwyn Canopy to Hearthvale); [Eastbound Fruit Road](eastbound-fruit-road.md) (Stewards, Wabet orchards to the Basin). See [Roads of F432](../world/roads-of-f432.md).
+
 ## Notes
 
