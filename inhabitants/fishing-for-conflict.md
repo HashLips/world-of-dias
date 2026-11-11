@@ -1,6 +1,7 @@
 ---
 category: inhabitant
 name: Fishing for Conflict
+origin_frequency: unknown
 region: Nauw Outer Rim Seas
 culture:
 related:

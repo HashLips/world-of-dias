@@ -2,6 +2,9 @@
 category: inhabitant
 name: Puck Hennet
 region: Nauw
+origin_frequency: F432
+faction: Stewards of the Living Ground
+profession: Beast Handler
 culture:
 related:
   - The Vitrin Saga
@@ -11,6 +14,8 @@ related:
   - Ox-Patience
   - Sky-Salt
   - Nia Toll
+  - Professions of F432
+  - Beast Handler
 themes:
   - ox driver
   - distrust of engines

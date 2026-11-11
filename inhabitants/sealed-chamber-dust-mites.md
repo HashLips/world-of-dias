@@ -2,6 +2,7 @@
 category: inhabitant
 name: Sealed Chamber Dust-Mites
 region: The Sealed Beta Chamber
+origin_frequency: unknown
 culture:
 related:
   - The Sealed Beta Chamber

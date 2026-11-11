@@ -4,6 +4,7 @@ name: Ilse Brane
 region: Veloria City
 origin_frequency: F432
 faction: Stewards of the Living Ground
+profession: Living Ground Keeper
 culture:
 related:
   - Stewards of the Living Ground
@@ -15,6 +16,8 @@ related:
   - The Core Way
   - Lowvoice House
   - Roads of F432
+  - Professions of F432
+  - Living Ground Keeper
 themes:
   - hosting
   - arrival

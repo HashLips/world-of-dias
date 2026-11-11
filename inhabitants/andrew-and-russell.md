@@ -1,6 +1,7 @@
 ---
 category: inhabitant
 name: Andrew and Russell
+origin_frequency: not_applicable
 region: Velorian Basin
 culture:
 related:

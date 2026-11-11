@@ -2,6 +2,7 @@
 category: flora
 name: Verdant Share-Apple
 region: Verdant Reach
+origin_frequency: F432
 related:
   - Flora of Dias
   - Verdant Reach

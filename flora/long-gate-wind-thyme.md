@@ -2,6 +2,7 @@
 category: flora
 name: Long Gate Wind-Thyme
 region: Long Gate Rest Niche
+origin_frequency: F432
 related:
   - Long Gate Rest Niche
   - Long Gate

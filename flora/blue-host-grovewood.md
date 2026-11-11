@@ -2,6 +2,7 @@
 category: flora
 name: Blue-Host Grovewood
 region: That Forest
+origin_frequency: unknown
 related:
   - Flora of Dias
   - That Forest

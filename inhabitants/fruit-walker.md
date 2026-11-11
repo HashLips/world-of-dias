@@ -1,6 +1,7 @@
 ---
 category: inhabitant
 name: Fruit Walker
+origin_frequency: unknown
 region: F432 (frequency realm)
 culture:
 related:

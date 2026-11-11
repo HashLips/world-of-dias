@@ -2,6 +2,7 @@
 category: inhabitant
 name: Vesh Wrong-Map
 region: Lumira Sands
+origin_frequency: F432
 culture:
 related:
   - Historical Figures of Dias

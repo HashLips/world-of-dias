@@ -4,6 +4,7 @@ name: Lune Static
 region: Veloria City
 origin_frequency: unknown
 faction: none known
+profession: Echo Scout
 culture:
 related:
   - The Calibration Saga
@@ -14,6 +15,8 @@ related:
   - Widening as Gift
   - Still Measuring
   - Spectrum Frame
+  - Professions of F432
+  - Echo Scout
 themes:
   - null pressure
   - antagonist

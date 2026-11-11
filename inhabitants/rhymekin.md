@@ -169,7 +169,7 @@ See [Preservation and Reunification of Dias](../world/preservation-and-reunifica
 - **Present day:** most F432 Rhymekin were born in F432, many generations deep. **Newcomers who actually cross from F120 remain rare**, and that is all older records about "rare individuals" describe.
 - **Where they live:** among the largest communities in Nauw's record rooms, Concord copy halls and toll houses (Long Gate, Brindle March, the Span Tolls). They are large in Veloria's archive, audit and Calibration Row districts, established as ledger-keepers in Sorel, and lighter in Wabet.
 - **Local rule:** they live under existing authorities: the Nauw Concord in Nauw, and Ring Regent Oriven Tal's ring governance and its clerks in Veloria. The faction has elders and halls, not a government.
-- **Arrival:** how the lineages first came to F432 is argued. The Stranding is the most widely held theory and is not established (see [Frequencies and Factions of Dias](../world/frequencies-and-factions-of-dias.md)).
+- **Arrival:** Fracture-era strandings account for most major-faction ancestry. The exact mechanism and the history of particular Rhymekin lineages remain disputed (see [Frequencies and Factions of Dias](../world/frequencies-and-factions-of-dias.md)).
 - **Measured vs known:** the Resonant Houses long filed F120 as a supplemental, low-confidence band. The community's own knowledge of its origin is older than the filing.
 - **Manners at the F432 Shared Table:** do not read a Rhymekin's after-line aloud, do not test their memory as a party trick, and expect them to mention what has changed about you as a friendly greeting.
 
@@ -187,7 +187,7 @@ Rhymekin make F120 personal: an auditor who knows a page was changed but not by 
 
 - Lifespan, reproduction, and whether Rhymekin can have children with other peoples: **unknown**.
 - The heritage of children with mixed-frequency parents: **undecided**.
-- How the Rhymekin lineages first reached F432: **disputed**. The Stranding is the most widely held theory and is not established. Whether anyone can return: **unknown**.
+- How particular Rhymekin lineages were caught in the Stranding or joined later: **disputed**. Whether anyone can return: **unknown**.
 - The other peoples of F120 beyond Rhymekin: open. Rather Great remains its own non-human presence.
 
 ## Notes

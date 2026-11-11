@@ -2,6 +2,7 @@
 category: flora
 name: Gatewarden Hay-Barley
 region: DEB Gate of Veloria
+origin_frequency: F432
 related:
   - Flora of Dias
   - DEB Gate of Veloria

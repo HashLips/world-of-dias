@@ -11,6 +11,9 @@ related:
   - Materials Energy and Making of Dias
   - Vehicles and Transport Systems of Dias
   - Object and Artifact Classes of Dias
+  - Professions of F432
+  - Profession Kits and Vendor Goods of F432
+  - VEL Price Anchors of Dias
 themes:
   - trade
   - markets

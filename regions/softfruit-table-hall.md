@@ -42,6 +42,37 @@ Long benches, hanging pans of citrus and soft orchard fruit, clay bowls stacked 
 
 Joke: “If you can’t afford Softfruit, you’re not hungry yet—you’re just proud.” Fear: pickpockets during ring-fair crush, not monsters.
 
+## Purpose
+
+Hold capital joy at table scale: Shared Table manners, ladle fee or fruit share, and debt-softening before Pot Signal hardens.
+
+## What Inhabitants and Travelers Do
+
+- Pay ladle fee or place fruit in the shared pans before sitting.
+- Read Shared Table manners board in three scripts.
+- Split peel for children; refuse almost-oranges with theatrical Steward disgust.
+- Let Axiomorph hosts reset plate geometry after rush hour.
+- Settle small merchant debts across the bench before stamps.
+- Watch pockets in ring-fair crush; report pickpockets to outer-ring patrol chalk.
+- Stay for second-ladle talk when a case needs witnesses, not verdicts.
+- Leave bowls stacked by the door per hall custom.
+
+## Hour Rhythm
+
+**Dawn:** citrus steam, quiet tables. **Late morning:** market gate spillover. **Midday:** rush reset. **Afternoon:** merchant debt conferences. **Dusk:** peel-boat races in wash buckets (court side). **Night:** hall closes; court may stay noisy.
+
+## Loop
+
+**Ring-fair crush nights:** extra pans, doubled ladle fee honesty board, steward pickpocket watch rotation.
+
+## Pressure
+
+Fair-week theft and pride-about-hunger fights; ladle fee arguments when allegiance weeks tempt weaponizing breakfast.
+
+## Traveler Script
+
+Bring fruit or pay fee at the door, read manners once, sit anywhere. No faction reserved tables. Joy before ledger; leave when stewards call quiet hour.
+
 ## Lore
 
 Architectural proof of [`F432 Shared Table`](../cultures/f432-shared-table.md). Merchants settle small debts here before they harden into Pot Signal favors.

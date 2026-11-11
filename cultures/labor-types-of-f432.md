@@ -6,6 +6,8 @@ related:
   - Economy of Dias
   - Settlements of Dias
   - Peoples of Dias
+  - Professions of F432
+  - Profession Kits and Vendor Goods of F432
   - Veloria Clerk Subculture
   - Outer Rim Sailor Subculture
   - Driftfall Vent-Crew Subculture
@@ -67,5 +69,7 @@ Pretending Watch/Keep work is unpaid hobby; stealing song-route memory as privat
 ## Notes
 
 Subculture files deepen clerk, sailor, orchard-kid, vent-crew days.
+
+Named livelihoods (Survive / Preserve / Whole / faction-home / Delight): [Professions of F432](../world/professions-of-f432.md). Stall kits and VEL prices: [Profession Kits and Vendor Goods of F432](../world/profession-kits-and-vendor-goods-of-f432.md).
 
 Faction note: "Maker" in the labor map is a trade open to anyone. The faction called the [Makers of the Unfinished](makers-of-the-unfinished.md) is a large F432 community, mostly F432-born Draftkin, whose home country is Driftfall's salvage shore; it is not limited to "F960 visits".

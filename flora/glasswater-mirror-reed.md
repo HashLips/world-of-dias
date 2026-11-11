@@ -2,6 +2,7 @@
 category: flora
 name: Glasswater Mirror-Reed
 region: Glasswater Fields
+origin_frequency: F432
 related:
   - Flora of Dias
   - Glasswater Fields

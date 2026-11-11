@@ -4,6 +4,7 @@ name: Lark Venn
 region: Veloria City
 origin_frequency: F432
 faction: Stewards of the Living Ground
+profession: Engineer
 culture:
 related:
   - Stewards of the Living Ground
@@ -19,6 +20,8 @@ related:
   - Peel Bell Board
   - Eastbound Fruit Road
   - Wool Coat on the Hull
+  - Professions of F432
+  - Engineer
 themes:
   - pilot
   - hire

@@ -4,6 +4,7 @@ name: Oska Ennever
 region: Secondfire
 origin_frequency: F960
 faction: Makers of the Unfinished
+profession: Builder
 culture:
 related:
   - Makers of the Unfinished
@@ -18,6 +19,8 @@ related:
   - Clean-Undo Joints
   - The Week of Open Seams
   - Roads of F432
+  - Professions of F432
+  - Builder
 themes:
   - kiln work
   - apprenticeship

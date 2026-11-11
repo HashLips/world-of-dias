@@ -2,6 +2,8 @@
 category: inhabitant
 name: Ilen Voss
 region: Veloria City
+origin_frequency: F432
+profession: Soft Address Clerk
 culture:
 related:
   - The Vitrin Saga
@@ -10,6 +12,8 @@ related:
   - Vitrin
   - VEL Mark Trade Standard
   - Technology of Dias
+  - Professions of F432
+  - Soft Address Clerk
 themes:
   - clerk
   - bid

@@ -2,6 +2,7 @@
 category: inhabitant
 name: The Lean Echo
 region: Dias
+origin_frequency: unknown
 faction: none known
 culture:
 related:

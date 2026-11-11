@@ -51,7 +51,9 @@ If you follow the entries long enough, Dias begins to read like a living archive
 
 Beyond these, **Frequency Zero** names a complete absence of resonance. Nobody has explained it. It is the world's central open question.
 
-**F432 is where the peoples meet.** Crossing between frequencies is rare and dangerous. Even so, F432 has been home to peoples from many frequencies for generations. Their descendants live there in large communities called **factions**. Each faction is one frequency's people, and F432's own native peoples form one too. Most of the known frequencies have a faction in F432 (F500 has none), and some communities have an origin nobody knows.
+**F432 is where the peoples meet.** Crossing between frequencies is rare and dangerous. Even so, F432 has been home to peoples from many frequencies for generations. The **Stranding** broadly began this shared life when the Fracture left pieces of many peoples on F432's side of the split; its exact mechanism and each lineage's history remain disputed. Their descendants live there in large communities called **factions**. Each faction is one frequency's people, and F432's own native peoples form one too.
+
+Six major communities have banners: the native Stewards and five large frequency factions. F610's Readers of the Veil are a smaller known faction without a banner. F500 has none. Many mostly small communities have unknown or disputed origins, and the world remains open to further minority strandings and uncharted origins.
 
 **One shared goal.** All the factions work toward the same dream: **keep what remains, and make Dias whole again.** They pursue it together through research, building and resonance, even though they often disagree about how. It has not worked yet, and nobody knows whether it is even possible.
 

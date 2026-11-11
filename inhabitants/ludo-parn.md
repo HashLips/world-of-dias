@@ -2,8 +2,12 @@
 category: inhabitant
 name: Ludo Parn
 region: Veloria City
+origin_frequency: F432
+profession: Merchant
 culture:
 related:
+  - Professions of F432
+  - Merchant
   - The Vitrin Saga
   - Mercer Shed
   - Dain Mercer

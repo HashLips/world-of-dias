@@ -2,6 +2,7 @@
 category: flora
 name: Hearthvale Stew-Onion
 region: Hearthvale
+origin_frequency: F432
 related:
   - Flora of Dias
   - Plant Use Classes of Dias

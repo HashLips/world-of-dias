@@ -3,6 +3,7 @@ category: inhabitant
 name: Lira Vesk
 region: Hearthvale
 origin_frequency: F432
+profession: Sailor
 culture:
 related:
   - Hearthvale
@@ -14,6 +15,8 @@ related:
   - Skipped Water
   - Westfold Toll
   - Roadglow Shard
+  - Professions of F432
+  - Sailor
 themes:
   - quiet water
   - unofficial crossing

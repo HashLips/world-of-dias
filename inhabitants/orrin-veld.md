@@ -4,9 +4,11 @@ name: Orrin Veld
 region: Calibration Row
 origin_frequency: F432
 faction: Stewards of the Living Ground
+profession: Load Tuner
 culture:
 related:
   - Stewards of the Living Ground
+  - Professions of F432
   - Calibration Row
   - Veloria City
   - Valorian Operators
@@ -26,6 +28,7 @@ related:
   - Tam Brinkoil
   - Sera Quillmend
   - Row Tea-Cylinder Custom
+  - Load Tuner
 themes:
   - measurement ethics
   - quirky science

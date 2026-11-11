@@ -2,6 +2,7 @@
 category: flora
 name: Coral Strand Sea-Lettuce
 region: Coral Strand
+origin_frequency: F432
 related:
   - Flora of Dias
   - Coral Strand

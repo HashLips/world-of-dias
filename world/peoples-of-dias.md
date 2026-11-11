@@ -54,8 +54,8 @@ Personhood in Dias is **practiced**, not granted by silhouette. A market stall, 
 | Band | Who | Civic feel |
 | --- | --- | --- |
 | **F432 major races** | Humans, Axiomorphs, Veyrin, Lineborn, Kharad, Choirglass, Palewind Swarms | Everyday neighbors across Nauw / Wabet / Sorel — see [Major Races Compact](../cultures/f432-major-races-compact.md) |
-| **Energy-kind** | [Aurel-kind](../inhabitants/aurel-kind.md) and Meridian kin | Bright-spine persons of F200; visit F432 as rare guests more often than settlers |
-| **Process-kind** | [Draftkin](../inhabitants/draftkin.md) | F960 citizens; revisable form, stable accountability |
+| **Energy-kind** | [Aurel-kind](../inhabitants/aurel-kind.md) and Meridian kin | Bright-spine persons of F200; new crossers are rare, while F432-born Aurel-kind form the established Seekers |
+| **Process-kind** | [Draftkin](../inhabitants/draftkin.md) | F960-origin people; new crossers are rare, while F432-born Draftkin form the established Makers |
 | **Recovery-kind** | [Ashkin](../inhabitants/ashkin.md) | F840 people; banked warmth, slow thorough healing; core of the Keepers of the Last Warmth |
 | **Recurrence-kind** | [Rhymekin](../inhabitants/rhymekin.md) | F120 people; difference sense, after-line; core of the Witnesses of Recurrence |
 | **Affect-attuned kind** | [Tidehearts](../inhabitants/tidehearts.md) | F380 people; tide-lines, consenting holds; core of the Weavers of the Hearttide |
@@ -88,7 +88,7 @@ Majority impression should stay: **people you’d love to meet**.
 
 ## Factions of F432 (owner direction 2026-11-09)
 
-In F432 these peoples live as **factions**, large and established frequency communities (see [Frequencies and Factions of Dias](frequencies-and-factions-of-dias.md)). The "rare guests" wording above describes newcomers who cross from a home band, and they stay rare. The F432-born communities are big.
+In F432 these peoples live as **factions**, large and established frequency communities (see [Frequencies and Factions of Dias](frequencies-and-factions-of-dias.md)). Newcomers who cross from a home band stay rare. The F432-born communities are big.
 
 | Faction | Origin | Flagship people (and other members) | Heartlands |
 | --- | --- | --- | --- |

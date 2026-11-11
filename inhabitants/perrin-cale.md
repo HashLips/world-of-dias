@@ -3,6 +3,7 @@ category: inhabitant
 name: Perrin Cale
 region: Flagweek Strip
 origin_frequency: F432
+profession: Rest Hall Keeper
 culture:
 related:
   - Flagweek Strip
@@ -13,6 +14,8 @@ related:
   - Marks for the Toll
   - Westfold Toll
   - VEL Mark Trade Standard
+  - Professions of F432
+  - Rest Hall Keeper
 themes:
   - short hire
   - hard bargain

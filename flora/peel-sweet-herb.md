@@ -2,6 +2,7 @@
 category: flora
 name: Peel-Sweet Herb
 region: Veloria City
+origin_frequency: F432
 related:
   - Veloria City
   - Calibration Row

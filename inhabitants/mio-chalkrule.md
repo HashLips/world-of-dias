@@ -2,8 +2,12 @@
 category: inhabitant
 name: Mio Chalkrule
 region: Calibration Row
+origin_frequency: F432
+profession: Craft Resonance Trainer
 culture:
 related:
+  - Professions of F432
+  - Craft Resonance Trainer
   - The Calibration Saga
   - Orrin Veld
   - Veloria City

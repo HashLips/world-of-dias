@@ -2,6 +2,7 @@
 category: flora
 name: Pot-Signal Steam-Basil
 region: Pot Signal Lane
+origin_frequency: F432
 related:
   - Flora of Dias
   - Pot Signal Lane

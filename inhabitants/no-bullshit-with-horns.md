@@ -2,6 +2,7 @@
 category: inhabitant
 name: No Bullshit with Horns
 region: Brindle March
+origin_frequency: unknown
 culture:
 related:
   - Brindle March

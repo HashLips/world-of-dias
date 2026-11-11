@@ -2,6 +2,7 @@
 category: flora
 name: Decoy Oasis Reed
 region: Lumira Sands
+origin_frequency: F432
 related:
   - Flora of Dias
   - Lumira Sands

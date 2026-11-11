@@ -41,6 +41,37 @@ Wheels park outside and stay outside. Tomas Share treats the Way as a classroom 
 
 This is Wabet's Open Hand: take what sustains, leave what continues. It is not a price hall, and it is not the making-workshop of another frequency that happens to use a similar name.
 
+## Purpose
+
+Fruit Road reciprocity classroom: shared knives, convoy arbitration table, wheels outside, dust allowed on hems not on boards.
+
+## What Inhabitants and Travelers Do
+
+- Park wheels outside; bring only hands and fruit inside shade.
+- Cut stranger portion with sharing-knife before learning prices.
+- Hear disputes at public table before they become road fights.
+- Sleep overnight sheds when chalk count allows.
+- Learn Open Hand from Tomas Share's visible lesson—not verdicts.
+- Trade Tidewalk walkers' ribbon news at crate edge.
+- Mend crate slats as labour-pay for longer stay.
+- Refuse to confuse with F960 Open Hand of Making when asked.
+
+## Hour Rhythm
+
+**Dawn:** knife rinse. **Morning:** eastbound convoys. **Midday:** dispute table. **Afternoon:** Tidewalk joins. **Dusk:** shed assignment. **Night:** quiet knife rule; no price hall.
+
+## Loop
+
+**Convoy dispute week:** table hours extended; Tomas moderates without judging outcomes.
+
+## Pressure
+
+Price talk sneaking onto cutting board; dust on board as manners failure; Maker-name confusion.
+
+## Traveler Script
+
+Park wheels, enter shade, share fruit with knife custom, declare dispute early if needed. Pay in continuation labour when short VEL. Leave wheels where dust belongs.
+
 ## Lore
 
 Named for Wabet’s Open Hand ethic (*take what sustains, leave what continues*), not to be confused with F960’s Open Hand of Making.

@@ -39,7 +39,7 @@ time_span: ongoing
 
 ## Core Premise
 
-For each major org: **purpose, method, public face, private fear, relationship to echoes**. New factions fill empty pressure niches only. Relationship pass: [`Relationships of Dias`](relationships-of-dias.md). This page keeps a light alliance/rivalry sketch.
+For each major org: **purpose, method, public face, private fear, relationship to echoes**. New organizations fill empty pressure niches only. Relationship pass: [`Relationships of Dias`](relationships-of-dias.md). This page keeps a light alliance/rivalry sketch.
 
 **IV.6 offices / competing influences sheet:** [Authorities and Factions of Dias](authorities-and-factions-of-dias.md).
 
@@ -61,7 +61,7 @@ Individual cards live as culture/inhabitant entries linked below—indexes alone
 | Silent Dune Keep | [Silent Dune Keep](../cultures/silent-dune-keep.md) | Silence / water ethics |
 | Distant Companies | [The Distant Companies](../inhabitants/the-distant-companies.md) | Rumor diplomacy / elsewhere |
 
-## New niche factions (pressure fillers)
+## New niche organizations (pressure fillers)
 
 | Niche | Org | Card |
 | --- | --- | --- |
@@ -73,7 +73,7 @@ Fruit cartel pressure stays economic (Fruit Trade Economy / black markets)—not
 
 ---
 
-## Light faction map
+## Light organization map
 
 ```
 Resonant Houses ←filter→ Valorian Operators (need each other; resent each other)
@@ -85,7 +85,7 @@ Freebands / Exile Mutual Table (aid vs crew capture)
 Silent Dune Keep / Calareth Watch (restraint cousins; different land)
         ↔
 Open Hand (revision ethics) ←→ Houses (sealing fights)
-Ember Keepers (F840) … metaphor cousins to Secondfire; rare direct contact
+Ember Keepers (order, mostly Ashkin) … hearth cousins to Secondfire
 Bleed Weather Ward … petitions Houses; streets call them late or loud
 Null Curiosity Cell … hunted by soft custom + House hazard language
 Distant Companies … rumor at the edge of every ledger
@@ -93,7 +93,7 @@ Distant Companies … rumor at the edge of every ledger
 
 Rivalries soft-form: Houses vs witness-share street; Keep vs fruit-money map pressure; Freebands vs Concord boots; Open Hand vs forced-final seals; Ward vs Null Cell (containment vs curiosity).
 
-**Reading note (current canon):** on this page, "faction" means **institutions** with mixed membership, and the cards linked above (titled "Faction Card" until 2026-11-09) are institution, vocation, circle and order cards. A faction in the primary sense is a frequency community in F432; see [Frequencies and Factions of Dias](frequencies-and-factions-of-dias.md). The sketch's "Ember Keepers (F840) … rare direct contact" line is older wording. The Ember Keepers are an order drawn mostly from Ashkin. F840's community, the Keepers of the Last Warmth, lives in F432 (Aelwyn Canopy and Hearthvale) in everyday contact with its neighbours.
+**Reading note (current canon):** the cards linked above (titled "Faction Card" until 2026-11-09) are institution, vocation, circle and order cards with mixed membership. A faction in the primary sense is a frequency community in F432; see [Frequencies and Factions of Dias](frequencies-and-factions-of-dias.md). The Ember Keepers are an order drawn mostly from Ashkin. F840's community, the Keepers of the Last Warmth, lives in F432 (Aelwyn Canopy and Hearthvale) in everyday contact with its neighbours.
 
 ## Notes
 

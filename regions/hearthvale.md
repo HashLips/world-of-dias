@@ -29,7 +29,7 @@ related:
   - Place Safety Classes of Dias
   - F432 Journey Routes of Dias
   - Landforms of F432
-  - Hearthvale First Bowl Hall
+  - Hearthvale First-Bowl Hall
   - Hearthvale Emberslope
   - Alwen Rusk
   - Climates of Dias
@@ -83,6 +83,20 @@ A major bridge runs from southern Nauw to Sorel's northern frontier within Heart
 7. Eastward paths toward Flagweek Dust Reach / Driftfall when belonging holds  
 
 Not Veloria rings—hearth towns and teaching fires. Safety is social (Compact, neighbors), not Concord clearance wafers. Index: F432 Settlement Walks of Dias.
+
+## Approach hub rhythm (territory porch)
+
+**Purpose:** receive exile and remake walkers into Compact life—first bowl, kiln road, Turncloth choice—without Veloria ring bureaucracy.
+
+**What travelers do on entry:** cross Long Gate south or Ember Thread/Westfold; take [Hearthvale First-Bowl Hall](hearthvale-first-bowl-hall.md) before story; walk green lintels; find Fair Bed marked shelters; head [Secondfire](secondfire.md) Kilnway if remake trade calls; turn [Westfold Toll](westfold-toll.md) only with marks honest.
+
+**Hour rhythm:** dawn horn at First Bowl; midday Alwen supply routes; dusk kiln glow visible from Emberslope; night Fair Bed counts posted locally.
+
+**Loop:** Hearth Laughter Week banners between towns; First Bowl crush after Gate weather opens.
+
+**Pressure:** underprovision on exile roads; refusal dignity versus mockery; Westfold almost-enough coin for Wabet hope.
+
+**Traveler script:** body warmth first, Compact terms second, faction porch third. No band solve at toll or bowl.
 
 ## Settlement Card (territory)
 

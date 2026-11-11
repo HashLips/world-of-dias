@@ -1,6 +1,7 @@
 ---
 category: inhabitant
 name: Flying with Cats
+origin_frequency: unknown
 region: Cinder Nook
 culture:
 related:

@@ -2,6 +2,9 @@
 category: inhabitant
 name: Osa Laughlight
 region: Hearthvale
+origin_frequency: F432
+faction: Keepers of the Last Warmth
+profession: Cook
 culture:
 related:
   - Characters of Dias
@@ -9,6 +12,8 @@ related:
   - Exile Mutual Table
   - Hearth Laughter Week
   - Secondfire
+  - Professions of F432
+  - Cook
 themes:
   - joyful anchor
   - locale color

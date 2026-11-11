@@ -237,6 +237,114 @@ frequencies:
         x: 30.5
         y: 46.5
         kind: landmark
+      - entry: Basin Master Resonance Yard
+        x: 57
+        y: 26.5
+        kind: place
+      - entry: Redmile Bell Rest
+        x: 69
+        y: 22
+        kind: place
+      - entry: Verdant Muster Yard
+        x: 26
+        y: 42
+        kind: place
+      - entry: Fruit-Road East Lean
+        x: 46
+        y: 34
+        kind: place
+      - entry: Softfall Path Junction
+        x: 22
+        y: 26
+        kind: place
+      - entry: Canopy Road Gate Lodge
+        x: 33
+        y: 30
+        kind: place
+      - entry: Listening Heat Rest
+        x: 28
+        y: 64
+        kind: place
+      - entry: Songripe Tide Pier
+        x: 4
+        y: 52
+        kind: place
+      - entry: Long Gate North Mouth
+        x: 48
+        y: 42
+        kind: place
+      - entry: Long Gate South Mouth
+        x: 49
+        y: 50
+        kind: place
+      - entry: Long Gate
+        x: 48.5
+        y: 46
+        kind: landmark
+      - entry: Long Gate Rest Niche
+        x: 48.5
+        y: 45
+        kind: landmark
+      - entry: Hostward Hall
+        x: 56.5
+        y: 23.5
+        kind: place
+      - entry: Softfruit Table Hall
+        x: 58
+        y: 24.5
+        kind: place
+      - entry: Softfruit Ladle Court
+        x: 58.2
+        y: 24.7
+        kind: place
+      - entry: Twopass Hall
+        x: 57.5
+        y: 25
+        kind: place
+      - entry: The Seamyards
+        x: 57.2
+        y: 26.8
+        kind: place
+      - entry: The Lattice Court
+        x: 58.5
+        y: 24.2
+        kind: place
+      - entry: Ringwash Baths
+        x: 57.8
+        y: 25.2
+        kind: place
+      - entry: Brindle Thank-You Lean
+        x: 50
+        y: 35
+        kind: landmark
+      - entry: Fruit-Road Waystation Seven
+        x: 34
+        y: 40
+        kind: place
+      - entry: Ferrylie Joke Pier
+        x: 72
+        y: 12
+        kind: landmark
+      - entry: Bay-Ribbon Guest Hall
+        x: 40.2
+        y: 56.2
+        kind: place
+      - entry: Hearthvale First-Bowl Hall
+        x: 50.2
+        y: 54.2
+        kind: place
+      - entry: Second Crossing Yard
+        x: 60
+        y: 58
+        kind: place
+      - entry: Driftfall Piers
+        x: 72.5
+        y: 71
+        kind: place
+      - entry: No-Captain Hour Pier
+        x: 73
+        y: 70.5
+        kind: place
       - entry: The Copy Stones
         x: 50.5
         y: 36.5

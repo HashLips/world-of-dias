@@ -4,6 +4,7 @@ name: Vailor Quentin
 region: F432 (frequency realm)
 origin_frequency: F432
 faction: Stewards of the Living Ground
+profession: Fracture Archivist
 culture: Resonant Houses
 related:
   - Stewards of the Living Ground
@@ -18,6 +19,8 @@ related:
   - Red-Sail Crown
   - Crown Session
   - House Schism
+  - Professions of F432
+  - Fracture Archivist
 themes:
   - realm authority
   - order

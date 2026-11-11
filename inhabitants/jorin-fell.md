@@ -3,6 +3,7 @@ category: inhabitant
 name: Jorin Fell
 region: Fellgrove
 origin_frequency: F432
+profession: Orchard Packer
 culture:
 related:
   - Fellgrove
@@ -15,6 +16,8 @@ related:
   - Jorin’s Rows
   - The Brightest Market
   - Fellgrove Will
+  - Professions of F432
+  - Orchard Packer
 themes:
   - elderly orchard
   - no heirs

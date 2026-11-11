@@ -39,6 +39,37 @@ One long loft, partitioned by cloth; moss-green shutters; a slate of quiet hours
 
 Joy: a week without a clock. Pressure: the ferry’s next window may be days away.
 
+## Purpose
+
+Few beds, many rules: salt-soap lodging after ribbon rite—kindness made architectural threshold.
+
+## What Inhabitants and Travelers Do
+
+- Sleep porch bench until Rope Tree ribbon tied.
+- Read quiet-hours slate without argument when Yara Moss points.
+- Share partitioned loft cloth fairly; moss-green shutters down at night.
+- Wash with salt soap provided; leave linen manners intact.
+- Wait ferry windows without demanding clock service.
+- Host no stone-moving plans in hall talk.
+- Eat bay kitchen when offered; pay in assent labour if short VEL.
+- Leave when ribbon law broken elsewhere—hall enforces, no drama.
+
+## Hour Rhythm
+
+**Dawn:** porch bench turnover. **Morning:** ribbon returns from shore. **Midday:** quiet loft. **Afternoon:** ferry anxiety peak. **Dusk:** shutters. **Night:** strict quiet.
+
+## Loop
+
+**Waiting guest rotation:** porch bench to loft when ribbon clears and bed opens.
+
+## Pressure
+
+Days between ferries; porch sleep dignity; belonging revoked if guest smuggles mover intent.
+
+## Traveler Script
+
+Arrive with ribbon or earn it at tree first. Yara walks slate. Bed or bench per rule. No clocks promised. Local boat schedule only.
+
 ## Lore
 
 The hall is Calareth’s kindness made architectural—and its threshold made literal.

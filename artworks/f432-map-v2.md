@@ -5,6 +5,7 @@ region: F432 (frequency realm)
 culture:
 related:
   - F432 Faction Territories Map
+  - F432 Map V3
   - F432 (frequency realm)
   - Early F432 Survey Map
   - F432 Map V1
@@ -39,7 +40,7 @@ F432 Map V2
 
 ## Overview
 
-*F432 Map V2* is the **current** macro map artwork for the F432 frequency realm—the latest clarity pass after the early survey and *F432 Map V1*.
+*F432 Map V2* is the prior macro map artwork for the F432 frequency realm—the clarity pass after the early survey and *F432 Map V1*. The **current** chart is [*F432 Map V3*](f432-map-v3.md).
 
 ## Description
 
@@ -49,11 +50,11 @@ Asset reference: `assets/f432-map-v2.jpg`.
 
 ## Real-World Role
 
-**Latest visual standard** for F432 geography in worldbuilding, presentations, and repository navigation. Prefer this file over V1 when showing “where things are now.”
+Superseded for “where things are now” by [*F432 Map V3*](f432-map-v3.md). Keep V2 for lineage and as the base under the [Faction Territories](f432-faction-territories-map.md) overlay until that overlay is redrawn.
 
 ## Lore Connection
 
-Lineage: Early survey (`assets/f432-map.jpg`) → *F432 Map V1* (`assets/f432-map-v1.jpg`) → *F432 Map V2* (this entry). Regional zooms (Map of Nauw / Wabet / Sorel) remain cousins; this is the go-to realm chart.
+Lineage: Early survey (`assets/f432-map.jpg`) → *F432 Map V1* → *F432 Map V2* (this entry) → *F432 Map V3*. Regional zooms (Map of Nauw / Wabet / Sorel) remain cousins.
 
 ## Notes
 

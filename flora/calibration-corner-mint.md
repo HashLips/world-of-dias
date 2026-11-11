@@ -2,6 +2,7 @@
 category: flora
 name: Calibration Corner-Mint
 region: Calibration Row
+origin_frequency: F432
 related:
   - Flora of Dias
   - Calibration Row

@@ -35,7 +35,7 @@ The [README](README.md) gives the big picture: Dias was one world, **the Fractur
 ### What a faction is
 
 - **A frequency is a plane. A faction is that frequency's people living as a community in F432.**
-- Crossing between planes is rare and dangerous, and there is no ferry. Still, faction communities are **large, long-established and F432-born**. The most widely held account of how they came, called **the Stranding**, says the Fracture left pieces of many peoples on F432's side of the split. It is a theory, not settled fact.
+- Crossing between planes is rare and dangerous, and there is no ferry. Still, faction communities are **large, long-established and F432-born**. **The Stranding** broadly happened when the Fracture left pieces of many peoples on F432's side of the split, accounting for most major-faction ancestry. Exactly how it happened, how much each lineage owes to it, and which later rare arrivals joined them remain disputed.
 - **You can join a faction.** People belong by origin or by adoption: someone who leads or settles in a faction's home area and takes up its ways may become a member, while keeping their own race.
 - **F432 is the hub of Dias.** It consists mainly of the native Stewards, the frequency factions and many unknown factions.
 - **F500 has no faction.** Entities do exist there, but accounts of who or what lives there are rumour, and it stays mostly a mystery.
@@ -54,7 +54,7 @@ The [README](README.md) gives the big picture: Dias was one world, **the Fractur
 | [Readers of the Veil](cultures/readers-of-the-veil.md) | F610 | No catalogued race | A small, minor faction of discreet inspectors | Small groups in Veloria and Nauw | None |
 | [Unknown factions](world/unknown-factions-of-f432.md) | Unrecorded | Many | Small communities whose origin no one has recorded | Scattered | None |
 
-The six major banners share one gold frame. See [`Faction Banners of F432`](artworks/faction-banners-of-f432.md) and the poster [`Frequencies of Dias Chart`](artworks/frequencies-of-dias-chart.md).
+The six major communities share one gold banner frame: the native Stewards and five large frequency factions. The Readers are a seventh known, minor community without a banner; unknown factions are many mostly small communities, not a closed final slot. Further minority strandings or origins can enter later canon without changing the six major banners. See [`Faction Banners of F432`](artworks/faction-banners-of-f432.md) and the poster [`Frequencies of Dias Chart`](artworks/frequencies-of-dias-chart.md).
 
 To see how each faction's people look, open the race plates: [Humans](artworks/humans-race-plate.md), [Draftkin](artworks/draftkin-race-plate.md), [Ashkin](artworks/ashkin-race-plate.md), [Rhymekin](artworks/rhymekin-race-plate.md), [Tidehearts](artworks/tidehearts-race-plate.md) and [Aurel-kind](artworks/aurel-kind-race-plate.md). The Readers of the Veil have no catalogued race, so they have no plate.
 
@@ -84,7 +84,7 @@ Home areas are about tone, not ownership. Every area has pockets of other factio
 
 ### Read deeper, in this order
 
-1. [`Frequencies and Factions of Dias`](world/frequencies-and-factions-of-dias.md): the ground rules, all eight frequencies and every faction
+1. [`Frequencies and Factions of Dias`](world/frequencies-and-factions-of-dias.md): the ground rules, all eight indexed frequencies and the known faction structure
 2. One or two faction dossiers from the table above
 3. [`F432 Faction Distribution of Dias`](world/f432-faction-distribution-of-dias.md) and the [`F432 Faction Territories Map`](artworks/f432-faction-territories-map.md): who lives where
 4. [`Preservation and Reunification of Dias`](world/preservation-and-reunification-of-dias.md): the shared dream

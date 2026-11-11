@@ -70,6 +70,37 @@ Hollowmere is sociable without being soft. Missing a check-in call during Storm 
 
 Settlement plate: Hollowmere Cove Walk Sketch. Index: F432 Settlement Walks of Dias.
 
+## Purpose
+
+Concord END cove town: loft hail, First Line Answer, storm check-ins—social without soft.
+
+## What Inhabitants and Travelers Do
+
+- Sleep borrowed hammocks more often than inns—ask tier politely.
+- Answer First Line at Net-Loft Stage high tier—public miss is serious.
+- Storm Choir check-in at dusk hooks; do not skip casually.
+- Mend nets mid-tier family sheds; gossip at rope-height rails.
+- Greet rare fruit barges festival-style; judge guest honesty.
+- Climb from Rim-Rest or Cinder Nook paths with line-share courtesy.
+- Debate whale ethics at loft rail—reverence versus weakness.
+- Buy Jessa Quill practical memory songs after honest seasons.
+
+## Hour Rhythm
+
+**Dawn:** brine barrels. **Midday:** family sheds. **Dusk:** loft stage check-in. **Night:** lantern hooks breathe strings.
+
+## Loop
+
+**Storm Choir season:** missed check-in public matter until answered.
+
+## Pressure
+
+Fruit barge theft suspicion; fog teeth mornings; friendship-with-whales argument.
+
+## Traveler Script
+
+Concord coastal end, climb tier, register hammock if offered, attend loft check-in if staying storm season. Pay in line labour or VEL. Ferrylie jokes elsewhere—this is Concord fish life.
+
 ## Settlement Card
 
 | | |

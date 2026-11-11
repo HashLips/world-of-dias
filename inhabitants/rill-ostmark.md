@@ -4,6 +4,7 @@ name: Rill Ostmark
 region: Veloria City
 origin_frequency: F432
 faction: Stewards of the Living Ground
+profession: Roamer
 culture:
 related:
   - Stewards of the Living Ground
@@ -20,6 +21,8 @@ related:
   - Farstock Click-Bird
   - The Corner That Forgot Its Edges
   - Back into the Stone
+  - Professions of F432
+  - Roamer
 themes:
   - listening
   - complicity

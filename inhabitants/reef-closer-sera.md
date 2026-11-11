@@ -2,6 +2,7 @@
 category: inhabitant
 name: Reef-Closer Sera
 region: Isle of Calareth
+origin_frequency: unknown
 culture:
 related:
   - Historical Figures of Dias

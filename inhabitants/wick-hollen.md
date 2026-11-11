@@ -3,6 +3,7 @@ category: inhabitant
 name: Wick Hollen
 region: Wabet
 origin_frequency: F432
+profession: Farmer
 culture: Letter-Keepers of Sallow Strand
 related:
   - The Island Saga
@@ -18,6 +19,8 @@ related:
   - Maren Kestry
   - Lumira Silence Law
   - The Low Bell Answer
+  - Professions of F432
+  - Farmer
 themes:
   - finder
   - walks softly

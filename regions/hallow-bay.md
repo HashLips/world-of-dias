@@ -47,6 +47,37 @@ Ferries are infrequent. Most traffic is intentional: healers, students of restra
 **Joy / pressure:** arrival calm and promise ritual / few beds, many rules, infrequent ferries.  
 **Sanctuary:** bay, guest hall, Rope Tree rite. **Danger:** not monsters—belonging revoked for broken ribbon law; Elder Shelf for the unprepared climber.
 
+## Purpose
+
+Calareth arrival cove: Watch house, ribbon law, few beds—open, gentle, strict.
+
+## What Inhabitants and Travelers Do
+
+- Tie blue ribbon at Rope Tree promising no stone, soil, or story moved without assent.
+- Walk with Yara Moss through safe-passage slate before beds.
+- Sleep guest hall only after ribbon; porch bench until then.
+- Wait intentional ferries—healers, students, families without clocks.
+- Respect moss-green dories above high-tide line.
+- Approach Coral Strand lantern-fish gold at night with Watch rules.
+- Revoke belonging by breaking ribbon law—not monster fight.
+- Carry ribbons from Ribbon Landing when mainland boat arrives.
+
+## Hour Rhythm
+
+**Dawn:** Watch slate post. **Morning:** ribbon rite queue. **Midday:** few-guest calm. **Afternoon:** ferry rare windows. **Dusk:** lantern-fish glow talk. **Night:** quiet hours slate enforced.
+
+## Loop
+
+**Guest week without clocks:** same meals, rotating assent readings at Rope Tree.
+
+## Pressure
+
+Few beds versus many rules; infrequent ferries; gull thread-theft on ribbons.
+
+## Traveler Script
+
+Land Calareth manners, Rope Tree first, Yara's slate second, guest hall third. Pay assent, not velocity. Hearttide lane local boats only. Broken ribbon means leave, not fight.
+
 ## Settlement Card
 
 | | |

@@ -152,7 +152,7 @@ See [Preservation and Reunification of Dias](../world/preservation-and-reunifica
 - **Present day:** most F432 Tidehearts were born in F432, many generations deep. **Newcomers who actually cross from F380 remain rare**, and that is all older ledgers about "rare individuals" describe.
 - **Where they live:** large communities across Wabet's gathering grounds and Nauw's shared tables and Softfruit circles. They are established in Veloria's hosting and mediation trades, as guests of Choirglass craft and never its replacement, and present at Driftfall and in Sorel's relief networks.
 - **Local rule:** they live under existing authorities. The faction has elders and halls, not a government.
-- **Arrival:** how the lineages first came to F432 is argued. The Stranding is the most widely held theory and is not established (see [Frequencies and Factions of Dias](../world/frequencies-and-factions-of-dias.md)).
+- **Arrival:** Fracture-era strandings account for most major-faction ancestry. The exact mechanism and the history of particular Tideheart lineages remain disputed (see [Frequencies and Factions of Dias](../world/frequencies-and-factions-of-dias.md)).
 - **Measured vs known:** the Resonant Houses long filed F380 as a supplemental, low-confidence band. The community's own knowledge of its origin is older than the filing.
 - **Manners at the F432 Shared Table:** do not comment on a Tideheart's tide-lines, and do not ask them to "read" anyone.
 
@@ -160,7 +160,7 @@ See [Preservation and Reunification of Dias](../world/preservation-and-reunifica
 
 - Lifespan, reproduction, and whether Tidehearts can have children with other peoples: **unknown**.
 - The heritage of children with mixed-frequency parents: **undecided**.
-- How the Tideheart lineages first reached F432: **disputed**. The Stranding is the most widely held theory and is not established.
+- How particular Tideheart lineages were caught in the Stranding or joined later: **disputed**.
 - The other peoples of F380: open. Converse Heads remain of unknown status.
 
 Banded as **affect-attuned, hearttide-native people** in [`Peoples of Dias`](../world/peoples-of-dias.md). Visual guidance: warm and attentive, never saintly glow or horror-empath. Do not use Earth ethnic labels.

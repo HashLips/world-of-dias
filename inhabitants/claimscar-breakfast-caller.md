@@ -1,6 +1,7 @@
 ---
 category: inhabitant
 name: Claimscar Breakfast Caller
+origin_frequency: not_applicable
 region: Claimscar Cookfire Circle
 culture:
 related:

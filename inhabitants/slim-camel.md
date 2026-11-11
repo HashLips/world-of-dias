@@ -2,6 +2,7 @@
 category: inhabitant
 name: Slim Camel
 region: Averra Isle
+origin_frequency: unknown
 culture:
 related:
   - Averra Isle

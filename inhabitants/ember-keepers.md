@@ -1,6 +1,7 @@
 ---
 category: inhabitant
 name: Ember Keepers
+origin_frequency: not_applicable
 region: F840 (frequency realm)
 culture:
 related:

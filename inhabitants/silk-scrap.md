@@ -2,6 +2,8 @@
 category: inhabitant
 name: Silk Scrap
 region: Veloria City
+origin_frequency: F432
+profession: Roamer
 culture:
 related:
   - The Calibration Saga
@@ -14,6 +16,8 @@ related:
   - Tam Brinkoil
   - Filament Snails
   - Spectrum Frame
+  - Professions of F432
+  - Roamer
 themes:
   - child joy
   - filament play

@@ -2,6 +2,7 @@
 category: flora
 name: Cinder Nook Tar-Herb
 region: Cinder Nook
+origin_frequency: F432
 related:
   - Flora of Dias
   - Cinder Nook

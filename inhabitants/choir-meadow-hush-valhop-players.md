@@ -1,6 +1,7 @@
 ---
 category: inhabitant
 name: Choir Meadow Hush-Valhop Players
+origin_frequency: not_applicable
 region: Verdant Choir Meadows
 culture: Wabet Silence-as-Speech
 related:

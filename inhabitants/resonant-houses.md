@@ -2,6 +2,7 @@
 category: inhabitant
 name: Resonant Houses
 region: F432 (frequency realm)
+origin_frequency: not_applicable
 culture:
 related:
   - F432 (frequency realm)

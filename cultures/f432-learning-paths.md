@@ -5,6 +5,8 @@ region: F432 (frequency realm)
 related:
   - Knowledge of Dias
   - Labor Types of F432
+  - Professions of F432
+  - Profession Kits and Vendor Goods of F432
   - Ordinary Day of Dias
   - F432 Family and Household
   - Wabet Orchard-Kid Subculture
@@ -73,4 +75,4 @@ Selling “initiate secrets” to children as entertainment; punishing kids for 
 
 ## Notes
 
-Hub: [`Knowledge of Dias`](../world/knowledge-of-dias.md).
+Hub: [`Knowledge of Dias`](../world/knowledge-of-dias.md). Adult livelihood names and apprentice→licensed ladder: [Professions of F432](../world/professions-of-f432.md).

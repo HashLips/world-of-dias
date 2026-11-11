@@ -69,6 +69,37 @@ Alwen Rusk’s stewardship is felt as supply routes and quiet inspections, not s
 
 Settlement plate: Secondfire Kiln Walk Sketch. Index: F432 Settlement Walks of Dias.
 
+## Purpose
+
+Kiln town second chances: remake tools, plates, selves at Hanna Kiln—metaphor as heat, refusal as dignity.
+
+## What Inhabitants and Travelers Do
+
+- Receive first-bowl manners at approach courtyard before kiln talk.
+- Queue Hanna Kiln teaching fire—Nauw shame-cases and born-tired alike.
+- Chalk names-in-progress on slate wall; erase only with Compact witness.
+- Build Kilnway rest-sheds under Oska Ennever as Maker apprenticeship.
+- Store Hearth Laughter Week banners between seasons—no mockery of refusal during week.
+- Practice Clean-Undo joints in open-ring cairn yards.
+- Walk refusal room quietly when remaking refused—not entertainment.
+- Trade emberslope dust road news with Westfold-bound walkers.
+
+## Hour Rhythm
+
+**Dawn:** kiln kindling check. **Morning:** teaching fire queue. **Midday:** slate updates. **Afternoon:** open seams visiting crews. **Dusk:** stew and ash smell. **Night:** lower fires; watch for vent haze.
+
+## Loop
+
+**Hearth Laughter Week:** banners out; refusal stories told carefully, never as jokes.
+
+## Pressure
+
+Refusal mocked by outsiders; underprovision for raw arrivals; Maker-Keeper compact tension on kiln fuel.
+
+## Traveler Script
+
+Arrive Exile or Kilnway road, bowl first at hall or courtyard, declare teach-fire intent, pay labour or VEL per kiln board. Leave with remade tool or honest refusal documented. No instant Compact solve.
+
 ## Settlement Card
 
 | | |

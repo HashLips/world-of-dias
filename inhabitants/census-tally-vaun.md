@@ -1,6 +1,7 @@
 ---
 category: inhabitant
 name: Census Tally Vaun
+origin_frequency: unknown
 region: Dias
 culture:
 related:

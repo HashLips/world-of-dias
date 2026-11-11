@@ -2,6 +2,8 @@
 category: inhabitant
 name: Nessa Tolltalk
 region: Westfold Toll
+origin_frequency: F432
+profession: Soft Address Clerk
 culture:
 related:
   - Characters of Dias
@@ -9,6 +11,8 @@ related:
   - VEL Mark Trade Standard
   - Lira Vesk
   - Fruit Road and Toll Travel
+  - Professions of F432
+  - Soft Address Clerk
 themes:
   - bridge
   - antagonist-with-reasons

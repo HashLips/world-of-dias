@@ -2,6 +2,7 @@
 category: flora
 name: Calareth No-Move Moss
 region: Isle of Calareth
+origin_frequency: F432
 related:
   - Flora of Dias
   - Isle of Calareth

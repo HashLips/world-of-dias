@@ -2,6 +2,7 @@
 category: flora
 name: Woods Are Lost
 region: Aelwyn Canopy
+origin_frequency: unknown
 related:
   - Flora of Dias
   - Aelwyn Canopy

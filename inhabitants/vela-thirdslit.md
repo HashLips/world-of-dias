@@ -4,6 +4,7 @@ name: Vela Thirdslit
 region: Veloria City
 origin_frequency: F432
 faction: Stewards of the Living Ground
+profession: Core Operator
 culture:
 related:
   - Stewards of the Living Ground
@@ -17,6 +18,8 @@ related:
   - Graphs That Agree
   - Nonactionable
   - Vault and Break
+  - Professions of F432
+  - Core Operator
 themes:
   - operator-adjacent
   - load charts

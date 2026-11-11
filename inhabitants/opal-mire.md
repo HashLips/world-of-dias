@@ -2,6 +2,8 @@
 category: inhabitant
 name: Opal Mire
 region: Veloria City
+origin_frequency: F432
+profession: Sailor
 culture:
 related:
   - Lark Venn
@@ -10,6 +12,8 @@ related:
   - The Vitrin Saga
   - Kett Rind
   - Dain Mercer
+  - Professions of F432
+  - Sailor
 themes:
   - ground crew
   - loading

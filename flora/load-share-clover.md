@@ -2,6 +2,7 @@
 category: flora
 name: Load-Share Clover
 region: Brindle Thank-You Lean
+origin_frequency: F432
 related:
   - Brindle Thank-You Lean
   - Brindle March

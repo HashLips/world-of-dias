@@ -23,8 +23,9 @@ These stay open or constrained unless the human gives a deliberate plan:
 | **War as default weather** | Prefer wonder, manners, craft, mystery over turning Dias into a war setting |
 | **The Unweaving (F500 presence)** | Shared perception is canonical. Nature, motive and reach stay theory or rumor. Never give it dialogue, an army or a fortress. Do not make it the proven cause of the Fracture, explain Frequency Zero or the bleed source with it, or unlock the Horizon-Nulls through it |
 | **Reunification of Dias** | The shared dream of every faction. Show progress, setbacks and argument, never final success, without a deliberate plan |
-| **Faction scale vs No-Ferry** | Faction communities are large and mostly F432-born. Newcomers crossing from home bands stay rare. Faction founding (the Stranding) stays a disputed theory |
+| **Faction scale vs No-Ferry** | Faction communities are large and mostly F432-born. Fracture-era strandings broadly occurred and account for most major-faction ancestry; exact mechanisms, proportions and lineage histories stay disputed. Newcomers crossing from home bands remain rare |
 | **F500 as a faction** | F500 has no faction in F432. Do not create an F500 community or treat unknown factions as null-origin |
+| **Major and minority factions** | Six communities hold the major banners: Stewards plus five large frequency factions. Readers are a minor unbannered F610 faction. Unknown and future approved minority strandings remain possible; do not turn one into a new major banner without owner approval |
 | **Faction wars** | Factions quarrel, with no open wars. All stand against the Unweaving |
 | **Home territories** | Check [`../world/f432-faction-distribution-of-dias.md`](../world/f432-faction-distribution-of-dias.md) before placing a faction. A home territory is where a faction sets the tone, not sovereignty. Veloria holds every faction; Long Gate is unowned but shared (Witnesses at the north mouth, Keepers at the south); Westfold is unowned; Averra and Aumere stay unknown |
 

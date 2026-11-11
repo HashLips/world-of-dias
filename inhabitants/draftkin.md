@@ -45,7 +45,7 @@ Outsiders sometimes mythologize Draftkin as prophecy beings or failed forms. F96
 
 ## Daily Coexistence
 
-In F960, revision seams are as ordinary as changing a coat. Visiting F432, they prefer hosts who do not flinch when an edge refines mid-conversation. Accountability stays stable even when outline does not.
+In F960, revision seams are as ordinary as changing a coat. In F432, most Draftkin belong to the long-established, F432-born Maker community; newcomers who actually cross from F960 are rare. They prefer hosts who do not flinch when an edge refines mid-conversation. Accountability stays stable even when outline does not.
 
 ## Narrative Role
 
@@ -57,7 +57,7 @@ Draftkin embody a key Dias question: can identity remain truthful while remainin
 
 - **Where they live:** one of the largest communities in Sorel's salvage and remaking yards (Claimscar, Secondfire), large in Veloria's workshop lanes, established in Nauw's workshop districts, light in Wabet.
 - **What they are known for:** salvage, repair, frames and prototypes, clean-undo teaching, and the construction side of the work to make Dias whole.
-- **Arrival:** how the lineages first came to F432 is argued. The Stranding is the most widely held theory and is not established (see [Frequencies and Factions of Dias](../world/frequencies-and-factions-of-dias.md)).
+- **Arrival:** Fracture-era strandings account for most major-faction ancestry. The exact mechanism and the history of particular Draftkin lineages remain disputed (see [Frequencies and Factions of Dias](../world/frequencies-and-factions-of-dias.md)).
 - **Not shape-shifters:** revision seams in F432 stay slow and accountable, as above.
 
 ## Notes

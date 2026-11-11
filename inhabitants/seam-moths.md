@@ -2,6 +2,7 @@
 category: inhabitant
 name: Seam-Moths
 region: Veloria City
+origin_frequency: unknown
 related:
   - Veloria City
   - Calibration Row

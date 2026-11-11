@@ -4,6 +4,7 @@ name: Ardo Kettlebend
 region: Veloria City
 origin_frequency: F960
 faction: Makers of the Unfinished
+profession: Builder
 culture:
 related:
   - Makers of the Unfinished
@@ -16,6 +17,8 @@ related:
   - Clean-Undo Joints
   - Seekers of Coherence
   - Valorian Operators
+  - Professions of F432
+  - Builder
 themes:
   - scaffolds
   - certification

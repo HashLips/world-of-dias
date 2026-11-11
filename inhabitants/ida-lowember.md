@@ -4,6 +4,7 @@ name: Ida Lowember
 region: Veloria City
 origin_frequency: F840
 faction: Keepers of the Last Warmth
+profession: Healer
 culture:
 related:
   - Keepers of the Last Warmth
@@ -15,6 +16,8 @@ related:
   - Fair Bed Rule
   - Coalpass Night
   - Weavers of the Hearttide
+  - Professions of F432
+  - Healer
 themes:
   - nursing
   - convalescence

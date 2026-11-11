@@ -1,6 +1,7 @@
 ---
 category: inhabitant
 name: Bull Fight
+origin_frequency: unknown
 region: Brindle March
 culture:
 related:

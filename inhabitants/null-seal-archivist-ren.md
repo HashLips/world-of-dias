@@ -2,6 +2,7 @@
 category: inhabitant
 name: Null-Seal Archivist Ren
 region: F432 (frequency realm)
+origin_frequency: unknown
 culture:
 related:
   - Historical Figures of Dias

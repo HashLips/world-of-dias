@@ -2,6 +2,7 @@
 category: inhabitant
 name: Bleedweather Moths
 region: F432 (frequency realm)
+origin_frequency: unknown
 culture:
 related:
   - F432 (frequency realm)

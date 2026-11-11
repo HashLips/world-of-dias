@@ -37,6 +37,37 @@ Homes are part pier, part hull, part borrowed shore. Children learn to walk rope
 
 **Pell Rim** brokers news between raft rings without claiming captaincy—an informal post that can make or break a season’s trust.
 
+## Purpose
+
+Raft-ring bay living: gangplank gossip, seasonal sleep over water, trust brokered not captained.
+
+## What Inhabitants and Travelers Do
+
+- Walk rope before running stone—children's curriculum.
+- Moor in rings; swell markets in Bright Inshore, tea-repair in Hush Weeks.
+- Hear Pell Rim news between rings without oath to captain.
+- Sleep hull-home hybrid seasonally over water.
+- Storm check-in from raft-ring as serious as Hollowmere loft.
+- Trade unknown-faction ring hospitality by introduction.
+- Repair gangplanks as gossip toll—labour not VEL often.
+- Fish Concord finish toward Ferrylie joke culture without confusing ferries.
+
+## Hour Rhythm
+
+**Dawn:** gangplank creak news. **Bright Inshore:** market swell. **Hush Weeks:** thin tea circles. **Dusk:** moor checks. **Night:** water sleep watch.
+
+## Loop
+
+**Bright Inshore swell:** raft markets temporary, ring trust tests daily.
+
+## Pressure
+
+Storm silence from a ring; outsiders treating holiday pier; secret crossing every gangplank before dawn.
+
+## Traveler Script
+
+Leeward bay entry, ask ring introduction, walk rope manners, pay repair labour. Sleep on agreed hull. Local craft water only. Pell Rim hears; does not command.
+
 ## Settlement Card
 
 | | |

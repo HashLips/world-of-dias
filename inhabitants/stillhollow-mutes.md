@@ -2,6 +2,7 @@
 category: inhabitant
 name: Stillhollow Mutes
 region: Stillhollow
+origin_frequency: unknown
 culture:
 related:
   - Stillhollow

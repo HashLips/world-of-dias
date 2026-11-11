@@ -4,6 +4,7 @@ name: Coris Vale
 region: Isle of Calareth
 origin_frequency: F432
 faction: Weavers of the Hearttide (by adoption)
+profession: Assent Watcher
 culture: Calareth Watch
 related:
   - Stewards of the Living Ground
@@ -15,6 +16,8 @@ related:
   - Named Inhabitant Profiles of Dias
   - Loyalty 1 (Coris Vale Portrait)
   - The Warden Who Closed the Reefs
+  - Professions of F432
+  - Assent Watcher
 themes:
   - island defense
   - command presence

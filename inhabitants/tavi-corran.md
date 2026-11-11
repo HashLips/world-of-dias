@@ -3,6 +3,7 @@ category: inhabitant
 name: Tavi Corran
 region: The Stillmouth
 origin_frequency: F432
+profession: Engineer
 culture: Aumeri Unfound Ethic
 related:
   - The Island Saga
@@ -15,6 +16,8 @@ related:
   - Dorrit Vash
   - Aumeri Unfound Ethic
   - The Shot Nobody Owns
+  - Professions of F432
+  - Engineer
 themes:
   - engineer
   - dissenter

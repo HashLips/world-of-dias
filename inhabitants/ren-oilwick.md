@@ -2,6 +2,8 @@
 category: inhabitant
 name: Ren Oilwick
 region: Calibration Row
+origin_frequency: F432
+profession: Merchant
 culture:
 related:
   - The Calibration Saga
@@ -13,6 +15,8 @@ related:
   - Instrument Apology Rite
   - Veld Workshop Alcove
   - Tam Brinkoil
+  - Professions of F432
+  - Merchant
 themes:
   - lamp oil
   - Row gossip

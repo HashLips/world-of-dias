@@ -43,6 +43,37 @@ North light carries Nauw: shame and relief braided, the particular brightness of
 
 Wind takes the edge of a page if you try to finish a letter too proudly. People learn to write shorter. The thyme in the cracks smells like a kitchen that moved outdoors and refused to apologize.
 
+## Purpose
+
+Unowned exile pause alcove: rest without inn lie, assent cord witness, wind manners—not frequency door.
+
+## What Inhabitants and Travelers Do
+
+- Sit worn stone seat; keep coat on, shoulders honest.
+- Hang water skin and Long Gate Assent Cord on hook—heard not forgiven.
+- Write short letters; wind punishes proud pages.
+- Share seat without trading autobiographies.
+- Accept Concord escort sight silence as witness offer.
+- Read north light as Nauw watching; south as Hearthvale labour ahead.
+- Refuse flag, fee, or sermon stake in niche—empties place by custom.
+- Plan first bowl still unearned—body rest only.
+
+## Hour Rhythm
+
+**Day:** wind shifts north/south light story. **Dusk:** cord knots quiet. **Night:** cold continue or leave—no hostel transformation.
+
+## Loop
+
+**Assent cord exchange:** travellers leave cord meaning *I was heard* for next walker.
+
+## Pressure
+
+Political ownership attempt empties niche; performing guilt into hostel story; blisters if skipping unowned rest.
+
+## Traveler Script
+
+Exile Road pause, sit, drink from skin, knot cord if witness present. No fee. No inn. Continue south to First Bowl when body allows. Not band crossing.
+
 ## Lore
 
 The myth says a niche kept exile quiet: not gagged, quiet the way a person is quiet when they are finally not performing their reasons. The Long Gate Argument’s lore says niches were the first places both sides agreed to leave unowned, because ownership would have made rest a political prize and rest was the only thing keeping the road from becoming a hunt.

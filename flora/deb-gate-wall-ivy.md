@@ -2,6 +2,7 @@
 category: flora
 name: Deb Gate Wall-Ivy
 region: DEB Gate of Veloria
+origin_frequency: F432
 related:
   - Flora of Dias
   - DEB Gate of Veloria

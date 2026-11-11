@@ -1,6 +1,7 @@
 ---
 category: inhabitant
 name: Gray Post Wait Captains
+origin_frequency: not_applicable
 region: The Gray Post
 culture:
 related:

@@ -2,6 +2,7 @@
 category: inhabitant
 name: Valorian Operators
 region: Veloria City
+origin_frequency: not_applicable
 culture:
 related:
   - Veloria City

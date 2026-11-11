@@ -2,6 +2,7 @@
 category: flora
 name: Averra Cliff-Thyme
 region: Averra Isle
+origin_frequency: F432
 related:
   - Flora of Dias
   - Averra Isle

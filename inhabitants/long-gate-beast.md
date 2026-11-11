@@ -2,6 +2,7 @@
 category: inhabitant
 name: Long-Gate Beast
 region: Sorel
+origin_frequency: unknown
 culture:
 related:
   - Sorel

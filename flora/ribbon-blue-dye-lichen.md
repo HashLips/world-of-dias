@@ -2,6 +2,7 @@
 category: flora
 name: Ribbon-Blue Dye-Lichen
 region: Isle of Calareth
+origin_frequency: F432
 related:
   - Flora of Dias
   - Isle of Calareth

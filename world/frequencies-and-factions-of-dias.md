@@ -80,6 +80,8 @@ F432 is the stable, lived realm where most recorded stories happen. Its material
 
 F500 has **no faction** in F432. It is the shadow behind the world's oldest fear. See [The Unweaving](the-unweaving-of-f500.md).
 
+In reader-facing terms, F432 has **six bannered major communities**: the native Stewards and five large frequency factions. The **Readers of the Veil** are a seventh known community, smaller and unbannered. Unknown factions are not a closed eighth slot: they include many mostly small communities, and future canon may identify additional minority strandings or origins without changing the six major banners.
+
 ### The eight indexed frequencies
 
 | Frequency | Plane character | F432 faction | Flagship people |
@@ -106,12 +108,12 @@ A frequency's people become a faction in F432 when they have lived here long eno
 - **Craft:** each faction is known for a set of trades that grew from its frequency's nature. Every faction also has ordinary cooks, carters, parents and critics.
 - **Self-naming:** people say "I'm of the Makers" or "my mother's people are Witnesses" the way others say they're from Nauw.
 
-**How the lineages first came to F432** is a historical question that is argued rather than settled. The best-known views:
+**The Stranding** is the broad historical name for what happened to peoples caught on F432's side when the Fracture split the Prime Realm. Fracture-era strandings account for most of the major factions' ancestry. This broad event is established; its exact mechanism, proportions and lineage-by-lineage history are not.
 
-- **The Stranding (theory, the most widely held):** when the Fracture split the Prime Realm, F432 kept pieces of many peoples who ended up on its side of the split. The factions are their descendants. Many faction elders teach it, and many scholars accept it as the likeliest account.
-- **Slow arrivals (theory):** rare crossings over long ages added families one at a time.
-- **Drawn to stability (folk belief):** F432's steadiness "holds" life from other bands the way a bowl holds water.
-- **Unknown:** many communities do not know their own beginning.
+- **Uneven keeping:** the leading account says F432 kept different pieces of peoples when the Prime split. How or why it did so is unknown.
+- **Later additions:** rare crossings over long ages may have added individual families, but they do not explain the scale of the established communities.
+- **Drawn to stability (folk belief):** some say F432's steadiness "holds" life from other bands the way a bowl holds water.
+- **Lineage uncertainty:** many families and unknown factions do not know whether their own line began in the Fracture-era Stranding, a later exceptional arrival or another unrecorded event.
 
 What is **not** disputed: **crossing between planes today remains exceptional, dangerous and unreliable.** There is no ferry, no portal network and no regular traffic with the home realms (see No-Ferry ethics and [Frequency Contact and Discovery Progression of Dias](frequency-contact-and-discovery-progression-of-dias.md)). When older entries call Draftkin or Aurel-kind "rare guests", they mean newcomers who actually cross from F960 or F200. That rarity holds. The F432-born faction communities are a separate, large and long-settled fact.
 

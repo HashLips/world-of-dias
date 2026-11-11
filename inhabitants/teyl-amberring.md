@@ -4,6 +4,7 @@ name: Teyl Amberring
 region: Driftfall
 origin_frequency: F200
 faction: Seekers of Coherence
+profession: Coherence Surveyor
 culture:
 related:
   - Seekers of Coherence
@@ -16,6 +17,8 @@ related:
   - Coherence Lenses
   - Saro Halfline
   - Roads of F432
+  - Professions of F432
+  - Coherence Surveyor
 themes:
   - consulting
   - salvage testing

@@ -2,6 +2,7 @@
 category: flora
 name: Fellgrove Boundary-Oak
 region: Fellgrove
+origin_frequency: F432
 related:
   - Flora of Dias
   - Fellgrove

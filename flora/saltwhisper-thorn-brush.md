@@ -2,6 +2,7 @@
 category: flora
 name: Saltwhisper Thorn-Brush
 region: Saltwhisper Road
+origin_frequency: F432
 related:
   - Flora of Dias
   - Saltwhisper Road

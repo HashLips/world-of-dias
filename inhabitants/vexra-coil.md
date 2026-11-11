@@ -4,6 +4,7 @@ name: Vexra Coil
 region: Driftfall
 origin_frequency: F432
 faction: Makers of the Unfinished (by adoption)
+profession: Sailor
 culture:
 related:
   - Stewards of the Living Ground
@@ -12,6 +13,8 @@ related:
   - Sorel
   - Name of It (Vexra Coil Portrait)
   - The Flag That Never Docked
+  - Professions of F432
+  - Sailor
 themes:
   - rogue command
   - frontier charisma

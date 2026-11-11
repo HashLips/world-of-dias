@@ -2,6 +2,7 @@
 category: flora
 name: Drift-Song Bladderwrack
 region: Nauw Outer Rim Seas
+origin_frequency: F432
 related:
   - Flora of Dias
   - Nauw Outer Rim Seas

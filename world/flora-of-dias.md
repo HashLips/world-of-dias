@@ -36,6 +36,10 @@ related:
   - Plant Use Classes of Dias
   - Field Guide Pattern of Dias
   - Life Kinds of Dias
+  - Afterline Ledger-Moss
+  - Unnamed Room Panefern
+  - Lattice Court Sunwort
+  - Hostward Guest-Mint
 themes:
   - flora
   - orchards
@@ -60,6 +64,8 @@ time_span: ongoing
 **Field-guide deepen pass:** Entries use Look / Where / Habit / Tell / Local Use blocks (Field Guide Pattern of Dias). Else-green and omen plants stay thin-honest on soft limits—no band-ferry seeds, no Zero botany.
 
 **Companions:** Plant Use Classes of Dias (edible / medicinal / dangerous / commercial / cultural); Field Guide Pattern of Dias; Ecosystems and Habitats of Dias (biome placement).
+
+**Origin:** a plant's `origin_frequency` records established native or ancestral frequency, not the region where one specimen grows. Some F432 plants may descend from Fracture-era strandings, and some origins remain unknown. Do not infer origin from appearance, effect, faction territory, or a `region: F###` field. F500-associated anti-flora and rumor plants stay `unknown` unless ancestry is actually established.
 
 ## Core Premise
 
@@ -250,13 +256,17 @@ Locals use most plants. A minority are watched, feared, sung about, or refused. 
 | 148 | [**Peel-Sweet Herb**](../flora/peel-sweet-herb.md) | Softfruit Corner | ordinary | sniff-test / honesty signal | Keep-mood folk aid; not a realm tool |
 | 149 | [**Static Moss**](../flora/static-moss.md) | Veloria conduit glass | ordinary omen | weather tell | Bristles near residual static / seams |
 | 150 | [**Vitrin**](../flora/vitrin.md) | Wabet mix orchard | magical-leaning | unseen fruit / not a recipe | Glass rind; mix untaught; effect may stick |
+| 151 | [**Afterline Ledger-Moss**](../flora/afterline-ledger-moss.md) | Twopass Hall / Brindle desks | else-green | Witness craft / observed | F120; second-outline mats by drying marks |
+| 152 | [**Unnamed Room Panefern**](../flora/unnamed-room-panefern.md) | Unnamed Rooms | else-green | Reader timing cue | F610; fronds go brief-clear in reveal windows |
+| 153 | [**Lattice Court Sunwort**](../flora/lattice-court-sunwort.md) | Lattice Court | else-green | Seeker beauty / observed | F200; gold pane-rays, not chlorophyll brag |
+| 154 | [**Hostward Guest-Mint**](../flora/hostward-guest-mint.md) | Hostward Hall | ordinary+culture | hospitality tea / garnish | F432 Steward welcome mint |
 
 ---
 
 ## Quick picks by need
 
 ### Food & kitchen
-Market Banana, Basin Mist-Herb, Verdant Share-Apple, Quiet Well Date-Palm, Hearthvale Stew-Onion, Brineleaf, Whale-Road Kelp, Songripe Evergreen (unripe), Lumira Night-Cool Melon, Sun-Sweet Sample-Melon, Waystation Soup-Carrot, Salt-Ledger Pickle-Cabbage, Coral Strand Sea-Lettuce, Forge-Sorrel, Unclaimed Breakfast Herb.
+Market Banana, Basin Mist-Herb, Verdant Share-Apple, Quiet Well Date-Palm, Hearthvale Stew-Onion, Brineleaf, Whale-Road Kelp, Songripe Evergreen (unripe), Lumira Night-Cool Melon, Sun-Sweet Sample-Melon, Waystation Soup-Carrot, Salt-Ledger Pickle-Cabbage, Coral Strand Sea-Lettuce, Forge-Sorrel, Unclaimed Breakfast Herb, Hostward Guest-Mint.
 
 ### Medicine & comfort
 Canopy Drip-Moss, Serpent-Hour Aloe, Listening Heat Sage, Hollowmere Net-Moss, Drift-Song Bladderwrack, Ash-Hardy Moss, Calibration Corner-Mint, Cylinder Mint, Peel-Sweet Herb, Garen Scar Bloodroot (folk).
@@ -274,7 +284,7 @@ Lucky Fruit forms, Vitrin, Bleed-Sky Nightbloom, Singing Bark Willow, Leaf-Speec
 Listener Ear-Fungus, Underwood Bluecap, Stillhollow Mouth-Fern, Daughter-Vent Warmfern, Forget-Grass, Nullseed, Unraveled Pale-Weed, Vorrith Broth-Herb (rumor).
 
 ### Other-frequency else-green
-Filament-Bloom, Champagne Glass-Petal, Near-Return Moss, Moodbloom Lily, Pane-Moss, Ash-Hardy Moss, Sketchleaf, Guide-Mark Vine, Forget-Grass (rumor).
+Filament-Bloom, Champagne Glass-Petal, Near-Return Moss, Moodbloom Lily, Pane-Moss, Ash-Hardy Moss, Sketchleaf, Guide-Mark Vine, Afterline Ledger-Moss, Unnamed Room Panefern, Lattice Court Sunwort, Forget-Grass (rumor).
 
 ---
 

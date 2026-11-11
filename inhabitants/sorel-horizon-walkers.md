@@ -2,6 +2,7 @@
 category: inhabitant
 name: Sorel Horizon-Walkers
 region: Sorel
+origin_frequency: unknown
 culture:
 related:
   - Sorel

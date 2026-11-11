@@ -43,6 +43,37 @@ Salt, tar, and the soft clap of floating flags. Megaphones stay down. A person w
 
 Claimscar runners sometimes watch from the landward end without owning the pier. They are welcome as bodies and unwelcome as delegations. A delegation is a voice with a rank hiding inside it.
 
+## Purpose
+
+Scheduled rank pause: shared lines, shared tools, insults wait—work belongs to wood not megaphone.
+
+## What Inhabitants and Travelers Do
+
+- Stop captaincy shouts when hour bell runs; megaphones down.
+- Pass tools hand to hand; wet boots equal at bell.
+- Drink tea that appears without host—failure sign if someone hosts.
+- Coilin rope when yesterday's captain is today coiler.
+- Laugh off coin buyers of the hour—local custom.
+- Watch Claimscar runners as bodies only, not delegations.
+- Resume flags and obligations when bell ends—no cheer.
+- Float flags argue in wind without rank theater during hour.
+
+## Hour Rhythm
+
+**Hour start:** bell, tea, quiet. **Hour middle:** shared pulls. **Hour end:** rank returns silently.
+
+## Loop
+
+**Declared No-Captain windows:** pier calendar on parent piers post; crews negotiate schedule before fight.
+
+## Pressure
+
+Two crews needing opposite hours; delegation voices breaking tea rule; harbor routing around broken names.
+
+## Traveler Script
+
+If bell rings, rank is paused—work only. No coin purchase of hour. When bell ends, leave or accept rank return. Not lawless carnival—disciplined pause.
+
 ## Lore
 
 Comic twin of floating-flag seriousness. Myth cousins about flags that never docked hang in the telling. Keeps salvage days from becoming daily civil war.

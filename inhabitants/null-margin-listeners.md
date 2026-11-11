@@ -2,6 +2,7 @@
 category: inhabitant
 name: Null-Margin Listeners
 region: Forget-Texture Margin
+origin_frequency: unknown
 culture: Null-Distance Courtesy
 related:
   - Null-Distance Courtesy

@@ -13,6 +13,7 @@ related:
   - Map of Nauw
   - Map of Wabet
   - Map of Sorel
+  - F432 Map V3
   - F432 Map V2
   - Regional Distinction Teaching
 themes:
@@ -61,7 +62,7 @@ time_span: ongoing
 
 ## Global Lore
 
-Region files of record: Nauw, Wabet, Sorel. Charts: Map of Nauw / Wabet / Sorel and F432 Map V2. Teaching: Regional Distinction Teaching.
+Region files of record: Nauw, Wabet, Sorel. Charts: Map of Nauw / Wabet / Sorel and F432 Map V3 (current; V2 prior). Teaching: Regional Distinction Teaching.
 
 Faction home territories: [F432 Faction Distribution of Dias](f432-faction-distribution-of-dias.md) and the [F432 Faction Territories Map](../artworks/f432-faction-territories-map.md).
 

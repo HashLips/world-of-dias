@@ -3,6 +3,7 @@ category: inhabitant
 name: Tamsy Kell
 region: Driftfall
 origin_frequency: F432
+profession: Sailor
 culture: Saltjaw Mine Safety Practices
 related:
   - The Island Saga
@@ -18,6 +19,8 @@ related:
   - Saltjaw
   - Severin Ault
   - Stillmouth Blue Mist
+  - Professions of F432
+  - Sailor
 themes:
   - counter
   - the one who saw it first

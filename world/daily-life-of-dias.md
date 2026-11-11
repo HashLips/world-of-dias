@@ -18,6 +18,10 @@ related:
   - F432 Family and Household
   - F432 Learning Paths
   - Labor Types of F432
+  - Professions of F432
+  - Profession Kits and Vendor Goods of F432
+  - Resari Common Tongue of F432
+  - Resari Script Glyphs
   - Entertainment of F432
 themes:
   - daily life
@@ -48,7 +52,8 @@ Institutions and frequencies matter, but so do Lap-Cats, Softfruit ladles, rope 
 | **IV.5 hour-by-hour sheet** | [Ordinary Day of Dias](ordinary-day-of-dias.md) |
 | Family & household | [F432 Family and Household](../cultures/f432-family-and-household.md) |
 | Objects, greetings, bedtime, games | [F432 Domestic and Play](../cultures/f432-domestic-and-play.md) |
-| Learning / professions | [F432 Learning Paths](../cultures/f432-learning-paths.md); [Labor Types of F432](../cultures/labor-types-of-f432.md) |
+| Learning / professions | [F432 Learning Paths](../cultures/f432-learning-paths.md); [Labor Types of F432](../cultures/labor-types-of-f432.md); [Professions of F432](professions-of-f432.md) |
+| Common tongue | [Resari Common Tongue of F432](resari-common-tongue-of-f432.md); [Resari Script Glyphs](../symbols/resari-script-glyphs.md) |
 | Food / entertainment | [Food of Dias](food-of-dias.md); [Entertainment of F432](../cultures/entertainment-of-f432.md) |
 | Hub joy checklist | [Happiness Infrastructure Checklist](../cultures/happiness-infrastructure-checklist.md) |
 | Ordinary-day unease | [Tiny Unsettled Day Details](../cultures/tiny-unsettled-day-details.md) |

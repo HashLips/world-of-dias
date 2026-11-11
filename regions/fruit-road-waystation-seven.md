@@ -37,6 +37,37 @@ Fruit-Road Waystation Seven
 
 Dust, peel sweetness, draft-pony noise. Mother Wen–type keepers shout ethics before prices. Convoys log arrival marks; restoration chores (mended troughs, returned seed) earn longer stays. Seven is famous for catching forged “no toll” papers before they rearrange carts.
 
+## Purpose
+
+MID-west convoy shade and ethics: water, trough repair, seed return, and forged handbill comedy before carts rearrange.
+
+## What Inhabitants and Travelers Do
+
+- Log arrival marks on the board before claiming shade.
+- Shout Fruit-Road Ethics with keeper before any trade talk.
+- Mend troughs or return seed for longer Fair Bed counts.
+- Pin wishful handbills as warnings—laugh, then enforce.
+- Catch forged no-toll papers before they move ox order.
+- Share knife fruit portions, not price fights, at trough line.
+- Water beasts in posted order; no jump-queue without chalk apology.
+- Leave peel scrap for compost crew; restoration labour noted.
+
+## Hour Rhythm
+
+**Dawn:** ethics shout. **Morning:** westbound convoys. **Midday:** trough busiest. **Afternoon:** restoration crew. **Dusk:** handbill comedy hour. **Night:** reduced shade; security walk.
+
+## Loop
+
+**Wishful handbill week:** forged papers pinned public; keeper reads aloud why each fails.
+
+## Pressure
+
+Forged toll papers; convoys wanting shade without restoration labour; renumbering argument after washouts.
+
+## Traveler Script
+
+Arrive, log mark, listen to ethics shout, do restoration or accept short stay. Water beasts in order. No band ferry—local shade only. Continue east toward Open Hand or west toward Verdant.
+
 ## Lore
 
 Reciprocity made geographic. Fruit-Road Ethics gets shouted here daily. Not a ferry to other bands—just a waystation that keeps abundance from becoming raid.

@@ -4,9 +4,11 @@ name: Sera Quillmend
 region: Veloria City
 origin_frequency: F432
 faction: Stewards of the Living Ground
+profession: Softfruit Host
 culture:
 related:
   - Stewards of the Living Ground
+  - Professions of F432
   - The Calibration Saga
   - Orrin Veld
   - Softfruit Corner by the Row
@@ -18,6 +20,7 @@ related:
   - Partial Truth for the Basin
   - Widening as Gift
   - Auntie Mosscoil
+  - Softfruit Host
 themes:
   - folk data
   - Softfruit

@@ -2,6 +2,7 @@
 category: inhabitant
 name: Passage Round Way-Dogs
 region: The Passage Round
+origin_frequency: F432
 culture:
 related:
   - The Passage Round

@@ -3,6 +3,7 @@ category: inhabitant
 name: Dox Khar
 region: Calibration Row
 origin_frequency: F432
+profession: Load Tuner
 culture:
 related:
   - Calibration Row
@@ -11,6 +12,8 @@ related:
   - Resonant Houses
   - Orrin Veld
   - The Calibration Saga
+  - Professions of F432
+  - Load Tuner
 themes:
   - load calibration
   - craft refusal

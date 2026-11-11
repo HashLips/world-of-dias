@@ -2,6 +2,8 @@
 category: inhabitant
 name: Ivy Sketchwalk
 region: Averra Isle
+origin_frequency: F432
+profession: Artist
 culture:
 related:
   - Characters of Dias
@@ -10,6 +12,8 @@ related:
   - Solven Wetch
   - The Sketchy Gallery
   - Open Hand Way
+  - Professions of F432
+  - Artist
 themes:
   - bridge
   - locale color

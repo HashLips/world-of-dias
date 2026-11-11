@@ -2,6 +2,7 @@
 category: flora
 name: Flagweek Dye-Flower
 region: Flagweek Strip
+origin_frequency: F432
 related:
   - Flora of Dias
   - Flagweek Strip

@@ -2,6 +2,8 @@
 category: inhabitant
 name: Tess Softfall
 region: Aelwyn Canopy
+origin_frequency: F432
+profession: Roamer
 culture:
 related:
   - Characters of Dias
@@ -9,6 +11,8 @@ related:
   - Canopy Soft-Bears
   - Wabet Orchard-Kid Subculture
   - Wabet Softfall
+  - Professions of F432
+  - Roamer
 themes:
   - child
   - joyful anchor

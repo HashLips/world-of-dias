@@ -4,6 +4,7 @@ name: Havren Pike
 region: DEB Gate of Veloria
 origin_frequency: F432
 faction: Stewards of the Living Ground
+profession: Gate Steward
 culture:
 related:
   - Stewards of the Living Ground
@@ -11,6 +12,8 @@ related:
   - Veloria City
   - Without Shade (Havren Pike Portrait)
   - The Ring Blades of the Gate Knight
+  - Professions of F432
+  - Gate Steward
 themes:
   - gate defense
   - martial discipline

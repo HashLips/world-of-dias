@@ -2,6 +2,7 @@
 category: flora
 name: Isle Patience Snailweed
 region: Elder Shelf
+origin_frequency: F432
 related:
   - Flora of Dias
   - Elder Shelf

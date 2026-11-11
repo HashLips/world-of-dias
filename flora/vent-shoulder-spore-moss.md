@@ -2,6 +2,7 @@
 category: flora
 name: Vent-Shoulder Spore-Moss
 region: Sprout Vent
+origin_frequency: F432
 related:
   - Flora of Dias
   - Sprout Vent

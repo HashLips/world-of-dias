@@ -2,6 +2,7 @@
 category: flora
 name: Choir-Frog Reed
 region: Verdant Reach
+origin_frequency: F432
 related:
   - Flora of Dias
   - Verdant Reach

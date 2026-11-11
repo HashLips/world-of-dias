@@ -17,6 +17,10 @@ related:
   - Basin Yard-Chickens
   - Canopy Soft-Bears
   - Hearthvale Ember-Cats
+  - Brindle Copy-Ravens
+  - Claimscar Seam-Foxes
+  - Hearthvale Banked-Hares
+  - Lowvoice Consent-Finches
   - Banner Moths
   - Gilding Bees
   - Ribbon Gulls
@@ -50,6 +54,8 @@ time_span: ongoing
 
 **Life kind:** this hub is the **ordinary animal** shelf of Life Kinds of Dias. Peoples are not filed here. Ambiguous sky/gallery life is not forced into pet taxonomy.
 
+**Origin:** an animal's `origin_frequency` records established species ancestry, not its present habitat. Many ordinary animals may be native to F432, while some were stranded from other frequencies and some remain unknown. Never infer origin from resemblance, name, or where the animal is currently found.
+
 ## Core Premise
 
 A child in Veloria should have a normal animal life: Lap-Cats on sills, Ringroad Dogs on circuits, Grin-Pigs under stalls, Spring-Swallows when the Fields wake. Wonder can be gentle. Most animals here are loveable before they are dangerous.
@@ -80,6 +86,10 @@ A child in Veloria should have a normal animal life: Lap-Cats on sills, Ringroad
 | [Promise Doves](../inhabitants/promise-doves.md) | Hallow Bay | Ribbon-adjacent calm |
 | [Hollowmere Latch-Otters](../inhabitants/hollowmere-latch-otters.md) | Hollowmere | Playful dock chaos |
 | [Hallow Bay Skiff-Otters](../inhabitants/hallow-bay-skiff-otters.md) | Hallow Bay | Knot negotiators |
+| [Brindle Copy-Ravens](../inhabitants/brindle-copy-ravens.md) | Brindle / Twopass | Witness desk attention birds (F432) |
+| [Claimscar Seam-Foxes](../inhabitants/claimscar-seam-foxes.md) | Claimscar / Seamyards | Maker yard foxes (F960 ancestry) |
+| [Hearthvale Banked-Hares](../inhabitants/hearthvale-banked-hares.md) | Hearthvale | Keeper hearth hares (F840 ancestry) |
+| [Lowvoice Consent-Finches](../inhabitants/lowvoice-consent-finches.md) | Lowvoice House | Weaver consent birds (F380 ancestry) |
 | [Andrew and Russell](../inhabitants/andrew-and-russell.md) | (pair lore) | Human–animal bond exemplar |
 
 ---

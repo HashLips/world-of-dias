@@ -2,6 +2,7 @@
 category: inhabitant
 name: Sketchshade Cats
 region: The Sketchy Gallery
+origin_frequency: unknown
 culture:
 related:
   - The Sketchy Gallery

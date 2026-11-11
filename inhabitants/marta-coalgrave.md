@@ -4,6 +4,7 @@ name: Marta Coalgrave
 region: Verdant Reach
 origin_frequency: F840
 faction: Keepers of the Last Warmth
+profession: Rest Hall Keeper
 culture:
 related:
   - Keepers of the Last Warmth
@@ -17,6 +18,8 @@ related:
   - Fair Bed Rule
   - Stewards of the Living Ground
   - Roads of F432
+  - Professions of F432
+  - Rest Hall Keeper
 themes:
   - lodge-keeping
   - relay

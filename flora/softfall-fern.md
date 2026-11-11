@@ -2,6 +2,7 @@
 category: flora
 name: Softfall Fern
 region: Aelwyn Canopy
+origin_frequency: F432
 related:
   - Flora of Dias
   - Aelwyn Canopy

@@ -2,6 +2,7 @@
 category: inhabitant
 name: The Exhibition Resident
 region: The Sketchy Gallery
+origin_frequency: unknown
 culture:
 related:
   - The Sketchy Gallery

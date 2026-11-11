@@ -2,6 +2,7 @@
 category: inhabitant
 name: Brief-Truth Stags
 region: F610 (frequency realm)
+origin_frequency: unknown
 culture:
 related:
   - F610 (frequency realm)

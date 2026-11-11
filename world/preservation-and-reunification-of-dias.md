@@ -33,6 +33,8 @@ related:
   - Wabet
   - Claimscar Yard
   - Hearthvale
+  - Professions of F432
+  - Profession Kits and Vendor Goods of F432
 themes:
   - shared dream
   - preservation
@@ -116,4 +118,4 @@ Nobody knows. Witnesses and Keepers imagine a restoration of the Prime Realm. Ma
 
 ## Notes
 
-The dream is shared, the outcome is unknown, and nothing in this entry solves the Fracture, explains Frequency Zero or opens travel. Stories may show progress, setbacks and arguments, never final success, without explicit approval. Ground rules: [Frequencies and Factions of Dias](frequencies-and-factions-of-dias.md).
+The dream is shared, the outcome is unknown, and nothing in this entry solves the Fracture, explains Frequency Zero or opens travel. Stories may show progress, setbacks and arguments, never final success, without explicit approval. Livelihoods that feed Survive vs Whole work: [Professions of F432](professions-of-f432.md) (Band C for research/construction manners). Ground rules: [Frequencies and Factions of Dias](frequencies-and-factions-of-dias.md).

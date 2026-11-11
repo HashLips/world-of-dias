@@ -3,6 +3,7 @@ category: inhabitant
 name: Tomas Share
 region: Open Hand Way
 origin_frequency: F432
+profession: Fruit Road Restorer
 culture:
 related:
   - Open Hand Way
@@ -11,6 +12,8 @@ related:
   - Lucky Fruit sharing-knife
   - The Perfect Fruit That Split a Convoy
   - Verdant Reach
+  - Professions of F432
+  - Fruit Road Restorer
 themes:
   - convoy stewardship
   - reciprocity

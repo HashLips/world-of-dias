@@ -3,6 +3,7 @@ category: inhabitant
 name: Keth Dunewalk
 region: Quiet Well
 origin_frequency: F432
+profession: Assent Watcher
 culture:
 related:
   - Quiet Well
@@ -11,6 +12,8 @@ related:
   - Saltwhisper Road
   - Lumira Silence Law
   - The Map That Must Stay Wrong
+  - Professions of F432
+  - Assent Watcher
 themes:
   - false maps
   - oasis protection

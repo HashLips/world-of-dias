@@ -46,6 +46,37 @@ Witness masons such as [Tobin Twicewell](../inhabitants/tobin-twicewell.md) walk
 
 Every fifth stone has a shelter roof and a water butt, and these are the road's real waystations. The rest are just stones, and people sit on them.
 
+## Purpose
+
+Audit the Ledger Road aloud: copy lines, compare at next stone, chalk honest drift marks for Witness masons.
+
+## What Inhabitants and Travelers Do
+
+- Copy each stone's cut line into book or slip at every good day's walk.
+- Compare at the next stone; chalk when toll or ford facts drift.
+- Sit on non-shelter stones for lunch without pretending shelter.
+- Use every fifth stone's roof and water butt for real waystation rest.
+- Watch Tobin Twicewell's season walk for recut schedules.
+- Teach Rhymekin children letters here—road songs count twice.
+- Leave false marks only if you want Marchbound silence punishment.
+- Never break a stone; strike-through history, do not erase.
+
+## Hour Rhythm
+
+**Dawn:** dew on shelf chalk. **Morning:** Veloria-bound copies. **Midday:** shelter stones busiest. **Afternoon:** Long Gate-bound compares. **Dusk:** sit-on-stone camps. **Night:** travel by moon; fewer copies.
+
+## Loop
+
+**Season mason walk:** Tobin reads marks, recuts lines, strikes old text below new.
+
+## Pressure
+
+Toll changes faster than cutters; false mark punishment versus honest traveller confusion.
+
+## Traveler Script
+
+Walk stone to stone, copy line, compare, chalk drift honestly. Rest at fifth stones. No toll negotiate at stone—record only. Deliver marks to Twopass copies later, not here.
+
 ## Lore
 
 Rhymekin children learn their letters at the Copy Stones, and road songs count them with a second line that arrives twice. A Copy Stone with many marks is checked within the season. Leaving a false mark is one of the few things on the Ledger Road that the Marchbound Wardens punish without discussion.

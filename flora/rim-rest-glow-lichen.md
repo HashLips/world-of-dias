@@ -2,6 +2,7 @@
 category: flora
 name: Rim-Rest Glow-Lichen
 region: Rim-Rest
+origin_frequency: F432
 related:
   - Flora of Dias
   - Rim-Rest

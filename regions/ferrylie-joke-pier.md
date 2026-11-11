@@ -46,6 +46,37 @@ Salt air, cheerful ink, a dock that looks ready for a crossing it will never pro
 
 The pier sits far from Calibration Row oil and close to travelers who still hope Veloria hides a band door. It is not inside F432 craft geography; it is coastal comedy that Row science borrows. Rent under the jokes keeps Ell talking. When someone pays serious again, Ell jokes harder—a local tell that longing season has returned.
 
+## Purpose
+
+Soft-limit stage pier: fake band tickets, no-ferry mark ethics—comedy warning, not crossing.
+
+## What Inhabitants and Travelers Do
+
+- Buy fake band ferry tickets from Captain Ell Ferrylie; read strike-through mark.
+- Pocket stubs as souvenir; understand same boards under feet.
+- Hear jokes harder when paying serious—longing season tell.
+- Cite pier when Calibration apprentices ask for doors—Orrin Veld custom.
+- Browse cheerful ink shack; no real frequency transit sold.
+- Watch tourists learn no-subway lesson without House memo.
+- Pair visit with Frederick longing memory as serious twin—not solved here.
+- Use ordinary pier life when saga not in town.
+
+## Hour Rhythm
+
+**Morning:** tourist stubs. **Midday:** apprentice citations. **Afternoon:** serious buyers get harder jokes. **Dusk:** salt air sales taper.
+
+## Loop
+
+**Longing season weeks:** Ell's markup on fine print; more no-ferry disclaimers posted.
+
+## Pressure
+
+Crossing-hungry seekers hearing threat in laugh; rent keeping bit alive versus cruel tease debate.
+
+## Traveler Script
+
+Find pier, buy ticket knowing joke, read disclaimer aloud if asked. No boat leaves bands. Keep stub; do not attempt real ferry. Calibration Row consult separate.
+
 ## Lore
 
 The pier made the **Ferry Ticket to Nowhere** myth flesh without needing Houses to write a memo. Publish culture later borrows the boat-strike mark for spectrum papers: understanding is not a ticket. Frederick Lumens’s longing is the serious twin of Ell’s bit; Orrin’s “too costly to cross” consultation is the Row twin. Softfruit vendors approve because noticing is not passage.

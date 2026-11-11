@@ -4,9 +4,11 @@ name: Joss Merrow
 region: Veloria City
 origin_frequency: F432
 faction: Stewards of the Living Ground
+profession: Softfruit Host
 culture:
 related:
   - Stewards of the Living Ground
+  - Professions of F432
   - Farstock
   - Veloria City
   - Velorian Basin
@@ -20,6 +22,7 @@ related:
   - The Door One Street Off
   - What Pim Would Not Sell
   - Color That Was Not Theirs
+  - Softfruit Host
 themes:
   - wanting ease
   - loyalty

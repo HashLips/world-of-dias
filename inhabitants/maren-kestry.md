@@ -3,6 +3,7 @@ category: inhabitant
 name: Maren Kestry
 region: Driftfall
 origin_frequency: F432
+profession: Warmth Teacher
 culture: Letter-Keepers of Sallow Strand
 related:
   - The Island Saga
@@ -25,6 +26,8 @@ related:
   - Low Bell Cove
   - The Low Bell Answer
   - Westfold Toll
+  - Professions of F432
+  - Warmth Teacher
 themes:
   - bell-keeper
   - grief into inquiry

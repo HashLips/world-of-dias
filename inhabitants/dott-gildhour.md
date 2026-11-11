@@ -1,6 +1,8 @@
 ---
 category: inhabitant
 name: Dott Gildhour
+origin_frequency: F432
+profession: Softfruit Host
 region: Veloria City
 culture:
 related:
@@ -13,6 +15,8 @@ related:
   - Jori Sweepgate
   - Visitor Queue Ledge
   - Visitor Wrong-Tick Unease
+  - Professions of F432
+  - Softfruit Host
 themes:
   - visitor interface
   - gilding hour

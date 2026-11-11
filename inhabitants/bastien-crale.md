@@ -3,6 +3,7 @@ category: inhabitant
 name: Bastien Crale
 region: Driftfall
 origin_frequency: F432
+profession: Miner
 culture: Saltjaw Mine Safety Practices
 related:
   - The Island Saga
@@ -17,6 +18,8 @@ related:
   - The Patient Lead
   - Severin Ault
   - Freebands of Sorel
+  - Professions of F432
+  - Miner
 themes:
   - mine master
   - debt to the dead

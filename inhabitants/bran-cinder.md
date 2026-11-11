@@ -3,11 +3,14 @@ category: inhabitant
 name: Bran Cinder
 region: Cinder Nook
 origin_frequency: F432
+profession: Warmth Teacher
 culture:
 related:
   - Cinder Nook
   - Nauw Outer Rim Seas
   - Singing Fishermen
+  - Professions of F432
+  - Warmth Teacher
 themes:
   - smoke reading
   - winter craft

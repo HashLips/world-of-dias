@@ -42,6 +42,37 @@ Flagweek Strip is the underdocumented middle ground where Hearthvale’s restora
 
 The strip is farms, lean inns, and painted poles. **Mir Weekly**, a mayor who refuses permanent sides, posts each week’s flag with a public meal that tastes the same regardless of cloth. The Three Opinions sometimes pass through as traveling argument, leaving slogans like weather.
 
+## Purpose
+
+Allegiance weather survival: flags rotate, breakfast must not become weapon—comic dread, real knives.
+
+## What Inhabitants and Travelers Do
+
+- Attend Mir Weekly's flag raising plus identical-taste public meal.
+- Eat breakfast regardless of cloth color—Flagweek Breakfast Rule.
+- Paint pole for week's allegiance; remove last without erasing history chalk.
+- Host Three Opinions slogans as weather, not permanent graffiti.
+- Sleep lean inns; pay VEL without asking which flag wins beds.
+- Farm between Hearthvale ethics and Driftfall grit without choosing forever.
+- Carry Frederick/Perrin saga toll memories through without starting wars.
+- Trade westfold marks gossip at strip inns—almost-enough stories.
+
+## Hour Rhythm
+
+**Dawn:** breakfast before flag. **Morning:** pole paint. **Midday:** farm return. **Afternoon:** opinion travelers. **Dusk:** meal again if mid-week swap. **Night:** inn arguments low voice.
+
+## Loop
+
+**Weekly flag turn:** new cloth, same recipe, mayor minutes posted.
+
+## Pressure
+
+Breakfast as weapon temptation; permanent side recruiters; Frederick labor memory at inns.
+
+## Traveler Script
+
+Stop strip, eat breakfast first, watch flag post, pay inn honestly. Do not weaponize meal. Turncloth road continues east or west—no faction owns strip.
+
 ## Lore
 
 Flagweek Breakfast Rule: allegiance may rotate; the morning table must not become a weapon. Break that, and the strip remembers longer than any flag.

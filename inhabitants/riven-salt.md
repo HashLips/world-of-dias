@@ -3,6 +3,7 @@ category: inhabitant
 name: Riven Salt
 region: That Forest
 origin_frequency: F432
+profession: Salvage Claimwright
 culture:
 related:
   - That Forest
@@ -11,6 +12,8 @@ related:
   - Blue Litter Bottling Ban
   - The Bottle That Cleared Itself
   - Pot Signal Lane
+  - Professions of F432
+  - Salvage Claimwright
 themes:
   - extraction
   - forbidden profit

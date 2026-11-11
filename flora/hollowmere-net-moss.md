@@ -2,6 +2,7 @@
 category: flora
 name: Hollowmere Net-Moss
 region: Hollowmere
+origin_frequency: F432
 related:
   - Flora of Dias
   - Plant Use Classes of Dias

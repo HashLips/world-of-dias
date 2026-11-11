@@ -3,6 +3,7 @@ category: inhabitant
 name: Lira Pot
 region: Pot Signal Lane
 origin_frequency: F432
+profession: Pot Signal Keeper
 culture:
 related:
   - Pot Signal Lane
@@ -10,6 +11,8 @@ related:
   - Veloria City
   - Veloria Street Flower Pot
   - Twelve Flowers
+  - Professions of F432
+  - Pot Signal Keeper
 themes:
   - flower codes
   - favor economy

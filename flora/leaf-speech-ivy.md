@@ -2,6 +2,7 @@
 category: flora
 name: Leaf-Speech Ivy
 region: Aelwyn Canopy
+origin_frequency: unknown
 related:
   - Flora of Dias
   - Aelwyn Canopy

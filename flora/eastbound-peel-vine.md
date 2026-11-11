@@ -2,6 +2,7 @@
 category: flora
 name: Eastbound Peel-Vine
 region: Eastbound Fruit Road
+origin_frequency: F432
 related:
   - Flora of Dias
   - Eastbound Fruit Road

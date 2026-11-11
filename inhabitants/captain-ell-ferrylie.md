@@ -4,6 +4,7 @@ name: Captain Ell Ferrylie
 region: Nauw
 origin_frequency: F432
 faction: Stewards of the Living Ground
+profession: Comedian
 culture:
 related:
   - Stewards of the Living Ground
@@ -17,6 +18,8 @@ related:
   - The Orchard Man Who Wanted a Door
   - Frederick Lumens
   - Laugh that Sells Stubs
+  - Professions of F432
+  - Comedian
 themes:
   - soft limit comedy
   - no subway

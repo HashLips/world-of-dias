@@ -37,6 +37,37 @@ Warm mineral water from basin aquifers; cedar benches; chalk notices for quiet h
 
 Smell: soap-citrus and wet stone. Sound: low talk, ladle clink, one stubborn singer every other evening.
 
+## Purpose
+
+Wash road grit, cool Pot Signal fights, and gossip softly without Softfruit table formality.
+
+## What Inhabitants and Travelers Do
+
+- Pay fair-week overflow fee when chalk says so; ordinary days by custom share.
+- Read quiet-hour notices before shouting steam greetings.
+- Share outer-ring labourer benches with third-ring clerks on neutral tiles.
+- Splash children in shallow court under steward watch.
+- Cool arguments brought from Pot Signal on purpose—wet stone diplomacy.
+- Sing only every other evening; Choirglass dims reflections on kind nights.
+- Mend calluses beside channels; not a clinic, just hot water honesty.
+- Leave politics outside if choosing politics-free steam.
+
+## Hour Rhythm
+
+**Dawn:** channel refill. **Morning:** labourer wash before yards. **Midday:** clerk lunch steam. **Afternoon:** fair-week overflow. **Dusk:** singer nights (alternating). **Night:** quiet hours enforced.
+
+## Loop
+
+**Fair-week overflow:** extra attendants, fee board, shortened singer nights.
+
+## Pressure
+
+Overcrowd versus quiet-hour elders; political steam leaks despite custom.
+
+## Traveler Script
+
+Enter second ring baths, pay if board requires, wash, talk softly or not at all. No ledger copies here—gossip only. Pair with Softfruit after, not before soup at Hostward.
+
 ## Lore
 
 A Veloria week without Ringwash feels unfinished to locals. Arguments started in Pot Signal Lane are sometimes cooled here on purpose.

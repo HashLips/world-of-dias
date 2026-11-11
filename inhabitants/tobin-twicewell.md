@@ -4,6 +4,7 @@ name: Tobin Twicewell
 region: Brindle March
 origin_frequency: F120
 faction: Witnesses of Recurrence
+profession: Builder
 culture:
 related:
   - Witnesses of Recurrence
@@ -16,6 +17,8 @@ related:
   - Open-Book Posts
   - Brindle March Line-Oxen
   - Roads of F432
+  - Professions of F432
+  - Builder
 themes:
   - masonry
   - records

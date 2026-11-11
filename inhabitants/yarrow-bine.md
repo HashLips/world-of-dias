@@ -4,6 +4,7 @@ name: Yarrow Bine
 region: Wabet
 origin_frequency: F432
 faction: Stewards of the Living Ground
+profession: Farmer
 culture:
 related:
   - Stewards of the Living Ground
@@ -14,6 +15,8 @@ related:
   - The Late Bruise
   - Eastbound Fruit Road
   - Cloth on the Lent Stake
+  - Professions of F432
+  - Farmer
 themes:
   - lend
   - grass

@@ -2,6 +2,7 @@
 category: flora
 name: Giftbroth Garden Mix
 region: Stillhollow
+origin_frequency: F432
 related:
   - Flora of Dias
   - Stillhollow

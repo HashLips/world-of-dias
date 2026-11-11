@@ -3,6 +3,7 @@ category: inhabitant
 nature: creature
 name: Stilt-Horn Stack
 region: Driftfall
+origin_frequency: unknown
 culture:
 related:
   - Driftfall

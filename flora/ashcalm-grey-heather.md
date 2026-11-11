@@ -2,6 +2,7 @@
 category: flora
 name: Ashcalm Grey-Heather
 region: Ashcalm Rise
+origin_frequency: F432
 related:
   - Flora of Dias
   - Ashcalm Rise

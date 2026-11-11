@@ -4,6 +4,7 @@ name: Hollin Graye
 region: Veloria City
 origin_frequency: F120
 faction: Witnesses of Recurrence
+profession: Copy Checker
 culture:
 related:
   - Witnesses of Recurrence
@@ -16,6 +17,8 @@ related:
   - The Day of Two Readings
   - Twopass Ledgers
   - Readers of the Veil
+  - Professions of F432
+  - Copy Checker
 themes:
   - public record
   - archive access

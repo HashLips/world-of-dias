@@ -2,6 +2,7 @@
 category: inhabitant
 name: Long Gate Niche Watcher
 region: Long Gate Rest Niche
+origin_frequency: F432
 culture:
 related:
   - Long Gate Rest Niche

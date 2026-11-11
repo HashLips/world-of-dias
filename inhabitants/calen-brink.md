@@ -3,6 +3,7 @@ category: inhabitant
 name: Calen Brink
 region: Brindle March
 origin_frequency: F432
+profession: Echo Reader
 culture:
 related:
   - Brindle March
@@ -59,6 +60,8 @@ related:
   - The Lumen Saga
   - Frederick Lumens
   - The Gift He Would Not Take
+  - Professions of F432
+  - Echo Reader
 themes:
   - echo-reading
   - belonging

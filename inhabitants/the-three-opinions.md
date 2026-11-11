@@ -2,6 +2,7 @@
 category: inhabitant
 name: The Three Opinions
 region: Sorel
+origin_frequency: unknown
 culture:
 related:
   - Sorel

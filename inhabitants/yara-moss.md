@@ -3,6 +3,7 @@ category: inhabitant
 name: Yara Moss
 region: Hallow Bay
 origin_frequency: F432
+profession: Assent Watcher
 culture: Calareth Watch
 related:
   - Hallow Bay
@@ -12,6 +13,8 @@ related:
   - The Rope Tree
   - Calareth No-Moved-Stone Rule
   - Named Inhabitant Profiles of Dias
+  - Professions of F432
+  - Assent Watcher
 themes:
   - junior watch
   - ribbon enforcement

@@ -2,6 +2,7 @@
 category: inhabitant
 name: Refrain Walkers
 region: F120 (frequency realm)
+origin_frequency: not_applicable
 culture:
 related:
   - F120 (frequency realm)

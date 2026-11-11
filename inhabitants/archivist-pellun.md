@@ -4,6 +4,7 @@ name: Archivist Pellun
 region: Veloria City
 origin_frequency: F432
 faction: Stewards of the Living Ground
+profession: Soft Address Clerk
 culture:
 related:
   - Stewards of the Living Ground
@@ -16,6 +17,8 @@ related:
   - Graphs That Agree
   - Nonactionable
   - Partial Truth for the Basin
+  - Professions of F432
+  - Soft Address Clerk
 themes:
   - filing
   - comedy antagonist

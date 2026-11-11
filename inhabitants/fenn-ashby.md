@@ -4,6 +4,7 @@ name: Fenn Ashby
 region: Hearthvale
 origin_frequency: F840
 faction: Keepers of the Last Warmth
+profession: Warmth Teacher
 culture:
 related:
   - Keepers of the Last Warmth
@@ -17,6 +18,8 @@ related:
   - Exile Mutual Table
   - Green Lintels
   - Roads of F432
+  - Professions of F432
+  - Warmth Teacher
 themes:
   - shelter
   - arrival

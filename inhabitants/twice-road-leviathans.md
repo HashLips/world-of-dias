@@ -2,6 +2,7 @@
 category: inhabitant
 name: Twice-Road Leviathans
 region: F120 (frequency realm)
+origin_frequency: unknown
 culture:
 related:
   - F120 (frequency realm)

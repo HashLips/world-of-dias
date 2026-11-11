@@ -4,6 +4,7 @@ name: Atlas Map Levels of Dias
 related:
   - Geographical Hierarchy of Dias
   - Objective and Unreliable Maps of Dias
+  - F432 Map V3
   - F432 Map V2
   - Map of Nauw
   - Map of Wabet
@@ -40,7 +41,7 @@ time_span: ongoing
 
 | Level | Shows | Canon anchors |
 | --- | --- | --- |
-| **Realm** | One frequency layer’s major bodies (for F432: Wabet west, Nauw north-east, Sorel south) | F432 Map V2; other band Map V2 family |
+| **Realm** | One frequency layer’s major bodies (for F432: Wabet west, Nauw north-east, Sorel south) | F432 Map V3 (current); other band Map V2 family |
 | **Regional** | One major region’s basins, marches, coasts, named landforms | Map of Nauw; Map of Wabet; Map of Sorel |
 | **Settlement** | Walkable corners, gates, halls, approaches | Veloria Ring Walk Sketch; Hollowmere Cove Walk Sketch; Tubehold Dam Walk Sketch; Secondfire Kiln Walk Sketch; Poster of Veloria City |
 
@@ -56,7 +57,7 @@ time_span: ongoing
 
 | Claim in prose | Map / registry check |
 | --- | --- |
-| Wabet west, Nauw north-east, Sorel south | F432 Map V2 + registry region polygons |
+| Wabet west, Nauw north-east, Sorel south | F432 Map V3 + registry region polygons |
 | Veloria in Velorian Basin (NW Nauw) | Pin ~58,24 inside Nauw polygon |
 | Hollowmere on Outer Rim | Under Nauw Outer Rim Seas; north rim pins |
 | Tubehold in Glasswater | Glasswater Fields east Nauw |

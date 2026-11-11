@@ -2,6 +2,7 @@
 category: inhabitant
 name: Dimming Leeches
 region: F200 (frequency realm)
+origin_frequency: unknown
 culture:
 related:
   - F200 (frequency realm)

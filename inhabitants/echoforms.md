@@ -1,6 +1,7 @@
 ---
 category: inhabitant
 name: Echoforms
+origin_frequency: not_applicable
 region: Dias
 culture:
 related:

@@ -4,6 +4,7 @@ name: Hanne Corlew
 region: Eastbound Fruit Road
 origin_frequency: F432
 faction: Stewards of the Living Ground
+profession: Fruit Road Restorer
 culture:
 related:
   - Stewards of the Living Ground
@@ -18,6 +19,8 @@ related:
   - F432 span and travel distances
   - Road Courtesy of F432
   - Roads of F432
+  - Professions of F432
+  - Fruit Road Restorer
 themes:
   - convoy work
   - road ethics

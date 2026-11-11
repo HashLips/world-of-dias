@@ -2,6 +2,7 @@
 category: flora
 name: Canopy Soft-Bear Berry
 region: Aelwyn Canopy
+origin_frequency: F432
 related:
   - Flora of Dias
   - Plant Use Classes of Dias

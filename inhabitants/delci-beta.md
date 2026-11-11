@@ -3,6 +3,7 @@ category: inhabitant
 name: Delci Beta
 region: Driftfall
 origin_frequency: F432
+profession: Roamer
 culture:
 related:
   - Driftfall
@@ -22,6 +23,8 @@ related:
   - Dream Land
   - Storm at the Mountain
   - Figure Mountain
+  - Professions of F432
+  - Roamer
 themes:
   - inward life
   - daily ritual

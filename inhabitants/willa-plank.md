@@ -2,6 +2,8 @@
 category: inhabitant
 name: Willa Plank
 region: Wabet
+origin_frequency: F432
+profession: Boat Builder
 culture:
 related:
   - The Stillwood Skiff
@@ -11,6 +13,8 @@ related:
   - Orrow House
   - Transport of Dias
   - Sky Drifters
+  - Professions of F432
+  - Boat Builder
 themes:
   - keeper
   - unexplained lift

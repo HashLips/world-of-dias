@@ -2,6 +2,7 @@
 category: flora
 name: Dune-Approach Glasswort
 region: Wabet Quiet Well Approach
+origin_frequency: F432
 related:
   - Wabet Quiet Well Approach
   - Quiet Well

@@ -2,6 +2,7 @@
 category: flora
 name: White Lily
 region: Pot-Signal Array Court
+origin_frequency: F432
 related:
   - Flora of Dias
   - Pot-Signal Array Court

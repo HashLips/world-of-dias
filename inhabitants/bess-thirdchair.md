@@ -1,6 +1,9 @@
 ---
 category: inhabitant
 name: Bess Thirdchair
+origin_frequency: F432
+faction: Stewards of the Living Ground
+profession: Living Ground Keeper
 region: Verdant Reach
 culture:
 related:
@@ -8,6 +11,8 @@ related:
   - Verdant Reach
   - Verdant Third-Chair Moss
   - Wabet
+  - Professions of F432
+  - Living Ground Keeper
 themes:
   - elder
   - joyful anchor

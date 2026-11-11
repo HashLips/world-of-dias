@@ -4,6 +4,7 @@ name: Sefa Brightwater
 region: Songripe Isles
 origin_frequency: F380
 faction: Weavers of the Hearttide
+profession: Route Singer
 culture:
 related:
   - Weavers of the Hearttide
@@ -16,6 +17,8 @@ related:
   - The Turning Enclaves of Songripe
   - Unknown Factions of F432
   - Roads of F432
+  - Professions of F432
+  - Route Singer
 themes:
   - boat song
   - sea lane

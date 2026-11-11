@@ -2,6 +2,7 @@
 category: flora
 name: Averra Inkcap Mushroom
 region: Averra damp studios
+origin_frequency: F432
 related:
   - Flora of Dias
   - Averra damp studios

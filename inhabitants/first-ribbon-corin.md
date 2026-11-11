@@ -1,6 +1,7 @@
 ---
 category: inhabitant
 name: First Ribbon Corin
+origin_frequency: disputed
 region: Isle of Calareth
 culture:
 related:

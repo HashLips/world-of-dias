@@ -4,6 +4,7 @@ name: F432 Faction Distribution of Dias
 origin_frequency: not_applicable
 related:
   - F432 Faction Territories Map
+  - F432 Map Catalog of Dias
   - Frequencies and Factions of Dias
   - F432 (frequency realm)
   - F432 Major Regions of Dias

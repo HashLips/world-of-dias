@@ -2,6 +2,7 @@
 category: flora
 name: Hearth-Laughter Bean
 region: Hearthvale
+origin_frequency: F432
 related:
   - Flora of Dias
   - Hearthvale

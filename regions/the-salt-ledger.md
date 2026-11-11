@@ -42,6 +42,37 @@ The pub does not rush anyone. Regulars call this the point: you can sit for an h
 
 A corner table near the rear wall is quietly understood as **Solven Wetch**'s when he is in town—covered in cuttings, small lino blocks, and the faint smell of ink.
 
+## Purpose
+
+Unlit Way endstop talk-room: salt grit floor, neutral benches, stories kept without being written down—pub not court.
+
+## What Inhabitants and Travelers Do
+
+- Sit one cup an hour without hurry questions—hospitality point.
+- Watch door, lane, repeating faces—witness overlap without picking sides.
+- Share beach wind hair stories; market runners collapse at back benches.
+- Leave Solven Wetch's rear table when ink smell means working.
+- Record happenings in talk, not bar salt ledger book when present.
+- Walk from eastern beaches short inland; continue to Mountain Good Trade climb.
+- Listen Frederick/Hearthvale strangers seeking unwritten story room.
+- Pay keeper rotation by longest-present regular—not fixed boss.
+
+## Hour Rhythm
+
+**Afternoon:** bottle-glass gold light. **Evening:** sharp talk. **Late night:** overlapping witnesses thin.
+
+## Loop
+
+**Workday week handed back:** Solven Wetch story peak—cited Ledger myth.
+
+## Pressure
+
+Stories mistaken for official record; crew side-picking in neutral room; bottle-gold afternoons hiding knives at sharp evening.
+
+## Traveler Script
+
+Enter repainted sign door, sit, buy one cup minimum kindness, talk or listen. No crew hall oath. Unlit Way terminus vibe—walk mountain or piers after. Keeper seat rotates.
+
 ## Lore
 
 Driftfall crews treat the Ledger as neutral ground: not a court, not a crew hall, but a room where overlapping witnesses can overlap without picking a side. The name is older than the current building; people say it referred first to a literal salt ledger book kept at the bar, then to the habit of **recording what happened** in talk rather than ink.

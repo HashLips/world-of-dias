@@ -1,6 +1,7 @@
 ---
 category: inhabitant
 name: Foundation Revisers
+origin_frequency: not_applicable
 region: Ghost Quarter Foundation Court
 culture: Persistence Naming Custom
 related:

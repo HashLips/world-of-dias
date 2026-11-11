@@ -49,9 +49,9 @@ This record does not yet specify governments, rites, or true population counts; 
 
 Outsiders sometimes mythologize the Aurel-kind as **saints of frequency**; others as **alien harmonics** that only mimic personhood. Neither claim is established.
 
-## Daily Coexistence (when visiting F432)
+## Daily Coexistence in F432
 
-Rare guests more often than settlers. Shared Table etiquette: ask their name before their frequency. Do not touch a corona without invitation; brightness shifts are speech.
+Most Aurel-kind encountered in F432 belong to its long-established, F432-born community. Aurel-kind who newly cross from F200 are rare guests. Shared Table etiquette applies to both: ask their name before their frequency. Do not touch a corona without invitation; brightness shifts are speech.
 
 ## Narrative Role
 
@@ -64,7 +64,7 @@ Aurel-kind function as a **lived proof** that Dias supports **ecologies of light
 - **Where they live:** large and concentrated in Veloria near the core, the Valorian Operators' districts and Calibration Row. They are established in Nauw's instrument trades and few in Wabet and Sorel.
 - **What they are known for:** calibration, measurement, resonance instruments, and the research and resonance side of the work to make Dias whole.
 - **In F432 they need light:** dim seasons are hard on them. F432-born Aurel-kind are often slightly dimmer than visitors from the Meridian.
-- **Arrival:** how the lineages first came to F432 is argued. The Stranding is the most widely held theory and is not established (see [Frequencies and Factions of Dias](../world/frequencies-and-factions-of-dias.md)).
+- **Arrival:** Fracture-era strandings account for most major-faction ancestry. The exact mechanism and the history of particular Aurel-kind lineages remain disputed (see [Frequencies and Factions of Dias](../world/frequencies-and-factions-of-dias.md)).
 - The note above that records do not yet specify "governments, rites, or true population counts" still holds for F200. In F432, the faction has elders and halls, not a government, and no census.
 
 ## Notes

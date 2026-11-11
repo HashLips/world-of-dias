@@ -2,6 +2,7 @@
 category: flora
 name: Sketchy Gallery Dustfern
 region: The Sketchy Gallery
+origin_frequency: F432
 related:
   - Flora of Dias
   - The Sketchy Gallery

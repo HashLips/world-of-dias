@@ -2,6 +2,7 @@
 category: flora
 name: Vorrith Broth-Herb
 region: Stillhollow
+origin_frequency: F432
 related:
   - Flora of Dias
   - Stillhollow

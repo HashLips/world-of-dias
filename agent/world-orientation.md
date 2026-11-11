@@ -23,6 +23,8 @@ Deepen via [`../CORE-PILLARS.md`](../CORE-PILLARS.md) and [`../world/dias.md`](.
 
 ## Hub regions (F432 stage)
 
+Full traveler-hub index (purpose + links): [`../world/traveler-hubs-of-f432.md`](../world/traveler-hubs-of-f432.md). Map-drawing catalog (coords + factions): [`../world/f432-map-catalog-of-dias.md`](../world/f432-map-catalog-of-dias.md). Plan: [`hub-introduction-plan.md`](hub-introduction-plan.md).
+
 Open the region file first, then follow its `related:` links.
 
 | Hub | Entry file | Texture |

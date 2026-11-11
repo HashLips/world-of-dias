@@ -2,6 +2,7 @@
 category: flora
 name: Raining Flowers
 region: Aelwyn Canopy
+origin_frequency: F432
 culture:
 related:
   - Aelwyn Canopy

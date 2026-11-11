@@ -4,6 +4,7 @@ name: Zephan Quell
 region: The Sketchy Gallery
 origin_frequency: F432
 faction: Stewards of the Living Ground
+profession: Gallery Manager
 culture:
 related:
   - Stewards of the Living Ground
@@ -11,6 +12,8 @@ related:
   - Veloria City
   - Fight or Flight (Zephan Quell Portrait)
   - The Curator and the Bull
+  - Professions of F432
+  - Gallery Manager
 themes:
   - cultural magnetism
   - artistic spectacle

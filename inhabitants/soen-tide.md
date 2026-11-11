@@ -3,6 +3,7 @@ category: inhabitant
 name: Soen Tide
 region: Songripe Isles
 origin_frequency: F432
+profession: Tide Guide
 culture:
 related:
   - Songripe Isles
@@ -10,6 +11,8 @@ related:
   - The Isles Where Fruit Will Not Ripen
   - Tide Song Custodianship
   - Meet My Bird
+  - Professions of F432
+  - Tide Guide
 themes:
   - song calendar
   - west-islet custodianship

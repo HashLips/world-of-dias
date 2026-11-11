@@ -2,6 +2,8 @@
 category: inhabitant
 name: Toma Reed
 region: Wabet
+origin_frequency: F432
+profession: Boat Builder
 culture:
 related:
   - The Reedpol
@@ -9,6 +11,8 @@ related:
   - Eastbound Fruit Road
   - Wabet
   - Transport of Dias
+  - Professions of F432
+  - Boat Builder
 themes:
   - pole boat
   - river

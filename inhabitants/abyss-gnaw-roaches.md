@@ -2,6 +2,7 @@
 category: inhabitant
 name: Abyss Gnaw-Roaches
 region: F500 (frequency realm)
+origin_frequency: unknown
 culture:
 related:
   - F500 (frequency realm)

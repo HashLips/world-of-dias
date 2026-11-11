@@ -2,6 +2,7 @@
 category: inhabitant
 name: Sky Drifters
 region: Veloria City
+origin_frequency: unknown
 culture:
 related:
   - Veloria City

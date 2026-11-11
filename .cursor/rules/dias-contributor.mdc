@@ -13,5 +13,6 @@ Before creating or editing lore in this repository:
 4. Orient with [`agent/world-orientation.md`](agent/world-orientation.md) and [`agent/stage-readiness.md`](agent/stage-readiness.md) before inventing hubs or arcs.
 5. Set **`time_era`** and **`time_span`** on every lore entry ([`agent/timeline-metadata.md`](agent/timeline-metadata.md); canon [`world/timeline-metadata-of-dias.md`](world/timeline-metadata-of-dias.md)).
 6. Run the **faction check** in [`AGENTS.md`](AGENTS.md) for every new entry: faction (origin, adoption, none, unknown or shared), region factions, leader, road, conflicts, F500 as rumour, and links.
+7. For **named people**, also set `profession:` from [`world/professions-of-f432.md`](world/professions-of-f432.md) (or `Roamer` if they have no settled trade). Add a new profession entry to the map before inventing a tag. Never put `profession:` on creatures, flora or places.
 
 Lore stays in category folders only. Agent ops stay under `agent/`. Keep `GUIDED-PATH.md` steps 1–5 stable.

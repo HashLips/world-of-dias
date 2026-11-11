@@ -2,6 +2,7 @@
 category: inhabitant
 name: Kiln Yard Valhop Players
 region: Kiln Laughter Yard
+origin_frequency: F432
 culture: Hearthvale Second-Beginning Craft
 related:
   - Kiln Laughter Yard

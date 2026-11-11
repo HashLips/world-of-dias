@@ -4,6 +4,7 @@ name: Sael Corvin
 region: Averra Isle
 origin_frequency: F432
 faction: Stewards of the Living Ground
+profession: Veil Scribe
 culture:
 related:
   - Stewards of the Living Ground
@@ -11,6 +12,8 @@ related:
   - Golden Teer (Sael Corvin Portrait)
   - Quiet Cloister
   - The Golden Tears of Averra
+  - Professions of F432
+  - Veil Scribe
 themes:
   - hidden curation
   - memory fracture

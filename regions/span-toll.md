@@ -47,6 +47,37 @@ A working span with chalk tallies, shade stalls, and a hill lookout. *Bull on th
 | **Pressure beat** | False stamp; refused rest; stillness mid-payment |
 | **Culture** | [Fruit Road and Toll Travel](../cultures/fruit-road-and-toll-travel.md) |
 
+## Purpose
+
+Make March toll law visible: payment speech, documented rest, and fruit-rank pressure without shrugs.
+
+## What Inhabitants and Travelers Do
+
+- Pay VEL, posted labour, or documented rest—never informal shrug-through.
+- Copy chalk tallies beside bridge before disputing.
+- Take shade-stall tea after fair chalk clears.
+- Present fruit-rank papers when Basin-bound convoys merge.
+- Stand still when *Bull on the Hill* patience joke turns serious—marshal eyes.
+- Refuse false VEL stamps; report to Bren Holloway paperwork trail.
+- Rest reciprocally when ledger demands—not only coin.
+- Compare convoy loads with Witness manners before crossing.
+
+## Hour Rhythm
+
+**Dawn:** tally reset. **Morning:** orchard convoys west. **Midday:** Basin carts east. **Afternoon:** stamp disputes. **Dusk:** shade-stall gossip. **Night:** sparse crossing; stillness checks.
+
+## Loop
+
+**Fair-week crush:** extra shade stalls, doubled chalk, Bull-on-Hill lookout rotation.
+
+## Pressure
+
+False stamps; convoys refusing reciprocal rest; stillness rolling up mid-payment.
+
+## Traveler Script
+
+Approach span, read chalk, declare pay mode, wait if told. Rest documentation required when chosen. No band dodge. Leave with tally copy in hand.
+
 ## Lore
 
 Span Toll makes March law visible. Saga scenes can turn on a delayed crate, a false VEL stamp, or a convoy that refuses reciprocal rest.

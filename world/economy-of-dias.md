@@ -18,6 +18,9 @@ related:
   - Laws Trade and Regional Economies of Dias
   - Markets of Dias
   - Goods Markets and Distribution of Dias
+  - VEL Price Anchors of Dias
+  - Professions of F432
+  - Profession Kits and Vendor Goods of F432
 themes:
   - economy
   - trade
@@ -50,8 +53,11 @@ Full entries below—indexes alone are not enough.
 | **IV.7 regional law/trade sheet** | [Laws Trade and Regional Economies of Dias](laws-trade-and-regional-economies-of-dias.md) |
 | **V.7 merchant loop sheet** | [Goods Markets and Distribution of Dias](goods-markets-and-distribution-of-dias.md) |
 | Shared coin rules | [VEL Mark Trade Standard](../cultures/vel-mark-trade-standard.md) |
+| Everyday price feel | [VEL Price Anchors of Dias](vel-price-anchors-of-dias.md) |
 | How tenders pluralize | [F432 Plural Tender Economies](../cultures/f432-plural-tender-economies.md) |
 | Jobs & work textures | [Labor Types of F432](../cultures/labor-types-of-f432.md) |
+| Named professions (Survive / Preserve / Whole / Delight) | [Professions of F432](professions-of-f432.md) |
+| Vendor kits & tool prices | [Profession Kits and Vendor Goods of F432](profession-kits-and-vendor-goods-of-f432.md) |
 | Kind vs crooked markets | [Kindness Markets and Black Markets](../cultures/kindness-markets-and-black-markets.md) |
 | Fruit as apex trade | [Fruit Trade Economy](../cultures/fruit-trade-economy.md) |
 | Salvage / claims / yards | [Salvage and Claim Economy](../cultures/salvage-and-claim-economy.md) |

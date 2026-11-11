@@ -1,6 +1,7 @@
 ---
 category: inhabitant
 name: Giants
+origin_frequency: unknown
 region: The Bloomline Estuary
 culture:
 related:

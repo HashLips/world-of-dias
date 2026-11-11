@@ -2,6 +2,7 @@
 category: flora
 name: Driftfall Pier-Weed
 region: Driftfall
+origin_frequency: F432
 related:
   - Flora of Dias
   - Driftfall

@@ -1,6 +1,8 @@
 ---
 category: inhabitant
 name: Ansel Hip
+origin_frequency: F432
+profession: Engineer
 region: Veloria City
 culture:
 related:
@@ -9,6 +11,8 @@ related:
   - The Peel and Bell
   - Veloria City
   - Transport of Dias
+  - Professions of F432
+  - Engineer
 themes:
   - maker-driver
   - odd craft

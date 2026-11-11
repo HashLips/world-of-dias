@@ -2,6 +2,7 @@
 category: inhabitant
 name: Sheep Just Follow
 region: Brindle March
+origin_frequency: unknown
 culture:
 related:
   - Brindle March

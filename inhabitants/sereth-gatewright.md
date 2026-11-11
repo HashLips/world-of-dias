@@ -2,6 +2,8 @@
 category: inhabitant
 name: Sereth Gatewright
 region: Veloria City
+origin_frequency: F432
+faction: Stewards of the Living Ground
 culture:
 related:
   - Historical Figures of Dias

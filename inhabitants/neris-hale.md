@@ -4,6 +4,7 @@ name: Neris Hale
 region: Green Garden Border Lanes
 origin_frequency: F432
 faction: Stewards of the Living Ground
+profession: Living Ground Keeper
 culture:
 related:
   - Stewards of the Living Ground
@@ -11,6 +12,8 @@ related:
   - Brindle March
   - Timer Never Rest (Neris Hale Portrait)
   - The Warden of the Unwasted Hour
+  - Professions of F432
+  - Living Ground Keeper
 themes:
   - precision
   - ritual timing

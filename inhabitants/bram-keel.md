@@ -1,6 +1,8 @@
 ---
 category: inhabitant
 name: Bram Keel
+origin_frequency: F432
+profession: Rest Hall Keeper
 region: Veloria City
 culture:
 related:
@@ -14,6 +16,8 @@ related:
   - Sky-Salt
   - The Vitrin Saga
   - Lark Venn
+  - Professions of F432
+  - Rest Hall Keeper
 themes:
   - bartender
   - witness

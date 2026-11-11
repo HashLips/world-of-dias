@@ -38,6 +38,37 @@ Timber that has been repaired more times than named. Skiffs nose between larger 
 
 Smell: tar, fish, wet rope. Sound: hammers, arguments that resolve into shared pulls. Beauty: sunset on water that forgives nothing and still feeds everyone who works it.
 
+## Purpose
+
+Salvage tide working piers: floating flags, shared pulls, Maker majority social—lived machine not boardwalk.
+
+## What Inhabitants and Travelers Do
+
+- Hold floating-flag service only while risk is yours—mid-pull abandon insult.
+- Join hammers on hull join; arguments end in shared pulls or you leave queue.
+- Teach children knots before letters at pier edge.
+- Walk inland to Salt Ledger after dock; Claimscar farther for yard law.
+- Observe No-Captain Hour when bell declares—no captaincy theater.
+- Sort salvage crates to Claimscar versus shore honest lanes.
+- Moor skiffs between larger hulls per pier number paint fights.
+- Gossip Vexra Coil politics without expecting single captain verdict.
+
+## Hour Rhythm
+
+**Dawn:** tide check. **Morning:** salvage inbound. **Midday:** hammer peak. **Afternoon:** flag arguments. **Dusk:** sunset beauty shift. **Night:** No-Captain windows posted.
+
+## Loop
+
+**Salvage tide days:** extra floating flags, all crews same pull until high water mark.
+
+## Pressure
+
+Pier number paint disputes; Freeband name disagreements; salvage claim overlap with Claimscar.
+
+## Traveler Script
+
+Enter piers, declare skill not rank, join pull or coil rope. Pay in share or crew cut—ask dominant flag. Hour pier rules override captain shouts when bell runs. Local boats only.
+
 ## Lore
 
 Authority floats (floating-flag rule). Rescue manners from Outer Rim cousins visit in story. Not a tourist boardwalk—a lived machine for arriving, leaving, and refusing to sink.

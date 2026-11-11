@@ -2,6 +2,7 @@
 category: flora
 name: Mir Weekly Newsleaf
 region: Flagweek Strip
+origin_frequency: unknown
 related:
   - Flora of Dias
   - Flagweek Strip

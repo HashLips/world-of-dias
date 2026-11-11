@@ -2,6 +2,7 @@
 category: inhabitant
 name: Brindle Still-Stags
 region: Brindle March
+origin_frequency: unknown
 culture:
 related:
   - Brindle March

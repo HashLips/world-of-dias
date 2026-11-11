@@ -4,6 +4,7 @@ name: Aster Dulmarch
 region: Long Gate
 origin_frequency: F120
 faction: Witnesses of Recurrence
+profession: Gate Steward
 culture:
 related:
   - Witnesses of Recurrence
@@ -16,6 +17,8 @@ related:
   - Exile Mutual Table
   - Unknown Factions of F432
   - Roads of F432
+  - Professions of F432
+  - Gate Steward
 themes:
   - toll books
   - exile

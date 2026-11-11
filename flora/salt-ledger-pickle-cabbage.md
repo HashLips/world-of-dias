@@ -2,6 +2,7 @@
 category: flora
 name: Salt-Ledger Pickle-Cabbage
 region: The Salt Ledger
+origin_frequency: F432
 related:
   - Flora of Dias
   - The Salt Ledger

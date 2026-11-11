@@ -2,6 +2,7 @@
 category: inhabitant
 name: Outer Rim Deep-Keels
 region: Nauw Outer Rim Seas
+origin_frequency: unknown
 culture:
 related:
   - Nauw Outer Rim Seas

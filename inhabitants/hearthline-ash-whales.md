@@ -2,6 +2,7 @@
 category: inhabitant
 name: Hearthline Ash-Whales
 region: The Ashen Hearthline
+origin_frequency: unknown
 culture:
 related:
   - The Ashen Hearthline

@@ -3,6 +3,7 @@ category: inhabitant
 name: Brann Oake
 region: Driftfall
 origin_frequency: F432
+profession: Miner
 culture: Saltjaw Mine Safety Practices
 related:
   - The Island Saga
@@ -15,6 +16,8 @@ related:
   - Saltjaw
   - Saltjaw Mine
   - The Strike
+  - Professions of F432
+  - Miner
 themes:
   - survivor
   - grief held in the hands

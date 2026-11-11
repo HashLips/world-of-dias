@@ -3,6 +3,7 @@ category: inhabitant
 name: Odile Brask
 region: Wabet
 origin_frequency: F432
+profession: Treaty Scribe
 culture: Letter-Keepers of Sallow Strand
 related:
   - The Island Saga
@@ -17,6 +18,8 @@ related:
   - Severin Ault
   - Lumira Silence Law
   - Silent Dune Keep
+  - Professions of F432
+  - Treaty Scribe
 themes:
   - keeper
   - the person it's for comes to it

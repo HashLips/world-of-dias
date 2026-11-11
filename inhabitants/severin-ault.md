@@ -3,6 +3,7 @@ category: inhabitant
 name: Severin Ault
 region: Nauw
 origin_frequency: F432
+profession: Fracture Archivist
 culture: Resonant Houses Institution Card
 related:
   - The Island Saga
@@ -20,6 +21,8 @@ related:
   - Veloria City
   - Sallow Strand
   - Eastbound Fruit Road
+  - Professions of F432
+  - Fracture Archivist
 themes:
   - envoy
   - legitimacy over force

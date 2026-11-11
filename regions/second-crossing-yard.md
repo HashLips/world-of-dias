@@ -37,6 +37,37 @@ Second Crossing Yard
 
 Compact chalk on one post, Freeband cloth on the other, grit underfoot. Crowds gather for arguments and sometimes stay for rhythm. A blue cloth rose appears after good nights. Not Claimscar’s painted claims; not Flagweek’s weekly cloth—just a yard that can harden or breathe.
 
+## Purpose
+
+Turncloth contested rest: dance, argument, rose omen—yard breathes or hardens without yard law.
+
+## What Inhabitants and Travelers Do
+
+- Read Compact chalk versus Freeband cloth before pitching tent.
+- Stay for argument circles; sometimes rhythm replaces sneer—Rose saga custom.
+- Leave blue cloth rose after good nights; debate trophy versus vow.
+- Watch masks at edge without making them the show.
+- Park Turncloth carts off rose ground.
+- Trade pennant weather gossip toward Flagweek east.
+- Refuse Claimscar claim paints here—wrong yard law.
+- Sleep tarp edge when truce light shows breathe mode.
+
+## Hour Rhythm
+
+**Dawn:** chalk refresh. **Morning:** cart quiet. **Midday:** argument peak. **Afternoon:** dance spill. **Dusk:** rose decisions. **Night:** harden or disperse by crowd mood.
+
+## Loop
+
+**Rose nights:** Despise Dancer lore anchors; lean-after-sneer custom.
+
+## Pressure
+
+Rose left as vow or stolen as trophy; yard hardening into fight; unknown masks interpreting.
+
+## Traveler Script
+
+Enter Turncloth, read both posts, choose camp side honestly. Join argument or rhythm, not both violently. No claim paint. Rose etiquette is local—ask before touching.
+
 ## Lore
 
 Embodied joy geography. Despise Dancer lore anchors here. Masks may watch from the edge without becoming the show.

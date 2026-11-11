@@ -2,6 +2,7 @@
 category: inhabitant
 name: Tollwright Ansa
 region: Brindle March
+origin_frequency: F432
 culture:
 related:
   - Historical Figures of Dias

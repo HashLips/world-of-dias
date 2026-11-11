@@ -2,6 +2,7 @@
 category: flora
 name: Static Moss
 region: Veloria City
+origin_frequency: unknown
 related:
   - Veloria City
   - Calibration Row

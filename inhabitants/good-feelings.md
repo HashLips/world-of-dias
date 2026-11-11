@@ -1,6 +1,7 @@
 ---
 category: inhabitant
 name: Good Feelings
+origin_frequency: unknown
 region: Nauw Outer Rim Seas
 culture:
 related:

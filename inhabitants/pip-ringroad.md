@@ -2,6 +2,8 @@
 category: inhabitant
 name: Pip Ringroad
 region: Veloria City
+origin_frequency: F432
+profession: Roamer
 culture:
 related:
   - Characters of Dias
@@ -10,6 +12,8 @@ related:
   - Veloria Lap-Cats
   - Harold
   - Daily Life of Dias
+  - Professions of F432
+  - Roamer
 themes:
   - child
   - joyful anchor

@@ -2,6 +2,7 @@
 category: flora
 name: Listener-Ear Fungus
 region: That Forest
+origin_frequency: unknown
 related:
   - Flora of Dias
   - That Forest

@@ -3,6 +3,7 @@ category: inhabitant
 name: Dren Holk
 region: Driftfall
 origin_frequency: F432
+profession: Sailor
 culture:
 related:
   - Driftfall
@@ -13,6 +14,8 @@ related:
   - Stolen Blue
   - Night Hands
   - The Salt Ledger
+  - Professions of F432
+  - Sailor
 themes:
   - crew hierarchy
   - theft

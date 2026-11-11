@@ -2,6 +2,7 @@
 category: flora
 name: Ringroad Ditch-Daisy
 region: Veloria City
+origin_frequency: F432
 related:
   - Flora of Dias
   - Veloria City

@@ -1,6 +1,7 @@
 ---
 category: inhabitant
 name: Birds Flying High
+origin_frequency: unknown
 region: Aelwyn Canopy
 culture:
 related:

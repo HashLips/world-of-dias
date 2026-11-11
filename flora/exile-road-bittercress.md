@@ -2,6 +2,7 @@
 category: flora
 name: Exile-Road Bittercress
 region: Sorel
+origin_frequency: F432
 related:
   - Flora of Dias
   - Sorel

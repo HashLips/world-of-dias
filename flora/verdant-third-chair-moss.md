@@ -2,6 +2,7 @@
 category: flora
 name: Verdant Third-Chair Moss
 region: Verdant Reach
+origin_frequency: F432
 related:
   - Flora of Dias
   - Verdant Reach

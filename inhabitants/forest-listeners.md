@@ -2,6 +2,7 @@
 category: inhabitant
 name: Forest Listeners
 region: That Forest
+origin_frequency: unknown
 culture:
 related:
   - That Forest

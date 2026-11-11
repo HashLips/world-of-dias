@@ -4,6 +4,7 @@ name: Mir Weekly
 region: Flagweek Strip
 origin_frequency: F432
 faction: Stewards of the Living Ground
+profession: Living Ground Keeper
 culture:
 related:
   - Stewards of the Living Ground
@@ -13,6 +14,8 @@ related:
   - Hearthvale
   - Driftfall
   - The Three Opinions
+  - Professions of F432
+  - Living Ground Keeper
 themes:
   - rotating allegiance
   - breakfast continuity

@@ -6,10 +6,12 @@ related:
   - F432 (frequency realm)
   - F432 Faction Distribution of Dias
   - F432 Faction Territories Map
+  - F432 Map Catalog of Dias
   - Frequencies and Factions of Dias
   - F432 span and travel distances
   - Transport of Dias
   - F432 Journey Routes of Dias
+  - Traveler Hubs of F432
   - Eastbound Fruit Road
   - Saltwhisper Road
   - Long Gate

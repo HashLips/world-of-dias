@@ -2,6 +2,7 @@
 category: flora
 name: Waystation Soup-Carrot
 region: Open Hand Way
+origin_frequency: F432
 related:
   - Flora of Dias
   - Open Hand Way

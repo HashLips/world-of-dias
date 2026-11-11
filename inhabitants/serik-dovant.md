@@ -4,6 +4,7 @@ name: Serik Dovant
 region: Nauw
 origin_frequency: F432
 faction: Stewards of the Living Ground
+profession: Living Ground Keeper
 culture: Nauw Concord
 related:
   - Stewards of the Living Ground
@@ -15,6 +16,8 @@ related:
   - Green 1 (Serik Dovant Portrait)
   - The Steward at the Crossing Tables
   - Brindle Compensation Chit
+  - Professions of F432
+  - Living Ground Keeper
 themes:
   - civic balance
   - route stewardship

@@ -2,6 +2,7 @@
 category: flora
 name: Promise Dove Nest-Straw
 region: Hallow Bay
+origin_frequency: F432
 related:
   - Flora of Dias
   - Hallow Bay

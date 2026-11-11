@@ -46,6 +46,37 @@ A long, low hall of pale stone with seven doors, one for each of the seven nativ
 
 The hall's ordinary work is unglamorous. Clerks help newcomers read the ring notices. Kharad masons keep the floors level. Choirglass greeters, such as [Ilse Brane](../inhabitants/ilse-brane.md), talk down travellers who arrive angry from a bad road. At night the benches become beds for anyone the Gate let in too late to find a room.
 
+## Purpose
+
+Orient every road into Veloria: one honest meal, lodging board truth, and faction porches without interrogation first.
+
+## What Inhabitants and Travelers Do
+
+- Queue soup once before business questions; seven doors stay open with no reserved peoples' door.
+- Read ring notices on the wall; clerks help decode stamps and toll speech.
+- Sign or decline the optional arrivals book at the desk.
+- Pin work requests, find faction hall directions, exchange road gossip with Choirglass greeters.
+- Bench-sleep when the Gate closes rings after last fair hour.
+- Carry Steward soup bowls back to companions still outside DEB.
+- Mend worn pack straps at the side table for a chalk labour mark.
+- Watch equal-height faction banners before choosing a porch.
+
+## Hour Rhythm
+
+**Dawn:** soup kettle, notice repost. **Morning:** arrival crush from Fruit and Ledger roads. **Midday:** quieter reads at the desk. **Afternoon:** angry-road cool-downs peak. **Dusk:** bench-turning to beds. **Night:** floor sweep, one door watch.
+
+## Loop
+
+**Gate-fair week:** extra soup kettles, triple notice wall, voluntary arrivals book pushed but never required.
+
+## Pressure
+
+Faction clerks dislike optional filing; arrival crush strains bed count honesty. Soup-first versus record-first—method pride, not war.
+
+## Traveler Script
+
+Enter any open door, eat once, then desk for lodging board and work pins. Pay bench sleep in VEL or road labour chalk. No band shortcuts through the hall; Core Way starts at the Gate beside you.
+
 ## Lore
 
 Veloria people say "you are not lost until Hostward has fed you". The Stewards' critics point out that Hostward also files: the desk keeps an arrivals book, and some factions dislike being written down before they have unpacked. The hall's answer is the Stewards' oldest compromise: the soup comes first, and the book is optional.

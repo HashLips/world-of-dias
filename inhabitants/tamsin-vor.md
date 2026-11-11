@@ -4,6 +4,7 @@ name: Tamsin Vor
 region: Velorian Basin
 origin_frequency: F432
 faction: Stewards of the Living Ground
+profession: Merchant
 culture:
 related:
   - Stewards of the Living Ground
@@ -28,6 +29,8 @@ related:
   - Familiar Face
   - Underground Thrum
   - The Harmonic Saga — Movement Two
+  - Professions of F432
+  - Merchant
 themes:
   - free-spirited leadership
   - social connective tissue

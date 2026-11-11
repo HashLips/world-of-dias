@@ -4,6 +4,7 @@ name: Wenna of the Way
 region: Driftfall
 origin_frequency: unknown
 faction: unknown
+profession: Rest Hall Keeper
 culture: The Lanternless of the Unlit Way
 related:
   - Unknown Factions of F432
@@ -15,6 +16,8 @@ related:
   - Bare Posts
   - Claimscar Yard
   - Roads of F432
+  - Professions of F432
+  - Rest Hall Keeper
 themes:
   - water-keeping
   - unfiled lives

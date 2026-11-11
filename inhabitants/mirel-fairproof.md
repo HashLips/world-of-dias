@@ -3,6 +3,7 @@ category: inhabitant
 name: Mirel Fairproof
 region: Veloria City
 origin_frequency: F432
+profession: Artist
 culture: F432 Domestic and Play
 related:
   - Lineborn
@@ -34,6 +35,8 @@ related:
   - F432 Domestic and Play
   - One Circle for the Bear
   - Balo Pouch
+  - Professions of F432
+  - Artist
 themes:
   - board-maker
   - block-cutting

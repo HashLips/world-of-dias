@@ -2,6 +2,7 @@
 category: inhabitant
 name: Spur Rest Keepers
 region: Kindle Spur Rest Nook
+origin_frequency: not_applicable
 culture: Rest-Viability Hospitality
 related:
   - Rest-Viability Hospitality

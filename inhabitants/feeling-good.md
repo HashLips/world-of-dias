@@ -1,6 +1,7 @@
 ---
 category: inhabitant
 name: Feeling Good
+origin_frequency: unknown
 region: Nauw Outer Rim Seas
 culture:
 related:

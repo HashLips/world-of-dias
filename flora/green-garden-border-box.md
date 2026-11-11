@@ -2,6 +2,7 @@
 category: flora
 name: Green Garden Border-Box
 region: Green Garden Border Lanes
+origin_frequency: F432
 related:
   - Flora of Dias
   - Green Garden Border Lanes

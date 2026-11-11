@@ -2,6 +2,7 @@
 category: flora
 name: Carrow Mask-Willow
 region: Hearthvale
+origin_frequency: F432
 related:
   - Flora of Dias
   - Hearthvale

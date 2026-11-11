@@ -11,6 +11,11 @@ related:
   - Basin Market Pamphlet
   - Everyday Resonant Tech
   - Pot Signal Customs
+  - Professions of F432
+  - Profession Kits and Vendor Goods of F432
+  - VEL Price Anchors of Dias
+  - Resari Common Tongue of F432
+  - Resari Script Glyphs
 themes:
   - markets
   - trade
@@ -43,6 +48,7 @@ A stall is culture. Price, keep-marks, and gossip pots are speech. Full entries 
 | Sales weather / wishful paper | [Basin Market Pamphlet](../artifacts/basin-market-pamphlet.md); [Wishful Fruit-Road Handbill](../artifacts/wishful-fruit-road-handbill.md) |
 | Keep / share tools | [Softfruit Keep-Mark Cord](../artifacts/softfruit-keep-mark-cord.md); [Lucky Fruit sharing-knife](../artifacts/lucky-fruit-sharing-knife.md); [Wired Bloom Markers](../artifacts/wired-bloom-markers.md) |
 | Fairness teaching | [Nineteen-Nineteen Fairness Cards](../artifacts/nineteen-nineteen-fairness-cards.md); [Softfruit Field Interview](../cultures/softfruit-field-interview.md) |
+| Profession stall kits / prices | [Profession Kits and Vendor Goods of F432](profession-kits-and-vendor-goods-of-f432.md); [Professions of F432](professions-of-f432.md) |
 
 ---
 

@@ -2,12 +2,16 @@
 category: inhabitant
 name: Lumen of Softfruit
 region: Veloria City
+origin_frequency: F432
+profession: Softfruit Host
 culture:
 related:
   - Historical Figures of Dias
   - Softfruit Table Hall
   - F432 Shared Table
   - Nauw Fruit Reverence
+  - Professions of F432
+  - Softfruit Host
 themes:
   - historical figure
   - joy

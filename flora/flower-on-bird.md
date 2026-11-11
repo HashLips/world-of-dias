@@ -2,6 +2,7 @@
 category: flora
 name: Flower on Bird
 region: Aelwyn Canopy
+origin_frequency: F432
 related:
   - Flora of Dias
   - Aelwyn Canopy

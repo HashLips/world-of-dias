@@ -67,6 +67,12 @@ time_span: ongoing
 4. **Honesty test:** If witnesses disagree and Softfruit refuses a neat label, file **ambiguous**—keep `status` honest (`rumor` / `unknown` / `legendary`).  
 5. **Do not casually blur peoples into monsters.** Strange body ≠ prey class.
 
+### Origin is separate from life kind
+
+Every plant, animal, creature or people may carry `origin_frequency`, but the field records **established ancestral or native frequency**, not where an individual was seen and not which faction lives nearby. A species observed in F120 is not automatically F120-origin. Use a known band only when the entry establishes it; otherwise use `unknown` or `disputed`. F500 imagery and habitat never prove F500 ancestry.
+
+Factions apply to people living as communities in F432. Animals, creatures and plants may share a frequency origin with faction peoples, but they do not belong to those factions.
+
 ### Worked examples
 
 | Being | Kind | Why |

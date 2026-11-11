@@ -2,6 +2,7 @@
 category: flora
 name: Claimscar Cookfire Peppersage
 region: Claimscar Cookfire Circle
+origin_frequency: F432
 related:
   - Claimscar Cookfire Circle
   - Claimscar Secondfire Ring

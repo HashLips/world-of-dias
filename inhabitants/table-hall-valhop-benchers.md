@@ -2,6 +2,7 @@
 category: inhabitant
 name: Table Hall Valhop Benchers
 region: Softfruit Table Hall
+origin_frequency: F432
 culture: F432 Shared Table
 related:
   - Softfruit Table Hall

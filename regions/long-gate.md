@@ -19,6 +19,8 @@ related:
   - Active Conflicts of F432
   - Westfold Toll
   - Long Gate Rest Niche
+  - Long Gate North Mouth
+  - Long Gate South Mouth
   - Long Gate Assent Cord
   - Gate Wind Manners
   - Long Gate Niche Watcher

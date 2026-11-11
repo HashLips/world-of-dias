@@ -2,6 +2,7 @@
 category: flora
 name: Underwood Bluecap
 region: That Forest
+origin_frequency: unknown
 related:
   - Flora of Dias
   - That Forest

@@ -2,6 +2,7 @@
 category: inhabitant
 name: Mountain Trade Stone-Mammoths
 region: Mountain of Majestic Good Trade
+origin_frequency: unknown
 culture:
 related:
   - Mountain of Majestic Good Trade

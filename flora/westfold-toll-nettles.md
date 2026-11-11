@@ -2,6 +2,7 @@
 category: flora
 name: Westfold Toll Nettles
 region: Westfold Toll
+origin_frequency: F432
 related:
   - Flora of Dias
   - Westfold Toll

@@ -37,6 +37,37 @@ Racks of slow-dried fish line the nook. Tar pots simmer for hull work. In Low Wi
 
 The town is quieter than Hollowmere and denser with work. Romance here looks like shared tongs and correctly timed racks.
 
+## Purpose
+
+Keeper smoke pocket on rim: slow fish, charcoal, bluff weather reading—sheltered work Concord shore.
+
+## What Inhabitants and Travelers Do
+
+- Walk communal cinder path to high-tide mark—scorch boot twice is joke bruise.
+- Read bluff smoke in Low Winter with Bran Cinder teaching.
+- Time fish racks; dispute rack rights calmly.
+- Share tar pots for hull work with neighbours.
+- Supply Hollowmere when Bright Inshore glory fades.
+- Avoid mystic theater—smoke reader is technician.
+- Buy preserved protein for Concord onward walks.
+- Speak bluff-reading aloud only if charcoal allotment allows outsider teach.
+
+## Hour Rhythm
+
+**Dawn:** rack turn. **Morning:** tar simmer. **Midday:** tong sharing. **Afternoon:** charcoal allot. **Dusk:** smoke write attempts. **Night:** quieter than Hollowmere.
+
+## Loop
+
+**Low Winter bluff readings:** Bran posts weather chalk for compact fishers.
+
+## Pressure
+
+Charcoal allot fights; outsider demand for prophecy read; rack rights spats.
+
+## Traveler Script
+
+Sheltered approach from Concord rim, ask rack trade, learn path burn lesson once. Pay charcoal price or labour. Continue Hollowmere loud or Rim-Rest wet.
+
 ## Lore
 
 Cinder Nook supplies preserved protein when Bright Inshore glory fades. Its politics are small: rack rights, charcoal allotments, and who may speak the bluff-reading aloud to outsiders.

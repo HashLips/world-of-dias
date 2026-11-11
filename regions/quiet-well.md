@@ -24,7 +24,7 @@ related:
   - Landforms of F432
   - Objective and Unreliable Maps of Dias
   - Silent Dune Keep
-  - Half-Made Atlas
+  - The Half-Made Atlas
   - Bowl That Hides a Goldfish
 themes:
   - hidden oasis
@@ -51,6 +51,37 @@ Quiet Well is a concealed oasis pocket in Lumira Sands. Its water is real. Its m
 Pale dunes hide a low green node: date-shade, stone lip, insect hush. Travelers who “find” it by rumor usually found a decoy first. **Keth Dunewalk**, apprentice under Dune Keeper Iskar Lüm, maintains false marks and true paths as one craft.
 
 Night at Quiet Well is not mystical theater. It is the sound of people agreeing not to speak louder than the water.
+
+## Purpose
+
+Hidden oasis with wrong maps on purpose: drink after soft assent, not after published shortcuts.
+
+## What Inhabitants and Travelers Do
+
+- Accept decoy oasis first if rumor-led; learn humility without spectacle.
+- Speak at water-volume after Silent Dune Keep assent.
+- Refuse to publish accurate cartography—map-wrongness is manners.
+- Drink date-shade sparingly; leave stone lip undisturbed.
+- Follow Keth Dunewalk's false marks only after Keep teaching.
+- Avoid Lucky Fruit caravan shortcuts through Lumira glass dunes.
+- Water skins fill quietly; no triumph posting on leaving.
+- Teach apprentices wrong-map craft without Frequency Zero theater.
+
+## Hour Rhythm
+
+**Dawn:** insect hush. **Morning:** dew on stone lip. **Midday:** rare caravan blur far off. **Afternoon:** assent lessons. **Dusk:** softest speech hour. **Night:** water louder than voices.
+
+## Loop
+
+**Half-Made Atlas season:** decoy map refresh; true path re-marked for Keep eyes only.
+
+## Pressure
+
+Caravans wanting published shortcuts; spectacle hunters near Glasswake sightlines; accurate maps as theft argument.
+
+## Traveler Script
+
+Enter only with Keep assent and soft voice. Drink, do not shout. Leave no new public map. Tidewalk connects distantly—this is silence landmark, not market.
 
 ## Lore
 

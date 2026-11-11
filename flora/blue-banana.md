@@ -2,6 +2,7 @@
 category: flora
 name: Blue Banana
 region: Songripe Isles
+origin_frequency: F432
 related:
   - Flora of Dias
   - Songripe Isles

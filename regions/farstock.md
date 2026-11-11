@@ -63,6 +63,37 @@ The wonder is crowded and ordinary at once. Flexible tick pencils lie in a jar. 
 
 There is no guild mark on the lintel. Pim says a sign would make the street promise a service. Farstock does not promise. It keeps.
 
+## Purpose
+
+Sell small true objects and refuse brittle ease: outer-ring wonder with limits, not a catalog of roads or ferries.
+
+## What Inhabitants and Travelers Do
+
+- Hesitate on the worn left step—locals say that counts as choosing.
+- Ask Pim for a thing without naming the feeling; accept refusal.
+- Browse tick pencils, sky-whale lantern folds, ring-fair token bowls.
+- Read the ease card behind the counter without lecture.
+- Pay VEL when price exists; accept labour trade when Pim offers.
+- Leave when the door sticks in wet weather—conversation before swing.
+- Tell loop gossip outside; Pim does not confirm legends.
+- Return Colorstone seekers to keeping, not buying.
+
+## Hour Rhythm
+
+**Morning:** market-loop errand children. **Midday:** porter leftovers trade. **Afternoon:** teenager colorstone dare. **Dusk:** door stick conversations. **Night:** closed; myth only.
+
+## Loop
+
+**Ring-fair weeks:** token bowl fills; Pim restocks refusal ribbons faster than candy.
+
+## Pressure
+
+Legend-as-advertising insults Pim; buyers wanting purchasable hearttide ease.
+
+## Traveler Script
+
+Find the street off market loop, commit on the step, ask once honestly. Pay or leave. No guild warranty. No band ferry stock. Heartlean Colorstone is kept, not sold.
+
 ## Lore
 
 Outer-ring talk splits. Children say the shop appears when you need a thing you cannot name. Porters say it is where Pim sells leftovers and lets the leftovers grow a legend because legends are free advertising. Both are ruder than the room. The shop is there on ordinary days. What it will not do is sell ease. A card behind the counter, copied in Pim’s hand from holding-cloth talk he will not pretend to own, says that ease you can purchase is the brittle kind. He does not read it aloud as a lesson. He lets it sit where a person asking for a feeling can see the sentence and still choose to hear it as shop policy.

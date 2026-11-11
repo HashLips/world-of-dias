@@ -2,6 +2,7 @@
 category: flora
 name: VEL-Mark Mint (joke cultivar)
 region: Veloria City
+origin_frequency: F432
 related:
   - Flora of Dias
   - Veloria City

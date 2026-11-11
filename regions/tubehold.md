@@ -67,6 +67,37 @@ Drifters pass through with stories of sky-raid memory. Tubehold’s job is to ke
 
 Settlement plate: Tubehold Dam Walk Sketch. Index: F432 Settlement Walks of Dias.
 
+## Purpose
+
+Concord Road MID dam town: water honesty, night tubes, inherited wrong-season reflections vigilance.
+
+## What Inhabitants and Travelers Do
+
+- Walk dam gates with civic religion—no open/close jokes.
+- Listen at waterline tubes per night-watch rule; log odd breath sounds.
+- Teach child-tube inheritance at bench—Find the Goldfish image nearby.
+- Host drifter stories outside wall without bending water law inside.
+- Buy Teodor Vask bell-strings below dam; Pria Coldglow lenses neighbor trade.
+- Follow streets along waterlines more than vanity shop rows.
+- Mirror Pool rest on lull days—humidity honesty.
+- Refuse sky-raid memory as excuse to skip watch.
+
+## Hour Rhythm
+
+**Dawn:** gate inspection. **Morning:** mill tick. **Midday:** drifter margin stories. **Afternoon:** tube teaching. **Dusk:** night-watch posts swap. **Night:** fog tubes cruel or honest.
+
+## Loop
+
+**Night-watch stew share:** watchers eat together before tube rounds.
+
+## Pressure
+
+Wrong-season reflections elders call fog; Nimi's denial; drifter camp versus dam gate restricted strangers.
+
+## Traveler Script
+
+Concord approach, register at gate clerk, obey dam manners, sleep in town if Leora's field circles allow visitor beds. Watch volunteer or pay VEL. Continue to Redmile or Glasswater fields—not band shortcut.
+
 ## Settlement Card
 
 | | |

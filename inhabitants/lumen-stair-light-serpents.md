@@ -2,6 +2,7 @@
 category: inhabitant
 name: Lumen Stair Light-Serpents
 region: Lumen Stair
+origin_frequency: unknown
 culture:
 related:
   - Lumen Stair

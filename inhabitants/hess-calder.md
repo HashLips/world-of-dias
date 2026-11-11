@@ -2,6 +2,8 @@
 category: inhabitant
 name: Hess Calder
 region: Veloria City
+origin_frequency: F432
+profession: Merchant
 culture:
 related:
   - The Vitrin Saga
@@ -10,6 +12,8 @@ related:
   - Dain Mercer
   - VEL Mark Trade Standard
   - The Peel and Bell
+  - Professions of F432
+  - Merchant
 themes:
   - buyer
   - want

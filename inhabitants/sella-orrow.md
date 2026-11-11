@@ -4,6 +4,7 @@ name: Sella Orrow
 region: Wabet
 origin_frequency: F432
 faction: Stewards of the Living Ground
+profession: Farmer
 culture:
 related:
   - Stewards of the Living Ground
@@ -16,6 +17,8 @@ related:
   - Dain Mercer
   - Lark Venn
   - Lent Strip
+  - Professions of F432
+  - Farmer
 themes:
   - farmer
   - mix untaught

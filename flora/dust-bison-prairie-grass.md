@@ -2,6 +2,7 @@
 category: flora
 name: Dust-Bison Prairie Grass
 region: Sorel
+origin_frequency: F432
 related:
   - Flora of Dias
   - Sorel

@@ -2,6 +2,7 @@
 category: inhabitant
 name: Wabet Root-Titans
 region: Aelwyn Canopy
+origin_frequency: unknown
 culture:
 related:
   - Aelwyn Canopy

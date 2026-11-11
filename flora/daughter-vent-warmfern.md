@@ -2,6 +2,7 @@
 category: flora
 name: Daughter-Vent Warmfern
 region: Sprout Vent
+origin_frequency: F432
 related:
   - Flora of Dias
   - Sprout Vent

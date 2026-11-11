@@ -4,6 +4,7 @@ name: Noor Vellis
 region: Veloria City
 origin_frequency: F380
 faction: Weavers of the Hearttide
+profession: Healer
 culture:
 related:
   - Weavers of the Hearttide
@@ -15,6 +16,8 @@ related:
   - Asked-Room Rule
   - Namesinging
   - Choirglass
+  - Professions of F432
+  - Healer
 themes:
   - grief work
   - mediation

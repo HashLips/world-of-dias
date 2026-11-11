@@ -2,6 +2,7 @@
 category: flora
 name: Freeband Camp-Nettle
 region: Sorel
+origin_frequency: F432
 related:
   - Flora of Dias
   - Plant Use Classes of Dias

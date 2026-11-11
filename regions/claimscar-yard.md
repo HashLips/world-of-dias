@@ -53,6 +53,37 @@ Tarps, scarred hull pieces, cookfires, and painted claim marks. **Garen Scar**, 
 
 This is not Good Trade mountain hospitality and not Delci’s dream path. It is dirt-and-rope Driftfall.
 
+## Purpose
+
+Inland Driftfall yard claims: vent-sprout marks, cookfire breakfast politics, salvage rights without beach advertising.
+
+## What Inhabitants and Travelers Do
+
+- Paint claim marks per vent-claim rule windows; double-paint means teeth.
+- Share Claimscar Cookfire Circle breakfast—shared fire, not shared claims.
+- Haul tarps and scarred hull pieces from shore roads inward.
+- Respond to breakfast caller before vent-sprout night arguments.
+- Test finds with Teyl Amberring before moving loads.
+- Load Saro Halfline carts on Turncloth with bare-post Unlit exit marks.
+- Negotiate with Garen Scar's dominant crew without pretending democracy.
+- Walk Salt Ledger talk after yard grit—shore business separate.
+
+## Hour Rhythm
+
+**Dawn:** breakfast caller. **Morning:** claim paint dry window. **Midday:** salvage sort. **Afternoon:** Vexra politics brush. **Evening:** sprout-night watch. **Night:** dangerous for wrong claim or lone walker.
+
+## Loop
+
+**Cookfire mornings:** shared breakfast, exclusive claims—rule stated daily.
+
+## Pressure
+
+Double-painted sprout nights; Freeband rivalry; beach versus inland grit identity fights.
+
+## Traveler Script
+
+Approach from salvage shore, register with crew edge, eat cookfire if invited, paint only if rule-read. No Good Trade manners. Leave Unlit via bare posts if unknown-faction quiet track needed.
+
 ## Settlement Card
 
 | | |

@@ -4,6 +4,7 @@ name: Garen Scar
 region: Claimscar Yard
 origin_frequency: F432
 faction: Makers of the Unfinished (by adoption)
+profession: Salvage Claimwright
 culture: Freebands of Sorel
 related:
   - Stewards of the Living Ground
@@ -15,6 +16,8 @@ related:
   - Vexra Coil
   - Freebands of Sorel
   - Named Inhabitant Profiles of Dias
+  - Professions of F432
+  - Salvage Claimwright
 themes:
   - free-captain
   - claim wars

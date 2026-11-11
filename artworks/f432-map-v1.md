@@ -7,6 +7,7 @@ related:
   - F432 (frequency realm)
   - Early F432 Survey Map
   - F432 Map V2
+  - F432 Map V3
   - Nauw
   - Wabet
   - Sorel
@@ -28,7 +29,7 @@ based_on: Early F432 Survey Map (rough concept) and Dias-linked realm layout
 
 ## Overview
 
-*F432 Map V1* is the colored clarity pass that succeeded the early survey concept. It remains in the map lineage; the **current** realm chart is *F432 Map V2*.
+*F432 Map V1* is the colored clarity pass that succeeded the early survey concept. It remains in the map lineage; the **current** realm chart is *F432 Map V3*.
 
 ## Description
 

@@ -1,6 +1,8 @@
 ---
 category: inhabitant
 name: Auntie Mosscoil
+origin_frequency: F432
+profession: Cook
 region: Veloria City
 culture:
 related:
@@ -13,6 +15,8 @@ related:
   - Vault and Break
   - Still Measuring
   - Row Tea-Cylinder Custom
+  - Professions of F432
+  - Cook
 themes:
   - ordinary life
   - care

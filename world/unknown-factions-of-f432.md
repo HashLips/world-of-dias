@@ -41,6 +41,8 @@ time_span: ongoing
 
 Unknown factions are **many and mostly small**. Together they are a real and visible part of F432 life, especially in ports, Sorel's exile country and Nauw's crowded districts.
 
+This is an open category, not a promise that every future community must stay unnamed. A later atlas may identify a small stranded lineage, establish its origin, and give its community a proper name without promoting it into one of the six major bannered factions. New frequencies and new major factions still require owner approval.
+
 ## Core Premise
 
 ### What makes a faction "unknown"

@@ -3,12 +3,15 @@ category: inhabitant
 name: Nimi Tube
 region: Tubehold
 origin_frequency: F432
+profession: Echo Scout
 culture:
 related:
   - Tubehold
   - Glasswater Fields
   - The Child Who Inherited a Tube
   - Glasswater Field Drifters
+  - Professions of F432
+  - Echo Scout
 themes:
   - inherited vigilance
   - wrong-season reflection

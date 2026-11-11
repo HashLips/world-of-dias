@@ -2,6 +2,8 @@
 category: inhabitant
 name: Warden Brusk
 region: Veloria City
+origin_frequency: F432
+profession: Assent Watcher
 culture:
 related:
   - The Calibration Saga
@@ -13,6 +15,8 @@ related:
   - Porch Light Precision
   - Spectrum Frame
   - Residual Calibration Seam
+  - Professions of F432
+  - Assent Watcher
 themes:
   - shutter pressure
   - bleed weather

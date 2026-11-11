@@ -2,6 +2,7 @@
 category: flora
 name: Cinder Lantern Cap (fungus)
 region: Cinder Nook
+origin_frequency: F432
 related:
   - Flora of Dias
   - Cinder Nook

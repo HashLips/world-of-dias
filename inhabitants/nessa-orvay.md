@@ -3,6 +3,7 @@ category: inhabitant
 name: Nessa Orvay
 region: The Stillmouth
 origin_frequency: F432
+profession: Rest Hall Keeper
 culture: Aumeri Unfound Ethic
 related:
   - The Island Saga
@@ -16,6 +17,8 @@ related:
   - Ansel Kestry
   - Severin Ault
   - The Shelf Clearing
+  - Professions of F432
+  - Rest Hall Keeper
 themes:
   - island host
   - refusal with manners

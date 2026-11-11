@@ -1,6 +1,7 @@
 ---
 category: inhabitant
 name: Crowd
+origin_frequency: unknown
 region: Ashcalm Rise
 culture:
 related:

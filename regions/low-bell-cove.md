@@ -43,6 +43,37 @@ A small bite out of the dune line: a curve of grey shingle and pale sand between
 
 Sorel flotsam collects in the sand: Driftfall nets and floats, a round-turned Saltjaw cap off some older canister, overlapped tarred planking.
 
+## Purpose
+
+Drift-ashore signal cove: low-tide bell, Shelf Set flotsam, keeper secrets—not a town, a listening beach.
+
+## What Inhabitants and Travelers Do
+
+- Walk cove at low tide; hear underwater bell clapper once.
+- Gather glasswort without disturbing bell weed anchor.
+- Log Sorel flotsam for strand letter-keepers; do not sell story.
+- Wait here when saga maps name waiting—Maren Kestry custom.
+- Collect Saltjaw survey cousins without opening wrong canisters aloud.
+- Pass ordinary coast-walkers without revealing answer-sign lore.
+- Sit silence when water stopped the bell—bad omen, not theater.
+- Connect to Sallow Strand east quarter-walk for stew and beds.
+
+## Hour Rhythm
+
+**Low tide:** bell may speak. **High tide:** bell silent underwater. **Dawn:** flotsum check. **Midday:** glasswort. **Dusk:** letter-keeper walks. **Night:** restricted for lone walkers.
+
+## Loop
+
+**Long Slack outward run:** extra Driftfall nets; keepers tally without public maps.
+
+## Pressure
+
+Outsiders wanting answer-story; Stillmouth significance staying inside nine keepers; ordinary versus saga attention.
+
+## Traveler Script
+
+Approach from strand path, respect bell, do not souvenir flotsam that carries names. No beds in cove—sleep Sallow Strand. Local boats only; no band crossing.
+
 ## Lore
 
 The hamlet named the cove for its bell. Glasswort gatherers know it as "where the Sorel side comes in." After chapter 30, the nine letter-keepers know it as the place of the answer and tell no one else why it matters.

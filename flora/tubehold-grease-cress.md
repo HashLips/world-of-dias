@@ -2,6 +2,7 @@
 category: flora
 name: Tubehold Grease-Cress
 region: Tubehold
+origin_frequency: F432
 related:
   - Flora of Dias
   - Tubehold

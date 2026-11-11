@@ -1,6 +1,7 @@
 ---
 category: inhabitant
 name: Converse Heads
+origin_frequency: unknown
 region: The Bloomline Estuary
 culture:
 related:

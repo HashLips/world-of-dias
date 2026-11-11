@@ -2,6 +2,9 @@
 category: inhabitant
 name: Nia Toll
 region: Nauw
+origin_frequency: F432
+faction: Stewards of the Living Ground
+profession: Fruit Road Restorer
 culture:
 related:
   - The Vitrin Saga
@@ -11,6 +14,8 @@ related:
   - The Peel and Bell
   - Puck Hennet
   - Lent Strip
+  - Professions of F432
+  - Fruit Road Restorer
 themes:
   - wagon steward
   - reciprocity

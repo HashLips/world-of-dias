@@ -2,6 +2,7 @@
 category: inhabitant
 name: Pocket Floor Mites
 region: F500 (frequency realm)
+origin_frequency: unknown
 culture:
 related:
   - F500 (frequency realm)

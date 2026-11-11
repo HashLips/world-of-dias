@@ -2,6 +2,7 @@
 category: inhabitant
 name: Fearfront Sky-Kraken
 region: F380 (frequency realm)
+origin_frequency: unknown
 culture:
 related:
   - F380 (frequency realm)

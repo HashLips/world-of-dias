@@ -2,6 +2,7 @@
 category: inhabitant
 name: Drift-Phrase Birds
 region: F120 (frequency realm)
+origin_frequency: unknown
 culture:
 related:
   - F120 (frequency realm)

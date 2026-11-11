@@ -4,6 +4,7 @@ name: Pria Coldglow
 region: Tubehold
 origin_frequency: F200
 faction: Seekers of Coherence
+profession: Craft Resonance Trainer
 culture:
 related:
   - Seekers of Coherence
@@ -15,6 +16,8 @@ related:
   - The Concord Road
   - Stewards of the Living Ground
   - Roads of F432
+  - Professions of F432
+  - Craft Resonance Trainer
 themes:
   - lens-grinding
   - neighbours

@@ -2,6 +2,7 @@
 category: inhabitant
 name: Revision Sky-Whales
 region: F960 (frequency realm)
+origin_frequency: unknown
 culture:
 related:
   - F960 (frequency realm)

@@ -1,6 +1,7 @@
 ---
 category: inhabitant
 name: Cove Tone Guides
+origin_frequency: not_applicable
 region: Warm Current Holding Cove
 culture: Holding Cove Tone-Share Custom
 related:

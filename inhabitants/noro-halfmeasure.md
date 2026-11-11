@@ -2,6 +2,8 @@
 category: inhabitant
 name: Noro Halfmeasure
 region: Calibration Row
+origin_frequency: F432
+profession: Load Tuner
 culture:
 related:
   - The Calibration Saga
@@ -13,6 +15,8 @@ related:
   - Vault and Break
   - Widening as Gift
   - Tam Brinkoil
+  - Professions of F432
+  - Load Tuner
 themes:
   - rival
   - pride

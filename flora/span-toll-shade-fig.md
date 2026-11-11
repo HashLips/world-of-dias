@@ -2,6 +2,7 @@
 category: flora
 name: Span Toll Shade-Fig
 region: Span Toll
+origin_frequency: F432
 related:
   - Flora of Dias
   - Span Toll

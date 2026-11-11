@@ -1,6 +1,7 @@
 ---
 category: inhabitant
 name: Bird Flew
+origin_frequency: unknown
 region: Aelwyn Canopy
 culture:
 related:

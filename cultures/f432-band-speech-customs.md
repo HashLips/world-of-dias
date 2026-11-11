@@ -8,6 +8,7 @@ related:
   - Frequency Speech Metaphors
   - Band Confusion Corrections
   - Softfruit Certainty Manners
+  - Resari Common Tongue of F432
   - F432 (frequency realm)
   - F200 (frequency realm)
   - F500 (frequency realm)
@@ -47,5 +48,7 @@ Children learn home square before void notch. Adults who skip poles and jump to 
 Overlaps Frequency Speech Metaphors and Folk Resonance Metaphors. Houses translate folk images into classification language; Softfruit translates classification back into lunch.
 
 ## Notes
+
+Band metaphors are spoken **in Resari** in-world; English here is translation. Tongue: [Resari Common Tongue of F432](../world/resari-common-tongue-of-f432.md).
 
 Does not add ferries. Keeps Established Frequency Realms speakable in ordinary F432 life.

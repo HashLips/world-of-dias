@@ -51,13 +51,13 @@ Places should differ because frequency and history affect them differently—not
 
 A few deeply memorable locations are enough to start. Geography can reveal itself slowly. Existing anchors (Veloria, Driftfall, Wabet, Averra, and the documented frequency realms) already demonstrate this pillar.
 
-### 6. Factions, houses, institutions, and cultures
+### 6. Houses, institutions, pressure groups, and cultures
 
 Organizations and cultures disagree about what echoes are and what should be done with them—preserve, study, silence, exploit, or refuse to listen.
 
 Existing groups such as the **Resonant Houses**, **Valorian Operators**, and **The Open Hand of Making** belong in this structure.
 
-Here "factions" is the older, everyday word for groups and stances. The frequency factions, the peoples of each frequency living in F432, are pillar 8. The Resonant Houses and Operators are mixed institutions. The Open Hand is an ethic that overlaps strongly with the Makers of the Unfinished; it is not their government.
+Older entries sometimes call these groups and stances “factions.” Current canon reserves **faction** primarily for the frequency communities in pillar 8. The Resonant Houses and Operators are mixed institutions. The Open Hand is an ethic that overlaps strongly with the Makers of the Unfinished; it is not their government.
 
 → [`cultures/echo-interpretation-stances.md`](cultures/echo-interpretation-stances.md)
 
@@ -122,7 +122,7 @@ These entries are the working **proof set** for each pillar—deepened existing 
 - Reveal-interval terrain: [`regions/the-glassfold-ledge.md`](regions/the-glassfold-ledge.md)
 - Chosen calm (and its stress): [`regions/wabet.md`](regions/wabet.md)
 
-### 6. Factions, houses, institutions, and cultures
+### 6. Houses, institutions, pressure groups, and cultures
 - Stance matrix: [`cultures/echo-interpretation-stances.md`](cultures/echo-interpretation-stances.md)
 - File-and-stabilize: [`inhabitants/resonant-houses.md`](inhabitants/resonant-houses.md)
 - Load discipline: [`inhabitants/valorian-operators.md`](inhabitants/valorian-operators.md)
@@ -136,6 +136,8 @@ These entries are the working **proof set** for each pillar—deepened existing 
 ### 8. Factions and the shared dream
 - Ground rules: [`world/frequencies-and-factions-of-dias.md`](world/frequencies-and-factions-of-dias.md)
 - Native faction: [`cultures/stewards-of-the-living-ground.md`](cultures/stewards-of-the-living-ground.md)
+- Minor known faction: [`cultures/readers-of-the-veil.md`](cultures/readers-of-the-veil.md)
+- Open minority communities: [`world/unknown-factions-of-f432.md`](world/unknown-factions-of-f432.md)
 - Shared dream: [`world/preservation-and-reunification-of-dias.md`](world/preservation-and-reunification-of-dias.md)
 - Opposing presence: [`world/the-unweaving-of-f500.md`](world/the-unweaving-of-f500.md)
 - Home territories: [`artworks/f432-faction-territories-map.md`](artworks/f432-faction-territories-map.md)

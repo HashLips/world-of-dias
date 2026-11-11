@@ -2,6 +2,7 @@
 category: flora
 name: Secondfire Forge-Sorrel
 region: Secondfire
+origin_frequency: F432
 related:
   - Flora of Dias
   - Secondfire

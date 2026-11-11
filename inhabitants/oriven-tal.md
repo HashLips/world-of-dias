@@ -4,6 +4,7 @@ name: Oriven Tal
 region: Veloria City
 origin_frequency: F432
 faction: Stewards of the Living Ground
+profession: Gate Steward
 culture: Velorian Ring Protocol
 related:
   - Stewards of the Living Ground
@@ -16,6 +17,8 @@ related:
   - Resonant Houses
   - The Harmonic Saga
   - Calen Brink
+  - Professions of F432
+  - Gate Steward
 themes:
   - secrecy
   - operations

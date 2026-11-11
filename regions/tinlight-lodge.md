@@ -49,6 +49,37 @@ Walkers coming from the canopy set their carried coal into the tin, eat, sleep, 
 
 **Neighbours:** the lodge buys apples, flour and cider from the Steward farms around it and pays in labour at harvest. Steward children grow up running errands for it, and many Verdant families count a Keeper or two as near kin.
 
+## Purpose
+
+Ember Thread MID relay: coal handoff, letter wait board, Fair Bed honesty, never letting the great coal tin go out.
+
+## What Inhabitants and Travelers Do
+
+- Set carried coal into the great tin; breathe before south or north exit.
+- Read chalk wait board; claim only what you will carry.
+- Hand grief news and relief stores across direction at dawn swap.
+- Buy Verdant apples and flour; pay harvest labour when short VEL.
+- Sleep loft per Fair Bed count—Marta Coalgrave keeps numbers honest.
+- Run Steward child errands for tin lid watch shifts.
+- Mend ox barn harness as relay labour.
+- Litigate board names quietly with Marta, not shouting.
+
+## Hour Rhythm
+
+**Dawn:** coal swap peak. **Morning:** northbound departures. **Midday:** barn and orchard trade. **Afternoon:** southbound arrivals. **Dusk:** board rewrite. **Night:** tin lid watch; one finger width open.
+
+## Loop
+
+**Coalpass Night:** first coal of year lit here; carried both ways at once.
+
+## Pressure
+
+Board names versus beds; canopy versus hearthvale urgency on same tin; harvest labour IOUs.
+
+## Traveler Script
+
+Pass green lintel, deposit coal, read board, eat, sleep if count allows, take letters on exit. Pay Fair Bed or labour. No duplicate relay hub—this is the Ember MID.
+
 ## Lore
 
 The lodge keeps the [Fair Bed Rule](../rules/fair-bed-rule.md): the board says how many beds there are, and the count is honest. On [Coalpass Night](../cultures/coalpass-night.md) the first coal of the year is lit here and carried both ways at once.

@@ -13,6 +13,7 @@ related:
   - Objective and Unreliable Maps of Dias
   - Atlas Map Levels of Dias
   - Veloria Ring Walk Sketch
+  - F432 Map V3
   - F432 Map V2
 themes:
   - maps
@@ -49,7 +50,7 @@ Some maps must stay wrong to keep people safe. Kind wrongness still owes later h
 | Story cousin | [The Map That Lied Kindly](../stories/the-map-that-lied-kindly.md) |
 | Beacon cost | [The Beacon That Called the Wrong Shore](../myths/the-beacon-that-called-the-wrong-shore.md); [Well-Beacon Shard](../artifacts/well-beacon-shard.md) |
 | Survey cousins | [Early F432 Survey Map](../artifacts/early-f432-survey-map.md) |
-| Current F432 chart | [F432 Map V2](../artworks/f432-map-v2.md) (latest); prior [F432 Map V1](../artworks/f432-map-v1.md) |
+| Current F432 chart | [F432 Map V3](../artworks/f432-map-v3.md) (latest); prior [F432 Map V2](../artworks/f432-map-v2.md), [F432 Map V1](../artworks/f432-map-v1.md) |
 | Faction home territories | [F432 Faction Territories Map](../artworks/f432-faction-territories-map.md) (overlay on Map V2) |
 | Current band charts | [F120–F960 Map V2](../artworks/f120-map-v2.md) family (latest per band); prior unversioned *F### Map* entries kept |
 

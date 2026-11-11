@@ -2,6 +2,7 @@
 category: flora
 name: Half-Made Atlas Leaf
 region: F432 (frequency realm)
+origin_frequency: unknown
 related:
   - Flora of Dias
   - The Half-Made Atlas

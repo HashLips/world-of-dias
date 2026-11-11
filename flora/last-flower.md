@@ -3,6 +3,7 @@ category: flora
 name: Last Flower
 
 region: Aelwyn Canopy
+origin_frequency: F432
 culture:
 related:
   - Aelwyn Canopy

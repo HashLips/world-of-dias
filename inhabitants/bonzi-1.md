@@ -1,6 +1,7 @@
 ---
 category: inhabitant
 name: Bonzi
+origin_frequency: unknown
 region: Coral Strand
 culture:
 related:

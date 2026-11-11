@@ -4,6 +4,7 @@ name: Kesh Lineborn
 region: Veloria City
 origin_frequency: F432
 faction: Stewards of the Living Ground
+profession: Core Operator
 culture:
 related:
   - Stewards of the Living Ground
@@ -16,6 +17,8 @@ related:
   - Nonactionable
   - Vault and Break
   - Orrin Veld
+  - Professions of F432
+  - Core Operator
 themes:
   - courier
   - anonymity

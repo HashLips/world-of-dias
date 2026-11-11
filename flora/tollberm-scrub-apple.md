@@ -2,6 +2,7 @@
 category: flora
 name: Tollberm Scrub-Apple
 region: Brindle March
+origin_frequency: F432
 related:
   - Flora of Dias
   - Brindle March

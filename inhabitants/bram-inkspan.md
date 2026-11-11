@@ -4,6 +4,7 @@ name: Bram Inkspan
 region: Calibration Row
 origin_frequency: F120
 faction: Witnesses of Recurrence
+profession: Fracture Archivist
 culture:
 related:
   - Witnesses of Recurrence
@@ -14,6 +15,8 @@ related:
   - The Leaf That Won't Stay Quiet
   - Archivist Pellun
   - F960 Disputed Line Etiquette
+  - Professions of F432
+  - Fracture Archivist
 themes:
   - evidence economy
   - archive

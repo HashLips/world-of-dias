@@ -2,6 +2,7 @@
 category: flora
 name: Echo-Rise Thistle
 region: Nauw
+origin_frequency: unknown
 related:
   - Flora of Dias
   - Nauw

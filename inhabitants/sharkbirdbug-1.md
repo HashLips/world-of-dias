@@ -2,6 +2,7 @@
 category: inhabitant
 name: Sharkbirdbug
 region: Nauw Outer Rim Seas
+origin_frequency: unknown
 culture:
 related:
   - Nauw Outer Rim Seas

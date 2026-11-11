@@ -2,6 +2,8 @@
 category: inhabitant
 name: Kiln-Mother Halden
 region: Secondfire
+origin_frequency: F432
+profession: Warmth Teacher
 culture:
 related:
   - Historical Figures of Dias
@@ -9,6 +11,8 @@ related:
   - Secondfire
   - The Kiln Fires of Second Beginning
   - Second-Beginning Slate fragment
+  - Professions of F432
+  - Warmth Teacher
 themes:
   - historical figure
   - builder

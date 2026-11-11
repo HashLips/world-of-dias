@@ -2,6 +2,8 @@
 category: inhabitant
 name: Jori Sweepgate
 region: Veloria City
+origin_frequency: F432
+profession: Gate Steward
 culture:
 related:
   - The Calibration Saga
@@ -12,6 +14,8 @@ related:
   - Dott Gildhour
   - Post-Escape Static Drift
   - Still Measuring
+  - Professions of F432
+  - Gate Steward
 themes:
   - aftermath
   - gate clerk

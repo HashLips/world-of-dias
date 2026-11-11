@@ -2,6 +2,7 @@
 category: flora
 name: Garen Scar Bloodroot
 region: Claimscar Yard
+origin_frequency: F432
 related:
   - Flora of Dias
   - Claimscar Yard

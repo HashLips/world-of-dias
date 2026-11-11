@@ -2,6 +2,7 @@
 category: flora
 name: Brineleaf
 region: The Salt Ledger
+origin_frequency: F432
 related:
   - Flora of Dias
   - The Salt Ledger

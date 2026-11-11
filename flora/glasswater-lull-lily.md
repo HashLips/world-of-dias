@@ -2,6 +2,7 @@
 category: flora
 name: Glasswater Lull-Lily
 region: Glasswater Fields
+origin_frequency: F432
 related:
   - Flora of Dias
   - Glasswater Fields

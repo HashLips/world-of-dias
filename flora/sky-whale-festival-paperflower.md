@@ -2,6 +2,7 @@
 category: flora
 name: Sky-Whale Festival Paperflower
 region: Veloria City
+origin_frequency: not_applicable
 related:
   - Flora of Dias
   - Veloria City

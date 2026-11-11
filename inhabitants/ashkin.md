@@ -172,7 +172,7 @@ See [Preservation and Reunification of Dias](../world/preservation-and-reunifica
 - **Present day:** most F432 Ashkin were born in F432, many generations deep. **Newcomers who actually cross from F840 remain rare**, and that is all older records about "rare individuals" describe.
 - **Where they live:** one of the largest communities in Sorel, a majority in Hearthvale and many kiln yards and recovery roads, and sharing the Claimscar fires with Maker crews. They are large and old in Wabet's stewardship valleys and dune shelters, and established at Nauw waystations, Brindle March inns and port shelters.
 - **Local rule:** they live under existing authorities: the Freebands, Compacts and the Exile Mutual Table in Sorel, and Wabet's Keepers and Silence Law in Wabet. The faction has elders and halls, not a government.
-- **Arrival:** how the lineages first came to F432 is argued. The Stranding, Fracture-era stranding, is the most widely held theory (see [Frequencies and Factions of Dias](../world/frequencies-and-factions-of-dias.md)). It is not established.
+- **Arrival:** Fracture-era strandings account for most major-faction ancestry. The exact mechanism and the history of particular Ashkin lineages remain disputed (see [Frequencies and Factions of Dias](../world/frequencies-and-factions-of-dias.md)).
 - **Measured vs known:** the Resonant Houses long filed F840 as a supplemental, low-confidence band. The community's own knowledge of its origin is older than the filing.
 - **Manners at the F432 Shared Table:** offer a seat near the stove without making a show of it, do not ask to touch ember-veins, and do not ask an elder to explain their scars.
 
@@ -188,7 +188,7 @@ Ashkin make F840 personal: a stubborn host, a cold-spent friend, a nurse who ref
 
 - Lifespan, reproduction, and whether Ashkin can have children with other peoples: **unknown**.
 - The heritage of children with mixed-frequency parents: **undecided**.
-- How the Ashkin lineages first reached F432: **disputed**. The Stranding is the most widely held theory and is not established. Whether anyone can return: **unknown**.
+- How particular Ashkin lineages were caught in the Stranding or joined later: **disputed**. Whether anyone can return: **unknown**.
 - The other peoples of F840 beyond Ashkin: open.
 
 ## Notes

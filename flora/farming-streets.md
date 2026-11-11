@@ -2,6 +2,7 @@
 category: flora
 name: Farming Streets
 region: Aelwyn Canopy
+origin_frequency: not_applicable
 related:
   - Flora of Dias
   - Aelwyn Canopy

@@ -2,6 +2,7 @@
 category: inhabitant
 name: Glasswater Sky-Turtles
 region: Glasswater Fields
+origin_frequency: unknown
 culture:
 related:
   - Glasswater Fields

@@ -2,6 +2,7 @@
 category: inhabitant
 name: Passage Round Echo-Moths
 region: The Passage Round
+origin_frequency: unknown
 culture:
 related:
   - The Passage Round

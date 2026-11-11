@@ -40,6 +40,7 @@ related:
   - Palewind Swarms
   - Early F432 Survey Map
   - F432 Map V1
+  - F432 Map V3
   - F432 Map V2
   - Map of Nauw
   - Map of Wabet
@@ -198,7 +199,7 @@ Likewise, the "quieter background bands" in the Description sat in supplemental 
 
 The **Early F432 Survey Map** is treated as a canonical early-era depiction of the realm's broad layout (Wabet west, Nauw north-east, Sorel south-east), while remaining intentionally incomplete for future charting updates.
 
-**F432 Map V2** is the current macro chart for presentation and navigation; *F432 Map V1* is the prior clarity pass. *Map of Nauw*, *Map of Wabet*, and *Map of Sorel* are close-up regional representations derived from established F432 geography.
+**F432 Map V3** is the current macro chart for presentation and navigation; *F432 Map V2* and *F432 Map V1* are prior clarity passes. *Map of Nauw*, *Map of Wabet*, and *Map of Sorel* are close-up regional representations derived from established F432 geography.
 
 ### Nesting
 

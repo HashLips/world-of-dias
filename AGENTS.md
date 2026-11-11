@@ -22,12 +22,13 @@ Always-on reminder: [`.cursor/rules/dias-contributor.mdc`](.cursor/rules/dias-co
 ## Frequencies, factions and origin (required, owner direction 2026-11-09)
 
 - **A faction is a frequency's people living as a community in F432.** F432 is the hub and consists mainly of the native Stewards of the Living Ground, the frequency factions and unknown factions. Read [`world/frequencies-and-factions-of-dias.md`](world/frequencies-and-factions-of-dias.md) before writing peoples, cultures or F432 stories.
+- **Count clearly:** six major communities have banners (Stewards plus the F960, F840, F120, F380 and F200 factions). The Readers of the Veil are a minor unbannered F610 faction. F500 has none. Unknown factions and future approved minority strandings keep F432 open-ended; they do not alter the six major banners.
 - **Every new lore entry carries `origin_frequency`.** Allowed values: `F432`, `F200`, `F500`, `F960`, `F120`, `F380`, `F610`, `F840`, `unknown`, `disputed`, `not_applicable`. Use `not_applicable` for mixed overviews, regions, institutions and sagas. Use `unknown` or `disputed` rather than guessing.
 - **New stories consider factions without forcing them:** which faction communities are present in the scene, how the shared dream of making Dias whole touches the characters (if at all), and whether the F500 presence ([`The Unweaving`](world/the-unweaving-of-f500.md)) is felt. Use it sparingly and keep it mysterious.
 - **`faction` field (people only, optional):** usually matches origin, but may differ **by adoption**, for example `faction: Keepers of the Last Warmth (by adoption)`. Race and `origin_frequency` never change. See Joining a faction in the frequencies entry.
 - Institutions (Resonant Houses, Nauw Concord, Valorian Operators, Freebands and others) are **mixed**, and factions are **communities**. Do not make an institution a faction's government.
 - **Home territories:** check [`world/f432-faction-distribution-of-dias.md`](world/f432-faction-distribution-of-dias.md) and the [territories map](artworks/f432-faction-territories-map.md) before placing a faction. Veloria holds every faction; Long Gate is unowned but shared (Witnesses at the north mouth, Keepers at the south); Westfold is unowned; Averra and Aumere are unknown.
-- **Keep these open:** what "whole" means (restore the Prime or make a new whole), how the lineages first came to F432, and what the Unweaving is. The Unweaving is felt, not seen: no villain speeches, armies or fortresses. Communities are large and F432-born; new crossings stay rare.
+- **Keep these open:** what "whole" means (restore the Prime or make a new whole), the exact mechanism and lineage histories of the Stranding, and what the Unweaving is. Fracture-era strandings broadly occurred and account for most major-faction ancestry; later additions and individual family histories remain uncertain. The Unweaving is felt, not seen: no villain speeches, armies or fortresses. Communities are large and F432-born; new crossings stay rare.
 - **Never infer `origin_frequency` from looks.** Set it only from what the text states.
 
 ## Faction check for every new entry (required, owner direction 2026-11-09)
@@ -42,7 +43,8 @@ Dias has factions everywhere in F432. Before you write any new entry, answer the
 6. **Tension and hope:** does it touch a faction conflict ([`world/faction-relations-and-conflicts-of-dias.md`](world/faction-relations-and-conflicts-of-dias.md)) or the work of making Dias whole ([`world/preservation-and-reunification-of-dias.md`](world/preservation-and-reunification-of-dias.md))?
 7. **F500:** does it touch F500 or the Unweaving? Keep it as rumour. F500 has no faction.
 8. **Field:** is it a person? Then add `faction:` (for example `faction: Makers of the Unfinished` or `faction: Weavers of the Hearttide (by adoption)`). Do not use the field on places or things.
-9. **Links:** link the faction dossier, and where it helps, the faction's banner, the race plate, the region and the road.
+9. **Profession (people only):** if the entry is a named person (`nature: person` or clear individual), ask **what do they do?** Set `profession:` to an exact name from [Professions of F432](world/professions-of-f432.md). If they truly have no trade (wanderer, child without a path yet, mystery figure), use `profession: Roamer` or omit only when the text forbids assigning work. Do **not** put `profession:` on creatures, flora, places, or peoples-as-species. Link the profession entry in `related:` when useful. Create a new profession entry only when no existing one fits and the livelihood is real in F432—then add it to the map first.
+10. **Links:** link the faction dossier, and where it helps, the profession entry, the faction's banner, the race plate, the region and the road.
 
 **References:** faction dossiers in `cultures/` (for example [`cultures/keepers-of-the-last-warmth.md`](cultures/keepers-of-the-last-warmth.md)); banners in [`artworks/faction-banners-of-f432.md`](artworks/faction-banners-of-f432.md); race plates in `artworks/` ([Humans](artworks/humans-race-plate.md), [Draftkin](artworks/draftkin-race-plate.md), [Ashkin](artworks/ashkin-race-plate.md), [Rhymekin](artworks/rhymekin-race-plate.md), [Tidehearts](artworks/tidehearts-race-plate.md), [Aurel-kind](artworks/aurel-kind-race-plate.md)); roads in [`world/roads-of-f432.md`](world/roads-of-f432.md); the [territories map](artworks/f432-faction-territories-map.md).
 
@@ -84,6 +86,14 @@ Dias has factions everywhere in F432. Before you write any new entry, answer the
 | [`agent/plan.md`](agent/plan.md) | **Active** book-series canon plan (Volumes I–VI; one question = one phase) |
 | [`agent/timeline-metadata.md`](agent/timeline-metadata.md) | Required soft timeline fields (`time_era` / `time_span`) for every lore entry |
 | [`agent/timeline-backfill-plan.md`](agent/timeline-backfill-plan.md) | **Active** plan to tag all existing lore (phases T.0–T.17) |
+| [`agent/life-origin-backfill-plan.md`](agent/life-origin-backfill-plan.md) | Phased manual review for flora/fauna/people `origin_frequency` coverage |
+| [`agent/common-tongue-plan.md`](agent/common-tongue-plan.md) | Common-tongue plan (Resari shipped; dialects deferred) |
+| [`world/resari-common-tongue-of-f432.md`](world/resari-common-tongue-of-f432.md) | **Resari** — F432 common tongue (no in-world English) |
+| [`symbols/resari-script-glyphs.md`](symbols/resari-script-glyphs.md) | Resari script plate + transliteration |
+| [`agent/game-universe-readiness.md`](agent/game-universe-readiness.md) | Game/3D universe readiness: strengths, soft mysteries, ranked gaps |
+| [`agent/hub-introduction-plan.md`](agent/hub-introduction-plan.md) | **Active** plan: why/where/how to introduce detailed traveler hubs (waves H.1–H.7) |
+| [`world/traveler-hubs-of-f432.md`](world/traveler-hubs-of-f432.md) | Index of main traveler hubs (purpose + region links) |
+| [`world/f432-map-catalog-of-dias.md`](world/f432-map-catalog-of-dias.md) | Map-drawing catalog: regions, factions, hub coordinates |
 | [`agent/secrets-pointer.md`](agent/secrets-pointer.md) | Author secret staging (saga-key vs texture; not a spoiler bible) |
 | [`.cursor/rules/dias-contributor.mdc`](.cursor/rules/dias-contributor.mdc) | Always-on: Story Architect + contributor docs |
 | [`.cursor/rules/dias-reference-map.mdc`](.cursor/rules/dias-reference-map.mdc) | Always-on permanence rule for Dias GUIDs |

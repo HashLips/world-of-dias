@@ -2,6 +2,7 @@
 category: flora
 name: Oilvine Creeper
 region: Calibration Row
+origin_frequency: F432
 related:
   - Veloria City
   - Calibration Row

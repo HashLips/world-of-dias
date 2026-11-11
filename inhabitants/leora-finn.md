@@ -4,6 +4,7 @@ name: Leora Finn
 region: Glasswater Fields
 origin_frequency: F432
 faction: Stewards of the Living Ground
+profession: Farmer
 culture:
 related:
   - Stewards of the Living Ground
@@ -11,6 +12,8 @@ related:
   - Nauw
   - Flamingo 1 (Leora Finn Portrait)
   - The Still Pool Vigil
+  - Professions of F432
+  - Farmer
 themes:
   - harvest guardianship
   - community care

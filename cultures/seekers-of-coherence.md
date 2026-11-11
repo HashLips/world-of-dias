@@ -52,7 +52,7 @@ time_span: ongoing
 
 In F432 the Seekers are the faction closest to the **science of resonance**. They are concentrated in **Veloria**, near the core, the Operators' halls and Calibration Row, and their work on measurement, tuning and coherence underpins much of the realm's research toward reunification. On the street they are "Seekers" or "bright-folk". In Veloria's ring markets the joke is that you can tell a Seeker's mood from across the plaza and their opinion from across the city.
 
-Most Seekers were born in F432. Aurel-kind who cross from F200 itself are still **rare guests more often than settlers**, as older records say. The F432-born Seeker community is a separate, large and long-settled fact. Seekers born here are often slightly dimmer than visitors from the Meridian, and their elders say this is not a lesser brightness but a steadier one.
+Most Seekers were born in F432 as part of a large, long-settled community. Aurel-kind who newly cross from F200 itself remain rare. Seekers born here are often slightly dimmer than visitors from the Meridian, and their elders say this is not a lesser brightness but a steadier one.
 
 ## Beliefs and Values
 

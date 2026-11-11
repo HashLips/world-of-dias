@@ -48,6 +48,37 @@ Most of the quarter's work is for other people. Maker crews build prototype tool
 
 **The Steward stamp.** Nothing built here may be used in the inner rings without a Steward inspector's stamp beside the Maker seam-mark, under [Two-Stamp Certification](../rules/two-stamp-certification.md). The inspectors' booth at the Seamyards gate is the most argued-at window in Veloria.
 
+## Purpose
+
+Prototype, mend, and argue unfinished work in public: kit for Operators, Seekers, and ring repair without pretending anything is done.
+
+## What Inhabitants and Travelers Do
+
+- Rent bench time; chalk seam-marks on every change.
+- Queue Two-Stamp inspection at the gate booth—expect argument.
+- Bid on open-yard scaffold contracts posted on beams.
+- Take apart one child-permitted item during Week of Open Seams.
+- Carry calibration rigs to Seeker benches; return Clean-Undo failures honestly.
+- Sleep above own yard if lease allows; beasts wait in freight lanes.
+- Trade spare fasteners at lane swap boards—VEL or labour.
+- Read chalk histories on walls before touching another crew's frame.
+
+## Hour Rhythm
+
+**Dawn:** gate stamp queue. **Morning:** oil and sawdust peak. **Midday:** Operator pickup rush. **Afternoon:** certification fights. **Dusk:** lamp work on bridges. **Night:** quieter mend; draftkin cats on scaffolds.
+
+## Loop
+
+**Week of Open Seams:** every yard opens unfinished work; children one-disassembly rule enforced.
+
+## Pressure
+
+Steward stamp delays inner-ring installs; Maker pride versus Operator deadlines—money and method, not war.
+
+## Traveler Script
+
+Enter third ring lanes, find posted yard, declare your mend or build. Pay rent or contract. Get seam-mark and stamp before inner ring carry. No anonymous fixes on city property.
+
 ## Lore
 
 Makers say the Seamyards is "the only finished thing in the city, because it is finished being finished". In the [Week of Open Seams](../cultures/the-week-of-open-seams.md) every yard opens its unfinished work to the street, and children are allowed to take one thing apart.

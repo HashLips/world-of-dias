@@ -2,6 +2,7 @@
 category: flora
 name: Half-Made Fruit
 region: F960 (frequency realm)
+origin_frequency: F960
 related:
   - Flora of Dias
   - F960 (frequency realm)

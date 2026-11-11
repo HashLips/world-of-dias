@@ -2,6 +2,7 @@
 category: inhabitant
 name: Rate
 region: Mercer Shed
+origin_frequency: unknown
 culture:
 related:
   - Mercer Shed

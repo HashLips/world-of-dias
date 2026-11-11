@@ -2,6 +2,7 @@
 category: inhabitant
 name: Window Shelf Timers
 region: Third Window Shelf
+origin_frequency: F610
 culture: Ledge Minute Timing Guild Manners
 related:
   - Ledge Minute Timing Guild Manners

@@ -2,6 +2,7 @@
 category: inhabitant
 name: Softfruit Ladle Host
 region: Softfruit Ladle Court
+origin_frequency: not_applicable
 culture: Softfruit Ladle Queue Manners
 related:
   - Softfruit Ladle Queue Manners

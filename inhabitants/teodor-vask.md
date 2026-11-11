@@ -4,6 +4,7 @@ name: Teodor Vask
 region: Tubehold
 origin_frequency: F432
 faction: Stewards of the Living Ground
+profession: Blacksmith
 culture:
 related:
   - Stewards of the Living Ground
@@ -17,6 +18,8 @@ related:
   - Nauw Concord
   - Pria Coldglow
   - Roads of F432
+  - Professions of F432
+  - Blacksmith
 themes:
   - bell-founding
   - road safety

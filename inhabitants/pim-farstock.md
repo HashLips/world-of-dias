@@ -4,6 +4,7 @@ name: Pim Farstock
 region: Veloria City
 origin_frequency: F432
 faction: Stewards of the Living Ground
+profession: Merchant
 culture:
 related:
   - Stewards of the Living Ground
@@ -22,6 +23,8 @@ related:
   - The Door One Street Off
   - Pim Shuts the Shop
   - A Bird That Only Clicks
+  - Professions of F432
+  - Merchant
 themes:
   - keeping
   - refusal

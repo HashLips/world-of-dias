@@ -2,6 +2,9 @@
 category: inhabitant
 name: Rae Fruitrail
 region: Eastbound Fruit Road
+origin_frequency: F432
+faction: Stewards of the Living Ground
+profession: Orchard Packer
 culture:
 related:
   - Characters of Dias
@@ -9,6 +12,8 @@ related:
   - Tomas Share
   - Fruit Road Reciprocity
   - Nauw Fruit Reverence
+  - Professions of F432
+  - Orchard Packer
 themes:
   - child
   - bridge

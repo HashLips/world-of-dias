@@ -4,6 +4,7 @@ name: Ves Halcyon
 region: Veloria City
 origin_frequency: F200
 faction: Seekers of Coherence
+profession: Coherence Surveyor
 culture:
 related:
   - Seekers of Coherence
@@ -16,6 +17,8 @@ related:
   - The Lamp Lattice
   - Coherence Lenses
   - Sun-Lines
+  - Professions of F432
+  - Coherence Surveyor
 themes:
   - tuning
   - calibration

@@ -2,6 +2,7 @@
 category: inhabitant
 name: Veloria Festival Sky-Whales
 region: Veloria City
+origin_frequency: not_applicable
 culture:
 related:
   - Veloria City

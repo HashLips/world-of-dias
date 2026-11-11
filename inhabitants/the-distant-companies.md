@@ -2,6 +2,7 @@
 category: inhabitant
 name: The Distant Companies
 region: Dias
+origin_frequency: not_applicable
 culture:
 related:
   - Organizations of Dias

@@ -24,9 +24,9 @@
 
 ## Article III — Featured identities and open universe
 
-Six featured F432 identities: **F432 (native), F960, F840, F120, F380, F200**. These are **not** the only known frequencies. **F500 and F610 remain known** and may exert indirect influence or appear through exceptional encounters. Further frequencies, peoples, fauna, flora and cultural identities may be added later with normal canon approval.
+Six featured, bannered F432 identities: **F432 (native), F960, F840, F120, F380, F200**. These are **not** the only known frequencies or communities. **F610's Readers of the Veil are a known minor, unbannered faction. F500 has no faction.** Unknown factions and future approved minority strandings remain possible. Further frequencies, peoples, fauna, flora and cultural identities may be added later with normal canon approval.
 
-**Flagship race registry (until approved additions):** F432 → Humans; F960 → Draftkin; F200 → Aurel-kind; F840/F120/F380 → **unassigned, approval required**. Preserve other established F432 major races: Axiomorphs, Veyrin, Lineborn, Kharad, Choirglass and Palewind Swarms. No forced reassignment of native race origins.
+**Flagship race registry:** F432 → Humans; F960 → Draftkin; F840 → Ashkin; F120 → Rhymekin; F380 → Tidehearts; F200 → Aurel-kind. The Readers have no catalogued flagship people. Preserve other established F432 major races: Axiomorphs, Veyrin, Lineborn, Kharad, Choirglass and Palewind Swarms. No forced reassignment of native race origins.
 
 F500 must remain mysterious and threatening in reputation, with Unraveled accounts contested; do not turn rumor into a verified ambassador, settlement or empire. F200 may be luminous and revered, but neither light nor null determines every individual's morality.
 
@@ -51,6 +51,7 @@ For **each** file, answer and record the following before editing:
 - [ ] Is the subject a single-origin entity? **Do not assign a single origin to mixed sagas, regions, organizations or groups** merely because they appear in F432.
 - [ ] If the subject is an ordinary F432-native flower, animal or inhabitant, can a metadata tag suffice without redundant prose?
 - [ ] If a person is identified, is their race supported? **Do not assume all protagonists are human** merely because a saga is set in F432.
+- [ ] If a **named person** is identified, what do they **do**? Is `profession:` set to an exact name from [`../world/professions-of-f432.md`](../world/professions-of-f432.md)? If they have no settled trade, is `profession: Roamer` appropriate, or should a **new** profession entry be added to the map first? Do not put `profession:` on creatures, flora, places or species plates.
 - [ ] Does the setting remain geographically correct (Wabet west; Nauw north-east; Sorel south/south-east; Veloria in north-west Nauw)?
 - [ ] Does a foreign-origin inhabitant's presence have a credible route, family history or community context **where relevant**, without implying routine inter-frequency travel?
 - [ ] Does the entry confuse an origin faction with a House, guild, council, citizenship or government? Clarify only as necessary.
@@ -209,11 +210,12 @@ After the foundational reference is approved, add these requirements to the repo
 
 1. Before writing, consult the foundational cosmology, approved six-frequency reference, region and institution entries, chronology and relevant character history.
 2. For new inhabitants, species, creatures, fauna, flora and artifacts, record `origin_frequency` **when known and relevant**. Distinguish origin from current realm, residence, race, organization and allegiance. Unknown is valid; do not guess.
-3. For each new story, know the protagonist's actual origin **if established**, where the scene takes place, why any non-native inhabitant is present, and whether travel, abilities or political stakes require explanation. Metadata or linked character records can suffice; exposition is optional.
-4. If a faction matters, portray its approved values, powers **and limitations**, local footprint, motivations, alliances, neutrality and tensions consistently. Do not force faction involvement into neutral scenes.
-5. Protect F432's existing nonhuman peoples, ordinary native life and local politics. Six featured identities do not exclude other races or frequencies.
-6. If a new entry needs unapproved race lore, founding history, portal access, political jurisdiction, conflict or a change to old canon, **ask the author before writing it as fact**.
-7. Apply this constitution's No Change/Small/Medium/Large/Extreme impact and approval rules to future modifications of existing entries.
+3. For each new **named person**, record `profession:` from the Professions of F432 map when their work is known. Flesh key people with livelihood, not only faction. Use `Roamer` for wanderers without a settled trade. If no existing profession fits a real F432 livelihood, **add the profession entry and map row first**, then tag the person. Never assign professions to animals, plants or places.
+4. For each new story, know the protagonist's actual origin **if established**, where the scene takes place, why any non-native inhabitant is present, and whether travel, abilities or political stakes require explanation. Metadata or linked character records can suffice; exposition is optional.
+5. If a faction matters, portray its approved values, powers **and limitations**, local footprint, motivations, alliances, neutrality and tensions consistently. Do not force faction involvement into neutral scenes.
+6. Protect F432's existing nonhuman peoples, ordinary native life and local politics. Six featured identities do not exclude other races or frequencies.
+7. If a new entry needs unapproved race lore, founding history, portal access, political jurisdiction, conflict or a change to old canon, **ask the author before writing it as fact**.
+8. Apply this constitution's No Change/Small/Medium/Large/Extreme impact and approval rules to future modifications of existing entries.
 
 ## Article XIX — Final stop conditions and proof of completeness
 
@@ -291,7 +293,7 @@ Section 28 of `01-FACTION-PLAN.md` is a **mandatory design and review specificat
 The owner approved the following after these Articles were written. Every Article still binds; this note only updates the facts they refer to. See the matching note at the end of `01-FACTION-PLAN.md`.
 
 1. **Article III registry updated.** F432 → Humans (with the six other native peoples); F960 → Draftkin; F840 → **Ashkin**; F120 → **Rhymekin**; F380 → **Tidehearts**; F200 → Aurel-kind. This supersedes "unassigned, approval required" for F840, F120 and F380. The minor Readers of the Veil (F610) and many unknown factions also exist. F500 has no faction.
-2. **Faction meaning.** A faction is a frequency's people living as a community in F432. Communities are large, long-established and F432-born; new crossings stay rare and there is no ferry. How the lineages first came is argued. The rare-visitor gates in Articles XV, XXVI and XXVII are resolved for the communities, not for individual crossings.
+2. **Faction meaning.** A faction is a frequency's people living as a community in F432. Communities are large, long-established and F432-born; new crossings stay rare and there is no ferry. Fracture-era strandings broadly occurred and account for most major-faction ancestry; exact mechanisms, proportions and lineage histories remain disputed. The rare-visitor gates in Articles XV, XXVI and XXVII are resolved for the communities, not for individual crossings.
 3. **Shared dream.** Uphold what remains and make Dias whole. Restore or make a new whole is argued. No one has succeeded. Article XX still protects ordinary lives from being given a mission.
 4. **The Unweaving.** All factions stand against the Unweaving, sensed as coming from F500. Its nature stays open; it is felt, not seen (no villain dialogue, army or fortress). Article XXI still applies.
 5. **Institutions.** Old "faction cards" describe institutions. The Open Hand overlaps strongly with the Makers but is not their government. Ember Keepers are an order drawn mostly from Ashkin.

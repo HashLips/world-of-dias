@@ -4,6 +4,7 @@ name: Maes Thorn
 region: Verdant Reach
 origin_frequency: F432
 faction: Stewards of the Living Ground
+profession: Orchard Packer
 culture:
 related:
   - Stewards of the Living Ground
@@ -11,6 +12,8 @@ related:
   - Wabet
   - Miles Away (Maes Thorn Portrait)
   - The Orchard Warden Who Sees Inside Thought
+  - Professions of F432
+  - Orchard Packer
 themes:
   - orchard stewardship
   - unsettling presence

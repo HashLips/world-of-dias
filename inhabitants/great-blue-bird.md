@@ -2,6 +2,7 @@
 category: inhabitant
 name: Great Blue Bird
 region: The Ashen Hearthline
+origin_frequency: unknown
 culture:
 related:
   - The Ashen Hearthline

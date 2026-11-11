@@ -48,6 +48,8 @@ time_span: ongoing
 
 Ordinary beloved animals live primarily in [`Animals of Dias`](animals-of-dias.md). Peoples: [`Peoples of Dias`](peoples-of-dias.md). Ambiguous life: Life Kinds honesty test.
 
+**Origin:** a creature's `origin_frequency` is ancestry, not encounter location or atmosphere. A being witnessed in another frequency may still have unknown origin, and F500-associated names never establish F500 ancestry. Use `unknown` until the entry itself provides evidence.
+
 ## Core Premise
 
 Every notable creature should reveal a **law** (silence, stillness, resonance, null) or a **social wound** (exile roads, migration fear, hunt-vs-kinship). Magnificence and dread both belong.

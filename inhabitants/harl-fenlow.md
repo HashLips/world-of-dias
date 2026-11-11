@@ -4,6 +4,7 @@ name: Harl Fenlow
 region: Veloria City
 origin_frequency: F432
 faction: Stewards of the Living Ground
+profession: Merchant
 culture:
 related:
   - Stewards of the Living Ground
@@ -20,6 +21,8 @@ related:
   - Chalk That Waits
   - Fake Band Ferry Ticket
   - Span Toll, No Ferry
+  - Professions of F432
+  - Merchant
 themes:
   - proof
   - counting

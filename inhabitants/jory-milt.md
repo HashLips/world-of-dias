@@ -2,6 +2,8 @@
 category: inhabitant
 name: Jory Milt
 region: Nauw
+origin_frequency: F432
+profession: Road Relay
 culture:
 related:
   - The Brindle Crawler
@@ -10,6 +12,8 @@ related:
   - Brindle March
   - Veloria City
   - Transport of Dias
+  - Professions of F432
+  - Road Relay
 themes:
   - train driver
   - pride

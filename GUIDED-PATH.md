@@ -54,8 +54,8 @@ Pick one interest and continue directly:
 - Myths and memory traditions: browse files in [`myths/`](myths/)
 - Regions and places: browse files in [`regions/`](regions/)
 - Rules and governance: browse files in [`rules/`](rules/)
-- Cultures and social codes: browse files in [`cultures/`](cultures/)
-- Inhabitants and factions: browse files in [`inhabitants/`](inhabitants/)
+- Cultures, social codes, and frequency-faction dossiers: browse files in [`cultures/`](cultures/)
+- People, animals, and creatures: browse files in [`inhabitants/`](inhabitants/)
 - Artifacts and objects: browse files in [`artifacts/`](artifacts/)
 - Phenomena and anomalies: browse files in [`phenomena/`](phenomena/)
 - Artwork entries: browse files in [`artworks/`](artworks/)
@@ -68,7 +68,7 @@ Goal: go deeper without losing orientation.
 
 To understand **who lives in F432 and why they work together**, follow this short path. A faction is a frequency's people living as a community in F432:
 
-1. [`world/frequencies-and-factions-of-dias.md`](world/frequencies-and-factions-of-dias.md): the ground rules, all eight frequencies and every faction
+1. [`world/frequencies-and-factions-of-dias.md`](world/frequencies-and-factions-of-dias.md): the ground rules, all eight indexed frequencies and the known faction structure
 2. One or two faction dossiers in `cultures/`: [`Stewards of the Living Ground`](cultures/stewards-of-the-living-ground.md), [`Makers of the Unfinished`](cultures/makers-of-the-unfinished.md), [`Keepers of the Last Warmth`](cultures/keepers-of-the-last-warmth.md), [`Witnesses of Recurrence`](cultures/witnesses-of-recurrence.md), [`Weavers of the Hearttide`](cultures/weavers-of-the-hearttide.md), [`Seekers of Coherence`](cultures/seekers-of-coherence.md), [`Readers of the Veil`](cultures/readers-of-the-veil.md)
 3. [`world/preservation-and-reunification-of-dias.md`](world/preservation-and-reunification-of-dias.md): the shared dream of making Dias whole
 4. [`world/faction-relations-and-conflicts-of-dias.md`](world/faction-relations-and-conflicts-of-dias.md): rivalries, alliances, trade

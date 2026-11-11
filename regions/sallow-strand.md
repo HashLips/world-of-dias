@@ -49,6 +49,37 @@ Twenty low timber houses with grass on their roofs sit in the lee of the last du
 
 **Climate:** Lumira coast, dry and bright in Brightpass, cold sea fogs in Wetwake.
 
+## Purpose
+
+Working Lumira hamlet plus Letter House: fish, glasswort, sea letters held until the named person comes—Hearttide shore without port noise.
+
+## What Inhabitants and Travelers Do
+
+- Walk softly; never shout at sea within Glasswake sight.
+- Dry fish and glasswort on racks; trade stew arguments in cookhouse.
+- Climb dune path to Letter House with keeper assent only.
+- Hold sea-washed letters without opening wrong names.
+- Visit Low Bell Cove quarter-walk west for drift ashore custom.
+- Receive salt-carts from Saltwhisper road-head twice a season.
+- Refuse spectacle of sea gifts near silence law.
+- Host Island Saga letter-keepers without publishing Stillmouth searches.
+
+## Hour Rhythm
+
+**Dawn:** rack turn. **Morning:** glasswort gather. **Midday:** stew argument peak. **Afternoon:** letter house quiet. **Dusk:** peat smoke. **Night:** hush law enforced.
+
+## Loop
+
+**Wish-bottle wash weeks:** children's bottles sorted; Keep word posted on Stillmouth ban.
+
+## Pressure
+
+Spectacle hunters; map publishers; sea-letter privacy versus family wait.
+
+## Traveler Script
+
+Enter hamlet quietly, trade at cookhouse, ask Letter House by manners not demand. Sleep in lee houses by introduction. Hearttide lane connects—no grand pier. Assent before dune climb.
+
 ## Lore
 
 Under the Lumira Silence Law people here walk softly, never shout at the sea, and do not make the sea's things into spectacles within sight of Glasswake. Saltjaw children's wish-bottles have washed up here for generations. After the saga, the Keep sent word to every cove from Glasswake to the Coral side that no boat goes out from Lumira to look for the Stillmouth.

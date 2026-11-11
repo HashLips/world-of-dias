@@ -2,6 +2,7 @@
 category: flora
 name: Null-Margin Sootwort
 region: Forget-Texture Margin
+origin_frequency: unknown
 related:
   - Forget-Texture Margin
   - Null-Edge Watch Cairn

@@ -3,11 +3,14 @@ category: inhabitant
 name: Pell Rim
 region: Rim-Rest
 origin_frequency: F432
+profession: Sailor
 culture:
 related:
   - Rim-Rest
   - Nauw Outer Rim Seas
   - Friend 1
+  - Professions of F432
+  - Sailor
 themes:
   - gossip brokerage
   - raft trust

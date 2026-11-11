@@ -4,6 +4,7 @@ name: Saro Halfline
 region: Driftfall
 origin_frequency: F960
 faction: Makers of the Unfinished
+profession: Salvage Claimwright
 culture:
 related:
   - Makers of the Unfinished
@@ -18,6 +19,8 @@ related:
   - Turncloth Pennants
   - Road Courtesy of F432
   - Roads of F432
+  - Professions of F432
+  - Salvage Claimwright
 themes:
   - salvage
   - carting

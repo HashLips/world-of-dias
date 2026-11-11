@@ -2,6 +2,8 @@
 category: inhabitant
 name: Hob Orrow
 region: Wabet
+origin_frequency: F432
+profession: Farmer
 culture:
 related:
   - Sella Orrow
@@ -10,6 +12,8 @@ related:
   - The Vitrin Saga
   - Dain Mercer
   - Wrist and Boot at Orrow House
+  - Professions of F432
+  - Farmer
 themes:
   - field hand
   - lamp

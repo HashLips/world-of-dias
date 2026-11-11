@@ -4,6 +4,7 @@ name: Maud Ferrow
 region: Veloria City
 origin_frequency: F610
 faction: Readers of the Veil
+profession: Veil Scribe
 culture:
 related:
   - Readers of the Veil
@@ -16,6 +17,8 @@ related:
   - Witnesses of Recurrence
   - Hollin Graye
   - F610 (frequency realm)
+  - Professions of F432
+  - Veil Scribe
 themes:
   - inspection
   - restraint

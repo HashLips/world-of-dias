@@ -2,6 +2,7 @@
 category: inhabitant
 name: The Caliburn
 region: Veloria City
+origin_frequency: unknown
 faction: none known
 culture:
 related:

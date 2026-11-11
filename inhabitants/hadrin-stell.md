@@ -3,6 +3,7 @@ category: inhabitant
 name: Hadrin Stell
 region: Nauw
 origin_frequency: F432
+profession: Assent Watcher
 culture: Bleed Weather Ward
 related:
   - The Island Saga
@@ -14,6 +15,8 @@ related:
   - The Stillmouth
   - The Shot Nobody Owns
   - Saltjaw Hazard Notice
+  - Professions of F432
+  - Assent Watcher
 themes:
   - Ward captain
   - fear dressed as procedure

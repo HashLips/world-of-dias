@@ -3,6 +3,7 @@ category: inhabitant
 name: Hanna Kiln
 region: Secondfire
 origin_frequency: F432
+profession: Warmth Teacher
 culture: Sorel Exile Compact
 related:
   - Secondfire
@@ -11,6 +12,8 @@ related:
   - The Exile Who Refused Second Beginning
   - Alwen Rusk
   - Named Inhabitant Profiles of Dias
+  - Professions of F432
+  - Warmth Teacher
 themes:
   - kiln teaching
   - second chances

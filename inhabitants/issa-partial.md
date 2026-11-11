@@ -4,6 +4,7 @@ name: Issa Partial
 region: Veloria City
 origin_frequency: F120
 faction: Witnesses of Recurrence
+profession: Soft Address Clerk
 culture:
 related:
   - Witnesses of Recurrence
@@ -17,6 +18,8 @@ related:
   - Archivist Pellun
   - Sera Quillmend
   - No Ferry Disclaimer Custom
+  - Professions of F432
+  - Soft Address Clerk
 themes:
   - publish ally
   - clerk courage

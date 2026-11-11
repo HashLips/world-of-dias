@@ -10,6 +10,8 @@ related:
   - Sorel Exile and Yard Movement
   - Cross-Frequency Travel
   - Soft Limits of Dias
+  - Professions of F432
+  - Resonance Crafting of Dias
   - The Hipspoon
   - The Stillwood Skiff
   - The Reedpol
@@ -37,7 +39,7 @@ time_span: ongoing
 
 ### Plain rule
 
-Document **mode**, **how it runs**, and **what stops it**. No inter-band subway. Journey manners live in Transport of Dias; this sheet is the vehicle/system roster.
+Document **mode**, **how it runs**, and **what stops it**. No inter-band subway. Journey manners live in Transport of Dias; this sheet is the vehicle/system roster. Large craft (crawlers, loft rings, rare sky-hulls) are built by **Engineers** with Builders and Craft-tree resonance—see [Professions of F432](professions-of-f432.md).
 
 ---
 

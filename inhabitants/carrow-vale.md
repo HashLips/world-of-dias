@@ -4,6 +4,7 @@ name: Carrow Vale
 region: Sorel
 origin_frequency: F432
 faction: Makers of the Unfinished and Keepers of the Last Warmth (by adoption; accepted by both; parentage rumoured)
+profession: Roamer
 culture: Sorel Exile Compact
 related:
   - Stewards of the Living Ground
@@ -21,6 +22,8 @@ related:
   - The Long Gate South
   - Calen Brink
   - The Harmonic Saga — Movement Two
+  - Professions of F432
+  - Roamer
 themes:
   - exile rule
   - fear and loyalty

@@ -1,6 +1,8 @@
 ---
 category: inhabitant
 name: Cress Adel
+origin_frequency: F432
+profession: Engineer
 region: Velorian Basin
 culture:
 related:
@@ -10,6 +12,8 @@ related:
   - Velorian Basin
   - Transport of Dias
   - Valve Hand on Soft Mark
+  - Professions of F432
+  - Engineer
 themes:
   - blimp
   - practical air

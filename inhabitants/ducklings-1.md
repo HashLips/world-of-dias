@@ -1,6 +1,7 @@
 ---
 category: inhabitant
 name: Ducklings
+origin_frequency: unknown
 region: Aelwyn Canopy
 culture:
 related:

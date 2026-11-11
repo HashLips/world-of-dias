@@ -3,6 +3,7 @@ category: inhabitant
 name: Dorrit Vash
 region: Driftfall
 origin_frequency: F432
+profession: Sailor
 culture: Saltjaw Mine Safety Practices
 related:
   - The Island Saga
@@ -16,6 +17,8 @@ related:
   - Saltjaw Mine
   - Aumere Turning Boom
   - Tavi Corran
+  - Professions of F432
+  - Sailor
 themes:
   - skipper
   - never lost a sack

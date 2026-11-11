@@ -45,6 +45,37 @@ The mountain is not a realm-scale peak. It is a shoulder of stone and scrub abov
 
 That rock is the reason the place stays named in talk. For years it has been **Delci Beta**'s daily seat—eyes closed, hours long—until the mountain and the man are mentioned in the same breath.
 
+## Purpose
+
+Unlit Way quiet trade height: daylight honest deals, Delci still hours, fair-deal memory—not crew-yard volatility.
+
+## What Inhabitants and Travelers Do
+
+- Climb modest shoulder; sit broad rock for view deals.
+- Count goods in daylight where lies feel foolish—Good Trade custom.
+- Share passage with Calen Brink on still-hour days without rushing Delci.
+- Leave Delci's seat undisturbed during daily still hours.
+- Trade unknown-faction quiet track goods at bare posts below, not on rock.
+- Walk from Salt Ledger pub talk to climb without sprout vent drama.
+- Sign passage round under handshare dream rule when invited inward—not public.
+- Refuse spectacular realm-scale peak expectations—shoulder only.
+
+## Hour Rhythm
+
+**Dawn:** climb cool. **Midday:** deal light harshest. **Afternoon:** Delci still. **Dusk:** descent before hang-about dark.
+
+## Loop
+
+**Still Hours on Good Trade:** Delci seated; locals defer noise downslope.
+
+## Pressure
+
+Shore crews wanting fast shady deals; Delci still disturbed; unknown-faction quiet versus salvage roof Maker overlap.
+
+## Traveler Script
+
+Unlit track approach, climb, speak prices in daylight on rock. Do not move Delci. Pay honest or leave. No faction claim seat. Down to Salt Ledger for talk-record, not court.
+
 ## Lore
 
 The full name is older than Delci's routine. Shore memory holds that crews once climbed here to settle deals they wanted to keep **clean**: goods counted in daylight, prices spoken where the view made small lies feel foolish. "Majestic" stuck for the look of the water from the rock; "Good Trade" stuck for the custom. See [`stories/why-they-call-it-good-trade.md`](../stories/why-they-call-it-good-trade.md).

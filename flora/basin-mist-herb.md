@@ -2,6 +2,7 @@
 category: flora
 name: Basin Mist-Herb
 region: Velorian Basin
+origin_frequency: F432
 related:
   - Flora of Dias
   - Plant Use Classes of Dias

@@ -35,7 +35,7 @@ time_span: ongoing
 
 ## Overview
 
-**Authorities and Factions of Dias** is the Volume IV.6 definition sheet: governments, offices, habits, and limits—so power has desks and refusals, not only villain labels.
+**Authorities and Factions of Dias** is the Volume IV.6 definition sheet for governments, offices, institutions, habits, and limits—so power has desks and refusals, not only villain labels. Its title preserves an older use of *faction*; in current canon, a faction first means a frequency community in F432.
 
 ## Core Premise
 
@@ -45,7 +45,8 @@ time_span: ongoing
 | --- | --- |
 | **Authority** | Who can open/close a gate, stamp, assent, or kettle seat—and be blamed |
 | **Office** | Named role with habits (High Steward, Free-Captain, Dune Keeper, Watch junior) |
-| **Faction** | Group with purpose / method / public face / private fear / echo lean |
+| **Frequency faction** | A frequency's people living as a community in F432; not a government or pressure group |
+| **Institution / pressure group** | Group with purpose / method / public face / private fear / echo lean; the older use of “faction” on this page |
 | **Soft power venue** | Gallery, ledger, song calendar, toll, Softfruit—bites without crowns |
 
 ### Rule

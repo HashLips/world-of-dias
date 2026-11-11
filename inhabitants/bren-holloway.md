@@ -4,6 +4,7 @@ name: Bren Holloway
 region: Brindle March
 origin_frequency: F432
 faction: Witnesses of Recurrence (by adoption)
+profession: Road Relay
 culture:
 related:
   - Stewards of the Living Ground
@@ -14,6 +15,8 @@ related:
   - The Gel Helm That Never Cracked
   - Brindle March stillness
   - Ledger of the still march
+  - Professions of F432
+  - Road Relay
 themes:
   - route command
   - hazard leadership

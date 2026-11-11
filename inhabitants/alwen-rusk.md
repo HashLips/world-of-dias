@@ -4,6 +4,7 @@ name: Alwen Rusk
 region: Hearthvale
 origin_frequency: F432
 faction: Keepers of the Last Warmth (by adoption)
+profession: Warmth Teacher
 culture:
 related:
   - Stewards of the Living Ground
@@ -14,6 +15,8 @@ related:
   - The Kiln Fires of Second Beginning
   - Second-Beginning Slate fragment
   - The Long Gate Argument
+  - Professions of F432
+  - Warmth Teacher
 themes:
   - second chances
   - cooperative rebuilding

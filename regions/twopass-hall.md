@@ -47,6 +47,37 @@ Two long reading tables run the length of the hall, one for the first pass and o
 
 The hall holds copies, never originals: census returns, toll books brought in on [the Ledger Road](the-ledger-road.md), survey sheets, map editions side by side, and the "what changed" reports written after repairs and bleed nights. Keepers of the record, such as [Hollin Graye](../inhabitants/hollin-graye.md), Rhymekin with the faint after-line of their people, help readers find what they need and refuse to tell them what to conclude.
 
+## Purpose
+
+Keep one city room permanently readable: second-pass record discipline, open ledger culture, copy-not-original safety.
+
+## What Inhabitants and Travelers Do
+
+- Walk records table one to table two; write notes, never conclusions for hire.
+- Ask Hollin Graye for shelf help; accept refusal to interpret.
+- Attend Open Ledger Hour when the porch bell rings.
+- Compare map editions side by side for bleed-night changes.
+- Listen to Day of Two Readings annual aloud reads—twice.
+- File Reader inspection rumours quietly in the margin, not the wall.
+- Copy toll lines from Ledger Road books for convoy compare.
+- Leave when a third pass is asked for outside Witness custom (go home).
+
+## Hour Rhythm
+
+**Dawn:** tables wiped, doors unlocked. **Morning:** census readers. **Midday:** Operator quiet visits. **Afternoon:** toll-book deliveries from Ledger Road. **Dusk:** lamp light on second table. **Night:** doors still open; softer voices.
+
+## Loop
+
+**Open Ledger Hour weekly:** porch bell, any faction may read; Witnesses note attendance, not allegiance.
+
+## Pressure
+
+Resonant House quiet visits versus Witness protest banner inside; sealed-ledger envy from other rings.
+
+## Traveler Script
+
+Enter open doors, declare what record you seek, read twice, write your own note. No originals deposited. Free read; copying labour is yours.
+
 ## Lore
 
 Twopass is where the [Open Ledger Hour](../rules/open-ledger-hour.md) began, and on the [Day of Two Readings](../cultures/the-day-of-two-readings.md) the hall reads its whole year's new records aloud, twice. Resonant House clerks visit quietly. Witnesses notice, and write it down.

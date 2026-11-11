@@ -4,6 +4,7 @@ name: Brannoch Fell
 region: Veloria City
 origin_frequency: F432
 faction: Readers of the Veil (by adoption)
+profession: Veil Scribe
 culture:
 related:
   - Readers of the Veil
@@ -16,6 +17,8 @@ related:
   - Shutter Notes
   - Frequencies and Factions of Dias
   - Roads of F432
+  - Professions of F432
+  - Veil Scribe
 themes:
   - adoption
   - road inspection

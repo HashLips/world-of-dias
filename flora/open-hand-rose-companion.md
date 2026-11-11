@@ -2,6 +2,7 @@
 category: flora
 name: Open Hand Rose-Companion
 region: Open Hand Way
+origin_frequency: F432
 related:
   - Flora of Dias
   - Open Hand Way

@@ -2,12 +2,16 @@
 category: inhabitant
 name: Maker-Hand Sol
 region: Open Hand Way
+origin_frequency: F960
+profession: Revision Craftsman
 culture:
 related:
   - Historical Figures of Dias
   - The Open Hand of Making
   - Open Hand Way
   - Open Hand Maker Tech
+  - Professions of F432
+  - Revision Craftsman
 themes:
   - historical figure
   - bridge

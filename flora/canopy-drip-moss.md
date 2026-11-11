@@ -2,6 +2,7 @@
 category: flora
 name: Canopy Drip-Moss
 region: Aelwyn Canopy
+origin_frequency: F432
 related:
   - Flora of Dias
   - Aelwyn Canopy

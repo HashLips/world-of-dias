@@ -4,6 +4,7 @@ name: Elyra Mossen
 region: Wabet
 origin_frequency: F432
 faction: Stewards of the Living Ground
+profession: Living Ground Keeper
 culture:
 related:
   - Stewards of the Living Ground
@@ -15,6 +16,8 @@ related:
   - Calen Brink
   - The Harmonic Saga
   - The Open Hand and the Rose
+  - Professions of F432
+  - Living Ground Keeper
 themes:
   - keeper leadership
   - ecological restraint

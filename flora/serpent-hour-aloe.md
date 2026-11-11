@@ -2,6 +2,7 @@
 category: flora
 name: Serpent-Hour Aloe
 region: Quiet Well
+origin_frequency: F432
 related:
   - Flora of Dias
   - Quiet Well

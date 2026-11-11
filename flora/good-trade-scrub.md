@@ -2,6 +2,7 @@
 category: flora
 name: Good Trade Scrub
 region: Mountain of Majestic Good Trade
+origin_frequency: F432
 related:
   - Flora of Dias
   - Mountain of Majestic Good Trade

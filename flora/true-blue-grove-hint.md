@@ -2,6 +2,7 @@
 category: flora
 name: True Blue Grove Hint
 region: Ashcalm Rise
+origin_frequency: unknown
 related:
   - Flora of Dias
   - Ashcalm Rise

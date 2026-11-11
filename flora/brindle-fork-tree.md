@@ -2,6 +2,7 @@
 category: flora
 name: Brindle Fork-Tree
 region: Brindle March
+origin_frequency: F432
 related:
   - Flora of Dias
   - Brindle March

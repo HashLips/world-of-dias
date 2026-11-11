@@ -1,6 +1,8 @@
 ---
 category: inhabitant
 name: Fruit-Road Mother Wen
+origin_frequency: F432
+faction: Stewards of the Living Ground
 region: Eastbound Fruit Road
 culture:
 related:

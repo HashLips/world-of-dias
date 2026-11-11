@@ -4,6 +4,7 @@ name: Lio Marrowtide
 region: Wabet
 origin_frequency: F380
 faction: Weavers of the Hearttide
+profession: Rest Hall Keeper
 culture:
 related:
   - Weavers of the Hearttide
@@ -18,6 +19,8 @@ related:
   - Lotus Stones
   - Asked-Room Rule
   - Roads of F432
+  - Professions of F432
+  - Rest Hall Keeper
 themes:
   - waiting
   - ferry crossings

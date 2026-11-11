@@ -2,6 +2,7 @@
 category: flora
 name: Stillhollow Mouth-Fern
 region: Stillhollow
+origin_frequency: F432
 related:
   - Flora of Dias
   - Stillhollow

@@ -34,6 +34,39 @@ Ashen Rest Relay
 
 Warm corridor, spare mats, chalk board of last heat readings. Unsupported long marches get turned back without shame theater. Recovery continuity is routine care: water, warmth, sleep windows. Miracle speeches get quiet looks.
 
+**Hub index note:** this relay sits on the **F840 Ashen Hearthline**, not F432 Sorel's Ember Thread south coal handoff into Hearthvale. Traveler-hub coal/letter MID for Ember Thread is [Tinlight Lodge](tinlight-lodge.md); exile welcome bowl remains [Hearthvale First-Bowl Hall](hearthvale-first-bowl-hall.md).
+
+## Purpose
+
+F840 rest viability checkpoint: heat, shelter, Ember Keeper readings before route push continues.
+
+## What Inhabitants and Travelers Do
+
+- Present rest plan before long march; no plan, no route.
+- Read chalk heat board; accept turn-back without shame theater.
+- Take water, warmth, sleep windows as routine recovery.
+- Avoid miracle speeches—quiet looks only.
+- Log last heat readings for Keeper continuity.
+- Compare with Hearthvale first-bowl (exile arrival) without confusing jurisdictions.
+- Hand off to Hearthline Ember Keepers when cleared.
+- Refuse body-last judgment while still enforcing viability.
+
+## Hour Rhythm
+
+**Arrival:** heat check. **Rest window:** mats assigned. **Departure:** board clearance or turn-back.
+
+## Loop
+
+**Keeper reading rotation:** heat board updated each convoy; unsupported marches deferred.
+
+## Pressure
+
+Convoys wanting brave look versus honest turn-back; who lies on heat board.
+
+## Traveler Script
+
+Hearthline route only: show rest plan, accept readings, sleep if cleared. Not Tinlight coal tin. Not First Bowl exile soup—F840 ethics geography.
+
 ## Lore
 
 Rest viability rule geography. F840 ethics on the road. Distinct from Hearthvale first-bowl (exile arrival) though both refuse body-last judgment.

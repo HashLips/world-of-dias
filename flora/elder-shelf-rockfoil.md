@@ -2,6 +2,7 @@
 category: flora
 name: Elder Shelf Rockfoil
 region: Elder Shelf
+origin_frequency: F432
 related:
   - Flora of Dias
   - Elder Shelf

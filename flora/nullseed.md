@@ -2,6 +2,7 @@
 category: flora
 name: Nullseed
 region: Dias
+origin_frequency: unknown
 related:
   - Flora of Dias
   - Soft Limits of Dias

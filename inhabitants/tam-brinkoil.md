@@ -4,6 +4,7 @@ name: Tam Brinkoil
 region: Calibration Row
 origin_frequency: F432
 faction: Stewards of the Living Ground
+profession: Load Tuner
 culture:
 related:
   - Stewards of the Living Ground
@@ -19,6 +20,8 @@ related:
   - Still Measuring
   - Silk Scrap
   - Noro Halfmeasure
+  - Professions of F432
+  - Load Tuner
 themes:
   - apprentice
   - loyalty

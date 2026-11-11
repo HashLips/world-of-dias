@@ -2,6 +2,8 @@
 category: inhabitant
 name: Sarn Vell
 region: Nauw
+origin_frequency: F432
+profession: Boat Builder
 culture: Nauw Fruit Reverence
 related:
   - The Banana Draft
@@ -11,6 +13,8 @@ related:
   - Market Banana
   - Transport of Dias
   - Mercer Shed
+  - Professions of F432
+  - Boat Builder
 themes:
   - barge
   - distribution

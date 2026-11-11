@@ -2,6 +2,7 @@
 category: inhabitant
 name: Cinder-Nook Lantern Beetles
 region: Cinder Nook
+origin_frequency: F432
 culture:
 related:
   - Cinder Nook

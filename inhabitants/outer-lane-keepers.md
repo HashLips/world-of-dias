@@ -2,6 +2,7 @@
 category: inhabitant
 name: Outer Lane Keepers
 region: First Lane Milestone Rest
+origin_frequency: not_applicable
 culture: Outer Lane Discipline Customs
 related:
   - Outer Lane Discipline Customs

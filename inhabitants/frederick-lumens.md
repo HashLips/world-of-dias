@@ -3,6 +3,7 @@ category: inhabitant
 name: Frederick Lumens
 region: Verdant Reach
 origin_frequency: F432
+profession: Orchard Packer
 culture:
 related:
   - Driftfall
@@ -59,6 +60,8 @@ related:
   - The Calibration Saga
   - Too Costly to Cross
   - The Orchard Man Who Wanted a Door
+  - Professions of F432
+  - Orchard Packer
 themes:
   - orphan hunger
   - frequency dream

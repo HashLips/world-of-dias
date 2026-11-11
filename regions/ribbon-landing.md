@@ -45,6 +45,37 @@ A stone jetty, a long weather shelter with a kitchen at one end, a few cottages,
 
 **How waiting works:** anyone waiting may eat and sleep in the shelter. In return they are asked to help with whatever the day needs: mending nets, cooking, carrying, or sitting with someone who has bad news from the isle. The landing-keeper, [Lio Marrowtide](../inhabitants/lio-marrowtide.md), a Tideheart, assigns the work and never assigns it twice to someone who did not want it the first time. When a ferry window goes up on the slate, the whole shelter cheers, and the people who are leaving are given a ribbon to carry to the [Bay-Ribbon Guest Hall](bay-ribbon-guest-hall.md) on the other side.
 
+## Purpose
+
+Tidewalk boat-wait hosting: eat, sleep, help the day, read Calareth ferry windows—local water only, not band ferry.
+
+## What Inhabitants and Travelers Do
+
+- Eat and sleep in weather shelter while waiting weeks if needed.
+- Accept Lio Marrowtide's work assignments once—decline without repeat assign.
+- Mend nets, cook, carry cord bales, sit with bad isle news.
+- Watch Calareth Watch slate for ferry windows; cheer lifts together.
+- Carry departure ribbon toward Bay-Ribbon Guest Hall when boat goes.
+- Walk lotus-stone path to jetty without shouting bay mood.
+- Join Tide-Loud Weeks singing when Hearttide boats string in.
+- Store Promise-Cord bales under tarps until boat day.
+
+## Hour Rhythm
+
+**Dawn:** kitchen fire. **Morning:** slate check. **Midday:** net mend. **Afternoon:** Tidewalk walkers arrive. **Dusk:** shelter song. **Night:** window watch rotation.
+
+## Loop
+
+**Still Months:** quietest coast; same hosting rules, softer voice. **Tide-Loud Weeks:** loud shelter, more cord labour.
+
+## Pressure
+
+Long waits without becoming inn entitlement; bad isle news sitting; ferry window jealousy.
+
+## Traveler Script
+
+Arrive Tidewalk, enter shelter, eat, accept one task willingly, read slate daily. Pay nothing for wait-hosting; labour is the fee. Boat is isle schedule only—no band ticket. Ribbon in hand when called.
+
 ## Lore
 
 Weavers say the landing "holds the bay's mood until the boat comes". In the Tide-Loud Weeks the Hearttide Lane's boat strings put in here, and the landing is loud with singing. In the Still Months it is the quietest place on the coast.

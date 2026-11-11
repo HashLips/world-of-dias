@@ -2,6 +2,7 @@
 category: flora
 name: Banana
 region: Velorian Basin
+origin_frequency: F432
 related:
   - Flora of Dias
   - Velorian Basin

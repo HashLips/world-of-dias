@@ -38,6 +38,37 @@ Hearthvale First-Bowl Hall
 
 Long tables, kiln-warm walls, slate boards for later terms. Volunteers ladle stew while clerks wait at the far end, deliberately not first. Children learn the order: body, then story. Hard-line yards call it naive; rebuild kitchens call it why people survive week one.
 
+## Purpose
+
+Long Gate south arrival shelter-first: heat, bowl, floor before Compact history questions.
+
+## What Inhabitants and Travelers Do
+
+- Receive bowl before clerk questions at far end.
+- Hear Fenn Ashby horn note counted for kitchen portions.
+- Sleep slate-marked floor when hall full—question is who judges outside.
+- Read second-beginning slate later terms after body warm.
+- Volunteer ladle shifts; Keepers primary, Weavers secondary.
+- Enter under green lintel without performing exile speech.
+- Share Exile Road walk stories only when ready—never required first.
+- Plan Westfold or Secondfire routes after bowl, not before.
+
+## Hour Rhythm
+
+**Dawn:** horn and kettle. **Morning:** Long Gate arrival crush. **Midday:** slate reading hour. **Afternoon:** volunteer turn. **Dusk:** floor sleep assign. **Night:** kiln-warm quiet.
+
+## Loop
+
+**Arrival crush weeks:** extra bowls, clerks physically farther from door.
+
+## Pressure
+
+Full hall floor sleep without judgement; hard-line yards mock shelter-first; underprovision on exile roads before arrival.
+
+## Traveler Script
+
+Cross south mouth manners, enter lintel, take bowl, sit. Clerk later. Floor sleep if board says—Fair Bed cousins apply. No band ferry story here—body first.
+
 ## Lore
 
 Practical signature of second-beginning right. Breakfast continuity cousins Flagweek’s anti-weapon table law, but here the politics are exile repair, not weekly flags.

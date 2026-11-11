@@ -2,6 +2,7 @@
 category: flora
 name: Census Echo Numberweed (folk)
 region: Veloria City
+origin_frequency: unknown
 related:
   - Flora of Dias
   - Veloria City

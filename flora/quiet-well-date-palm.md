@@ -2,6 +2,7 @@
 category: flora
 name: Quiet Well Date-Palm
 region: Quiet Well
+origin_frequency: F432
 related:
   - Flora of Dias
   - Quiet Well

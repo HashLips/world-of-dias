@@ -2,6 +2,8 @@
 category: inhabitant
 name: Orr Claimprice
 region: Claimscar Yard
+origin_frequency: F432
+profession: Salvage Claimwright
 culture:
 related:
   - Characters of Dias
@@ -9,6 +11,8 @@ related:
   - Freebands of Sorel
   - Exile Mutual Table
   - Garen Scar
+  - Professions of F432
+  - Salvage Claimwright
 themes:
   - bridge
   - antagonist-with-reasons

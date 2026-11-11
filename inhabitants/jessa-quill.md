@@ -3,6 +3,7 @@ category: inhabitant
 name: Jessa Quill
 region: Hollowmere
 origin_frequency: F432
+profession: Route Singer
 culture:
 related:
   - Hollowmere
@@ -11,6 +12,8 @@ related:
   - Singing Fishermen
   - The First Line That Failed
   - The Loft
+  - Professions of F432
+  - Route Singer
 themes:
   - loft memory
   - first line answer

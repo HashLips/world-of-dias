@@ -2,6 +2,7 @@
 category: flora
 name: Griefmute Pale-Reed
 region: F380 (frequency realm)
+origin_frequency: F380
 related:
   - Flora of Dias
   - F380 (frequency realm)

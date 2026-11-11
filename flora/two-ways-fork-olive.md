@@ -2,6 +2,7 @@
 category: flora
 name: Two Ways Fork-Olive
 region: Wabet
+origin_frequency: F432
 related:
   - Flora of Dias
   - Wabet

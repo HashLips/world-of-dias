@@ -2,8 +2,12 @@
 category: inhabitant
 name: Moth Kear
 region: Wabet
+origin_frequency: F432
+profession: Roamer
 culture:
 related:
+  - Professions of F432
+  - Roamer
   - The Vitrin Saga
   - Lent Strip
   - The Late Bruise

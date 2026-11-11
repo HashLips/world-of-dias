@@ -5,7 +5,6 @@ region: Wabet
 culture:
 related:
   - The Rope Tree
-  - Rope Tree
   - Hallow Bay
   - Flora of Dias
 themes:

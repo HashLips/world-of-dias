@@ -3,6 +3,7 @@ category: inhabitant
 name: Bram Orlen
 region: Verdant Reach
 origin_frequency: F432
+profession: Orchard Packer
 culture:
 related:
   - Verdant Reach
@@ -27,6 +28,8 @@ related:
   - The Fellgrove Hand
   - Too Costly to Cross
   - No More Apples
+  - Professions of F432
+  - Orchard Packer
 themes:
   - orchard caution
   - field hire

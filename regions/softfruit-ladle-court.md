@@ -40,6 +40,37 @@ Softfruit Ladle Court
 
 Long tables under shade cloth. Ladles hang on hooks like civic tools. Children race peel boats in wash buckets. Sera’s cart sometimes parks at the edge for field interviews when the Hall is too loud. Almost-oranges get refused here with theatrical disgust.
 
+## Purpose
+
+Spill Table Hall joy outdoors: ladle queue, peel play, and field-interview gossip without crushing the inner hall.
+
+## What Inhabitants and Travelers Do
+
+- Queue ladles under shade cloth; hang tools back on hooks after use.
+- Race peel boats in wash buckets with children between shifts.
+- Give Sera Quillmend field interviews when the Hall roar is too loud.
+- Refuse bad fruit with hall-theatre disgust, not private shame.
+- Hear Calibration Row read-alouds at the court edge after measure days.
+- Wipe sticky floors between rushes; labour chalk for regular helpers.
+- Post keep-time talk on the peel joke board (no verdicts).
+- Carry second-ladle tokens between hall and court without skipping fee honesty.
+
+## Hour Rhythm
+
+**Morning:** queue before hall offices open. **Midday:** loudest peel play. **Afternoon:** interview cart parking. **Dusk:** shade cloth down, bucket dump. **Night:** mostly empty; hall spillover only.
+
+## Loop
+
+**Case-of-the-week spill:** hall reads a civic happiness case aloud; court hosts the informal argument half.
+
+## Pressure
+
+Outdoor queue weather; fear that ladle fees become Flagweek-style allegiance weapons (locals say no).
+
+## Traveler Script
+
+Enter from hall side or market, join queue, pay or share fruit per hall rules. Stay for talk; leave when stickiness exceeds patience. No stamps here—joy only.
+
 ## Lore
 
 Joy counterweight to core slots and clerk stamps. Softfruit Field Interview columns get filled between ladle shifts. Publish read-alouds after Calibration sometimes happen at the court’s edge.

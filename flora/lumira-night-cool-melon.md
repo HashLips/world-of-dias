@@ -2,6 +2,7 @@
 category: flora
 name: Lumira Night-Cool Melon
 region: Lumira Sands
+origin_frequency: F432
 related:
   - Flora of Dias
   - Lumira Sands

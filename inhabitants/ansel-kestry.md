@@ -4,6 +4,7 @@ name: Ansel Kestry
 region: Driftfall
 origin_frequency: unknown
 faction: unknown
+profession: Geologist
 culture: Saltjaw Mine Safety Practices
 related:
   - The Island Saga
@@ -30,6 +31,8 @@ related:
   - F120 (frequency realm)
   - Refrain Walkers
   - Vorrith Kael
+  - Professions of F432
+  - Geologist
 themes:
   - surveyor
   - a body that floats

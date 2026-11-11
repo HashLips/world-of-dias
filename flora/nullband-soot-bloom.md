@@ -2,6 +2,7 @@
 category: flora
 name: Nullband Soot-Bloom
 region: F500 (frequency realm)
+origin_frequency: unknown
 related:
   - Flora of Dias
   - F500 (frequency realm)

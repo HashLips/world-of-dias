@@ -4,6 +4,7 @@ name: Oryn Pell
 region: Aelwyn Canopy
 origin_frequency: F432
 faction: Keepers of the Last Warmth (by adoption)
+profession: Living Ground Keeper
 culture:
 related:
   - Stewards of the Living Ground
@@ -12,6 +13,8 @@ related:
   - Wabet
   - Magic 1 (Oryn Pell Portrait)
   - The Canopy Truce of Seven Paths
+  - Professions of F432
+  - Living Ground Keeper
 themes:
   - elder mediation
   - canopy law

@@ -47,6 +47,37 @@ The Court is an open square paved in pale stone and walled with angled mirrors t
 
 Around the edges are benches for everyone else, and a long wall of tuning instruments and [Coherence Lenses](../artifacts/coherence-lenses.md) that anyone may look through. Tuners such as [Ves Halcyon](../inhabitants/ves-halcyon.md) keep the mirrors aligned and teach children how to measure light. Gold [Sun-Lines](../symbols/sun-lines.md) set into the paving mark where Seeker ground begins.
 
+## Purpose
+
+Rest Aurel-kind light, offer public measure tools, and host Seeker consult manners on the core seam—brightness without prophecy sale.
+
+## What Inhabitants and Travelers Do
+
+- Answer light/shade/quiet preference before tea offers.
+- Look through public Coherence Lenses; no appointment for casual use.
+- Queue Visitor Queue Ledge overflow on busy fair days.
+- Help Ves Halcyon align mirrors when asked—labour chalk.
+- Watch Aurel-kind light-rest in the central lattice; no touching cores.
+- Bring Maker rigs for Seeker test hours posted on wall.
+- Sit arguments in brightness per custom; do not perform for crowds.
+- Walk Sun-Line paving respectfully; core approach manners apply.
+
+## Hour Rhythm
+
+**Dawn:** mirror wipe. **Morning:** school measure lessons. **Midday:** Operator technicians. **Afternoon:** consult spill from cafe. **Dusk:** brightest public hour after dark elsewhere. **Night:** Lamp Lattice nights glow full court.
+
+## Loop
+
+**Lamp Lattice long night:** whole court glows; volunteers hold water and shade stations.
+
+## Pressure
+
+Queue jealousy from core visitors; Seeker argument as public theatre versus privacy requests.
+
+## Traveler Script
+
+Enter courtyard, state light preference if offered tea, use lenses freely, wait your consult turn at ledge. Pay nothing for look; hired consult is separate booking. No frequency crossing.
+
 ## Lore
 
 Seekers ask before they feed. At the Court, a guest is asked whether they would like light, shade or quiet before they are offered tea. Arguments between Seekers happen in brightness, and the rest of Veloria pretends not to watch. On [the Lamp Lattice](../cultures/the-lamp-lattice.md) the whole Court glows through the longest night.

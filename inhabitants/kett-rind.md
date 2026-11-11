@@ -2,6 +2,8 @@
 category: inhabitant
 name: Kett Rind
 region: Veloria City
+origin_frequency: F432
+profession: Orchard Packer
 culture:
 related:
   - The Vitrin Saga
@@ -10,6 +12,8 @@ related:
   - Hullwater
   - Dain Mercer
   - Opal Mire
+  - Professions of F432
+  - Orchard Packer
 themes:
   - gossip
   - sorting

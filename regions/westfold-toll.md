@@ -47,6 +47,37 @@ Travelers approach along a packed west road that gathers farm carts, fruit runne
 
 For a Driftfall boy alone, the posted rate is not impossible—only high enough that short waystation wages fail by a cruel margin.
 
+## Purpose
+
+Supervised Sorel–Wabet crossing: marks, papers, raid-energy watch—not a second Long Gate, but calm has a price.
+
+## What Inhabitants and Travelers Do
+
+- Present marks and papers at clerk shed; wait chain lift.
+- Endure almost-enough coin math without illegal water stories.
+- Submit to stolen-goods watch Hearthvale-side; calm-country watch Wabet-side.
+- Cross Ember Thread Keepers with coal tins declared honestly.
+- Fruit runners return empty through same shed accounting.
+- Read Blank Board when politics pause toll—still wait manners.
+- Decline quiet illegal alternatives when Lira Vesk rumours tempt.
+- Log crossing time for Witness rotation clerks.
+
+## Hour Rhythm
+
+**Dawn:** keeper line north. **Morning:** farm carts. **Midday:** fruit runners. **Afternoon:** walker hope-for-work queue. **Dusk:** chain down early in raid scares. **Night:** sparse; both sides listen.
+
+## Loop
+
+**Rotating toll master week:** dual clerks swap chair; rates posted fresh each Monday chalk.
+
+## Pressure
+
+Almost-enough coin; raid-energy suspicion; Frederick/Lumen saga memory of failure here.
+
+## Traveler Script
+
+Approach packed road, read posted rate, pay marks and show papers, wait chain. No band crossing. If short, wait legally or turn back—skipped water is another story's risk, not toll solve.
+
 ## Movement Card
 
 | | |

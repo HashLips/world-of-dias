@@ -3,6 +3,7 @@ category: inhabitant
 name: Teddy
 inhabitant_type: sleep-watch presence
 region: F610 (frequency realm)
+origin_frequency: F610
 culture:
 related:
   - F610 (frequency realm)

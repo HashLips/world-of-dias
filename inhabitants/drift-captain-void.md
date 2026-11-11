@@ -1,6 +1,7 @@
 ---
 category: inhabitant
 name: Drift-Captain Void
+origin_frequency: not_applicable
 region: Driftfall
 culture:
 related:
