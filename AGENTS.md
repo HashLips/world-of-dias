@@ -16,6 +16,7 @@ Any agent that creates or edits lore must:
 2. **Always use the Story Architect skill** — read its `SKILL.md` and `references/` (schema, templates, naming, categories, canon rules) before writing files. Do not invent a parallel format or stub schema.
 3. Follow [`agent/canon-safety.md`](agent/canon-safety.md) (soft limits, conflict framing, GUID protection).
 4. Orient with [`agent/world-orientation.md`](agent/world-orientation.md), then check [`agent/stage-readiness.md`](agent/stage-readiness.md) for what is safe to write next.
+5. [Canon comes first](agent/entry-classification.md). Check rules, numbers and history; stop and flag conflicts for HashLips to decide. Then identify the subject, choose the correct entry type and run the full Story Architect workflow before filing. Never default to artifacts.
 
 Always-on reminder: [`.cursor/rules/dias-contributor.mdc`](.cursor/rules/dias-contributor.mdc).
 
@@ -124,4 +125,5 @@ Follow [`agent/contributor-start.md`](agent/contributor-start.md) and Story Arch
 2. Use [`CORE-PILLARS.md`](CORE-PILLARS.md) when deciding what new lore should serve.
 3. Keep [`GUIDED-PATH.md`](GUIDED-PATH.md) steps 1–5 stable; add saga journeys via [`SAGAS.md`](SAGAS.md).
 4. Create a Dias ID only when something must be independently referenceable outside normal Markdown lore.
-5. When adding a place or inhabitant that should appear on the atlas Map tab, add an `x`/`y` pin (0–100) in [`dashboard/map-registry.yaml`](dashboard/map-registry.yaml) and regenerate with `python3 scripts/build_story_dashboard.py`. The build prints unresolved map refs so pixels can be double-checked.
+5. When adding a place or inhabitant that should appear on the atlas Map tab, add an `x`/`y` pin (0–100) in [`dashboard/map-registry.yaml`](dashboard/map-registry.yaml).
+6. At the end of each lore session, after filing all entries, run `python3 scripts/build_story_dashboard.py` from the repo root and check for unresolved lore and map references.

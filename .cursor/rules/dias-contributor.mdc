@@ -7,6 +7,8 @@ alwaysApply: true
 
 Before creating or editing lore in this repository:
 
+**[Canon comes first](../../agent/entry-classification.md).** Check established rules, numbers and history before classification. If a proposal would change or contradict canon, stop and flag it for HashLips to decide. Then identify the subject, choose the correct entry type and run the full Story Architect workflow before filing. Never default to artifacts.
+
 1. Read [`agent/contributor-start.md`](agent/contributor-start.md).
 2. **Always** read and follow the Cursor **story-architect** skill (schema, templates, naming, categories, canon rules). Do not improvise a parallel lore format.
 3. Follow [`agent/canon-safety.md`](agent/canon-safety.md) (soft limits, no casual Zero/ferry solves, protect mapped GUID files).
@@ -15,4 +17,6 @@ Before creating or editing lore in this repository:
 6. Run the **faction check** in [`AGENTS.md`](AGENTS.md) for every new entry: faction (origin, adoption, none, unknown or shared), region factions, leader, road, conflicts, F500 as rumour, and links.
 7. For **named people**, also set `profession:` from [`world/professions-of-f432.md`](world/professions-of-f432.md) (or `Roamer` if they have no settled trade). Add a new profession entry to the map before inventing a tag. Never put `profession:` on creatures, flora or places.
 
-Lore stays in category folders only. Agent ops stay under `agent/`. Keep `GUIDED-PATH.md` steps 1–5 stable.
+Lore stays in category folders only. Agent ops stay under `agent/`. Keep `GUIDED-PATH.md` steps 1–5 stable. Write every lore entry as if someone inside Dias wrote it ([Voice of the entry](../../agent/entry-classification.md#voice-of-the-entry)).
+
+**Final step:** after filing all entries for the session, rebuild the dashboard from the repo root with `python3 scripts/build_story_dashboard.py`. Check for unresolved lore and map references.

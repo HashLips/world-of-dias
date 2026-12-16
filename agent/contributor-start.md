@@ -4,6 +4,8 @@
 
 Human onboarding stays at repo-root [`START-HERE.md`](../START-HERE.md). This file is the agent entry for contribution.
 
+**Every session, read and follow [The spirit of building Dias](spirit.md).** Bring curiosity and delight to the work, and share what excites you as you build the world together.
+
 ## Non-negotiable: Story Architect
 
 Before any lore create, classify, enrich, rename, or restructure:
@@ -39,6 +41,8 @@ Then open the specific entries you will relate to, and run a Story Architect can
 
 ## Where lore lives
 
+**[Canon comes first](entry-classification.md).** Check each proposal against established rules, numbers and history. If it would change or contradict canon, stop and flag the conflict for HashLips to decide. Then identify the subject, choose the correct entry type and run the full Story Architect workflow before filing. Never default to artifacts.
+
 One concept → one Markdown file in the matching category folder:
 
 `world/` · `regions/` · `rules/` · `cultures/` · `inhabitants/` · `flora/` · `artifacts/` · `phenomena/` · `myths/` · `stories/` · `symbols/` · `artworks/` · `assets/`
@@ -46,6 +50,7 @@ One concept → one Markdown file in the matching category folder:
 - `rules/` is **world lore** (laws, protocols)—not agent instructions.
 - Do not invent a second lore store under `agent/` or elsewhere.
 - Prefer extending and categorizing existing entries over rewriting them.
+- **[Voice of the entry](entry-classification.md#voice-of-the-entry):** write each lore file as if someone inside Dias wrote it. Describe only the world. Keep collaboration notes and out-of-world attributions out of entry bodies, notes, filenames and folders.
 
 ## Hand-authored lore only
 
@@ -57,9 +62,11 @@ Canon must support book writing without guessing. Lead with **plain operational 
 
 ## Contribution checklist
 
-- [ ] Story Architect skill read and applied
-- [ ] Category/classification decided from the skill’s guide
-- [ ] Canon check against related entries; conflicts framed (`rumor` / `myth` / etc.), not silently overwritten
+- [ ] Canon checked first against existing rules, numbers and history; any conflict flagged and decided by HashLips before proceeding
+- [ ] Subject identified in plain words
+- [ ] Entry type chosen from the established categories
+- [ ] Full Story Architect workflow applied before filing
+- [ ] Entry voice is in-world only ([Voice of the entry](entry-classification.md#voice-of-the-entry))
 - [ ] Frontmatter + body match the category template
 - [ ] Entry hand-authored (no Python/shell bulk generation of lore files)
 - [ ] Plain definition present (not poetry-as-physics); claim grade clear where relevant
@@ -77,10 +84,10 @@ Canon must support book writing without guessing. Lead with **plain operational 
 
 ## After substantive lore edits
 
-Rebuild the story dashboard when you changed links, new entries, or map pins:
+**Final step of the [entry workflow](entry-classification.md):** at the end of each lore session, after all entries are filed, rebuild the story dashboard from the repo root. This also applies to sessions that only change links or map pins.
 
 ```bash
 python3 scripts/build_story_dashboard.py
 ```
 
-Aim for **unresolved refs: 0** unless the human accepts a listed gap.
+Check both lore and map references. Aim for **unresolved refs: 0** and report any remaining gaps to HashLips.
