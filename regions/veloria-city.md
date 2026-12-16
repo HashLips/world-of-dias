@@ -23,6 +23,8 @@ related:
   - Green Garden
   - Poster of Veloria City
   - Veloria ring-fair token
+  - The Fair of Folded Wings
+  - Foldwing Square
   - VEL Mark Trade Standard
   - 1 VEL Mark
   - 5 VEL Mark
@@ -116,6 +118,8 @@ Full building dialect: [`Nauw Layered Civic Architecture`](../cultures/nauw-laye
 Outer-ring craft: the standard Valhop Board is cut and printed by [`Mirel Fairproof`](../inhabitants/mirel-fairproof.md) in a guild-door workshop behind the outer-market sheds, near Softfruit Table Hall.
 
 ## Lore
+
+During the first full market week of Fruitcarry, traders give directions by the folded frame above the outer sheds. For seven days [the Fair of Folded Wings](../cultures/the-fair-of-folded-wings.md) fills the lanes around Softfruit Table Hall. On the eighth morning people carrying baskets sometimes turn the wrong way. The frame has come down.
 
 The contrast between the craft-era rim and the realm-powering core is central to how Veloria is experienced and governed.
 

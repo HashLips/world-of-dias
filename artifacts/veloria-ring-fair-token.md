@@ -10,6 +10,7 @@ related:
   - Velorian Basin
   - F432 (frequency realm)
   - Unlabeled Rings and a Fruit Flourish
+  - The Foldwing Medallion
 themes:
   - fairgrounds
   - outer ring life
@@ -38,6 +39,8 @@ Vendors sometimes give tokens to anyone who **tries a game** and fails cheerfull
 In a city whose inner rings can feel **distant and severe**, the tokens are a **soft boast**: *I belonged to a crowd that was only trying to be happy together.*
 
 ## Usage
+
+At the Fair of Folded Wings the special [Foldwing Medallion](the-foldwing-medallion.md) carries the year's unfolded sculpture on its reverse. Collectors date a loose panel by comparing the shape of its edge against the little relief.
 
 Lore: background texture for market scenes, fair chapters, and **uplift** B-plots. Real-world: optional prop for world art or merch continuity.
 

@@ -13,6 +13,7 @@ related:
   - Veloria Lap-Cats
   - Pennants That Learned Flight
   - Valhop Board
+  - The Last Awning
   - Valhop rules
 themes:
   - festival fauna
@@ -40,6 +41,8 @@ Wingspans reach a human forearm. Colors run citrus, cobalt, and chalk white in b
 Vendors claim Banner Moths bring buyers. A crushed Banner Moth is considered bad shopkeeping, not bad luck alone. Sweepers are told to lift moths with a soft brush, never a boot.
 
 ## Cultural Touchstone
+
+At [the Last Awning](../cultures/the-last-awning.md), a whole seam of sleeping moths can look like one piece of broad trim. The sunny end often lifts first. A few pairs of wings may stay folded in the shade of a sign long after the rest have gone.
 
 Veloria’s cheerful wonder: proof F432 can be loud with color without needing a monster. Fair-week care of Banner Moths is a small civic test—joy that still asks for gentleness.
 
