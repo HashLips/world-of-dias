@@ -15,6 +15,9 @@ related:
   - Freebands of Sorel
   - Settlements of Dias
   - Claimscar Cookfire Circle
+  - Claimscar Washlines
+  - Claimscar Mineral-Wash Craft
+  - Three Cloths Before Noon
   - Claimscar Secondfire Ring
   - Claimscar Vent-Claim Peg
   - Claimscar Breakfast Caller
@@ -51,6 +54,8 @@ Claimscar Yard is an inland Driftfall crew yard where Freeband crews stake claim
 
 Tarps, scarred hull pieces, cookfires, and painted claim marks. **Garen Scar**, Free-Captain of the yard’s dominant crew, treats vent-sprout windows like weather wars. Vexra Coil’s wider Drift Crews politics brush the yard without owning every fire.
 
+Along one side, the Claimscar Washlines receive ordinary verdigris iron and sulfur crust from Saltjaw. Rows of fishtail-notched test cloths hang above mineral troughs, deliberately separated from claim pegs and painted salvage.
+
 This is not Good Trade mountain hospitality and not Delci’s dream path. It is dirt-and-rope Driftfall.
 
 ## Purpose
@@ -62,6 +67,7 @@ Inland Driftfall yard claims: vent-sprout marks, cookfire breakfast politics, sa
 - Paint claim marks per vent-claim rule windows; double-paint means teeth.
 - Share Claimscar Cookfire Circle breakfast—shared fire, not shared claims.
 - Haul tarps and scarred hull pieces from shore roads inward.
+- Grade Saltjaw mineral sacks and wait for test cloths to dry at the Claimscar Washlines.
 - Respond to breakfast caller before vent-sprout night arguments.
 - Test finds with Teyl Amberring before moving loads.
 - Load Saro Halfline carts on Turncloth with bare-post Unlit exit marks.
@@ -104,9 +110,10 @@ Claimscar vent-claim rule governs how long a mark holds and what happens when tw
 1. Approach from Driftfall Salvage Shore / pier roads  
 2. Tarp edge and claim-paint uprights  
 3. Claimscar Cookfire Circle (breakfast manners)  
-4. Vent-claim peg lines toward Sprout Vent weather  
-5. Rival crew margins (teeth if double-painted)  
-6. Salt Ledger talk when shore business meets yard grit  
+4. Claimscar Washlines (mineral troughs and test-cloth lines)  
+5. Vent-claim peg lines toward Sprout Vent weather  
+6. Rival crew margins (teeth if double-painted)  
+7. Salt Ledger talk when shore business meets yard grit  
 
 **Place web:** people (Garen Scar; Freebands; scav crews; Vexra Coil politics) · manners (vent-claim rule; Exile Mutual Table cousins; breakfast caller) · craft (cookfire circle; claim pegs; salvage tools) · story (*Hungry Dogs*; Drift Hour cousins on the shore).
 
@@ -119,6 +126,8 @@ Claimscar vent-claim rule governs how long a mark holds and what happens when tw
 ## Stories or Depictions
 
 *Hungry Dogs* fits the yard’s appetite mood.
+
+[Three Cloths Before Noon](../stories/three-cloths-before-noon.md) follows an ordinary Saltjaw delivery through the Claimscar Washlines.
 
 ## Factions Here
 

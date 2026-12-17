@@ -12,6 +12,9 @@ related:
   - Sprout Vent
   - Saltjaw Mine Safety Practices
   - Claimscar Yard
+  - Claimscar Washlines
+  - Claimscar Mineral-Wash Craft
+  - Three Cloths Before Noon
   - Bastien Crale
   - Ansel Kestry
   - Maren Kestry
@@ -50,6 +53,8 @@ The **Under-Shelf Drift** was a planned extension seaward under the shelf, towar
 
 At the adit mouth, under a little roof of hull plank, is the tag board. Beside the headframe stands the bell. The stone is read with a short brass-headed sounding hammer: sound plate rings, hollow plate thuds, cracked plate gives "a tired answer." Ore lives in the seams between plates: green-crusted heavy verdigris iron and sulfur crust that burns the nose.
 
+Sacks intended for Claimscar are separated by grade before leaving Saltjaw. Dense ore continues toward the smithies, while colour-bearing crust and mineral fines can be worked at the Claimscar Washlines. The material remains ordinary stone and mineral throughout the process.
+
 ## Lore
 
 Miners say the mountain with many mouths breathes through the strata on bad days, and that you can feel it in your chest before the air changes. Ansel could. The mine's oldest rule, *the bell stays at the bell*, means the bell-keeper never leaves the bell during a shift, whatever happens below.
@@ -59,6 +64,7 @@ Miners say the mountain with many mouths breathes through the strata on bad days
 - [A Shift in Sorel](../stories/a-shift-in-sorel.md) and [The Shared Signal](../stories/the-shared-signal.md): the drifts, the board, the bell, the two-and-rise in the dark.
 - [The Offshore Proposal](../stories/the-offshore-proposal.md): the backers' drift and the survey.
 - [An Empty Sea](../stories/an-empty-sea.md): the drift is shelved; two tag hooks stay empty.
+- [Three Cloths Before Noon](../stories/three-cloths-before-noon.md): an ordinary mineral delivery reaches the Claimscar Washlines.
 
 ## Factions Here
 
