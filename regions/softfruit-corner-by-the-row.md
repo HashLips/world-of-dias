@@ -2,6 +2,7 @@
 category: region
 name: Softfruit Corner by the Row
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Veloria City
 region: Veloria City
 culture:
@@ -61,6 +62,22 @@ After escape and wrong-tick unease elsewhere, the corner stays a place to buy qu
 The corner's market crowd is mostly [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md), with Makers and Seekers secondary from the Row next door. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
 
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Veloria City](veloria-city.md): the Ring Council under Ring Regent Oriven Tal, a mixed council.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Sera Quillmend’s cart pitch; oil alleys and citrus; Softfruit Field Interviews; buyers clap at partial-publish.
+
+**Travel reason — why anyone comes.** Joyful folk-dataset counterweight to Operator quiet and core-slot fear.
+
+**Unique — what exists nowhere else as a whole.** Corner as Softfruit interview pitch—partial publish as public joy method.
+
+**Cost — what being there costs.** Core-slot fear. Treating interviews as Operator interrogation.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Veloria City](veloria-city.md) · [Softfruit Table Hall](softfruit-table-hall.md) · [Sera Quillmend](../inhabitants/sera-quillmend.md)  | Nest |
 
 ## Notes
 

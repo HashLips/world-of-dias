@@ -2,6 +2,7 @@
 category: region
 name: Mercer Shed
 place_type: building
+origin_frequency: not_applicable
 parent_region: Veloria City
 region: Nauw
 culture:
@@ -58,6 +59,22 @@ The Vitrin Saga's auction floor. Wagons still queued outside while the cloth cam
 The shed's floor is Steward outer-ring ground: the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) are primary, with Makers of the Unfinished secondary at the third-ring tools. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
 
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Veloria City](veloria-city.md): the Ring Council under Ring Regent Oriven Tal, a mixed council.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Outer-ring distribution house; wagon fruit broken into lots; one bad morning of cloth and eight chairs.
+
+**Travel reason — why anyone comes.** Move fruit into market lots—Dain Mercer’s shed as Basin commerce lip.
+
+**Unique — what exists nowhere else as a whole.** Mercer Shed as named fruit-break house—bidding-room scar in memory.
+
+**Cost — what being there costs.** Bad-morning auction manners. Mistaking shed for Softfruit joy hall.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Veloria City](veloria-city.md) · [Dain Mercer](../inhabitants/dain-mercer.md) · [Eastbound Fruit Road](eastbound-fruit-road.md)  | Nest |
 
 ## Notes
 

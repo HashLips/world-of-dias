@@ -13,6 +13,8 @@ related:
   - The Lumen Saga
   - Veloria City
   - Brindle March
+  - DEB Gate of Veloria
+  - Saga Side Journeys of Dias
 themes:
   - discovery
   - scarcity witnessed

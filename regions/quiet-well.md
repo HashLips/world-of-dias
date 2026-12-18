@@ -2,6 +2,7 @@
 category: region
 name: Quiet Well
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Lumira Sands
 region: Wabet
 culture:
@@ -108,6 +109,23 @@ The well lies in the Weavers' home area: the [Weavers of the Hearttide](../cultu
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Lumira Sands](lumira-sands.md): Iskar Lüm, Dune Keeper of the Silent Dune Keep, a Weaver by adoption.
 
 **Roads here:** [The Tidewalk](the-tidewalk.md) (Weavers, Lumira to the Fruit Road). See [Roads of F432](../world/roads-of-f432.md).
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are at Quiet Well.** Concealed oasis: real water, soft voices, intentional wrong maps. Dune hush; Listening Heat beyond the pocket.
+
+**Travel reason — why anyone comes.** Protected Lumira water for those who accept soft voices and wrong public cartography. Tidewalk approaches; Silent Dune Keep assent.
+
+**Unique — what exists nowhere else as a whole.** Accurate public maps treated as a kind of theft. Weaver primary oasis manners—not Tubehold mirror dams, not Softfruit steam.
+
+**Cost — what being there costs.** Soft volume. Assent. Publishing the well’s true place breaks Keep trust. Serpent hours outside the pocket.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+| [Lumira Sands](lumira-sands.md) · [Wabet Quiet Well Approach](wabet-quiet-well-approach.md) · [The Tidewalk](the-tidewalk.md) | Nest and approach |
+| [Weavers of the Hearttide](../cultures/weavers-of-the-hearttide.md) · [Lumira Silence Law](../cultures/lumira-silence-law.md) · [The Map That Must Stay Wrong](../myths/the-map-that-must-stay-wrong.md) | Keep law and warning myth |
 
 ## Notes
 

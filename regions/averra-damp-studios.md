@@ -2,6 +2,7 @@
 category: region
 name: Averra damp studios
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Averra Isle
 region: Averra Isle
 culture:
@@ -51,6 +52,22 @@ Flora: [`flora/averra-inkcap-mushroom.md`](../flora/averra-inkcap-mushroom.md). 
 The studios' faction make-up is unconfirmed. Mainland talk credits [unknown factions](../world/unknown-factions-of-f432.md). See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
 
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Averra Isle](averra-isle.md): Sael Corvin, Veil Keeper of the Quiet Cloister, a Steward.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Humid half-hidden rooms; ink; spore-wash; unfinished canvases; workshop weather.
+
+**Travel reason — why anyone comes.** Work or buy unfinished Averra craft without Softfruit publicity.
+
+**Unique — what exists nowhere else as a whole.** Damp studio climate as Averra’s work face—not Sketchy Gallery mainland myth.
+
+**Cost — what being there costs.** Unverified provenance. Tourist gallery manners. Treating humidity as invitation to loot.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Averra Isle](averra-isle.md) · [The Sketchy Gallery](the-sketchy-gallery.md) · [Old Masters of Averra Isle](../myths/old-masters-of-averra-isle.md)  | Nest |
 
 ## Notes
 

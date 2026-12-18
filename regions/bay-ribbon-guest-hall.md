@@ -2,6 +2,7 @@
 category: region
 name: Bay-Ribbon Guest Hall
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Hallow Bay
 region: Wabet
 culture:
@@ -81,6 +82,22 @@ The hall's hosts are mostly [Weavers of the Hearttide](../cultures/weavers-of-th
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Isle of Calareth](isle-of-calareth.md): Coris Vale, Isle Warden of the Calareth Watch, a Weaver by adoption.
 
 **Roads here:** [The Hearttide Lane](the-hearttide-lane.md) (Weavers, sea lane of the isles). See [Roads of F432](../world/roads-of-f432.md).
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Clapboard lodging; few beds; many rules; salt soap on linen.
+
+**Travel reason — why anyone comes.** Sleep under Hallow Bay ribbon hosting before Calareth ferries or Tidewalk continues.
+
+**Unique — what exists nowhere else as a whole.** Guest hall as Weaver lodging grammar—rules before comfort.
+
+**Cost — what being there costs.** Few beds. Soft voices. Mistaking lodging for permanent claim.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Hallow Bay](hallow-bay.md) · [The Rope Tree](the-rope-tree.md) · [Weavers of the Hearttide](../cultures/weavers-of-the-hearttide.md)  | Nest |
 
 ## Notes
 

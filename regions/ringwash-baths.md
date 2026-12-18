@@ -2,6 +2,7 @@
 category: region
 name: Ringwash Baths
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Veloria City
 region: Nauw
 culture:
@@ -79,6 +80,23 @@ The baths are mixed second-ring ground. The [Stewards of the Living Ground](../c
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Veloria City](veloria-city.md): the Ring Council under Ring Regent Oriven Tal, a mixed council.
 
 **Roads here:** [The Core Way](the-core-way.md) (Seekers, DEB Gate to the core). See [Roads of F432](../world/roads-of-f432.md).
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are at Ringwash Baths.** Second-ring steam, tiled channels, soft gossip exchange. Damp hair walking back toward desks and Softfruit.
+
+**Travel reason — why anyone comes.** Public wash and the city’s softest information market. Mixed second-ring ground; every faction shares the steam.
+
+**Unique — what exists nowhere else as a whole.** Capital baths as civic softness—not Calibration measure, not Softfruit table. Steward-largest mixed ground.
+
+**Cost — what being there costs.** Gossip that travels. Fair-week crush. Mistaking steam talk for Ring Council policy.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+| [Veloria City](veloria-city.md) · [Softfruit Table Hall](softfruit-table-hall.md) · [The Core Way](the-core-way.md) | Second-ring nest |
+| [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) · [Mira](../inhabitants/mira.md) | Host majority; clerk mornings often start damp |
 
 ## Notes
 

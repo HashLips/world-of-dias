@@ -18,6 +18,7 @@ related:
   - The Ledger Road
   - Exile Road Wolves
   - Exile-Road Bittercress
+  - Exile Road Ash-Thistle
   - Gaunt on the Exile Road
   - Exile Mutual Table
   - Sorel Exile and Yard Movement
@@ -27,6 +28,8 @@ related:
   - Witnesses of Recurrence
   - Sorel
   - F432 Faction Distribution of Dias
+  - Triad Corridor Manners of F432
+  - Mid-Haul Heat Shimmer
 themes:
   - shared road
   - exile
@@ -83,6 +86,23 @@ The [Exile Mutual Table](../cultures/exile-mutual-table.md) keeps food moving do
 **No main faction.** The road is shared ground. Most walkers are [Stewards](../cultures/stewards-of-the-living-ground.md) leaving Nauw, alongside [unknown-faction](../world/unknown-factions-of-f432.md) lineages and people of every faction. The [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md) set the tone at the south end, and the [Witnesses](../cultures/witnesses-of-recurrence.md) keep records at the north mouth. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
 
 **Leadership:** the Gate is unowned by custom. South of it, the road falls within Hearthvale's Hearth Compact.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Long Gate timber behind; Emberslope dust underfoot; first-bowl steam ahead. No faction owns the grammar of arrival.
+
+**Travel reason — why anyone comes.** Best-known exile road: Ledger end → Long Gate → Hearthvale second beginning. Shame/defiance braid underfoot.
+
+**Unique — what exists nowhere else as a whole.** Sorel’s named exile road—belonging removed north, Compact chance south. Not Westfold calm toll.
+
+**Cost — what being there costs.** Wolves and underprovision. Expecting Concord comfort to follow. Refusal dignity versus mockery.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+| [Long Gate](long-gate.md) · [Hearthvale](hearthvale.md) · [The Ledger Road](the-ledger-road.md) · [Nauw](nauw.md)  | Route nest |
+| [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md) · [The Long Gate Argument](../myths/the-long-gate-argument.md)  | South welcome / myth |
 
 ## Notes
 

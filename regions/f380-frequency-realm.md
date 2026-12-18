@@ -1,16 +1,17 @@
 ---
-
 category: region
 name: F380 (frequency realm)
 place_type: realm
 parent_region: Dias
 region: Dias
-culture:
+origin_frequency: F380
 related:
   - Dias
   - F432 (frequency realm)
   - F200 (frequency realm)
+  - F500 (frequency realm)
   - The Bloomline Estuary
+  - Weavers of the Hearttide
   - Tidehearts
   - The Day the Rain Learned Names
   - Supplemental Harmonic Ledger Leaf
@@ -96,6 +97,29 @@ F380’s fundamental difference is **emotion coupled to environment**: mood beha
 | Contrast | Not F200’s serene light-coherence; not F432’s “feelings under stable weather”; not F500’s hungry hush |
 
 F432 poets and healers name it when gatherings change a place without moving a stone.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are in F380.** Mood behaves like weather. Relief widens color; fear narrows space; grief mutes texture and sound. Gradient currents and estuary branching. Holding coves where tone can be shared—communal and gradual, not a single shock spell.
+
+**Travel reason — why anyone comes (or is drawn).** Expression, vulnerability, and tone-share. The Bloomline Estuary charts state boundaries. Weavers of the Hearttide in Lumira, Calareth, and Songripe orient here as ancestry. Softfruit manners in F432 are not the same as an estuary that participates.
+
+**Unique — what exists nowhere else as a whole.** Emotion coupled to environment: feeling is climate engine, not private caption under stable sky. Contrast F200’s serene light-coherence, F432’s feelings-under-stable-weather, and F500’s hungry hush.
+
+**Cost — what being here costs.** Communal weather you cannot opt out of alone. Mismanaged tone-share. Expecting Softfruit etiquette to substitute for hearttide physics. New crossings rare; understanding the band is not a ticket.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+| [Dias](../world/dias.md) | Parent cosmos; hearttide as a frequency of the stack |
+| [F432 (frequency realm)](f432-frequency-realm.md) | Hub hosting Weavers; poets and healers name place-changing gatherings |
+| [F200 (frequency realm)](f200-frequency-realm.md) · [F500 (frequency realm)](f500-frequency-realm.md) | Contrast — coherence glow and null hush vs mood climate |
+| [The Bloomline Estuary](the-bloomline-estuary.md) | Internal map anchor |
+| [Weavers of the Hearttide](../cultures/weavers-of-the-hearttide.md) · [Tidehearts](../inhabitants/tidehearts.md) | F432 community and flagship people |
+| [Holding Cove Tone-Share Custom](../cultures/holding-cove-tone-share-custom.md) · [Warm Current Holding Cove](warm-current-holding-cove.md) | Tone held and shared |
+| [Ledger addendum of F120 F380 F610 and F840](../stories/ledger-addendum-of-f120-f380-f610-and-f840.md) | How F432 recorded the quieter bands |
+| [Structure of Dias](../world/structure-of-dias.md) · [Frequency as fundamental law](../rules/frequency-as-fundamental-law.md) | Stack role and designation expectations |
 
 ## Notes
 

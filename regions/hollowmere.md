@@ -2,6 +2,7 @@
 category: region
 name: Hollowmere
 place_type: town
+origin_frequency: not_applicable
 parent_region: Nauw Outer Rim Seas
 region: Nauw
 culture:
@@ -134,6 +135,23 @@ The [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Nauw Outer Rim Seas](nauw-outer-rim-seas.md): Marek Solon, Tide Warden of the Singing Nets Compact, a Steward.
 
 **Roads here:** [The Concord Road](the-concord-road.md) (Stewards, Basin to the Outer Rim). See [Roads of F432](../world/roads-of-f432.md).
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are in Hollowmere.** Stacked net sheds, open mending lofts, lantern hooks on the cliff like breathing strings at night. Salt Outer Rim air; loft-hail songs; Concord Road END feel.
+
+**Travel reason — why anyone comes.** Best-known Outer Rim cove town—first fixed star on the rim’s mental chart. Mending, loft apprenticeships, shore trade toward Rim-Rest and Cinder Nook.
+
+**Unique — what exists nowhere else as a whole.** Steward primary loft town with Weaver secondary song life—not Tubehold dam religion, not Veloria rings. Net culture as civic chart.
+
+**Cost — what being there costs.** Fog banks and keel-shark lanes beyond the cove. Mistaking loft welcome for Outer Rim safety everywhere.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+| [Nauw Outer Rim Seas](nauw-outer-rim-seas.md) · [Rim-Rest](rim-rest.md) · [Cinder Nook](cinder-nook.md) · [The Concord Road](the-concord-road.md) | Rim nest and corridor |
+| [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) · [Weavers of the Hearttide](../cultures/weavers-of-the-hearttide.md) | Loft tone |
 
 ## Notes
 

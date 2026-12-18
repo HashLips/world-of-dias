@@ -4,6 +4,7 @@ name: Sorel
 place_type: region
 parent_region: F432 (frequency realm)
 region: F432 (frequency realm)
+origin_frequency: not_applicable
 culture:
 related:
   - F432 (frequency realm)
@@ -164,6 +165,28 @@ Sorel is hot, working country, and many of its people arrived as exiles. The [Ma
 **Leadership and faction:** Carrow Vale, First Exile, leads through the Freebands of Sorel. Carrow is recorded as Human, and is a special case: rumour, never confirmed, makes Carrow the child of a [Maker](../cultures/makers-of-the-unfinished.md) and a [Keeper of the Last Warmth](../cultures/keepers-of-the-last-warmth.md), and both of Sorel's home factions claim the First Exile. The Freebands are mixed, and Makers and Keepers set the tone in Sorel's two home areas.
 
 **Roads here:** [The Turncloth Road](the-turncloth-road.md) (contested, Hearthvale to Driftfall); [The Kilnway](the-kilnway.md) (Makers, Hearthvale to Secondfire); [The Exile Road](the-exile-road.md) (no faction, Long Gate to Hearthvale); [The Unlit Way](the-unlit-way.md) (unknown factions, eastern Sorel); [The Ember Thread](the-ember-thread.md) (Keepers, Aelwyn Canopy to Hearthvale); [Westfold Toll](westfold-toll.md) (unowned crossing, Hearthvale to Wabet). See [Roads of F432](../world/roads-of-f432.md).
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are in Sorel.** Nail-midge air over scrap, forge breath, wet rope on Driftfall piers, hearth-orange Hearthvale windows, Flagweek cloth snapping, Vent Haze sweet-rot grit, dust on the horizon. Laughter that sounds like defiance becoming home.
+
+**Travel reason — why anyone comes.** Second beginning after Nauw’s gate. Freebands, kiln remaking, salvage shores, Claimscar kettles. Hearthvale west and Driftfall east face each other across the interior. People come to rebuild a life outside northern approval—not for fruit-rank comfort unchanged.
+
+**Unique — what exists nowhere else as a whole.** Country of the second beginning: exile roads, salvage architecture, Compact and Mutual Table. Not “dirty Nauw” or empty parkland. Makers and Keepers set tone in the two home territories; unknown lineages are common.
+
+**Cost — what being there costs.** Harsh land and social teeth. Exile Road wolves, Claimscar disputes, Sprout Vent weeks. Freedom is not absence of consequences. Hunger before the second beginning sticks. Expecting Concord belonging to follow you south.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+| [F432 (frequency realm)](f432-frequency-realm.md) | Parent home band |
+| [Nauw](nauw.md) · [Wabet](wabet.md) | Heart triad; Long Gate from Nauw; Ember Thread from Wabet |
+| [Hearthvale](hearthvale.md) · [Driftfall](driftfall.md) · [Flagweek Strip](flagweek-strip.md) · [Claimscar Yard](claimscar-yard.md) · [Secondfire](secondfire.md) | Territories and yards |
+| [Long Gate](long-gate.md) · [The Exile Road](the-exile-road.md) · [The Turncloth Road](the-turncloth-road.md) · [Westfold Toll](westfold-toll.md) | Gate and roads |
+| [Makers of the Unfinished](../cultures/makers-of-the-unfinished.md) · [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md) · [Freebands of Sorel](../cultures/freebands-of-sorel.md) | Home factions and frontier weather |
+| [The Long Gate Argument](../myths/the-long-gate-argument.md) · [The Drift Hour with No Captain](../myths/the-drift-hour-with-no-captain.md) | Founding and moral bridge lore |
+| [F432 Major Regions of Dias](../world/f432-major-regions-of-dias.md) | Comparison sheet |
 
 ## Notes
 

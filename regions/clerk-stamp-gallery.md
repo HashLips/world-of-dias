@@ -2,6 +2,7 @@
 category: region
 name: Clerk Stamp Gallery
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Veloria City
 region: Veloria City
 culture:
@@ -51,6 +52,22 @@ Where ring protocol becomes muscle memory. Partial knowledge tags get taught as 
 The [Witnesses of Recurrence](../cultures/witnesses-of-recurrence.md) are primary among the clerks who practise here, with Stewards secondary. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
 
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Veloria City](veloria-city.md): the Ring Council under Ring Regent Oriven Tal, a mixed council.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Long mid-ring room; stamp faces practiced and argued; partial courtesy shelves.
+
+**Travel reason — why anyone comes.** Practice clerk craft and nonactionable habits beside actionable stamps.
+
+**Unique — what exists nowhere else as a whole.** Stamp gallery as Veloria clerk theatre—courtesy without Forced-Final.
+
+**Cost — what being there costs.** Treating display stamps as law. Arguing faces into policy.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Veloria City](veloria-city.md) · [Twopass Hall](twopass-hall.md) · [Witnesses of Recurrence](../cultures/witnesses-of-recurrence.md)  | Nest |
 
 ## Notes
 

@@ -2,6 +2,7 @@
 category: region
 name: Saltjaw Shelf Survey Line
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Saltjaw
 region: Sorel
 culture: Saltjaw Mine Safety Practices
@@ -59,6 +60,23 @@ Fishers never worked past the edge. "Nothing out there but water and the set," t
 The survey was a Saltjaw affair, so its people were mostly [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md), with Maker backers behind the plan. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
 
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Driftfall](driftfall.md): Vexra Coil, Free-Captain of the Drift Crews, a Maker by adoption.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Fan of sounding ribs from Saltjaw jetty across the shelf; ledger bearings; edge where measurement ends.
+
+**Travel reason — why anyone comes.** Survey the shelf that ambition wanted under the sea—Island saga route texture.
+
+**Unique — what exists nowhere else as a whole.** Survey Line as bearings not road—southwest rib ends where lead finds no bottom story begins.
+
+**Cost — what being there costs.** Driving drifts past sense. Publishing ribs as treasure map. Mistaking survey for channel.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Saltjaw](saltjaw.md) · [Saltjaw Mine](saltjaw-mine.md) · [The Stillmouth](the-stillmouth.md)  | Nest |
+|  [The Kestry Letter](../artifacts/the-kestry-letter.md) · [ISLAND-SAGA-PATH](../ISLAND-SAGA-PATH.md)  | Ledger / saga |
 
 ## Notes
 

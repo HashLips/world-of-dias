@@ -2,6 +2,7 @@
 category: region
 name: Driftfall Salvage Shore
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Driftfall
 region: Sorel
 culture: Freebands of Sorel
@@ -56,6 +57,23 @@ Drift Hour stories walk this shore when no captain owns the weather. Claimscar c
 The salvage shore lies at the heart of the Makers' home area: the [Makers of the Unfinished](../cultures/makers-of-the-unfinished.md) are primary, with [unknown factions](../world/unknown-factions-of-f432.md) secondary. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
 
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Driftfall](driftfall.md): Vexra Coil, Free-Captain of the Drift Crews, a Maker by adoption.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Wreck-and-rib strand; hulls become houses; tide leaves claimable iron; Sorel coastal landform.
+
+**Travel reason — why anyone comes.** Salvage living materials; walk the shore that feeds Claimscar and Freeband tarp life.
+
+**Unique — what exists nowhere else as a whole.** Salvage shore as Driftfall’s landform identity—not Lumira silence rock, not Outer Rim whale fog.
+
+**Cost — what being there costs.** Tide claims. Sharp iron. Treating wreck houses as free loot without manners.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Driftfall](driftfall.md) · [Driftfall Piers](driftfall-piers.md) · [Driftfall Salvage Tide Habitat](driftfall-salvage-tide-habitat.md)  | Nest |
+|  [Makers of the Unfinished](../cultures/makers-of-the-unfinished.md)  | Shore tone |
 
 ## Notes
 

@@ -2,6 +2,7 @@
 category: region
 name: Green Garden Border Lanes
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Brindle March
 region: Nauw
 culture:
@@ -57,6 +58,23 @@ The lanes are Steward country: the [Stewards of the Living Ground](../cultures/s
 **Leadership and faction:** Neris Hale, Bloom Warden, leads the Garden Lanes Circle. Neris is Human, a [Steward](../cultures/stewards-of-the-living-ground.md), the primary faction here.
 
 **Roads here:** [The Canopy Road](the-canopy-road.md) (Keepers, Aelwyn Canopy to Veloria); [Eastbound Fruit Road](eastbound-fruit-road.md) (Stewards, Wabet orchards to the Basin). See [Roads of F432](../world/roads-of-f432.md).
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Flower-walk at north-eastern Brindle edge near Glasswater; thousands of potted green sunflower-like blooms.
+
+**Travel reason — why anyone comes.** Cross Canopy Road join toward Fruit Road; Witness border manners with Steward orchard dust ahead.
+
+**Unique — what exists nowhere else as a whole.** Potted bloom border lanes—Brindle beauty as edge grammar, not Span Toll fruit-rank noise.
+
+**Cost — what being there costs.** Border manners. Crushing pots. Treating lanes as empty parkland.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Brindle March](brindle-march.md) · [Glasswater Fields](glasswater-fields.md) · [Canopy Road Gate Lodge](canopy-road-gate-lodge.md)  | Nest |
+|  [Witnesses of Recurrence](../cultures/witnesses-of-recurrence.md)  | Lane people |
 
 ## Notes
 

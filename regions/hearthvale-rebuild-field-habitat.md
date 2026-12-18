@@ -2,6 +2,7 @@
 category: region
 name: Hearthvale Rebuild Field Habitat
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Hearthvale
 region: Sorel
 culture: Hearthvale Second-Beginning Craft
@@ -61,6 +62,22 @@ Hearth Laughter Week banners lean over the same fields.
 The rebuild farms are Keeper country: the [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md) are primary, with Steward neighbours secondary. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
 
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Hearthvale](hearthvale.md): Alwen Rusk, Second-Beginning Keeper of the Hearth Compact, a Keeper by adoption.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Cooperative farms; doorstep hens; ember-cats; emberslope dust; second-beginning foodways.
+
+**Travel reason — why anyone comes.** Remake food after exile—not wasteland emptiness.
+
+**Unique — what exists nowhere else as a whole.** Rebuild field as Compact habitat—living remake, not ruin tourism.
+
+**Cost — what being there costs.** Underprovision. Pride that refuses help. Treating farms as empty claim.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Hearthvale](hearthvale.md) · [Hearthvale Emberslope](hearthvale-emberslope.md) · [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md)  | Nest |
 
 ## Notes
 

@@ -2,6 +2,7 @@
 category: region
 name: Wabet Quiet Well Approach
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Lumira Sands
 region: Wabet
 culture:
@@ -60,6 +61,23 @@ The approach runs through Weaver country: the [Weavers of the Hearttide](../cult
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Lumira Sands](lumira-sands.md): Iskar Lüm, Dune Keeper of the Silent Dune Keep, a Weaver by adoption.
 
 **Roads here:** [The Tidewalk](the-tidewalk.md) (Weavers, Lumira to the Fruit Road); [Saltwhisper Road](saltwhisper-road.md) (Weavers, across Lumira). See [Roads of F432](../world/roads-of-f432.md).
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Last stretch of path-language that still tells partial truth; hurry sounds rude; correct map as theft.
+
+**Travel reason — why anyone comes.** Slow feet before Quiet Well spends silence—manners thickener, not a location solve.
+
+**Unique — what exists nowhere else as a whole.** Quiet Well Approach as pre-misdirection path ethics—partial truth before the well.
+
+**Cost — what being there costs.** Hurry. Publishing correct maps. Treating approach as the well solved.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Lumira Sands](lumira-sands.md) · [Quiet Well](quiet-well.md) · [The Tidewalk](the-tidewalk.md)  | Nest |
+|  [Weavers of the Hearttide](../cultures/weavers-of-the-hearttide.md)  | Approach people |
 
 ## Notes
 

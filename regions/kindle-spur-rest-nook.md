@@ -2,6 +2,7 @@
 category: region
 name: Kindle Spur Rest Nook
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: The Ashen Hearthline
 region: F840 (frequency realm)
 culture:
@@ -52,6 +53,22 @@ Ignore the recheck and the consequence is ordinary and severe. You walk into a C
 ## Stories or Depictions
 
 Rest-viability ratings on spur maps outrank distance legends. Depictions show three niches, a stack of dull bowls, and a horn that is not being blown, which is its own kind of good news. Overnight stories end with sleep, not with victory.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Secondary Hearthline branch stop; variable heat; honest bowls; quiet on purpose.
+
+**Travel reason — why anyone comes.** Learn whether you can continue—warmth is not forever capacity.
+
+**Unique — what exists nowhere else as a whole.** Kindle Spur as F840 honesty nook—speeches dry the air.
+
+**Cost — what being there costs.** Pretending ash forgave the day. Skipping bowls. Forced speeches.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [The Ashen Hearthline](the-ashen-hearthline.md) · [Ashen Rest Relay](ashen-rest-relay.md) · [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md)  | Nest |
 
 ## Notes
 

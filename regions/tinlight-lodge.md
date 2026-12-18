@@ -96,6 +96,23 @@ No story is set here yet.
 
 **Roads here:** [The Ember Thread](the-ember-thread.md) (Keepers, Aelwyn Canopy to Hearthvale). See [Roads of F432](../world/roads-of-f432.md).
 
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Halfway Ember Thread hearth among Steward orchards; first coal of Coalpass Night; Marta’s keep.
+
+**Travel reason — why anyone comes.** Keeper rest between Aelwyn and Hearthvale—about a month’s walk texture either way.
+
+**Unique — what exists nowhere else as a whole.** Keeper lodge on Steward ground—Tinlight as coal relay, not Muster fruit ranks.
+
+**Cost — what being there costs.** Cold Gap if you skip rests. Orchard courtesy owed.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [The Ember Thread](the-ember-thread.md) · [Verdant Reach](verdant-reach.md) · [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md)  | Nest |
+|  [Coalpass Night](../cultures/coalpass-night.md) · [Marta Coalgrave](../inhabitants/marta-coalgrave.md)  | Custom / keeper |
+
 ## Notes
 
 Named first in the Ember Thread entry.

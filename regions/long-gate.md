@@ -2,6 +2,7 @@
 category: region
 name: Long Gate
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Nauw
 region: F432 (frequency realm)
 culture:
@@ -92,6 +93,25 @@ No faction owns Long Gate. By custom it is shared ground. [Witnesses of Recurren
 **Who uses it most:** no faction owns the Gate. Exiles of every faction cross it, most of them Steward-born. Witness clerks keep the north mouth, where the Ledger Road ends, and Keepers welcome arrivals at the south mouth, where the Exile Road begins.
 
 **Roads here:** [The Ledger Road](the-ledger-road.md) (Witnesses, Veloria to the Long Gate); [The Exile Road](the-exile-road.md) (no faction, Long Gate to Hearthvale). See [Roads of F432](../world/roads-of-f432.md).
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are at Long Gate.** Long stubborn span, wind-bitten rails, rest niches that never feel like inns. Toll talk and Concord shadow at the north mouth; Emberslope weather opening south. Watched by both lands’ scribes even when no clerk shows.
+
+**Travel reason — why anyone comes.** Exile, trade, or second-beginning hope when staying north is impossible. Ledger Road ends at the north mouth; Exile Road begins south. Moral infrastructure—not a weekend road, not a frequency ferry.
+
+**Unique — what exists nowhere else as a whole.** Unowned shared crossing: Witnesses at the north mouth, Keepers at the south. The shame/defiance braid of the Long Gate Argument. Distinct from Westfold’s supervised calm door.
+
+**Cost — what being there costs.** Belonging removed or refused often points here. Dangerous at peak argument. Whose “yes” made the span walkable stays open. Escorts and manners required.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+| [Nauw](nauw.md) · [Hearthvale](hearthvale.md) · [Sorel](sorel.md) | Lands the span joins |
+| [The Ledger Road](the-ledger-road.md) · [The Exile Road](the-exile-road.md) · [Westfold Toll](westfold-toll.md) | Roads and the other door |
+| [Witnesses of Recurrence](../cultures/witnesses-of-recurrence.md) · [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md) | North book / south welcome |
+| [The Long Gate Argument](../myths/the-long-gate-argument.md) · [The Long Gate South](../stories/the-long-gate-south.md) | Myth and walk story |
 
 ## Notes
 

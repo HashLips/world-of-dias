@@ -2,6 +2,7 @@
 category: region
 name: Ghost Quarter Foundation Court
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: The Unfinished
 region: F960 (frequency realm)
 culture: The Open Hand of Making
@@ -55,6 +56,22 @@ The Half-Made Atlas argues about this court in its margins. The court does not w
 ## Stories or Depictions
 
 The court appears mid-edit in atlas disputes, never as a completed engraving. Side stories are redraw mornings: charcoal on cuffs, a child asking why the fountain is a suggestion, a Revisers’ answer that suggestions you can walk on are still suggestions. Depictions love the moment a copper line wins over a cobalt one without either being shamed.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** South-central Unfinished plaza; foundations repeat; courtyards refuse to finish; 40–90% buildings.
+
+**Travel reason — why anyone comes.** Stand in F960’s public face—alive because still being decided.
+
+**Unique — what exists nowhere else as a whole.** Ghost Quarter as unfinished civic court—naming by what persisted, not first drawing.
+
+**Cost — what being there costs.** Forced-Final. Finishing for tourists. Sentimental oldest-name fights.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [The Unfinished](the-unfinished.md) · [Unfinished Scaffold Mile](unfinished-scaffold-mile.md) · [Makers of the Unfinished](../cultures/makers-of-the-unfinished.md)  | Nest |
 
 ## Notes
 

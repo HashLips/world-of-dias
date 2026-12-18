@@ -2,6 +2,7 @@
 category: region
 name: The Peel and Bell
 place_type: building
+origin_frequency: not_applicable
 parent_region: Veloria City
 region: Nauw
 culture: Nauw Fruit Reverence
@@ -64,6 +65,22 @@ The Vitrin Saga uses the bar as the place the secret becomes public, not as a te
 The bar is Steward outer-ring ground: the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) are primary, with Makers of the Unfinished secondary among the wagon crews. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
 
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Veloria City](veloria-city.md): the Ring Council under Ring Regent Oriven Tal, a mixed council.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Outer-ring bar; peel-bucket by the door; brass bell for house rounds or lies too large; wet shared room.
+
+**Travel reason — why anyone comes.** Drink with wagon crews and sorters—occasional third-ring coat welcome.
+
+**Unique — what exists nowhere else as a whole.** Peel and Bell as named outer-ring bar—Bram Keel’s bell as honesty weather.
+
+**Cost — what being there costs.** Lies too large. Mistaking bar for Softfruit civic hall.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Veloria City](veloria-city.md) · [Bram Keel](../inhabitants/bram-keel.md) · [Mercer Shed](mercer-shed.md)  | Nest |
 
 ## Notes
 

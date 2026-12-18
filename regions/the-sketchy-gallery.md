@@ -2,6 +2,7 @@
 category: region
 name: The Sketchy Gallery
 place_type: gallery
+origin_frequency: not_applicable
 parent_region: Veloria City
 region: Nauw
 culture:
@@ -61,6 +62,23 @@ Corridor panels and custodian talk keep the collection's living inventory in-wor
 The gallery's custodians are mostly [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md), with Makers and Seekers secondary from the third ring. Artists from [unknown factions](../world/unknown-factions-of-f432.md) show here too. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
 
 **Leadership and faction:** Zephan Quell, Curator-Lord, leads the Gallery Custodians. Zephan is Choirglass, a [Steward](../cultures/stewards-of-the-living-ground.md), like most of the custodians.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Third-ring art space just outside the core; Averra rumor buyers; unfinished and uncanny work.
+
+**Travel reason — why anyone comes.** Known gallery for mystery-as-luxury budgets and Averra lineage talk.
+
+**Unique — what exists nowhere else as a whole.** Art threshold between Calibration measure and core opacity.
+
+**Cost — what being there costs.** Unverified provenance. Treating Averra myth as invoice fact.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Veloria City](veloria-city.md) · [Averra Isle](averra-isle.md) · [Calibration Row](calibration-row.md)  | Nest |
+|  [Old Masters of Averra Isle](../myths/old-masters-of-averra-isle.md)  | Rumor fuel |
 
 ## Notes
 

@@ -2,6 +2,7 @@
 category: region
 name: Pot Signal Lane
 place_type: district
+origin_frequency: not_applicable
 parent_region: Veloria City
 region: Nauw
 culture:
@@ -53,6 +54,23 @@ Street-flower lore from *Veloria Street Flower Pot* and *Twelve Flowers* feeds t
 The lane's households are mostly [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md), and [unknown factions](../world/unknown-factions-of-f432.md) keep pockets among people who avoid official filing. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
 
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Veloria City](veloria-city.md): the Ring Council under Ring Regent Oriven Tal, a mixed council.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Second-ring ordinary housing; flower pots as signals; favor currency; VEL debt that never quite reaches the core.
+
+**Travel reason — why anyone comes.** Black-market manners in plain sight—signals before Operator opacity.
+
+**Unique — what exists nowhere else as a whole.** Pot-signal civic underlayer—not Softfruit joy, not Lattice consult.
+
+**Cost — what being there costs.** Debt softens badly. Pickpocket crush. Mistaking pot code for Ring Council policy.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Veloria City](veloria-city.md) · [Softfruit Table Hall](softfruit-table-hall.md) · [Lira Pot](../inhabitants/lira-pot.md)  | Nest |
+|  [Pot Signal Customs](../cultures/pot-signal-customs.md)  | Lane law |
 
 ## Notes
 

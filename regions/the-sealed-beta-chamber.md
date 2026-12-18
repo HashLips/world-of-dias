@@ -2,6 +2,7 @@
 category: region
 name: The Sealed Beta Chamber
 place_type: dream landmark
+origin_frequency: not_applicable
 parent_region: The Passage Round
 region: Mountain of Majestic Good Trade
 culture:
@@ -12,6 +13,9 @@ related:
   - Delci Passage Logbook
   - Signing the Passage
   - Shut Door, One B, Five Locks
+  - The Harmonic Saga
+  - Saga Side Journeys of Dias
+  - The Still Hours on Good Trade
 themes:
   - sealed occasion
   - withheld center
@@ -53,6 +57,22 @@ The **B** is widely taken as **Beta**—Delci's name held in gold at the heart o
 ## Stories or Depictions
 
 Named in **Signing the Passage** as the door Calen sees but is not invited to open.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Never-opened inner round room at Passage Round’s center; reserved for a special occasion not yet come.
+
+**Travel reason — why anyone comes.** Know the sealed center exists—Delci’s framing, not a loot room.
+
+**Unique — what exists nowhere else as a whole.** Sealed Beta Chamber as unopened dream core—occasion withheld.
+
+**Cost — what being there costs.** Opening casually. Treating sealed room as Frequency Zero door.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [The Passage Round](the-passage-round.md) · [Delci Beta](../inhabitants/delci-beta.md)  | Nest |
 
 ## Notes
 

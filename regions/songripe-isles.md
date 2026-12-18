@@ -2,6 +2,7 @@
 category: region
 name: Songripe Isles
 place_type: region
+origin_frequency: not_applicable
 parent_region: Wabet
 region: F432 (frequency realm)
 culture:
@@ -61,6 +62,23 @@ The isles are the western reach of the Weavers' home area: the [Weavers of the H
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Wabet](wabet.md): Elyra Mossen, First Keeper of the Wabet Keepers, a Steward.
 
 **Roads here:** [The Hearttide Lane](the-hearttide-lane.md) (Weavers, sea lane of the isles). See [Roads of F432](../world/roads-of-f432.md).
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are in the Songripe Isles.** Western coastal islets where fruit often will not ripen but songs do. Tide-song over water; cousins who rarely need Nauw markets.
+
+**Travel reason — why anyone comes.** Western Weaver reach—Hearttide Lane sea life, song-over-harvest pockets, rotating unknown enclaves among Steward secondary presence.
+
+**Unique — what exists nowhere else as a whole.** Unripe orchards that still feed culture through song—not Verdant muster grades, not Calareth healer quiet alone.
+
+**Cost — what being there costs.** Market irrelevance by choice. Sea weather. Treating song as empty decoration.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+| [Wabet](wabet.md) · [Isle of Calareth](isle-of-calareth.md) · [Songripe Tide Pier](songripe-tide-pier.md) · [The Hearttide Lane](the-hearttide-lane.md) | Nest and pier |
+| [Weavers of the Hearttide](../cultures/weavers-of-the-hearttide.md) | Primary home-area reach |
 
 ## Notes
 

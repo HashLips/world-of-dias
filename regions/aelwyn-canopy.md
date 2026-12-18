@@ -2,6 +2,7 @@
 category: region
 name: Aelwyn Canopy
 place_type: region
+origin_frequency: not_applicable
 parent_region: Wabet
 region: F432 (frequency realm)
 culture:
@@ -67,6 +68,24 @@ The [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md) are 
 **Leadership and faction:** Oryn Pell, Canopy Elder, leads the Canopy Kin. He is Human and [Steward](../cultures/stewards-of-the-living-ground.md)-born, and leading the canopy has made him one of the [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md) by adoption. His race and origin do not change. The eldership is a kin-group office that crosses faction lines.
 
 **Roads here:** [The Ember Thread](the-ember-thread.md) (Keepers, Aelwyn Canopy to Hearthvale); [The Canopy Road](the-canopy-road.md) (Keepers, Aelwyn Canopy to Veloria). See [Roads of F432](../world/roads-of-f432.md).
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are in Aelwyn Canopy.** Towering filtered light bands, elevated walkways, Softfall leaf-drip, bark-sweet air. Ashcalm Rise as mute grey shoulder; Stillhollow rumor deeper in.
+
+**Travel reason — why anyone comes.** Northern Wabet Keeper home: forest care, canopy lodges, Ember Thread and Canopy Road toward Hearthvale and Veloria. Lucky Farmer camps for rare perfect fruit—watched, not free for the taking.
+
+**Unique — what exists nowhere else as a whole.** Take only what is needed, return what can be returned. Canopy Kin tribal life under Keeper tone—not Verdant orchard plots or Lumira silence law.
+
+**Cost — what being there costs.** Rose-thorn and bark-wolf margins. Treating wilderness as empty. Ashcalm/Stillhollow are not tourist hollows. Lucky Farmer opportunism restricted from core managed plots farther south.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+| [Wabet](wabet.md) · [Verdant Reach](verdant-reach.md) · [Ashcalm Rise](ashcalm-rise.md) | Nest and mountain |
+| [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md) · [The Ember Thread](the-ember-thread.md) · [The Canopy Road](the-canopy-road.md) | Home faction and roads |
+| [Tinlight Lodge](tinlight-lodge.md) | Keeper halfway hearth toward orchards |
 
 ## Notes
 

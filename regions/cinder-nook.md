@@ -2,6 +2,7 @@
 category: region
 name: Cinder Nook
 place_type: town
+origin_frequency: not_applicable
 parent_region: Nauw Outer Rim Seas
 region: Nauw
 culture:
@@ -83,6 +84,23 @@ Cinder Nook is a [Keepers of the Last Warmth](../cultures/keepers-of-the-last-wa
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Nauw Outer Rim Seas](nauw-outer-rim-seas.md): Marek Solon, Tide Warden of the Singing Nets Compact, a Steward.
 
 **Roads here:** [The Concord Road](the-concord-road.md) (Stewards, Basin to the Outer Rim). See [Roads of F432](../world/roads-of-f432.md).
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are in Cinder Nook.** Brine, smoke, and charcoal in a wind-sheltered Outer Rim pocket. Communal cinder path to the high-tide mark—twice scorched is a local joke with a bruise.
+
+**Travel reason — why anyone comes.** Keeper pocket on the Steward rim: slow racks, smoke-cure, Concord Road shore stop between Hollowmere and Rim-Rest.
+
+**Unique — what exists nowhere else as a whole.** Ashkin-suited rim nook—smoke and charcoal manners inside Steward seas, not Hearthvale Emberslope, not Claimscar claim paint.
+
+**Cost — what being there costs.** Hot path manners. Fog and rim teeth beyond the pocket. Mistaking nook warmth for all Outer Rim safety.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+| [Nauw Outer Rim Seas](nauw-outer-rim-seas.md) · [Hollowmere](hollowmere.md) · [Rim-Rest](rim-rest.md) · [The Concord Road](the-concord-road.md) | Rim nest |
+| [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md) · [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) | Primary pocket / secondary rim |
 
 ## Notes
 

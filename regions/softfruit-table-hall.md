@@ -2,6 +2,7 @@
 category: region
 name: Softfruit Table Hall
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Veloria City
 region: Nauw
 culture:
@@ -86,6 +87,24 @@ Architectural proof of [`F432 Shared Table`](../cultures/f432-shared-table.md). 
 Steward hosts set the hall's manners, Axiomorph and Palewind among them, so the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) are primary. Every faction sits at the benches. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
 
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Veloria City](veloria-city.md): the Ring Council under Ring Regent Oriven Tal, a mixed council.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are in Softfruit Table Hall.** Long benches, citrus steam, soft orchard pans, clay bowls by the door. Manners board in three scripts and one tone-mark. Axiomorph plate geometry after rush; Palewind spice-motes in the steam.
+
+**Travel reason — why anyone comes.** Capital joy at table scale—bring fruit or pay the ladle fee. Debt-softening before Pot Signal hardens. Ring-fair crush nights; second-ladle talk when a case needs witnesses, not verdicts.
+
+**Unique — what exists nowhere else as a whole.** Architectural proof of F432 Shared Table inside Veloria’s outer market. No faction reserved tables. Steward hosts; every faction sits. Joy before ledger.
+
+**Cost — what being there costs.** Ladle fee honesty. Pickpockets in fair crush. Pride-about-hunger fights. Allegiance weeks that tempt weaponizing breakfast—hall refuses that grammar.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+| [Veloria City](veloria-city.md) · [Softfruit Ladle Court](softfruit-ladle-court.md) · [The Fair of Folded Wings](../cultures/the-fair-of-folded-wings.md) | Capital nest and fair week |
+| [F432 Shared Table](../cultures/f432-shared-table.md) · [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) | Manners and host faction |
+| [Pot Signal Lane](pot-signal-lane.md) | Where debts harden if not settled here |
 
 ## Notes
 

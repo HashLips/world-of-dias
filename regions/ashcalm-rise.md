@@ -2,6 +2,7 @@
 category: region
 name: Ashcalm Rise
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Aelwyn Canopy
 region: Wabet
 culture:
@@ -58,6 +59,22 @@ Rumors of a dark cook in the mountain’s cave are collected under *The One Who 
 No faction community settles here. Keepers of the Last Warmth and Steward peoples of the surrounding canopy pass with care and keep the rise quiet. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
 
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Aelwyn Canopy](aelwyn-canopy.md): Oryn Pell, Canopy Elder, a Keeper by adoption.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Low grey stone mountain breaking northern Aelwyn canopy; almost no traffic; Stillhollow inside.
+
+**Travel reason — why anyone comes.** Reach the hollow or take the rare path that shrugs through trees—Keeper country shoulder of quiet.
+
+**Unique — what exists nowhere else as a whole.** Ashcalm as canopy-breaking quiet mountain—not Ember Thread lodge, not That Forest stress-test.
+
+**Cost — what being there costs.** Disturbing Stillhollow. Inventing shrines. Mistaking empty traffic for abandoned land.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Aelwyn Canopy](aelwyn-canopy.md) · [Stillhollow](stillhollow.md) · [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md)  | Nest |
 
 ## Notes
 

@@ -4,9 +4,13 @@ name: The Ashen Hearthline
 place_type: region
 parent_region: F840 (frequency realm)
 region: F840 (frequency realm)
+origin_frequency: not_applicable
 culture:
 related:
   - F840 (frequency realm)
+  - F432 (frequency realm)
+  - F500 (frequency realm)
+  - Keepers of the Last Warmth
   - Ember Keepers
   - The Warmth That Stayed
   - F840 Map
@@ -59,6 +63,26 @@ Hearthline maps are often marked with "rest viability" ratings rather than conve
 ### Nesting
 
 **Dias** → **F840 (frequency realm)** → **The Ashen Hearthline** → workshops and rest nooks. Ember quiet is realm role; the Hearthline is aftermath geography.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are on the Ashen Hearthline.** Ash underfoot, dull ember veins, orange-gold shelter nodes. Kindle Spur niches with bowls mouth-down; hounds on threshold stones. Warmth rechecked—not a blaze, not a scorched tour.
+
+**Travel reason — why anyone comes.** Stable warmth corridors and rest-viability hospitality. Relay chains for travelers and message continuity. Keepers in F432 orient to Ember Quiet ancestry; recovery after injury, not spectacle ruin.
+
+**Unique — what exists nowhere else as a whole.** F840’s map core: aftermath geography as survivability network. Contrast F500’s hungry null—here the question is what can still hold a kettle.
+
+**Cost — what being there costs.** Aftermath honesty. Cold Gaps needing gear or guides. Exposed upper lanes. Mistaking ember hush for erasure or for unscarred market noon.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+| [F840 (frequency realm)](f840-frequency-realm.md) · [Dias](../world/dias.md) | Parent Ember Quiet and cosmos |
+| [F500 (frequency realm)](f500-frequency-realm.md) | Contrast — recovery warmth vs null |
+| [F432 (frequency realm)](f432-frequency-realm.md) · [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md) · [Ember Keepers](../inhabitants/ember-keepers.md) | Hub community and order |
+| [Kindle Spur Rest Nook](kindle-spur-rest-nook.md) · [Rest-Viability Hospitality](../cultures/rest-viability-hospitality.md) | Shelter practice |
+| [The Warmth That Stayed](../myths/the-warmth-that-stayed.md) | Continuity lore (as filed) |
 
 ## Notes
 

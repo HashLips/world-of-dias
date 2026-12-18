@@ -8,6 +8,8 @@ related:
   - Driftfall
   - The Salt Ledger
   - Delci Beta
+  - The Harmonic Saga
+  - Saga Side Journeys of Dias
 themes:
   - naming memory
   - fair dealing

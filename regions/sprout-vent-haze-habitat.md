@@ -2,6 +2,7 @@
 category: region
 name: Sprout Vent Haze Habitat
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Sprout Vent
 region: Sorel
 culture: Freebands of Sorel
@@ -61,6 +62,22 @@ Vent-claim rules and Hungry Dogs mood sit adjacent.
 The claim crews in this habitat are mostly [Makers of the Unfinished](../cultures/makers-of-the-unfinished.md), with [unknown factions](../world/unknown-factions-of-f432.md) among them. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
 
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Driftfall](driftfall.md): Vexra Coil, Free-Captain of the Drift Crews, a Maker by adoption.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Sweet-rot grit; spore seasons; claim weather; Freeband chore-list ecology around the vent.
+
+**Travel reason — why anyone comes.** Live beside hazard as work—not apocalypse brand.
+
+**Unique — what exists nowhere else as a whole.** Vent haze habitat as Driftfall’s hazard ecology—chore list, not end-of-world theatre.
+
+**Cost — what being there costs.** Claim wars. Lungs. Treating haze as forge ownership.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Sprout Vent](sprout-vent.md) · [Claimscar Yard](claimscar-yard.md) · [Makers of the Unfinished](../cultures/makers-of-the-unfinished.md)  | Nest |
 
 ## Notes
 

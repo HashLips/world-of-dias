@@ -2,6 +2,7 @@
 category: region
 name: Mountain of Majestic Good Trade
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Driftfall
 region: Sorel
 culture:
@@ -19,6 +20,8 @@ related:
   - Storm at the Mountain
   - Figure Mountain
   - Calen Brink
+  - The Harmonic Saga
+  - Saga Side Journeys of Dias
 themes:
   - calm height
   - fair dealing memory
@@ -105,6 +108,24 @@ The shore households around the mountain are mostly [unknown factions](../world/
 **Leadership:** no leader is recorded. The mountain has no fixed seat; local habit decides.
 
 **Roads here:** [The Unlit Way](the-unlit-way.md) (unknown factions, eastern Sorel). See [Roads of F432](../world/roads-of-f432.md).
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Modest inland rise; quieter eastern Driftfall; mountain households; still hours away from vent and outlaw yards.
+
+**Travel reason — why anyone comes.** Good Trade talk, salvage without Claimscar cookfire theatre, Unlit Way mountain stop.
+
+**Unique — what exists nowhere else as a whole.** Quiet mountain Driftfall—majestic name for a modest rise that refuses yard grit.
+
+**Cost — what being there costs.** Getting lost on Unlit stretches. Mistaking still hours for empty ownership.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Driftfall](driftfall.md) · [The Unlit Way](the-unlit-way.md) · [The Salt Ledger](the-salt-ledger.md)  | Nest |
+|  [Unknown Factions of F432](../world/unknown-factions-of-f432.md)  | Mountain tone |
+|  [Why They Call It Good Trade](../stories/why-they-call-it-good-trade.md) · [The Still Hours on Good Trade](../stories/the-still-hours-on-good-trade.md) · [Signing the Passage](../stories/signing-the-passage.md) · [The Harmonic Saga](../world/the-harmonic-saga.md)  | Harmonic side journeys ([Saga Side Journeys of Dias](../world/saga-side-journeys-of-dias.md)) |
 
 ## Notes
 

@@ -37,7 +37,8 @@ time_span: ongoing
 | **Restraint kit** | Soft cord, gate hook, Watch hail staff, shutter bar | Allowed for safety; celebrated when unused |
 | **Scrap gear** | Gloves, yard wraps, blunt practice sticks | Freeband / kiln culture; winners still owe breakfast |
 | **Hazard answer** | Bells, pale rope, Keep assent, bleed shutters | Against beasts and weather, not people |
-| **Forbidden theatre** | Banner armies, null “weapons,” ferry guns | Soft-limit refusal; not sold as adventure loot |
+| **Campaign / army kit** | Geared campaign and faction members; issued Clash/Endure under pre-war pressure | Allowed language; protect produce/assets; **no open war** as weather—see [Pre-War Gearing and Skirmish Pressure of Dias](pre-war-gearing-and-skirmish-pressure-of-dias.md) |
+| **Forbidden theatre** | Null “weapons,” ferry guns, Unweaving army/fortress, open war as default | Soft-limit refusal; not sold as adventure loot |
 
 ### Plain rules
 

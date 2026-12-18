@@ -2,6 +2,7 @@
 category: region
 name: Lumira Glass Dune Flats
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Lumira Sands
 region: Wabet
 culture: Silent Dune Keep
@@ -56,6 +57,22 @@ Listening Heat phenomena; Silence Law manners; Map That Must Stay Wrong cousins 
 The flats lie in Weaver country: the [Weavers of the Hearttide](../cultures/weavers-of-the-hearttide.md) are primary, with Keepers of the Last Warmth secondary. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
 
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Lumira Sands](lumira-sands.md): Iskar Lüm, Dune Keeper of the Silent Dune Keep, a Weaver by adoption.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Pale hard-bright dune flats; Listening Heat heaviest; glass-looking sand.
+
+**Travel reason — why anyone comes.** Cross Saltwhisper with assent—silence before thirst.
+
+**Unique — what exists nowhere else as a whole.** Glass dune flats as Lumira’s bright silence landform.
+
+**Cost — what being there costs.** Alone at night. Loud manners. Publishing true wells.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Lumira Sands](lumira-sands.md) · [Listening Heat Rest](listening-heat-rest.md) · [Saltwhisper Road](saltwhisper-road.md)  | Nest |
 
 ## Notes
 

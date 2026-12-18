@@ -2,6 +2,7 @@
 category: region
 name: Stillhollow
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Ashcalm Rise
 region: Wabet
 culture:
@@ -63,6 +64,22 @@ A few canopy locals know the cave is occupied. They do not lead children there. 
 No faction community lives in Stillhollow. The surrounding Aelwyn Canopy is Keepers of the Last Warmth country, and visitors from there keep their distance. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
 
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Aelwyn Canopy](aelwyn-canopy.md): Oryn Pell, Canopy Elder, a Keeper by adoption.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Cave inside Ashcalm Rise; dwelling quiet so deep Wabet’s calm continues almost undisturbed around it.
+
+**Travel reason — why anyone comes.** Reach Vorrith Kael’s dwelling—not a temple, market, or Keeper site.
+
+**Unique — what exists nowhere else as a whole.** Stillhollow as solitary quiet dwelling—Ashcalm’s one important hollow.
+
+**Cost — what being there costs.** Disturbing the quiet. Treating the cave as a shrine or quest boss room.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Ashcalm Rise](ashcalm-rise.md) · [Aelwyn Canopy](aelwyn-canopy.md) · [Vorrith Kael](../inhabitants/vorrith-kael.md)  | Nest |
 
 ## Notes
 

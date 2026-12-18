@@ -2,6 +2,7 @@
 category: region
 name: Tea Slit Bench
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Calibration Row
 region: Calibration Row
 culture:
@@ -60,6 +61,23 @@ After helpful amber, cyan half-digit lies, refused widen temptation, partial pub
 The bench follows the Row: Steward Kharad circles under the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) are primary, with Makers and Seekers secondary. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
 
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Veloria City](veloria-city.md): the Ring Council under Ring Regent Oriven Tal, a mixed council.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Stone bench under wall slit; cylinder tea; stamp arguments; wrist-itch aftermath geography.
+
+**Travel reason — why anyone comes.** Hear Veld teach F200/F500 loud dramas against loveable home-band F432—Movement One stage.
+
+**Unique — what exists nowhere else as a whole.** Tea Slit as Calibration teaching bench—primary saga aftermath place.
+
+**Cost — what being there costs.** Arguments without refill. Mistaking bench for Operator desk.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Calibration Row](calibration-row.md) · [Orrin Veld](../inhabitants/orrin-veld.md) · [Third-Ring Tea House](third-ring-tea-house.md)  | Nest |
+|  [CALIBRATION-SAGA-PATH](../CALIBRATION-SAGA-PATH.md)  | Saga |
 
 ## Notes
 

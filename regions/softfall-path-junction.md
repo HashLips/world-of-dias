@@ -85,6 +85,23 @@ Climb to upper platform, read season board, declare exit and load honestly. Scal
 
 **Roads here:** [Aelwyn Path of the Season](aelwyn-path-of-the-season.md); [The Canopy Road](the-canopy-road.md); coal tie to [The Ember Thread](the-ember-thread.md). See [Roads of F432](../world/roads-of-f432.md).
 
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Green lintels; split trail signs; seasonal path hub where Path of the Season meets Canopy Road.
+
+**Travel reason — why anyone comes.** Choose canopy descent toward Fruit Road or Ember Thread with take-only-needed manners.
+
+**Unique — what exists nowhere else as a whole.** Softfall Junction as Keeper path town—relief goods before orchard or coal legs.
+
+**Cost — what being there costs.** Wrong-season path. Carrying too much. Ignoring take-only-needed.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Aelwyn Canopy](aelwyn-canopy.md) · [Aelwyn Path of the Season](aelwyn-path-of-the-season.md) · [The Canopy Road](the-canopy-road.md)  | Nest |
+|  [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md)  | Junction people |
+
 ## Notes
 
 Map pin ~22, 26. Seasonal hub; not Tinlight duplicate.

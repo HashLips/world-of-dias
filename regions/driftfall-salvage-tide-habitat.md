@@ -2,6 +2,7 @@
 category: region
 name: Driftfall Salvage Tide Habitat
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Driftfall Salvage Shore
 region: Sorel
 culture: Freebands of Sorel
@@ -62,6 +63,22 @@ Drift Hour with No Captain walks this tide’s manners.
 The [Makers of the Unfinished](../cultures/makers-of-the-unfinished.md) are primary in this habitat, with [unknown factions](../world/unknown-factions-of-f432.md) secondary. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
 
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Driftfall](driftfall.md): Vexra Coil, Free-Captain of the Drift Crews, a Maker by adoption.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Wet rope; hull ribs; tide leave; crabs; Freeband yards braided with shore life.
+
+**Travel reason — why anyone comes.** Live the salvage ecology that feeds Driftfall’s coastal system.
+
+**Unique — what exists nowhere else as a whole.** Salvage tide as habitat whole—not a beach holiday, not Claimscar cookfire alone.
+
+**Cost — what being there costs.** Tide claims without manners. Treating living shore as free loot.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Driftfall Salvage Shore](driftfall-salvage-shore.md) · [Driftfall Piers](driftfall-piers.md) · [Makers of the Unfinished](../cultures/makers-of-the-unfinished.md)  | Nest |
 
 ## Notes
 

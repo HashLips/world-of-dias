@@ -2,6 +2,7 @@
 category: region
 name: Ferrylie Joke Pier
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Nauw
 region: Nauw
 culture:
@@ -95,6 +96,23 @@ The Calibration Saga uses the pier as soft-limit stage, especially when teaching
 The pier is Steward ground: the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) are primary, and visitors from every faction buy the joke. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
 
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Nauw](nauw.md): Serik Dovant, High Steward of the Nauw Concord, a Steward.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Nauw pier comedy: fake band-ferry tickets sold as ethics warning; laughter with soft-limit teeth.
+
+**Travel reason — why anyone comes.** Learn there is no subway between frequencies—Captain Ell Ferrylie’s bit cited by Veld for apprentices.
+
+**Unique — what exists nowhere else as a whole.** Joke pier as soft-limit classroom—not a real crossing, not Outer Rim rafts.
+
+**Cost — what being there costs.** Taking the ticket seriously. Treating comedy as a door map.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Nauw](nauw.md) · [Captain Ell Ferrylie](../inhabitants/captain-ell-ferrylie.md) · [Orrin Veld](../inhabitants/orrin-veld.md)  | Nest / teachers |
+|  [Frequencies and Factions of Dias](../world/frequencies-and-factions-of-dias.md)  | Soft limit |
 
 ## Notes
 

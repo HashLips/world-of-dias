@@ -2,6 +2,7 @@
 category: region
 name: First Lane Milestone Rest
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: The Returning Span
 region: F120 (frequency realm)
 culture:
@@ -57,6 +58,22 @@ The myth people tell beside the tea is not that time folded. It is that a walker
 Walkers sketch the twin milestones with non-matching shadows, one stroke lagged like a second thought. Charts mark the rest with a paired-dot icon. In side journeys a visitor writes three difference lines that feel silly at dusk and feel like survival by the time the roof has dried their coat.
 
 Depictions rarely show combat. They show a hand moving a peg, a cup left undrunk, and two stones that almost agree.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Stone-and-timber outer-lane wayside; safest sleep between passes; pegboard honesty.
+
+**Travel reason — why anyone comes.** Rest when legs are honest and certainty is not—classroom with benches.
+
+**Unique — what exists nowhere else as a whole.** First Lane Milestone as Returning Span sleep grammar—not Fruit-Road East Lean.
+
+**Cost — what being there costs.** Saying “I know this stretch” too soon. Skipping pegboard. Door confusion later.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [The Returning Span](the-returning-span.md) · [Difference Mark Wayside](difference-mark-wayside.md) · [Witnesses of Recurrence](../cultures/witnesses-of-recurrence.md)  | Nest |
 
 ## Notes
 

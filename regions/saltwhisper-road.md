@@ -2,6 +2,7 @@
 category: region
 name: Saltwhisper Road
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Lumira Sands
 region: Wabet
 culture:
@@ -65,6 +66,23 @@ The road crosses the Weavers' home area: the [Weavers of the Hearttide](../cultu
 **Who uses it most:** the [Weavers of the Hearttide](../cultures/weavers-of-the-hearttide.md), whose home area Lumira is, travelling with Silent Dune Keep assent. Keepers keep dune shelters, and Steward carters cross with permission. At its northern edge it meets the Tidewalk.
 
 **Roads here:** [The Tidewalk](the-tidewalk.md) (Weavers, Lumira to the Fruit Road). See [Roads of F432](../world/roads-of-f432.md).
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Salt crust whisper before mirage; restricted dune permission; Silent Dune Keep route keepers; Listening Heat.
+
+**Travel reason — why anyone comes.** Main negotiated dune route across Lumira—not a highway. Assent before crossing.
+
+**Unique — what exists nowhere else as a whole.** Whisper-warning folk line as Keep practice—silence law on the move.
+
+**Cost — what being there costs.** Alone at night. Publishing true wells. Raid energy.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+| [Lumira Sands](lumira-sands.md) · [Quiet Well](quiet-well.md) · [Silent Dune Keep](../cultures/silent-dune-keep.md)  | Nest / keep |
+| [Weavers of the Hearttide](../cultures/weavers-of-the-hearttide.md)  | Road people |
 
 ## Notes
 

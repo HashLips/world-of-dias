@@ -2,6 +2,7 @@
 category: region
 name: Soft-Ray Procession Hall
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Aurel Meridian
 region: F200 (frequency realm)
 culture:
@@ -55,6 +56,22 @@ F432 painters rarely get the light right. Averra studios try anyway, and the fai
 ## Stories or Depictions
 
 Charts nickname the hall a “frame inside the long peace.” Depictions favor a rectangle of brighter quiet inside the meridian’s long line, with small filament figures who have no faces and somehow still have manners. Side stories follow a guest who came to watch and was taught, by being almost left out, how to stand.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Luminous F200 gathering volume; procession rows in light; serene yet crowded and slightly cold at dimmer edges.
+
+**Travel reason — why anyone comes.** Hold Soft-Ray / Aurel-kind social life—procession as room without ordinary soil.
+
+**Unique — what exists nowhere else as a whole.** Soft-Ray Procession Hall as luminosity-band civic volume—not F432 Softfruit.
+
+**Cost — what being there costs.** Dimmer manners cold at edges. Treating serenity as empty. Band-subway myths.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Aurel Meridian](aurel-meridian.md) · [F200 (frequency realm)](f200-frequency-realm.md) · [Seekers of Coherence](../cultures/seekers-of-coherence.md)  | Nest |
 
 ## Notes
 

@@ -2,6 +2,7 @@
 category: region
 name: Inkspan Copy Desk
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Calibration Row
 region: Calibration Row
 culture:
@@ -60,6 +61,23 @@ After partial publish, some buyers want “ferry-ready” leaf readings. Bram’
 Copy-desk life on the Row is mostly [Witnesses of Recurrence](../cultures/witnesses-of-recurrence.md), with Stewards secondary. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
 
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Veloria City](veloria-city.md): the Ring Council under Ring Regent Oriven Tal, a mixed council.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Bram Inkspan’s desk; leaf copies under blotter; ink and oranges; disputed F960 variants.
+
+**Travel reason — why anyone comes.** Access Supplemental Harmonic Ledger Leaf work—Calibration Row copy craft.
+
+**Unique — what exists nowhere else as a whole.** Inkspan desk as named copy station—not Fellgrove, not Twopass open hall alone.
+
+**Cost — what being there costs.** Dangerous variants treated lightly. Forced access. Accusing without blotter care.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Calibration Row](calibration-row.md) · [Bram Inkspan](../inhabitants/bram-inkspan.md) · [Orrin Veld](../inhabitants/orrin-veld.md)  | Nest |
+|  [CALIBRATION-SAGA-PATH](../CALIBRATION-SAGA-PATH.md)  | Saga |
 
 ## Notes
 

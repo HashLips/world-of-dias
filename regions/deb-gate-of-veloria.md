@@ -2,6 +2,7 @@
 category: region
 name: DEB Gate of Veloria
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Veloria City
 region: Nauw
 culture:
@@ -14,6 +15,11 @@ related:
   - The Before-I-Kneel Oath
   - Gates
   - The Echo at the Gate
+  - Roadglow on the Approach
+  - The Lumen Saga
+  - The Harmonic Saga
+  - Saga Side Journeys of Dias
+  - Brindle March
 themes:
   - city threshold
   - protection
@@ -63,6 +69,24 @@ The Gate Ward's watch is mostly [Stewards of the Living Ground](../cultures/stew
 **Leadership and faction:** Havren Pike, Gate Lord, commands the Gate Ward. He is Kharad, a [Steward](../cultures/stewards-of-the-living-ground.md), like most of the watch.
 
 **Roads here:** [The Core Way](the-core-way.md) (Seekers, DEB Gate to the core); [The Ledger Road](the-ledger-road.md) (Witnesses, Veloria to the Long Gate); [The Canopy Road](the-canopy-road.md) (Keepers, Aelwyn Canopy to Veloria); [Eastbound Fruit Road](eastbound-fruit-road.md) (Stewards, Wabet orchards to the Basin). See [Roads of F432](../world/roads-of-f432.md).
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are at the DEB Gate.** Massive dual-gate silhouette (DEB logo echo), clearance bustle, Hostward Hall just inside, Core Way beginning under the leaves. Stone touched with two fingers before first entry.
+
+**Travel reason — why anyone comes.** Principal entrance to Veloria. Every road of F432 arrives; every faction passes when the leaves open. Clearance, first soup, Core Way toward rings and core.
+
+**Unique — what exists nowhere else as a whole.** Capital porch of the crowded heart—not Long Gate exile braid, not Westfold calm toll. Steward Gate Ward watch; Seekers’ Core Way starts here.
+
+**Cost — what being there costs.** Queue manners. First-time awe. Papers and patience. Mistaking gate clearance for belonging in the rings.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+| [Veloria City](veloria-city.md) · [Hostward Hall](hostward-hall.md) · [The Core Way](the-core-way.md) | Porch, Steward hall, inward road |
+| [The Ledger Road](the-ledger-road.md) · [The Canopy Road](the-canopy-road.md) · [Eastbound Fruit Road](eastbound-fruit-road.md) | Roads that end at the capital |
+| [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) | Gate Ward majority |
 
 ## Notes
 

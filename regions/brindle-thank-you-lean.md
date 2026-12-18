@@ -2,6 +2,7 @@
 category: region
 name: Brindle Thank-You Lean
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Brindle March
 region: F432 (frequency realm)
 culture:
@@ -60,6 +61,22 @@ The lean sits in Witness country: the [Witnesses of Recurrence](../cultures/witn
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Brindle March](brindle-march.md): Bren Holloway, Road Marshal of the Marchbound Wardens, a Witness by adoption.
 
 **Roads here:** [The Ledger Road](the-ledger-road.md) (Witnesses, Veloria to the Long Gate). See [Roads of F432](../world/roads-of-f432.md).
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Roadside shelter-rail; Three Thank-Yous practiced before taking help with a load.
+
+**Travel reason — why anyone comes.** Share weight with manners—extraction made to look like bad craft.
+
+**Unique — what exists nowhere else as a whole.** Thank-You Lean as manners infrastructure—not a soft inn.
+
+**Cost — what being there costs.** Passing without thanks. Heavier next mile. Clever extraction.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Brindle March](brindle-march.md) · [The Ledger Road](the-ledger-road.md) · [Witnesses of Recurrence](../cultures/witnesses-of-recurrence.md)  | Nest |
 
 ## Notes
 

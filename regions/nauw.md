@@ -4,6 +4,7 @@ name: Nauw
 place_type: region
 parent_region: F432 (frequency realm)
 region: F432 (frequency realm)
+origin_frequency: not_applicable
 culture: Nauw Fruit Reverence
 related:
   - F432 (frequency realm)
@@ -189,6 +190,28 @@ The [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md
 **Leadership and faction:** Serik Dovant, High Steward, leads the Nauw Concord. Serik is Human, a [Steward](../cultures/stewards-of-the-living-ground.md), the faction that sets the tone across most of Nauw. "High Steward" is a Concord office, not a faction title.
 
 **Roads here:** [The Concord Road](the-concord-road.md) (Stewards, Basin to the Outer Rim); [The Ledger Road](the-ledger-road.md) (Witnesses, Veloria to the Long Gate); [Eastbound Fruit Road](eastbound-fruit-road.md) (Stewards, Wabet orchards to the Basin); [The Canopy Road](the-canopy-road.md) (Keepers, Aelwyn Canopy to Veloria); [The Exile Road](the-exile-road.md) (no faction, Long Gate to Hearthvale). See [Roads of F432](../world/roads-of-f432.md).
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are in Nauw.** Cart wheels on packed berm, banana-sweet market air, Basin mist turning gold, Outer Rim salt, Tubehold ink and warm metal, glass-bright eastern rivers. Voices in a dozen body-shapes arguing prices as neighbors.
+
+**Travel reason — why anyone comes.** Crowded heart: markets, rings, gates, fruit hunger, and bridge life between Wabet’s calm and Sorel’s second beginning. Veloria, Brindle March, Glasswater, Outer Rim ports. Concord belonging and ring-fair weeks.
+
+**Unique — what exists nowhere else as a whole.** Country of the crowded heart—fruit as highest food class, bananas supreme, stylized peoples ordinary at the table. Layered civic architecture and gates that measure entry. Not Wabet’s sparse silence or Sorel’s salvage remaking.
+
+**Cost — what being there costs.** Afford belonging or face the southern gate. Fruit dependence on Wabet. Concord judgment. Lonely redmile stretches, Outer Rim fog, Tubehold industrial teeth. Difference is ordinary; exile is sharp.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+| [F432 (frequency realm)](f432-frequency-realm.md) | Parent home band |
+| [Wabet](wabet.md) · [Sorel](sorel.md) | Heart triad; fruit in, exile out |
+| [Veloria City](veloria-city.md) · [Velorian Basin](velorian-basin.md) · [Brindle March](brindle-march.md) · [Glasswater Fields](glasswater-fields.md) · [Long Gate](long-gate.md) · [Averra Isle](averra-isle.md) | Capitals, corridors, isle |
+| [Eastbound Fruit Road](eastbound-fruit-road.md) · [The Concord Road](the-concord-road.md) · [The Ledger Road](the-ledger-road.md) · [The Exile Road](the-exile-road.md) | Major roads |
+| [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) · [Witnesses of Recurrence](../cultures/witnesses-of-recurrence.md) · [Nauw Concord](../cultures/nauw-concord.md) | Tone-setters and civic weather |
+| [Nauw Fruit Reverence](../cultures/nauw-fruit-reverence.md) · [The Long Gate Argument](../myths/the-long-gate-argument.md) | Defining custom and moral bridge lore |
+| [F432 Major Regions of Dias](../world/f432-major-regions-of-dias.md) | Comparison sheet |
 
 ## Notes
 

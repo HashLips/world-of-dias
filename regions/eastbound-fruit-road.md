@@ -2,6 +2,7 @@
 category: region
 name: Eastbound Fruit Road
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Wabet
 region: F432 (frequency realm)
 culture:
@@ -23,6 +24,10 @@ related:
   - Beast and Relay Transport
   - F432 span and travel distances
   - Fruit-Road Keeping
+  - Fruit Road Berm Strip
+  - Oxberm Peeldust Reed
+  - Mid-Haul Heat Shimmer
+  - Triad Corridor Manners of F432
 themes:
   - produce routes
   - convoy ethics
@@ -78,6 +83,23 @@ The road is Steward convoy country: the [Stewards of the Living Ground](../cultu
 **Who uses it most:** the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md), hauling Verdant Reach and orchard fruit east to the Basin markets. Keepers keep many of its waystations, and Witnesses run the tolls near Brindle. The Canopy Road and the Tidewalk join it, so Keepers and Weavers bound for Veloria ride it for its last stretch.
 
 **Roads here:** [The Canopy Road](the-canopy-road.md) (Keepers, Aelwyn Canopy to Veloria); [The Tidewalk](the-tidewalk.md) (Weavers, Lumira to the Fruit Road); [The Ledger Road](the-ledger-road.md) (Witnesses, Veloria to the Long Gate). See [Roads of F432](../world/roads-of-f432.md).
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Wagon rights, waystation shade, sharing-knife boards, fruit-rank chalk, orchard-to-Basin braid—not one paved line.
+
+**Travel reason — why anyone comes.** Living spine of Wabet produce to Nauw markets. Muster Yard start; Open Hand Way; East Lean; Basin arrival.
+
+**Unique — what exists nowhere else as a whole.** Abundance customs that keep harvest from becoming raid—Steward convoys with Keeper care and Tidewalk joins.
+
+**Cost — what being there costs.** Downgrades. Convoy disputes. Weaponizing breakfast at stops.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+| [Verdant Muster Yard](verdant-muster-yard.md) · [Open Hand Way](open-hand-way.md) · [Fruit-Road Waystation Seven](fruit-road-waystation-seven.md) · [Velorian Basin](velorian-basin.md)  | Route nest |
+| [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) · [Nauw Fruit Reverence](../cultures/nauw-fruit-reverence.md)  | Road people / hunger culture |
 
 ## Notes
 

@@ -2,6 +2,7 @@
 category: region
 name: Softfruit Second-Ladle Shelf
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Softfruit Ladle Court
 region: Veloria City
 culture:
@@ -58,6 +59,22 @@ Morning queue stories. Chapbook sketches of the shelf as a small throne. A token
 The [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) keep the shelf's manners, and every faction is served by them. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
 
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Veloria City](veloria-city.md): the Ring Council under Ring Regent Oriven Tal, a mixed council.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Court shelf of spare ladles and second-helping tokens; small on purpose; hooks and wood as civic care.
+
+**Travel reason — why anyone comes.** Prove noticing hunger is care—not a ledger afterthought. Stamp minds start at the pot; the shelf is why they smile first.
+
+**Unique — what exists nowhere else as a whole.** Second-Ladle Shelf as Softfruit’s small manners throne—harder to capture than a hall.
+
+**Cost — what being there costs.** Capturing the shelf. Starting at the pot. Treating tokens as currency conquest.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Softfruit Ladle Court](softfruit-ladle-court.md) · [Softfruit Table Hall](softfruit-table-hall.md)  | Nest |
 
 ## Notes
 

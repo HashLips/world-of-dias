@@ -11,7 +11,11 @@ related:
   - Calibration Row
   - Softfruit Table Hall
   - Resonance Crafting of Dias
+  - Three Registers of Resonance Life of Dias
+  - Resonance Crystals of Dias
+  - Profession Resonance Duality of F432
   - Master Resonance Trainer
+  - Mastermark Resonance Crystal
   - Tovin Ashrule
   - Seekers of Coherence
   - Stewards of the Living Ground
@@ -90,6 +94,22 @@ System anchor: [Resonance Crafting of Dias](../world/resonance-crafting-of-dias.
 **Leadership:** [Tovin Ashrule](../inhabitants/tovin-ashrule.md), Master Resonance Trainer, under the wider authority of [Veloria City](veloria-city.md): Ring Council and Ring Regent Oriven Tal.
 
 **Roads here:** [The Core Way](../world/roads-of-f432.md); foot access from [Calibration Row](calibration-row.md). See [Roads of F432](../world/roads-of-f432.md).
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Walled practice yard one ring off Calibration Row; load, consent, cost, stop taught in public.
+
+**Travel reason — why anyone comes.** Learn who may hold power in public before apprentices scatter to specialty halls.
+
+**Unique — what exists nowhere else as a whole.** Civic resonance foundation—Forced-Final refused as doctrine floor.
+
+**Cost — what being there costs.** Spectacle manners. Treating yard as Averra campus. Skipping refusal lessons.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Veloria City](veloria-city.md) · [Calibration Row](calibration-row.md) · [Seekers of Coherence](../cultures/seekers-of-coherence.md)  | Nest |
 
 ## Notes
 

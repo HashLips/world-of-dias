@@ -61,6 +61,23 @@ No story is set here yet.
 
 **Roads here:** [The Core Way](the-core-way.md) runs through the second ring nearby. See [Roads of F432](../world/roads-of-f432.md).
 
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Second-ring Keeper shelter and convalescent house near Ringwash—embers, quiet beds, green-lintel manners.
+
+**Travel reason — why anyone comes.** Keeper hall in the capital: shelter first for a small community far from Aelwyn/Hearthvale homes.
+
+**Unique — what exists nowhere else as a whole.** Last Warmth in Veloria—convalescence as faction porch, not Concord clinic.
+
+**Cost — what being there costs.** Few beds. Capital scale loneliness for Keepers. Mistaking shelter for permanent claim.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Veloria City](veloria-city.md) · [Ringwash Baths](ringwash-baths.md) · [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md)  | Nest |
+|  [Fair Bed Rule](../rules/fair-bed-rule.md)  | Shelter grammar |
+
 ## Notes
 
 Part of the faction halls of Veloria (see [Veloria City](veloria-city.md)).

@@ -2,6 +2,7 @@
 category: region
 name: Isle of Calareth
 place_type: island
+origin_frequency: not_applicable
 parent_region: Wabet
 region: F432 (frequency realm)
 culture:
@@ -98,6 +99,23 @@ Calareth is part of the Weavers' home area: the [Weavers of the Hearttide](../cu
 **Leadership and faction:** Coris Vale, Isle Warden, leads the Calareth Watch. Coris is Human and [Steward](../cultures/stewards-of-the-living-ground.md)-born, and leading the isle has made her one of the [Weavers of the Hearttide](../cultures/weavers-of-the-hearttide.md) by adoption. Her race and origin do not change. The Watch stays a mixed institution, and its wardenship is open to any faction.
 
 **Roads here:** [The Hearttide Lane](the-hearttide-lane.md) (Weavers, sea lane of the isles); [The Tidewalk](the-tidewalk.md) (Weavers, Lumira to the Fruit Road). See [Roads of F432](../world/roads-of-f432.md).
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are on Calareth.** Clear waters, smaller island chains, ribbon-light architecture, healer quiet, Hallow Bay as arrival cove. Restraint taught as weather.
+
+**Travel reason — why anyone comes.** Major isle off eastern Wabet—healers, students of restraint, Calareth Watch. Hearttide Lane sea join to Songripe and Lumira coast.
+
+**Unique — what exists nowhere else as a whole.** Weaver home isle of assent and limited beds—not Averra’s obscure rumor, not Songripe’s unripe fruit song-first life alone.
+
+**Cost — what being there costs.** Watch manners. Few guest beds. Moving stone or story without assent breaks belonging.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+| [Wabet](wabet.md) · [Hallow Bay](hallow-bay.md) · [Songripe Isles](songripe-isles.md) · [Lumira Sands](lumira-sands.md) | Nest and neighbors |
+| [Weavers of the Hearttide](../cultures/weavers-of-the-hearttide.md) · [Calareth Watch](../cultures/calareth-watch.md) · [The Hearttide Lane](the-hearttide-lane.md) | Faction, watch, sea lane |
 
 ## Notes
 

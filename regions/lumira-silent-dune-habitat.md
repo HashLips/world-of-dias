@@ -2,6 +2,7 @@
 category: region
 name: Lumira Silent Dune Habitat
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Lumira Sands
 region: Wabet
 culture: Silent Dune Keep
@@ -64,6 +65,22 @@ Pale Rope myths and Map That Must Stay Wrong sit in this habitat’s ethics.
 The [Weavers of the Hearttide](../cultures/weavers-of-the-hearttide.md) are primary in this habitat, with Keepers of the Last Warmth secondary in the dune shelters. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
 
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Lumira Sands](lumira-sands.md): Iskar Lüm, Dune Keeper of the Silent Dune Keep, a Weaver by adoption.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Pale dunes; hidden water; Listening Heat; Keep assent paths; silence as ecology.
+
+**Travel reason — why anyone comes.** Live or cross Weaver dune country without empty-parkland manners.
+
+**Unique — what exists nowhere else as a whole.** Silent dune habitat as Lumira’s living whole—water hidden, assent required.
+
+**Cost — what being there costs.** Raid energy. Wrong-map oasis trust. Treating silence as emptiness.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Lumira Sands](lumira-sands.md) · [Quiet Well](quiet-well.md) · [Weavers of the Hearttide](../cultures/weavers-of-the-hearttide.md)  | Nest |
 
 ## Notes
 

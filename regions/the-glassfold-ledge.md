@@ -4,9 +4,12 @@ name: The Glassfold Ledge
 place_type: region
 parent_region: F610 (frequency realm)
 region: F610 (frequency realm)
+origin_frequency: not_applicable
 culture:
 related:
   - F610 (frequency realm)
+  - F432 (frequency realm)
+  - Readers of the Veil
   - Veil Scribes
   - The Minute of True Faces
   - F610 Map
@@ -60,6 +63,25 @@ Cartographers often print dual overlays: base-terrain and reveal-phase in separa
 ### Nesting
 
 **Dias** → **F610 (frequency realm)** → **The Glassfold Ledge** → shelves and basins. Reveal windows are timed phenomena; the ledge is the place that hosts survey.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are on the Glassfold Ledge.** Stepped translucent ledges, folded reflective planes, cool glass-gray and steel-blue. Three Window Shelves; Blind Basins that look simple until a minute opens them. Reveal Window Chimes when intervals start.
+
+**Travel reason — why anyone comes.** Surveyable reveal cadence—Primary Foldline in low reveal, shelves for timed sight. Readers and Veil Scribes time “ledge minutes.” F432 proverb: you may see truly, but not for long.
+
+**Unique — what exists nowhere else as a whole.** F610’s primary mapped zone where timed disclosure becomes walkable terrain—not a puzzle gimmick, not permanent omniscience, not F432 desk clarity.
+
+**Cost — what being there costs.** Poor timing means blind traverse. Post-window comedown; anti-stare manners. Treating a minute as forever. Opacity afterglow dangers in rumor.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+| [F610 (frequency realm)](f610-frequency-realm.md) · [Dias](../world/dias.md) | Parent Reveal Veil and cosmos |
+| [F432 (frequency realm)](f432-frequency-realm.md) · [Readers of the Veil](../cultures/readers-of-the-veil.md) | Hub minor faction and investigator talk |
+| [Third Window Shelf](third-window-shelf.md) · [Ledge Minute Timing Guild Manners](../cultures/ledge-minute-timing-guild-manners.md) | Shelf navigation and timing guild |
+| [The Minute of True Faces](../myths/the-minute-of-true-faces.md) | Reveal-window storytelling |
 
 ## Notes
 

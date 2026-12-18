@@ -84,6 +84,23 @@ Calibration Saga scenes at the Drop Wall and the Queue Ledge are set on this roa
 
 **Leadership:** within the mixed Ring Council of Veloria City.
 
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** DEB Gate inward: Softfruit steam, Ringwash, Calibration hum, Seamyards scaffolds, Lattice light, core almost-alien glow.
+
+**Travel reason — why anyone comes.** Where every F432 road ends—ring-by-ring capital walk. Seekers strongest toward core; Operators beyond.
+
+**Unique — what exists nowhere else as a whole.** Veloria’s inward spine of craft-to-hypertech—not a band ferry, not Concord country road.
+
+**Cost — what being there costs.** Core opacity. Queue and ring manners. Mistaking Seeker consult for passage ticket.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+| [DEB Gate of Veloria](deb-gate-of-veloria.md) · [Ringwash Baths](ringwash-baths.md) · [Calibration Row](calibration-row.md) · [The Lattice Court](the-lattice-court.md)  | Ring stops |
+| [Seekers of Coherence](../cultures/seekers-of-coherence.md) · [Valorian Operators](../inhabitants/valorian-operators.md)  | Core lean |
+
 ## Notes
 
 Part of [Roads of F432](../world/roads-of-f432.md).

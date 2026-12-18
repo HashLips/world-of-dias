@@ -1,15 +1,15 @@
 ---
-
 category: region
 name: F500 (frequency realm)
 place_type: realm
 parent_region: Dias
 region: Dias
-culture:
+origin_frequency: F500
 related:
   - Dias
   - F200 (frequency realm)
   - F432 (frequency realm)
+  - Preservation and Reunification of Dias
   - The Unraveled
   - The Unweaving
   - Vorrith Kael
@@ -109,6 +109,29 @@ F500’s fundamental difference is **null / inverse resonance**: absence that st
 | Contrast | Pole opposite F200; not ordinary F432 darkness; not F840’s recovery quiet (hush ≠ rebuild warmth) |
 
 F432 treats F500 as a name to handle carefully—present in mood and sealed gossip, absent from treaty tables.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are in F500.** True black to charcoal fog; highlights feel stolen; the eye finds no rest points. Landmarks starve. Distance unmoors. A pocket floor may seem real, then dissolve without transition. The texture is forgetting with weight—not ordinary night.
+
+**Travel reason — why anyone comes (almost no one does).** F500 is named to warn, not to visit. Scholars and sealed ledgers keep the number careful. Null-Edge Watch Cairns and Forget-Texture Margin talk mark the edge of speech. Expeditions that return are rare and disputed; treaty tables do not list it as a neighbour.
+
+**Unique — what exists nowhere else as a whole.** The null pole of the known stack: inverse resonance and absence that still weighs. Mirror opposite F200’s held light. Host of the Unweaving as shared perception—never a faction, army, or fortress in F432. Entities may exist; proof and taxonomy stay rumour under names like the Unraveled.
+
+**Cost — what being here costs.** Continuity thinning. Landmark starvation. Attention that folk say can “tune” a person toward the null. Confusing F500 with gothic night, F840 recovery hush, or ordinary shadow. Mistaking the Unweaving for a people you can negotiate with. No safe public route; understanding the band is not a ticket.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+| [Dias](../world/dias.md) | Parent cosmos; Fracture aftermath and the dream the Unweaving opposes |
+| [F200 (frequency realm)](f200-frequency-realm.md) | Mirror pole — null against luminosity |
+| [F432 (frequency realm)](f432-frequency-realm.md) | Home band that fears and names F500 without hosting an F500 faction |
+| [The Unweaving](../world/the-unweaving-of-f500.md) | Shared sensed presence behind F500; nature and motive stay open |
+| [Forget-Texture Margin](forget-texture-margin.md) · [Null-Edge Watch Cairn](null-edge-watch-cairn.md) | Named edge places / warning marks |
+| [Distant lumen-abyss bleed](../phenomena/distant-lumen-abyss-bleed.md) · [Ledger mention of F200 and F500](../stories/ledger-mention-of-f200-f500.md) | How F432 records the poles together |
+| [Vorrith Kael](../inhabitants/vorrith-kael.md) | Said to have come through F500 before F432; home band disputed |
+| [Structure of Dias](../world/structure-of-dias.md) · [Frequency as fundamental law](../rules/frequency-as-fundamental-law.md) | Stack roles and designation expectations |
 
 ## Notes
 

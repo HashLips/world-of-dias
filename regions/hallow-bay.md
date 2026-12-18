@@ -2,6 +2,7 @@
 category: region
 name: Hallow Bay
 place_type: town
+origin_frequency: not_applicable
 parent_region: Isle of Calareth
 region: Wabet
 culture:
@@ -104,6 +105,23 @@ Hallow Bay follows Calareth: the [Weavers of the Hearttide](../cultures/weavers-
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Isle of Calareth](isle-of-calareth.md): Coris Vale, Isle Warden of the Calareth Watch, a Weaver by adoption.
 
 **Roads here:** [The Hearttide Lane](the-hearttide-lane.md) (Weavers, sea lane of the isles); [The Tidewalk](the-tidewalk.md) (Weavers, Lumira to the Fruit Road). See [Roads of F432](../world/roads-of-f432.md).
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are in Hallow Bay.** Sheltered cove, low Watch House, clapboard guest hall with few beds, Rope Tree blue ribbons promising not to move stone, soil, or story without assent.
+
+**Travel reason — why anyone comes.** Calareth’s usual arrival—ribbon hospitality, limited beds, many rules that protect peace. Hearttide Lane and Tidewalk sea manners.
+
+**Unique — what exists nowhere else as a whole.** Weaver isle porch: assent ribbons before settlement talk. Not Softfruit ladle fee; not Concord clearance.
+
+**Cost — what being there costs.** Few beds. Assent before moving anything. Loud conquest energy refused.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+| [Isle of Calareth](isle-of-calareth.md) · [The Rope Tree](the-rope-tree.md) · [Bay-Ribbon Guest Hall](bay-ribbon-guest-hall.md) | Isle nest |
+| [Weavers of the Hearttide](../cultures/weavers-of-the-hearttide.md) · [The Hearttide Lane](the-hearttide-lane.md) · [The Tidewalk](the-tidewalk.md) | Faction and lanes |
 
 ## Notes
 

@@ -2,6 +2,7 @@
 category: region
 name: Veld Workshop Alcove
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Calibration Row
 region: Calibration Row
 culture:
@@ -62,6 +63,22 @@ Vault night: apology manners and a latch meant to hold what measurement invited.
 Rented Row craft space like this is mostly [Makers of the Unfinished](../cultures/makers-of-the-unfinished.md) ground, with Seekers secondary. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
 
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Veloria City](veloria-city.md): the Ring Council under Ring Regent Oriven Tal, a mixed council.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Orrin Veld’s rented alcove; Spectrum Frame; oil; orange peel; chalk ghosts; cylinder tea rings; failed vault.
+
+**Travel reason — why anyone comes.** Build and leave incomplete on purpose—primary Calibration Saga stage.
+
+**Unique — what exists nowhere else as a whole.** Veld Workshop as named Spectrum Frame birthplace—incomplete left as care.
+
+**Cost — what being there costs.** Forced completion. Vault theft. Treating chalk ghosts as finished law.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Calibration Row](calibration-row.md) · [Orrin Veld](../inhabitants/orrin-veld.md) · [CALIBRATION-SAGA-PATH](../CALIBRATION-SAGA-PATH.md)  | Nest / saga |
 
 ## Notes
 

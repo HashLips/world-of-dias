@@ -83,6 +83,23 @@ Calen Brink's road south toward Sorel in the Harmonic Saga follows this road in 
 
 **Leadership:** no single authority. Brindle March's stretch answers to [Bren Holloway](../inhabitants/bren-holloway.md), Road Marshal of the Marchbound Wardens, a Witness by adoption. The Basin and Gate stretches answer to their own wards.
 
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Witness chalk, Copy Stones, Span Toll fruit-rank noise, Brindle stillness hush, Long Gate north book ahead.
+
+**Travel reason — why anyone comes.** Witness road from DEB Gate through Basin and Brindle to Long Gate—records and toll law as corridor.
+
+**Unique — what exists nowhere else as a whole.** Recurrence road of F432: ledgers travel with feet. Not Fruit Road abundance; not Core Way rings.
+
+**Cost — what being there costs.** Documented rest or labor as payment. Stillness episodes. Exile begins where this road ends.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+| [Brindle March](brindle-march.md) · [Span Toll](span-toll.md) · [Long Gate](long-gate.md) · [DEB Gate of Veloria](deb-gate-of-veloria.md)  | Route nest |
+| [Witnesses of Recurrence](../cultures/witnesses-of-recurrence.md) · [Twopass Hall](twopass-hall.md)  | Road people / capital hall |
+
 ## Notes
 
 Part of [Roads of F432](../world/roads-of-f432.md). The Copy Stones are named here and have no entry of their own yet.

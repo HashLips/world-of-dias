@@ -2,6 +2,7 @@
 category: region
 name: No-Captain Hour Pier
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Driftfall Piers
 region: Driftfall
 culture:
@@ -89,6 +90,22 @@ Parent piers: [`driftfall-piers.md`](driftfall-piers.md).
 The pier is Maker ground: the [Makers of the Unfinished](../cultures/makers-of-the-unfinished.md) are primary, with [unknown factions](../world/unknown-factions-of-f432.md) secondary. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
 
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Driftfall](driftfall.md): Vexra Coil, Free-Captain of the Drift Crews, a Maker by adoption.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Declared short window; work continues; no one shouts captaincy loud enough to claim the dock.
+
+**Travel reason — why anyone comes.** Labor without rank theatre—Driftfall’s pause on ownership noise.
+
+**Unique — what exists nowhere else as a whole.** No-Captain Hour as pier custom made place—myth weather with a clock.
+
+**Cost — what being there costs.** Shouting rank anyway. Mistaking pause for abandoned dock.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Driftfall Piers](driftfall-piers.md) · [The Drift Hour with No Captain](../myths/the-drift-hour-with-no-captain.md) · [The Salt Ledger](the-salt-ledger.md)  | Nest |
 
 ## Notes
 

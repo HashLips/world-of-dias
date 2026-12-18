@@ -2,6 +2,7 @@
 category: region
 name: Saltjaw Mine
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Saltjaw
 region: Sorel
 culture: Saltjaw Mine Safety Practices
@@ -71,6 +72,23 @@ Miners say the mountain with many mouths breathes through the strata on bad days
 The mine's crews are mostly [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md), and its Claimscar buyers and backers are Makers of the Unfinished. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
 
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Driftfall](driftfall.md): Vexra Coil, Free-Captain of the Drift Crews, a Maker by adoption.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Ore cut into heat-warped strata; verdigris iron and yellow sulfur crust; mine dust under Saltjaw point.
+
+**Travel reason — why anyone comes.** Earn marks a sack at a time for Claimscar dye yards and smithies—living, not treasure.
+
+**Unique — what exists nowhere else as a whole.** Modest mine feeding washline colour—shelf survey ambition is the danger story, not the ore itself.
+
+**Cost — what being there costs.** Vent weather. Thin margins. Offshore shelf surveys that outrun sense.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Saltjaw](saltjaw.md) · [Claimscar Washlines](claimscar-washlines.md) · [Sprout Vent](sprout-vent.md)  | Nest |
+|  [Saltjaw Shelf Survey Line](saltjaw-shelf-survey-line.md) · [ISLAND-SAGA-PATH](../ISLAND-SAGA-PATH.md)  | Survey / saga |
 
 ## Notes
 

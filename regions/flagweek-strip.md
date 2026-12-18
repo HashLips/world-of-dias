@@ -2,6 +2,7 @@
 category: region
 name: Flagweek Strip
 place_type: region
+origin_frequency: not_applicable
 parent_region: Sorel
 region: F432 (frequency realm)
 culture:
@@ -88,6 +89,24 @@ No faction holds the strip, and allegiance rotates with the flags. Makers and Ke
 **Leadership and faction:** Mir Weekly is the strip's mayor. Mir is Human, a [Steward](../cultures/stewards-of-the-living-ground.md), from neither of the two factions that meet here, which suits a mayor who refuses permanent sides.
 
 **Roads here:** [The Turncloth Road](the-turncloth-road.md) (contested, Hearthvale to Driftfall). See [Roads of F432](../world/roads-of-f432.md).
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are on Flagweek Strip.** Farms, lean inns, painted poles; weekly cloth change; identical-taste public meals. Three Opinions slogans like weather. Turncloth dust between Hearthvale ethics and Driftfall grit.
+
+**Travel reason — why anyone comes.** Middle ground survival grammar: allegiance may rotate; breakfast must not become a weapon. Contested Turncloth Road inns. Mir Weekly’s flag-and-meal minutes.
+
+**Unique — what exists nowhere else as a whole.** No faction holds the strip. Flags change; recipe does not. Comic dread with real knives—not permanent side country.
+
+**Cost — what being there costs.** Recruiters for forever sides. Breakfast-as-weapon temptation. Saga labor memories at inns. Pay VEL without asking which flag wins beds.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+| [Sorel](sorel.md) · [Hearthvale](hearthvale.md) · [Driftfall](driftfall.md) · [The Turncloth Road](the-turncloth-road.md) | Nest and contested road |
+| [Makers of the Unfinished](../cultures/makers-of-the-unfinished.md) · [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md) | Equal meeting measure |
+| [Flagweek breakfast rule](../rules/flagweek-breakfast-rule.md) · [The Town That Changes Flags](../myths/the-town-that-changes-flags.md) | Table law and municipal myth |
 
 ## Notes
 

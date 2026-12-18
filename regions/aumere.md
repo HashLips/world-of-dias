@@ -2,6 +2,7 @@
 category: region
 name: Aumere
 place_type: island
+origin_frequency: not_applicable
 parent_region: The Stillmouth
 region: Sorel
 culture: Aumeri Unfound Ethic
@@ -76,6 +77,23 @@ The Aumeri remember **the Clearing**. In a clear year, when the blue was thin, a
 The Aumeri, about two hundred people, have no recorded faction. They are made up of known F432 kinds (see [Aumeri](../inhabitants/aumeri.md)), so they are **not** an unknown faction; the distribution lists them as "none recorded" until canon says which factions, if any, they belong to. [Unknown factions](../world/unknown-factions-of-f432.md) are communities of unrecorded origin. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
 
 **Leadership:** no leader is recorded. The Aumeri keep apart from mainland authority; elders such as Nessa Orvay carry the island's count.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Once: Stillmouth Blue Mist, Counting Current, inhabited island of the Aumeri. Present: open water, no bottom on the lead—withdrawn.
+
+**Travel reason — why anyone comes.** Remember or seek what charts refuse—Island saga aftermath, not a tourist landing.
+
+**Unique — what exists nowhere else as a whole.** Hidden F432 island that withdrew after the Houses’ expedition—Operators’ drum read F432 throughout; not another band.
+
+**Cost — what being there costs.** Blue Mist manners when it was there. Present absence. Solving “where it went” casually.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [The Stillmouth](the-stillmouth.md) · [Sorel](sorel.md) · [Saltjaw](saltjaw.md)  | Nest / sea context |
+|  [Aumeri](../inhabitants/aumeri.md) · [ISLAND-SAGA-PATH](../ISLAND-SAGA-PATH.md)  | People / saga |
 
 ## Notes
 

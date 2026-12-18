@@ -86,6 +86,23 @@ The road is the clearest picture of the "longest argument" in [Faction Relations
 
 **Leadership:** no single authority. Each stretch answers to its yard or town: the Hearth Compact, Flagweek's mayor, the Claimscar crew, and the Drift Crews, all within the Freebands of Sorel.
 
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Hearthvale ethics dust meeting Driftfall grit; Flagweek poles; Second Crossing; Claimscar claim paint east.
+
+**Travel reason — why anyone comes.** Sorel’s spine Hearthvale → Flagweek → Claimscar → Driftfall. Contested Maker/Keeper traffic.
+
+**Unique — what exists nowhere else as a whole.** Allegiance weather road—flags may rotate; breakfast must not become a weapon on the Strip.
+
+**Cost — what being there costs.** Recruiters for forever sides. Double-paint yards. Almost-enough coin stories.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+| [Hearthvale](hearthvale.md) · [Flagweek Strip](flagweek-strip.md) · [Claimscar Yard](claimscar-yard.md) · [Driftfall](driftfall.md)  | Route nest |
+| [Makers of the Unfinished](../cultures/makers-of-the-unfinished.md) · [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md)  | Contested users |
+
 ## Notes
 
 Part of [Roads of F432](../world/roads-of-f432.md).

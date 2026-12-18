@@ -2,6 +2,7 @@
 category: region
 name: Averra Isle
 place_type: island
+origin_frequency: not_applicable
 parent_region: Nauw
 region: F432 (frequency realm)
 culture:
@@ -96,6 +97,25 @@ Another active myth names seven cloaked figures as an unseen council on Averra, 
 No faction is confirmed on Averra. Mainland rumour credits [unknown factions](../world/unknown-factions-of-f432.md), and some Veloria talk claims a [Readers of the Veil](../cultures/readers-of-the-veil.md) link. Neither is confirmed. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
 
 **Leadership and faction:** Sael Corvin, Veil Keeper, heads the Quiet Cloister. Sael is Veyrin, a [Steward](../cultures/stewards-of-the-living-ground.md). The Cloister's head is known; the faction of the isle's own people is not.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are looking at Averra (from afar).** Compact cliff isle; Gray Post pier that comes and goes; Crown Ash pale ruin in last light; Hearthline of aligned smoke. Feather months of dense flocks; blue weeks of stained turquoise; Offshore Pass hand-lamps on the new moon.
+
+**Travel reason — why anyone comes (few do).** Obscure on purpose. Mainland rumor of art colonies, Old Masters lineage, Sketchy Gallery budgets. Offshore Pass etiquette answers from Nauw windows without landing.
+
+**Unique — what exists nowhere else as a whole.** Nauw’s unknown isle—bearings without explanations. Quiet Cloister named; isle people’s faction unconfirmed. Not a tourist hub district; not a separate frequency painted as island.
+
+**Cost — what being there costs.** Sparse contradictory ferry records. Contracts cancelled rather than land. Seven of Averra and Old Masters tales stay unverified. Treating mystery as a solve instead of a soft limit.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+| [Nauw](nauw.md) · [Veloria City](veloria-city.md) · [The Sketchy Gallery](the-sketchy-gallery.md) | Mainland nest and art rumor |
+| [Old Masters of Averra Isle](../myths/old-masters-of-averra-isle.md) · [The Seven of Averra Isle](../myths/the-seven-of-averra-isle.md) | Active myths, not proof |
+| [Unknown Factions of F432](../world/unknown-factions-of-f432.md) · [Readers of the Veil](../cultures/readers-of-the-veil.md) | Unconfirmed faction talk |
+| [The Gray Post](the-gray-post.md) · [Crown Ash](crown-ash.md) · [Averra Hearthline](averra-hearthline.md) | Visible anchors only |
 
 ## Notes
 

@@ -74,6 +74,23 @@ No story is set here yet.
 
 **Leadership:** within Hearthvale's Hearth Compact, led by [Alwen Rusk](../inhabitants/alwen-rusk.md), a Keeper by adoption.
 
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Short busy road: Emberslope chalk, kiln glow, slate and ash-brick carts between Compact towns and Secondfire.
+
+**Travel reason — why anyone comes.** Hearthvale ↔ Secondfire for remake craft. Maker home-area access inside Keeper country.
+
+**Unique — what exists nowhere else as a whole.** Kiln metaphor as road—tools and selves remade. Not Turncloth’s flag spine.
+
+**Cost — what being there costs.** Hard dignity. Heat and underprovision memories.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+| [Hearthvale](hearthvale.md) · [Secondfire](secondfire.md) · [Hearthvale Emberslope](hearthvale-emberslope.md)  | Route nest |
+| [Makers of the Unfinished](../cultures/makers-of-the-unfinished.md)  | Road people |
+
 ## Notes
 
 Part of [Roads of F432](../world/roads-of-f432.md). It meets [the Turncloth Road](the-turncloth-road.md) at Hearthvale.

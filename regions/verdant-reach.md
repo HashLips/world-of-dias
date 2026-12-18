@@ -2,6 +2,7 @@
 category: region
 name: Verdant Reach
 place_type: region
+origin_frequency: not_applicable
 parent_region: Wabet
 region: F432 (frequency realm)
 culture:
@@ -80,6 +81,24 @@ The Verdant Reach is the home area of the [Stewards of the Living Ground](../cul
 **Leadership and faction:** Maes Thorn, Orchard Warden, leads the Verdant Stewards. She is Human, a [Steward](../cultures/stewards-of-the-living-ground.md), in the Stewards' own home area. Who her family was is not recorded.
 
 **Roads here:** [The Ember Thread](the-ember-thread.md) (Keepers, Aelwyn Canopy to Hearthvale); [Eastbound Fruit Road](eastbound-fruit-road.md) (Stewards, Wabet orchards to the Basin). See [Roads of F432](../world/roads-of-f432.md).
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are in Verdant Reach.** Fertile groves, flowering plains, clear rivers, gentle orchard systems. Muster yards and fruit wagons starting east. Tinlight coal glow on Ember Thread nights among Steward orchards.
+
+**Travel reason — why anyone comes.** Growth in harmony with the land—central Wabet food heart for F432 trade. Eastbound Fruit Road begins here. Breakfast hospitality lore; Coalpass Night at Tinlight.
+
+**Unique — what exists nowhere else as a whole.** Steward home orchards between Aelwyn canopy and Lumira sands. Verdant Farmers’ managed plots vs Lucky Farmer boundary tension. Not industrial farming.
+
+**Cost — what being there costs.** Muster grades and downgrades. Restricting opportunists from core plots. Feeding Nauw’s hunger without paving the west into a capital.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+| [Wabet](wabet.md) · [Aelwyn Canopy](aelwyn-canopy.md) · [Lumira Sands](lumira-sands.md) · [Verdant Muster Yard](verdant-muster-yard.md) | Nest and muster |
+| [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) · [Eastbound Fruit Road](eastbound-fruit-road.md) · [The Ember Thread](the-ember-thread.md) | Home faction and roads |
+| [Tinlight Lodge](tinlight-lodge.md) · [The Third-Chair Breakfast](../stories/the-third-chair-breakfast.md) | Keeper hearth among orchards; meal lore |
 
 ## Notes
 

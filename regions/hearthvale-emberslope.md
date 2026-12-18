@@ -2,6 +2,7 @@
 category: region
 name: Hearthvale Emberslope
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Hearthvale
 region: Sorel
 culture: Hearthvale Second-Beginning Craft
@@ -57,6 +58,23 @@ The slope lies in Keeper country: the [Keepers of the Last Warmth](../cultures/k
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Hearthvale](hearthvale.md): Alwen Rusk, Second-Beginning Keeper of the Hearth Compact, a Keeper by adoption.
 
 **Roads here:** [The Ember Thread](the-ember-thread.md) (Keepers, Aelwyn Canopy to Hearthvale); [The Exile Road](the-exile-road.md) (no faction, Long Gate to Hearthvale); [The Kilnway](the-kilnway.md) (Makers, Hearthvale to Secondfire). See [Roads of F432](../world/roads-of-f432.md).
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Dry ash-kissed slope; ember-colored dust; Exile Road and Kilnway approaches above green memory.
+
+**Travel reason — why anyone comes.** Arrive into Hearthvale knowing you left Nauw’s basin—embers underfoot as welcome and warning.
+
+**Unique — what exists nowhere else as a whole.** Emberslope as sensory door to Compact country—not Concord scrub, not Driftfall salvage shore.
+
+**Cost — what being there costs.** Underprovision. Pride hardening. Expecting Basin comfort.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Hearthvale](hearthvale.md) · [The Exile Road](the-exile-road.md) · [The Kilnway](the-kilnway.md)  | Nest |
+|  [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md)  | Slope people |
 
 ## Notes
 

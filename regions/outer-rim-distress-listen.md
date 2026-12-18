@@ -2,6 +2,7 @@
 category: region
 name: Outer Rim Distress Listen
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Rim-Rest
 region: Nauw Outer Rim Seas
 culture:
@@ -51,6 +52,22 @@ Mutual rescue rule made into a place. *Distress Before Debt* could have begun wi
 The lookout is Steward ground: the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) are primary. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
 
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Nauw Outer Rim Seas](nauw-outer-rim-seas.md): Marek Solon, Tide Warden of the Singing Nets Compact, a Steward.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Rim-Rest lookout spit; horns watched for three-short distress; salt fog.
+
+**Travel reason — why anyone comes.** Rescue obligation before debt—sung about later if everyone lives.
+
+**Unique — what exists nowhere else as a whole.** Distress Listen as Outer Rim rescue ethic made lookout.
+
+**Cost — what being there costs.** Ignoring three-short. Debt-first rescue. Fog that hides obligation.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Rim-Rest](rim-rest.md) · [Nauw Outer Rim Seas](nauw-outer-rim-seas.md) · [Outer Rim Keel Banks](outer-rim-keel-banks.md)  | Nest |
 
 ## Notes
 

@@ -2,6 +2,7 @@
 category: region
 name: Operator Scrap Listening Nook
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Calibration Row
 region: Veloria City
 culture:
@@ -49,6 +50,22 @@ Load-noise filing manners made into a place. Bridge between Drop Wall routes and
 The [Seekers of Coherence](../cultures/seekers-of-coherence.md) are primary near this Operator-adjacent nook, with Makers secondary and a small [Readers of the Veil](../cultures/readers-of-the-veil.md) pocket. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
 
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Veloria City](veloria-city.md): the Ring Council under Ring Regent Oriven Tal, a mixed council.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Calibration alcove; anonymous load scrap sorted by ear before filing as noise.
+
+**Travel reason — why anyone comes.** Hear Operator-adjacent craft without wearing an Operator badge.
+
+**Unique — what exists nowhere else as a whole.** Listening nook as ear-first scrap sort—not Lattice consult, not Drop Wall alone.
+
+**Cost — what being there costs.** Filing too fast. Accusing listeners. Mistaking ear craft for omniscience.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Calibration Row](calibration-row.md) · [Anonymous Drop Wall](anonymous-drop-wall.md) · [Valorian Operators](../inhabitants/valorian-operators.md)  | Nest |
 
 ## Notes
 

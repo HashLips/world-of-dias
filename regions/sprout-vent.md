@@ -2,6 +2,7 @@
 category: region
 name: Sprout Vent
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Driftfall
 region: Sorel
 culture:
@@ -59,6 +60,23 @@ No dedicated artwork entry yet. Southeastern Driftfall maps and oral charts usua
 No one settles the vent. The claim crews who work its runoff are mostly [Makers of the Unfinished](../cultures/makers-of-the-unfinished.md), with [unknown factions](../world/unknown-factions-of-f432.md) among them. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
 
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Driftfall](driftfall.md): Vexra Coil, Free-Captain of the Drift Crews, a Maker by adoption.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Active volcano on Driftfall’s southeastern flank; haze; heat-warped ground; modest size, dominant presence.
+
+**Travel reason — why anyone comes.** Live beside vent weather; haul between Saltjaw and Claimscar under ash light.
+
+**Unique — what exists nowhere else as a whole.** Sorel’s named vent landmark—frontier volcano, not F840 hearthline metaphor.
+
+**Cost — what being there costs.** Haze lungs. Unstable claims. Treating vent as a forge you can own.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Driftfall](driftfall.md) · [Saltjaw](saltjaw.md) · [Claimscar Yard](claimscar-yard.md)  | Nest |
+|  [Sprout Vent Haze Habitat](sprout-vent-haze-habitat.md)  | Habitat cousin |
 
 ## Notes
 

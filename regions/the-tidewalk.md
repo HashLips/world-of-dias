@@ -79,6 +79,23 @@ No story is set here yet.
 
 **Leadership:** no single authority. The southern end falls within the Silent Dune Keep, Ribbon Landing within the Calareth Watch's windows, and the northern end within Wabet's Fruit Road customs.
 
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Lumira edge to Quiet Well approach to Ribbon Landing / Open Hand Fruit join—Weaver land road out of silence country.
+
+**Travel reason — why anyone comes.** Weaver land corridor from dunes toward Fruit Road reciprocity. Soft voices meeting convoy dust.
+
+**Unique — what exists nowhere else as a whole.** Hearttide on land—assent and silence law traveling toward Wabet’s fruit spine.
+
+**Cost — what being there costs.** Serpent hours. Loud conquest refused. Wrong-map oasis trust.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+| [Lumira Sands](lumira-sands.md) · [Quiet Well](quiet-well.md) · [Ribbon Landing](ribbon-landing.md) · [Open Hand Way](open-hand-way.md)  | Route nest |
+| [Weavers of the Hearttide](../cultures/weavers-of-the-hearttide.md)  | Road people |
+
 ## Notes
 
 Part of [Roads of F432](../world/roads-of-f432.md). Ribbon Landing is named here and has no entry of its own yet. Its sea partner is [the Hearttide Lane](the-hearttide-lane.md).

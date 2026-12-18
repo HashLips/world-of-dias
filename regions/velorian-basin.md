@@ -4,6 +4,7 @@ name: Velorian Basin
 place_type: region
 parent_region: Nauw
 region: F432 (frequency realm)
+origin_frequency: not_applicable
 culture:
 related:
   - Nauw
@@ -72,5 +73,27 @@ The [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md
 
 **Roads here:** [The Ledger Road](the-ledger-road.md) (Witnesses, Veloria to the Long Gate); [The Concord Road](the-concord-road.md) (Stewards, Basin to the Outer Rim); [Eastbound Fruit Road](eastbound-fruit-road.md) (Stewards, Wabet orchards to the Basin); [The Canopy Road](the-canopy-road.md) (Keepers, Aelwyn Canopy to Veloria). See [Roads of F432](../world/roads-of-f432.md).
 
+### Four pillars (region definition)
+
+**Sensory — how you know you are in the Velorian Basin.** Low country bowl around the capital: caravan dust, river routes, market towns, mist that turns gold at gilding hour. Exchange noise outward from Veloria’s rings into quieter basin edges.
+
+**Travel reason — why anyone comes.** Logistics and connection—“Exchange creates connection.” Goods, labor, and travelers converge between city and outer basin towns; corridors run toward Brindle and Glasswater. Fruit Road arrivals, Concord and Ledger departures.
+
+**Unique — what exists nowhere else as a whole.** The busy exchange ring around Veloria—not the city itself and not a frequency. Commerce and joy-without-transaction share the same bowl (Sun-Sweet Afternoon, shared laughter light). Stewards primary; every faction visible near the city.
+
+**Cost — what being there costs.** Continuous movement and market manners. Myth of Averra contract-magic is street parable, not institutional history. Crowded safety that still feeds redmile fear beyond the bowl. Mistaking the basin for Veloria’s rings or for all of Nauw.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+| [Nauw](nauw.md) · [Veloria City](veloria-city.md) · [F432 (frequency realm)](f432-frequency-realm.md) | Nest parents and capital nested inside |
+| [Brindle March](brindle-march.md) · [Glasswater Fields](glasswater-fields.md) | Corridors south-east and east |
+| [Eastbound Fruit Road](eastbound-fruit-road.md) · [The Concord Road](the-concord-road.md) · [The Ledger Road](the-ledger-road.md) · [The Canopy Road](the-canopy-road.md) | Roads through the bowl |
+| [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) | Primary faction; Tamsin Vor Market Steward |
+| [Velorian Basin gilding hour](../phenomena/velorian-basin-gilding-hour.md) · [The Sun-Sweet Afternoon](../myths/the-sun-sweet-afternoon.md) · [The light after shared laughter](../rules/the-light-after-shared-laughter.md) | Joy and light strands |
+| [Old Masters of Averra Isle](../myths/old-masters-of-averra-isle.md) · [Averra Isle](averra-isle.md) | Disputed origin of basin “luck” lore |
+
 ## Notes
+
 

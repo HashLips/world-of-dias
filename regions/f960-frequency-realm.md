@@ -1,10 +1,10 @@
 ---
-
 category: region
 name: F960 (frequency realm)
 place_type: realm
 parent_region: Dias
 region: Dias
+origin_frequency: F960
 culture: The Open Hand of Making
 related:
   - Dias
@@ -13,6 +13,7 @@ related:
   - F500 (frequency realm)
   - The Unfinished
   - Draftkin
+  - Makers of the Unfinished
   - The Open Hand of Making
   - The Last Line Never Drawn
   - Unfinished edge drift
@@ -105,6 +106,28 @@ F960’s fundamental difference is **iterative becoming**: form present, revisab
 | Contrast | Not F200’s coherent completion; not F500’s erasure; not F432’s “good enough permanence” of bridges and stamps |
 
 F432 meets it through sketch anomalies and disputed self-redrawing records—not through fruit-road trade.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are in F960.** Graphite gray, chalk white, muted mineral tones; sudden copper or cobalt where a form tries itself out. Edges sharpen and soften in the same hour. Under-sketch geometry shows through. Sound is taps, scrapes, and a hum with no single source—wet paint that never fully dries.
+
+**Travel reason — why anyone comes (or is drawn).** Becoming, revision, and maker pilgrimage. The Unfinished makes incomplete logic legible. Open Hand ethic and Draftkin craft. F432 meets the band mostly as sketchbook anomalies and the Half-Made Atlas; Makers of the Unfinished live large in Driftfall and Secondfire without a public ferry home.
+
+**Unique — what exists nowhere else as a whole.** Iterative emergence: form present, revisable, alive. Counterpoint to F200’s coherent completion and F500’s erasure—neither finished light nor hungry null. Persistence naming and unfinished edge drift are native weather, not failed polish.
+
+**Cost — what being here costs.** Soft instability. Creative pressure without final rest. Maps and habits that demand finished bridges fail. New crossings stay rare; understanding the band is not a ticket. Mistaking Open Hand ethic for Maker government, or incompletion for ruin.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+| [Dias](../world/dias.md) | Parent cosmos; becoming as a frequency of the Fracture stack |
+| [F432 (frequency realm)](f432-frequency-realm.md) | Hub hosting Makers; meets F960 as anomalies, not fruit-road trade |
+| [F200 (frequency realm)](f200-frequency-realm.md) · [F500 (frequency realm)](f500-frequency-realm.md) | Conceptual counterpoints — completion vs erasure vs revision |
+| [The Unfinished](the-unfinished.md) | Best-charted internal region |
+| [Makers of the Unfinished](../cultures/makers-of-the-unfinished.md) · [Draftkin](../inhabitants/draftkin.md) · [The Open Hand of Making](../cultures/the-open-hand-of-making.md) | F432 community, flagship people, overlapping ethic |
+| [The Half-Made Atlas](../artifacts/the-half-made-atlas.md) · [Unfinished edge drift](../phenomena/unfinished-edge-drift.md) | How F432 names becoming without drawing ferries |
+| [Structure of Dias](../world/structure-of-dias.md) · [Frequency as fundamental law](../rules/frequency-as-fundamental-law.md) | Stack role and designation expectations |
 
 ## Notes
 

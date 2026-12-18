@@ -4,10 +4,15 @@ name: The Unfinished
 place_type: region
 parent_region: F960 (frequency realm)
 region: F960 (frequency realm)
+origin_frequency: not_applicable
 culture: The Open Hand of Making
 related:
   - F960 (frequency realm)
+  - F432 (frequency realm)
+  - F200 (frequency realm)
+  - F500 (frequency realm)
   - Draftkin
+  - Makers of the Unfinished
   - The Open Hand of Making
   - The Last Line Never Drawn
   - Unfinished edge drift
@@ -84,6 +89,26 @@ The **F960 Map V2** artwork is the primary current visualization of the region's
 ### Nesting
 
 **Dias** → **F960 (frequency realm)** → **The Unfinished** → foundation courts and revision edges. Becoming is realm law-feel; edge drift is a phenomenon at the margins.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are in The Unfinished.** Graphite, chalk, dusty slate; cobalt guide lines and copper corrections. Scaffold Arc ribs, Ghost Quarter foundations, Erasure Verge dashes. Layered draft-map underdrawing—alive mid-edit, not collapsed ruin.
+
+**Travel reason — why anyone comes.** Mapworthy becoming: chart in passes, name by persistence. Open Hand craft, Draftkin adaptation, Half-Made Atlas disputes. Makers in Driftfall and Secondfire orient here as ancestry of unfinished work.
+
+**Unique — what exists nowhere else as a whole.** Primary mappable region of F960 where incompletion is law-feel, not failure. Counterpoint to F200 completion and F500 erasure. Deliberate drafting geography.
+
+**Cost — what being there costs.** Soft instability. Erase-and-redraw hunger. Fixed-outline thinking fails at Erasure Verge. Mistaking Open Hand ethic for Maker government. Understanding is not a ferry ticket.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+| [F960 (frequency realm)](f960-frequency-realm.md) · [Dias](../world/dias.md) | Parent unfinished band and cosmos |
+| [F200 (frequency realm)](f200-frequency-realm.md) · [F500 (frequency realm)](f500-frequency-realm.md) | Completion vs erasure vs revision |
+| [F432 (frequency realm)](f432-frequency-realm.md) · [Makers of the Unfinished](../cultures/makers-of-the-unfinished.md) · [Draftkin](../inhabitants/draftkin.md) | Hub community and flagship people |
+| [The Half-Made Atlas](../artifacts/the-half-made-atlas.md) · [Unfinished edge drift](../phenomena/unfinished-edge-drift.md) · [Ghost Quarter Foundation Court](ghost-quarter-foundation-court.md) | Mutable cartography and edge phenomena |
+| [The Open Hand of Making](../cultures/the-open-hand-of-making.md) | Overlapping ethic, not government |
 
 ## Notes
 

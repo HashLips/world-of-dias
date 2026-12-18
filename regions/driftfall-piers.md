@@ -2,6 +2,7 @@
 category: region
 name: Driftfall Piers
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Driftfall
 region: Driftfall
 culture:
@@ -83,6 +84,23 @@ Authority floats (floating-flag rule). Rescue manners from Outer Rim cousins vis
 The piers are Maker ground: the [Makers of the Unfinished](../cultures/makers-of-the-unfinished.md) are primary, [unknown factions](../world/unknown-factions-of-f432.md) secondary, and Steward fishers keep a pocket. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
 
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Driftfall](driftfall.md): Vexra Coil, Free-Captain of the Drift Crews, a Maker by adoption.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Working water-edges; rope; salvage crates; brine; service flags that mean risk while someone holds it.
+
+**Travel reason — why anyone comes.** Ship, salvage, hire crews—Maker coastal work, not beach holiday.
+
+**Unique — what exists nowhere else as a whole.** Piers as Driftfall’s water claim grammar—flags mean service, not forever ownership.
+
+**Cost — what being there costs.** Captainless hours. Risk flags that lie. Mistaking idle hang-about for safe berth.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Driftfall](driftfall.md) · [No-Captain Hour Pier](no-captain-hour-pier.md) · [The Salt Ledger](the-salt-ledger.md)  | Nest |
+|  [The Drift Hour with No Captain](../myths/the-drift-hour-with-no-captain.md)  | Myth weather |
 
 ## Notes
 

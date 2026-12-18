@@ -75,6 +75,23 @@ No story is set here yet. It suits first-trip-to-the-capital stories and storm-s
 
 **Leadership:** no single authority. The canopy end answers to the Canopy Kin. Once it joins the Fruit Road, it answers to Brindle March and the Basin.
 
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Drop from Softfall canopy to open land; Gate Lodge relief; Green Garden border join into Fruit Road dust toward Veloria.
+
+**Travel reason — why anyone comes.** Keeper way from Aelwyn to the capital—canopy manners meeting Basin hunger roads.
+
+**Unique — what exists nowhere else as a whole.** Canopy-to-capital corridor distinct from Ember Thread’s Hearthvale aim.
+
+**Cost — what being there costs.** Border-lane manners. Treating canopy exit as empty parkland.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+| [Aelwyn Canopy](aelwyn-canopy.md) · [Canopy Road Gate Lodge](canopy-road-gate-lodge.md) · [Eastbound Fruit Road](eastbound-fruit-road.md) · [Veloria City](veloria-city.md)  | Route nest |
+| [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md)  | Road people |
+
 ## Notes
 
 Part of [Roads of F432](../world/roads-of-f432.md).

@@ -35,6 +35,9 @@ related:
   - Hearthvale
   - Professions of F432
   - Profession Kits and Vendor Goods of F432
+  - Faction Present Aims of Dias
+  - Wholeform Quest Talk
+  - Seed-of-Resonance Sermons
 themes:
   - shared dream
   - preservation

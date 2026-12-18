@@ -2,6 +2,7 @@
 category: region
 name: The Letter House of Sallow Strand
 place_type: building
+origin_frequency: not_applicable
 parent_region: Sallow Strand
 region: Wabet
 culture: Letter-Keepers of Sallow Strand
@@ -57,6 +58,23 @@ Chapters 14–15, 19–21, 23, and 28–30 of [The Island Saga](../world/the-isl
 The Letter House belongs to a Weaver hamlet: the [Weavers of the Hearttide](../cultures/weavers-of-the-hearttide.md) are primary, with Steward families secondary. Witnesses of Recurrence sometimes visit to admire its record habits. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
 
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Lumira Sands](lumira-sands.md): Iskar Lüm, Dune Keeper of the Silent Dune Keep, a Weaver by adoption.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Long timber room; bottle-notes, tied packets, scratched boards kept until the right person comes; nothing sent out.
+
+**Travel reason — why anyone comes.** Hold or claim a sea-letter—archive of arrival, not a post office.
+
+**Unique — what exists nowhere else as a whole.** Letter House as keep-until-claimed sea archive—holds the original Kestry Letter.
+
+**Cost — what being there costs.** Waiting years. Soft voices. Nothing sold or worshipped. Mistaking it for a shrine.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Sallow Strand](sallow-strand.md) · [Lumira Sands](lumira-sands.md) · [Weavers of the Hearttide](../cultures/weavers-of-the-hearttide.md)  | Nest |
+|  [The Kestry Letter](../artifacts/the-kestry-letter.md) · [ISLAND-SAGA-PATH](../ISLAND-SAGA-PATH.md)  | Held letter / saga |
 
 ## Notes
 

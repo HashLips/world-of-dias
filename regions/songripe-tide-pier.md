@@ -83,6 +83,23 @@ Step onto outer ring, read calendar colours, sign boat chit at hub. Pay captain 
 
 **Roads here:** [The Hearttide Lane](the-hearttide-lane.md) (sea); foot ties to Songripe Isles interior. See [Roads of F432](../world/roads-of-f432.md).
 
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Western Hearttide Lane END: song calendar boards, rope bridges between lofts, local boats only.
+
+**Travel reason — why anyone comes.** Pier settlement for Songripe arrival—tide-song cousins, no frequency transit theatre.
+
+**Unique — what exists nowhere else as a whole.** Song-first pier culture where fruit may stay unripe.
+
+**Cost — what being there costs.** Local boats only. Market irrelevance by choice.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Songripe Isles](songripe-isles.md) · [The Hearttide Lane](the-hearttide-lane.md)  | Nest |
+|  [Weavers of the Hearttide](../cultures/weavers-of-the-hearttide.md)  | Pier tone |
+
 ## Notes
 
 Map pin ~4, 52. Shore END west; local boats only.

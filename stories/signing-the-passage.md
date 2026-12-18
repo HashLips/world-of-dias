@@ -14,6 +14,9 @@ related:
   - Golden Beta Emblem
   - Delci handshare dream rule
   - My Path
+  - The Harmonic Saga
+  - Saga Side Journeys of Dias
+  - Driftfall
 themes:
   - first shared dream
   - ritual descent

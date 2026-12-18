@@ -16,6 +16,8 @@ related:
   - Signing the Passage
   - The Passage Round
   - Delci handshare dream rule
+  - The Harmonic Saga
+  - Saga Side Journeys of Dias
 themes:
   - side journey
   - rumor to meeting

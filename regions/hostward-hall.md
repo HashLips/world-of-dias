@@ -95,6 +95,23 @@ No story is set here yet. It suits first-day-in-the-capital scenes.
 
 **Roads here:** [The Core Way](the-core-way.md) begins at the Gate beside the hall, and every road into Veloria ends here. See [Roads of F432](../world/roads-of-f432.md).
 
+### Four pillars (region definition)
+
+**Sensory — how you know you are in Hostward Hall.** Outer-ring Steward hall just inside DEB Gate: soup, lodging benches, seven native peoples volunteering host work. Tired, lost, or new may eat once before anyone asks their business.
+
+**Travel reason — why anyone comes.** What Stewards believe they are for—host the arrival. Every road ends at the Gate; every faction passes through.
+
+**Unique — what exists nowhere else as a whole.** Steward faction hall as capital porch hospitality—not Softfruit ladle fee, not Concord judgment desk. Host first.
+
+**Cost — what being there costs.** One free meal manners. Not a permanent claim on rooms. Gate queues spill into the hall.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+| [DEB Gate of Veloria](deb-gate-of-veloria.md) · [Veloria City](veloria-city.md) · [The Core Way](the-core-way.md) | Gate porch and inward road |
+| [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) · [Hostward Guest-Mint](../flora/hostward-guest-mint.md) | Hall faction and welcome herb |
+
 ## Notes
 
 Part of the faction halls of Veloria (see [Veloria City](veloria-city.md)).

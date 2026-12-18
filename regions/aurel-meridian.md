@@ -4,11 +4,15 @@ name: Aurel Meridian
 place_type: region
 parent_region: F200 (frequency realm)
 region: F200 (frequency realm)
+origin_frequency: not_applicable
 culture:
 related:
   - Aurel Meridian Gathering
   - F200 (frequency realm)
+  - F500 (frequency realm)
+  - F432 (frequency realm)
   - Aurel-kind
+  - Seekers of Coherence
   - Dias
   - F200 Map
   - F200 Map V2
@@ -58,6 +62,26 @@ Cartographers sometimes nickname the meridian **“the long peace”** because i
 ### Nesting
 
 **Dias** → **F200 (frequency realm)** → **Aurel Meridian**. Luminosity-band geography/spine—not a province drawn next to Veloria on an F432 road map.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are on Aurel Meridian.** A luminance step into gold-white saturation; brushed-silk line grids; ribs of radiance pulsing like a resting breath. No topsoil—filament paths, haloed volumes, soft-ray processions. Geometry of resonance, not erosion.
+
+**Travel reason — why anyone comes.** Habitable clarity inside overwhelming F200 purity. Soft gatherings, Soft-Ray Procession Hall, Aurel-kind community of pattern. Seekers in F432 orient here as ancestry spine, not as a trade coast on a fruit road.
+
+**Unique — what exists nowhere else as a whole.** The bright spine of the luminosity pole—a rectangle inside F200’s rectangle where coherent life is most often met. Not Veloria’s rings; not F500’s anti-scenery; safety of shape without soil-and-harbor cartography.
+
+**Cost — what being there costs.** Tourist awe that mistakes serenity for emptiness. Disorientation under Sky-Mantas; fold-planes of reported dimming. F432 forest-and-harbor maps fail. Understanding the meridian is not a ticket from Nauw.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+| [F200 (frequency realm)](f200-frequency-realm.md) · [Dias](../world/dias.md) | Parent realm and cosmos |
+| [F500 (frequency realm)](f500-frequency-realm.md) | Mirror pole context for the light spine |
+| [F432 (frequency realm)](f432-frequency-realm.md) · [Seekers of Coherence](../cultures/seekers-of-coherence.md) | Hub awareness and F200-origin faction |
+| [Soft-Ray Procession Hall](soft-ray-procession-hall.md) · [Meridian Soft Gathering Manners](../cultures/meridian-soft-gathering-manners.md) | Lived corridor practice |
+| [Aurel-kind](../inhabitants/aurel-kind.md) | Flagship people of the meridian |
 
 ## Notes
 

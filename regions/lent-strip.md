@@ -2,6 +2,7 @@
 category: region
 name: Lent Strip
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Wabet
 region: Wabet
 culture:
@@ -59,6 +60,23 @@ Opening field of The Vitrin Saga. The public story was Softfruit and market frui
 The sparse Lent Strip is Steward country: the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) are primary, with Keepers of the Last Warmth secondary. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
 
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Wabet](wabet.md): Elyra Mossen, First Keeper of the Wabet Keepers, a Steward.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Grass field bruised then rested; one seasonal freight-plane landing; rural Wabet quiet around the lent patch.
+
+**Travel reason — why anyone comes.** Seasonal landing for one plane—marks and labor for a field that agrees to be used, then healed.
+
+**Unique — what exists nowhere else as a whole.** Lent land, not a port: Yarrow Bine’s bruise-and-rest grammar. Vitrin saga texture.
+
+**Cost — what being there costs.** Bruise seasons. Labor owed. Mistaking the strip for a permanent airfield.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Wabet](wabet.md) · [Orrow House](orrow-house.md) · [The Mix Orchard](the-mix-orchard.md)  | Nest |
+|  [Yarrow Bine](../inhabitants/yarrow-bine.md) · [VITRIN-SAGA-PATH](../VITRIN-SAGA-PATH.md)  | Keeper / saga |
 
 ## Notes
 

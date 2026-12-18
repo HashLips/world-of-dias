@@ -2,6 +2,7 @@
 category: region
 name: Anonymous Drop Wall
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Veloria City
 region: Veloria City
 culture:
@@ -62,6 +63,23 @@ The wall sits on paths toward the core, where the [Seekers of Coherence](../cult
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Veloria City](veloria-city.md): the Ring Council under Ring Regent Oriven Tal, a mixed council.
 
 **Roads here:** [The Core Way](the-core-way.md) (Seekers, DEB Gate to the core). See [Roads of F432](../world/roads-of-f432.md).
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Brick stretch; unsigned left-side drops; scrap chips and papers without signatures.
+
+**Travel reason — why anyone comes.** Leave or collect Operator-adjacent scrap so craftspeople can work without clearance theatre.
+
+**Unique — what exists nowhere else as a whole.** Unsigned care wall—Calibration escape trail marker, not a guild desk.
+
+**Cost — what being there costs.** Signing drops. Accusing receivers. Mistaking wall for public bulletin.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Veloria City](veloria-city.md) · [Orrin Veld](../inhabitants/orrin-veld.md) · [Calibration Row](calibration-row.md)  | Nest |
+|  [CALIBRATION-SAGA-PATH](../CALIBRATION-SAGA-PATH.md)  | Saga texture |
 
 ## Notes
 

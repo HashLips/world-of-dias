@@ -4,9 +4,14 @@ name: Forget-Texture Margin
 place_type: region
 parent_region: F500 (frequency realm)
 region: F500 (frequency realm)
+origin_frequency: not_applicable
 culture:
 related:
   - F500 (frequency realm)
+  - F200 (frequency realm)
+  - F432 (frequency realm)
+  - Dias
+  - The Unweaving
   - Null-Edge Watch Cairn
   - Forget-Texture Worms
   - F500 negation proximity rule
@@ -52,6 +57,26 @@ Ignore the unknown and write a confident paragraph, and the paragraph will be th
 ## Stories or Depictions
 
 Dashed “do not finish this line” strokes. A cairn that may not be stones. A witness who came back partial and would not let anyone title the thing they saw. Depictions that render the margin as a dramatic canyon are classroom errors.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are at the Forget-Texture Margin.** Ground that looks like ground until the sentence starts. Color names slip; footprints fill with absence; a trail behind you becomes a polite fiction. Silence of description failing—not Quiet Well’s chosen hush.
+
+**Travel reason — why anyone comes (almost no one should).** Naming an edge carefully; Null-Edge Watch Cairns; warning cartography with dashed strokes that refuse to close. Not a surveyed province and not a tourist hollow.
+
+**Unique — what exists nowhere else as a whole.** Fringe talk for F500 approaches where surfaces lose the habit of being memorable. Maps invalidate faster than ink dries. Mirror context to F200’s held clarity without turning the margin into a canyon brochure.
+
+**Cost — what being there costs.** Negation proximity as timing: retreat may close faster than approach estimates. Confident paragraphs lost first. Companions remember you spoke, not your conclusion. Status stays **unknown**—do not close it toward Frequency Zero or stock confirmed monsters.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+| [F500 (frequency realm)](f500-frequency-realm.md) · [Dias](../world/dias.md) | Parent null band and cosmos |
+| [F200 (frequency realm)](f200-frequency-realm.md) | Wrong-gold lumen talk vs true contrast loss |
+| [F432 (frequency realm)](f432-frequency-realm.md) · [The Unweaving](../world/the-unweaving-of-f500.md) | How the hub fears and names the edge |
+| [Null-Edge Watch Cairn](null-edge-watch-cairn.md) | Warning mark at the speech-edge |
+| [Distant lumen-abyss bleed](../phenomena/distant-lumen-abyss-bleed.md) | How F432 paints poles together (keep theories partial) |
 
 ## Notes
 

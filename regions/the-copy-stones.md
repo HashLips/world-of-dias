@@ -93,6 +93,23 @@ No story is set here yet.
 
 **Roads here:** [The Ledger Road](the-ledger-road.md) (Witnesses, Veloria to the Long Gate). See [Roads of F432](../world/roads-of-f432.md).
 
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** About twenty-six waist-high grey milestones; one line of text each; every good day’s walk Veloria to Long Gate north.
+
+**Travel reason — why anyone comes.** Read the Ledger Road as auditable by anyone who can read—Witness road made stone.
+
+**Unique — what exists nowhere else as a whole.** Copy Stones as Ledger Road’s milestone set—recurrence you can touch.
+
+**Cost — what being there costs.** Defacing lines. Skipping day’s walk honesty. Treating stones as conquest markers.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Brindle March](brindle-march.md) · [The Ledger Road](the-ledger-road.md) · [Long Gate](long-gate.md)  | Nest |
+|  [Witnesses of Recurrence](../cultures/witnesses-of-recurrence.md)  | Stone people |
+
 ## Notes
 
 Named first in the Ledger Road entry.

@@ -2,6 +2,7 @@
 category: region
 name: Verdant Choir Meadows
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Verdant Reach
 region: Wabet
 culture:
@@ -55,6 +56,23 @@ Choir-frog evenings appear in travel songs as “the west remembering how to be 
 The meadows sit in Steward country: the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) are primary, with Weavers of the Hearttide secondary at evening gatherings. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
 
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Verdant Reach](verdant-reach.md): Maes Thorn, Orchard Warden of the Verdant Stewards, a Steward.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Open meadow belts in Verdant Reach; choir-frogs; Softfall edge; bright middle—not Fellgrove, not Lumira noon.
+
+**Travel reason — why anyone comes.** Cross or rest in Wabet’s bright grass middle between canopy deep and dune silence.
+
+**Unique — what exists nowhere else as a whole.** Choir Meadows as Verdant’s named bright middle landmark.
+
+**Cost — what being there costs.** Loud conquest. Ignoring evening frog weather. Deep-forest shortcuts without cause.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Verdant Reach](verdant-reach.md) · [Verdant Choir Meadow Habitat](verdant-choir-meadow-habitat.md) · [That Forest](that-forest.md)  | Nest |
+|  [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md)  | Meadow tone |
 
 ## Notes
 

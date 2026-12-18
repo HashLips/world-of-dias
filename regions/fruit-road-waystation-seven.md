@@ -2,6 +2,7 @@
 category: region
 name: Fruit-Road Waystation Seven
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Eastbound Fruit Road
 region: Eastbound Fruit Road
 culture:
@@ -81,6 +82,22 @@ Reciprocity made geographic. Fruit-Road Ethics gets shouted here daily. Not a fe
 The [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md) are the primary faction at the waystation, keeping shelter for passing convoys of Stewards. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
 
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Wabet](wabet.md): Elyra Mossen, First Keeper of the Wabet Keepers, a Steward.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Numbered Fruit Road stop: water, shade, sharing-knife etiquette, comedy-warning handbills on the board.
+
+**Travel reason — why anyone comes.** Rest-and-restore between orchards and Basin—Keeper-run care on Steward convoy spine.
+
+**Unique — what exists nowhere else as a whole.** Waystation Seven as living etiquette board—abundance without raid.
+
+**Cost — what being there costs.** Wishful handbills as jokes that still warn. Weaponizing the table.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Eastbound Fruit Road](eastbound-fruit-road.md) · [Open Hand Way](open-hand-way.md) · [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md)  | Nest |
 
 ## Notes
 

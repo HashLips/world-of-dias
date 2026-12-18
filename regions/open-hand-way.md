@@ -2,6 +2,7 @@
 category: region
 name: Open Hand Way
 place_type: town
+origin_frequency: not_applicable
 parent_region: Eastbound Fruit Road
 region: Wabet
 culture:
@@ -87,6 +88,24 @@ Convoys of the [Stewards of the Living Ground](../cultures/stewards-of-the-livin
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Wabet](wabet.md): Elyra Mossen, First Keeper of the Wabet Keepers, a Steward.
 
 **Roads here:** [Eastbound Fruit Road](eastbound-fruit-road.md) (Stewards, Wabet orchards to the Basin); [The Tidewalk](the-tidewalk.md) (Weavers, Lumira to the Fruit Road). See [Roads of F432](../world/roads-of-f432.md).
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are at Open Hand Way.** Crates, shared knives, overnight sheds, public table dust of the Fruit Road. Convoy voices before fights; Tidewalk join dust from Lumira.
+
+**Travel reason — why anyone comes.** Best-known Eastbound Fruit Road waystation—hear disputes before they harden. Reciprocity stop between Verdant orchards and Basin hunger.
+
+**Unique — what exists nowhere else as a whole.** Open Hand ethic as Wabet’s own on Steward convoys—not Maker government. Keeper secondary care at the sheds.
+
+**Cost — what being there costs.** Convoy patience. Shared-knife manners. Treating the table as a court that can be weaponized.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+| [Eastbound Fruit Road](eastbound-fruit-road.md) · [Verdant Reach](verdant-reach.md) · [The Tidewalk](the-tidewalk.md) · [Wabet](wabet.md) | Road nest and joins |
+| [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) · [The Open Hand of Making](../cultures/the-open-hand-of-making.md) | Convoy tone and ethic |
+| [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md) | Waystation care secondary |
 
 ## Notes
 

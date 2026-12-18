@@ -2,6 +2,7 @@
 category: region
 name: Glasswater Fields
 place_type: region
+origin_frequency: not_applicable
 parent_region: Nauw
 region: F432 (frequency realm)
 culture:
@@ -80,6 +81,25 @@ Glasswater is Nauw's tranquil side. The [Stewards of the Living Ground](../cultu
 **Leadership and faction:** Leora Finn, Harvest Warden, leads the Field Circles. She is Human, a [Steward](../cultures/stewards-of-the-living-ground.md), the primary faction here.
 
 **Roads here:** [The Concord Road](the-concord-road.md) (Stewards, Basin to the Outer Rim). See [Roads of F432](../world/roads-of-f432.md).
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are in Glasswater Fields.** Mirror-clear rivers, windmill clusters, orchard humidity, southern dam basins for overnight sky-watch. Mirror-lull stillness on calm nights; Tubehold mill tick at the dam town.
+
+**Travel reason — why anyone comes.** Stability feeds the many—eastern agricultural heartland for Veloria and basin towns. Concord Road MID toward Outer Rim. Harvest, Field Circles, Glasswater Field Drifters on tubes.
+
+**Unique — what exists nowhere else as a whole.** Nauw’s tranquil farm east: Steward primary, Weaver secondary, Witness pocket at Tubehold. Engineered mirror dams as social vigilance, not only water works.
+
+**Cost — what being there costs.** Urban demand pressure. Folk Old Masters magic lore (not scholar fact). Sky-raid memory that must not excuse skipped watches. Fog that makes tubes honest or cruel.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+| [Nauw](nauw.md) · [Brindle March](brindle-march.md) · [Velorian Basin](velorian-basin.md) · [Tubehold](tubehold.md) | Nest and dam town |
+| [The Concord Road](the-concord-road.md) | Main corridor |
+| [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) · [Weavers of the Hearttide](../cultures/weavers-of-the-hearttide.md) | Field tone |
+| [The Glasswater Mirror Lull](../myths/the-glasswater-mirror-lull.md) · [Glasswater night-watch rule](../rules/glasswater-night-watch-rule.md) | Still nights and tube law |
 
 ## Notes
 

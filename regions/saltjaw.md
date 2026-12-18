@@ -2,6 +2,7 @@
 category: region
 name: Saltjaw
 place_type: town
+origin_frequency: not_applicable
 parent_region: Driftfall
 region: Sorel
 culture: Saltjaw Mine Safety Practices
@@ -69,6 +70,23 @@ Saltjaw children send festival notes off the point in old bottles on the Shelf S
 Saltjaw's mining families are mostly [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md), and the Claimscar backers are Makers of the Unfinished. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
 
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Driftfall](driftfall.md): Vexra Coil, Free-Captain of the Drift Crews, a Maker by adoption.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Rocky southeastern Driftfall point seaward of Sprout Vent; mine dust; VEL sacks; brine and vent grit.
+
+**Travel reason — why anyone comes.** Saltjaw Mine settlement—marks earned a sack at a time. Kestry household and crew scale life.
+
+**Unique — what exists nowhere else as a whole.** Modest ore town feeding Claimscar washlines—not Good Trade still hours, not Flagweek poles.
+
+**Cost — what being there costs.** Vent weather. Thin margins. Mistaking mine grit for beach hang-about safety.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Driftfall](driftfall.md) · [Sprout Vent](sprout-vent.md) · [Claimscar Yard](claimscar-yard.md) · [Saltjaw Mine](saltjaw-mine.md)  | Nest |
+|  [Makers of the Unfinished](../cultures/makers-of-the-unfinished.md)  | Territory tone |
 
 ## Notes
 

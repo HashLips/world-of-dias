@@ -75,6 +75,23 @@ No story is set here yet.
 
 **Leadership:** none. The Way answers to no seat, and the Salt Ledger has no fixed leader.
 
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Quiet eastern track: Claimscar behind, Good Trade mountain households, Salt Ledger shore pub, lanternless stretches.
+
+**Travel reason — why anyone comes.** Unknown-faction eastern Sorel path—salvage talk without Turncloth flag theatre.
+
+**Unique — what exists nowhere else as a whole.** Unlit as chosen dimness—Lanternless water-keepers and quiet shore business.
+
+**Cost — what being there costs.** Getting lost. Yard teeth. Mistaking hang-about for charted safety.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+| [Claimscar Yard](claimscar-yard.md) · [Mountain of Majestic Good Trade](mountain-of-majestic-good-trade.md) · [The Salt Ledger](the-salt-ledger.md) · [Driftfall](driftfall.md)  | Route nest |
+| [Unknown Factions of F432](../world/unknown-factions-of-f432.md) · [The Lanternless of the Unlit Way](../cultures/the-lanternless-of-the-unlit-way.md)  | Road people |
+
 ## Notes
 
 Part of [Roads of F432](../world/roads-of-f432.md). The "further east" story is rumour only.

@@ -83,6 +83,22 @@ Approach gate, speak drop word, unload to pegs or pass if honestly balanced. Pay
 
 **Roads here:** [The Canopy Road](the-canopy-road.md); join toward [Eastbound Fruit Road](eastbound-fruit-road.md) via Green Garden approaches. See [Roads of F432](../world/roads-of-f432.md).
 
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Keeper relief lodge where Canopy Road eases downhill; green lintel; beds for walkers who carried too much.
+
+**Travel reason — why anyone comes.** Last canopy-height rest before Green Garden Border Lanes and Fruit Road join.
+
+**Unique — what exists nowhere else as a whole.** Gate Lodge as canopy-to-orchard relief—not Tinlight’s Ember coal month walk.
+
+**Cost — what being there costs.** Downhill overload. Border manners. Skipping rest into orchard dust.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [The Canopy Road](the-canopy-road.md) · [Green Garden Border Lanes](green-garden-border-lanes.md) · [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md)  | Nest |
+
 ## Notes
 
 Map pin ~33, 30. Relief before Fruit join—not a market town.

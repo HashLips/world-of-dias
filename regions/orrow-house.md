@@ -2,6 +2,7 @@
 category: region
 name: Orrow House
 place_type: building
+origin_frequency: not_applicable
 parent_region: Wabet
 region: Wabet
 culture:
@@ -55,6 +56,23 @@ Movement Three of The Vitrin Saga. The lamp is a practical light, not a signal t
 Orrow House sits in rural Steward country: the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) are primary around it, with Keepers of the Last Warmth secondary. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
 
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Wabet](wabet.md): Elyra Mossen, First Keeper of the Wabet Keepers, a Steward.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Low timber kitchen-house; one lamp; share-pot steam; a door that latches against weather.
+
+**Travel reason — why anyone comes.** Sella Orrow’s house—cook, sleep, keep the share-pot. Ordinary Wabet hospitality without myth theatre.
+
+**Unique — what exists nowhere else as a whole.** Kitchen-scale Wabet quiet beside Lent Strip and Mix Orchard—not Softfruit capital joy.
+
+**Cost — what being there costs.** Quiet manners. Share-pot ethics. Treating the house as a shrine.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Wabet](wabet.md) · [Lent Strip](lent-strip.md) · [The Mix Orchard](the-mix-orchard.md)  | Nest |
+|  [Sella Orrow](../inhabitants/sella-orrow.md)  | Housekeeper |
 
 ## Notes
 

@@ -2,6 +2,7 @@
 category: region
 name: Glasswake Rock
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Lumira Sands
 region: Wabet
 culture: Lumira Silence Law
@@ -62,6 +63,23 @@ Keep teaching holds that the lantern arrived with the Fracture’s separation of
 No one settles the rock. It sits in Weaver country, and the [Weavers of the Hearttide](../cultures/weavers-of-the-hearttide.md) set the manners of those who stop to listen. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
 
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Lumira Sands](lumira-sands.md): Iskar Lüm, Dune Keeper of the Silent Dune Keep, a Weaver by adoption.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Dark coastal rock; Glasswake Lantern fused into stone; quiet approach air; locals name the place by the lantern.
+
+**Travel reason — why anyone comes.** Landmark for quiet approach on Lumira’s seaward edge—bearing, not salvage pier.
+
+**Unique — what exists nowhere else as a whole.** Lantern-in-the-Stone as Weaver coast identity—silence law made visible.
+
+**Cost — what being there costs.** Loud salvage manners refused. Night alone on rock. Publishing the approach as a tourist stop.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Lumira Sands](lumira-sands.md) · [Sallow Strand](sallow-strand.md) · [Weavers of the Hearttide](../cultures/weavers-of-the-hearttide.md)  | Nest |
+|  [Glasswake Lantern](../artifacts/glasswake-lantern.md)  | Named object |
 
 ## Notes
 

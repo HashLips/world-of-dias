@@ -84,6 +84,23 @@ Walk or roll into the hex yard, ring the bell once, read bed counts on loft door
 
 **Roads here:** [The Concord Road](the-concord-road.md) (MID between Tubehold and Hollowmere). See [Roads of F432](../world/roads-of-f432.md).
 
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Lonely Concord MID scrub: bell-ring convoys, grain/fish honest-swap, no pretending the redmile is a town.
+
+**Travel reason — why anyone comes.** Halt between Tubehold and Hollowmere so legs can swap without false safety.
+
+**Unique — what exists nowhere else as a whole.** Bell rest as Steward convoy honesty stop—not Softfruit, not Rim-Rest rafts.
+
+**Cost — what being there costs.** Redmile fear. Striders after dark. Lonely manners.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [The Concord Road](the-concord-road.md) · [Tubehold](tubehold.md) · [Hollowmere](hollowmere.md)  | Route nest |
+|  [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md)  | Convoy people |
+
 ## Notes
 
 Map pin intent ~69, 22. MID Concord hub per hub introduction plan.

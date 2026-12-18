@@ -2,6 +2,7 @@
 category: region
 name: Hearthvale First-Bowl Hall
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Hearthvale
 region: Hearthvale
 culture:
@@ -86,6 +87,23 @@ The hall's shelter-first order is [Keepers of the Last Warmth](../cultures/keepe
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Hearthvale](hearthvale.md): Alwen Rusk, Second-Beginning Keeper of the Hearth Compact, a Keeper by adoption.
 
 **Roads here:** [The Ember Thread](the-ember-thread.md) (Keepers, Aelwyn Canopy to Hearthvale); [The Exile Road](the-exile-road.md) (no faction, Long Gate to Hearthvale). See [Roads of F432](../world/roads-of-f432.md).
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Heat, a bowl, a floor; Long Gate arrivals before Compact history questions; shelter-first made into a room.
+
+**Travel reason — why anyone comes.** Receive first kindness after the Gate—Keeper hall grammar.
+
+**Unique — what exists nowhere else as a whole.** First Bowl as institutional shelter-before-story—not Softfruit joy, not Twopass records.
+
+**Cost — what being there costs.** Few beds. Pride that refuses the bowl. Mistaking first kindness for membership already earned.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Hearthvale](hearthvale.md) · [Long Gate South Mouth](long-gate-south-mouth.md) · [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md)  | Nest |
+|  [Fair Bed Rule](../rules/fair-bed-rule.md)  | Shelter grammar |
 
 ## Notes
 

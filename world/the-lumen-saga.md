@@ -27,6 +27,11 @@ related:
   - Too Costly to Cross
   - Ask the Cook Again
   - No More Apples
+  - Saga Side Journeys of Dias
+  - Roadglow on the Approach
+  - Brindle March
+  - DEB Gate of Veloria
+  - Veloria City
 themes:
   - frequency dream
   - orphan passage
@@ -89,6 +94,12 @@ Final chapters: *Too Costly to Cross* → *Ask the Cook Again* → *No More Appl
 - **Places:** the Verdant Reach is Steward country. Stillhollow has no faction community and sits in Aelwyn Canopy, which is [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md) country. Fellgrove has Stewards and Keepers at its edges. See [F432 Faction Distribution of Dias](f432-faction-distribution-of-dias.md).
 
 **The shared dream.** Frederick's search for a crossing is his own hunger, not a faction mission. Crossings stay rare, costly and unproven, as canon requires, and the saga leaves his crossing open.
+
+## Side Journeys
+
+Bridge before Frederick (see [`LUMEN-SAGA-PATH.md`](../LUMEN-SAGA-PATH.md) and [Saga Side Journeys of Dias](saga-side-journeys-of-dias.md)):
+
+- [Roadglow on the Approach](../stories/roadglow-on-the-approach.md) — dirt approach from [Brindle March](../regions/brindle-march.md) toward [DEB Gate of Veloria](../regions/deb-gate-of-veloria.md) / [Veloria City](../regions/veloria-city.md); also feeds [The Harmonic Saga](the-harmonic-saga.md)
 
 ## Notes
 

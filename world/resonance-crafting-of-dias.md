@@ -20,6 +20,14 @@ related:
   - Averra Isle
   - Softfruit Table Hall
   - Calibration Row
+  - Three Registers of Resonance Life of Dias
+  - No-Resonance Profession Append
+  - Profession Resonance Duality of F432
+  - Resonance Crystals of Dias
+  - Resonance Item Rarity of Dias
+  - Pre-War Gearing and Skirmish Pressure of Dias
+  - Higher-Order Resonance of Dias
+  - Basin Master Resonance Yard
 themes:
   - resonance crafting
   - magic
@@ -27,6 +35,7 @@ themes:
   - specialization
   - soft limits
   - game bible
+  - ordinary life
 status: canonical
 time_era: present
 time_span: ongoing
@@ -36,7 +45,9 @@ time_span: ongoing
 
 ## Overview
 
-**Resonance Crafting of Dias** is how F432 works wonder on purpose—from boiling a kettle edge to throwing a clash-burst. Softfruit still says *magic* or *wizard* for the flashy end. Houses say *feat*. The working name is **resonance crafting**. It is also ordinary civic literacy: most people learn basics for daily life; only some specialize into trees and careers.
+**Resonance Crafting of Dias** is how F432 works wonder on purpose—from boiling a kettle edge to throwing a clash-burst. Softfruit still says *magic* or *wizard* for the flashy end. Houses say *feat*. The working name is **resonance crafting**.
+
+Life around that craft sits in three registers—**Ordinary**, **Resonance-touched**, and **Resonance-as-being**—see [Three Registers of Resonance Life of Dias](three-registers-of-resonance-life-of-dias.md). Ordinary livelihoods are the cultural default and name themselves with [No-Resonance Profession Append](../cultures/no-resonance-profession-append.md). Career trees remain optional depth for those who alter blanks into hireable gear.
 
 ## Core Premise
 
@@ -44,14 +55,19 @@ time_span: ongoing
 
 Resonance crafting is **trained skill**, not a blood caste and not a wish button. A feat that works still leaves remainder—load, sour room, scraped body, social debt, or sealed access ([Resonance feats have costs](../rules/resonance-feats-have-costs.md)). It cannot ferry bands, grant omniscience, or erase Frequency Zero.
 
-### Basics vs career (must-have for the game)
+### Spice, not fuel
+
+Normal resonance items—including glow, auras, and abilities—are made by harnessing resonance through training, trees, tools, consent, and stop culture. **[Resonance Crystals of Dias](resonance-crystals-of-dias.md) are optional spice** for extraordinary elevation. They are not required to craft.
+
+### Ordinary default vs Softfruit noticing vs career
 
 | Layer | Expectation | Examples |
 | --- | --- | --- |
-| **Basic** | Common F432 literacy—Softfruit, family, school, short Master hours | Keep a ladle’s pace; steady a crate; warm hands at a kiln door; notice a sour room; soft-stop a rolled fruit |
-| **Career** | Optional—Resonance Crafter + tree trainers | Hireable wards, heal-binds, clash-bursts, sky-hull joins with Engineers |
+| **Ordinary livelihood** | Cultural default—*Cook, no resonance*; plain blanks and daily goods | [Profession Resonance Duality of F432](profession-resonance-duality-of-dias.md) |
+| **Softfruit / civic noticing** | Cultural manners near wonder without forcing a Resonance Crafter identity | Ladle pace, sour-room notice, [Everyday Resonant Tech](../cultures/everyday-resonant-tech.md) |
+| **Career** | Optional—Resonance Crafter + tree trainers; armies / geared campaign members under pre-war pressure | Hireable wards, heal-binds, clash-bursts, hull joins; [Pre-War Gearing and Skirmish Pressure of Dias](pre-war-gearing-and-skirmish-pressure-of-dias.md) |
 
-Specialization is cool, not mandatory. A Cook with basics is more Dias than a silent “non-magic” NPC in a wonder world.
+A Cook who keeps the Append is fully Dias. Specialization is cool, not mandatory.
 
 ### Street talk vs archive tags
 
@@ -202,6 +218,14 @@ Street may still say *wizard*. Index: [Professions of F432](professions-of-f432.
 - Not cost-free fireballs as default weather.
 - Not proof that Lucky Fruit is a player spell.
 - Not permission to invent Averra’s full faculty list as settled fact.
+
+## Registers, rarity, and the myth ceiling
+
+| Sheet | Job |
+| --- | --- |
+| [Three Registers of Resonance Life of Dias](three-registers-of-resonance-life-of-dias.md) | Ordinary / Touched / Being |
+| [Resonance Item Rarity of Dias](resonance-item-rarity-of-dias.md) | Ordinary → Super-ordinary → legendary rumor |
+| [Higher-Order Resonance of Dias](higher-order-resonance-of-dias.md) | Wholeform / Seed myth ceiling |
 
 ## Notes
 

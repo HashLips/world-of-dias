@@ -2,6 +2,7 @@
 category: region
 name: That Forest Blue Underwood Habitat
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: That Forest
 region: Wabet
 culture:
@@ -62,6 +63,22 @@ Habitat under Ecosystems and Habitats of Dias. Ambiguous life (Listeners) stays 
 No faction community lives in the Blue Underwood. Stewards and Keepers of the Last Warmth from the surrounding Verdant Reach treat it as wild ground. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
 
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Verdant Reach](verdant-reach.md): Maes Thorn, Orchard Warden of the Verdant Stewards, a Steward.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Deep shade; blue-litter hush; Listener rumor; bark-wolf edges—uncanny green.
+
+**Travel reason — why anyone comes.** Enter only with cause—Wabet’s stress-test underwood, not Softfall picnic.
+
+**Unique — what exists nowhere else as a whole.** Blue underwood habitat as That Forest’s living uncanny body.
+
+**Cost — what being there costs.** Wolves. Loud manners. Tourist canopy walk.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [That Forest](that-forest.md) · [Fellgrove](fellgrove.md) · [Blue Litter Underwood](../phenomena/blue-litter-underwood.md)  | Nest |
 
 ## Notes
 

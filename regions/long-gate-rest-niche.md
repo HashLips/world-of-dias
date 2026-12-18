@@ -2,6 +2,7 @@
 category: region
 name: Long Gate Rest Niche
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Long Gate
 region: F432 (frequency realm)
 culture:
@@ -93,6 +94,22 @@ The niches stay unowned by custom, and no faction claims them. Travellers of eve
 **Leadership:** no local leader is recorded. It belongs to [Long Gate](long-gate.md), a shared crossing that no faction owns.
 
 **Roads here:** [The Exile Road](the-exile-road.md) (no faction, Long Gate to Hearthvale). See [Roads of F432](../world/roads-of-f432.md).
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Wind-bitten alcove on the span; sit and drink; unowned by agreement; not an inn.
+
+**Travel reason — why anyone comes.** Pause exile without redecorating guilt into a hostel story.
+
+**Unique — what exists nowhere else as a whole.** Rest Niche as moral infrastructure—small, stone, shared, unowned.
+
+**Cost — what being there costs.** Hostel manners. Peak argument. Claiming the niche.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Long Gate](long-gate.md) · [Long Gate North Mouth](long-gate-north-mouth.md) · [Long Gate South Mouth](long-gate-south-mouth.md)  | Nest |
 
 ## Notes
 

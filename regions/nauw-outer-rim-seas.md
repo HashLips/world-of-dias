@@ -2,6 +2,7 @@
 category: region
 name: Nauw Outer Rim Seas
 place_type: region
+origin_frequency: not_applicable
 parent_region: Nauw
 region: F432 (frequency realm)
 culture:
@@ -89,6 +90,23 @@ The [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md
 **Leadership and faction:** Marek Solon, Tide Warden, leads the Singing Nets Compact. Marek is of Palewind Swarm lineage, a [Steward](../cultures/stewards-of-the-living-ground.md), the primary faction on the rim.
 
 **Roads here:** [The Concord Road](the-concord-road.md) (Stewards, Basin to the Outer Rim). See [Roads of F432](../world/roads-of-f432.md).
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are on the Nauw Outer Rim Seas.** Salt wind, whale roads, singing fishing communities, loft towns and raft rings. Fog banks; human-eyed whale talk; Concord Road ending in shore manners.
+
+**Travel reason — why anyone comes.** Northern oceanic edge of Nauw—Hollowmere, Rim-Rest, Cinder Nook, Ferrylie joke piers. Steward Singing Fishermen primary; Weaver loft song; Keeper smoke pocket.
+
+**Unique — what exists nowhere else as a whole.** Rim maritime life as Nauw’s outer heart—not Glasswater mirror farms, not Basin gilding hour. Unknown-faction raft rings ordinary.
+
+**Cost — what being there costs.** Keel-shark lanes, fog, joke-ferry misunderstandings. Mistaking cove welcome for open-sea safety.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+| [Nauw](nauw.md) · [Hollowmere](hollowmere.md) · [Rim-Rest](rim-rest.md) · [Cinder Nook](cinder-nook.md) · [The Concord Road](the-concord-road.md) | Nest and towns |
+| [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) · [Weavers of the Hearttide](../cultures/weavers-of-the-hearttide.md) · [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md) | Rim faction picture |
 
 ## Notes
 

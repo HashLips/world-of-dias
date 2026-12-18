@@ -2,6 +2,7 @@
 category: region
 name: Basin Mist Orchard Habitat
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Velorian Basin
 region: Nauw
 culture:
@@ -61,6 +62,22 @@ Gilding hour phenomena paint the same mist gold Softfruit remembers as permissio
 The orchards are Steward country: the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) are primary here. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
 
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Velorian Basin](velorian-basin.md): Tamsin Vor, Market Steward of the Basin Exchange Ward, a Steward.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Mist ditches; orchard humidity; market-edge gardens; gilding-hour light over capital roads.
+
+**Travel reason — why anyone comes.** Live the Basin’s soft green cover where roads and orchards share air.
+
+**Unique — what exists nowhere else as a whole.** Basin as habitat whole—gilding hour ecology, not only exchange bowl politics.
+
+**Cost — what being there costs.** Crushing ditches for shortcuts. Ignoring humidity as living cover.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Velorian Basin](velorian-basin.md) · [Veloria City](veloria-city.md) · [Eastbound Fruit Road](eastbound-fruit-road.md)  | Nest |
 
 ## Notes
 

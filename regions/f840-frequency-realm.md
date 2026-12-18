@@ -1,18 +1,20 @@
 ---
-
 category: region
 name: F840 (frequency realm)
 place_type: realm
 parent_region: Dias
 region: Dias
-culture:
+origin_frequency: F840
 related:
   - Dias
   - F432 (frequency realm)
   - F500 (frequency realm)
+  - F200 (frequency realm)
   - The Ashen Hearthline
+  - Keepers of the Last Warmth
   - Ember Keepers
   - The Warmth That Stayed
+  - Ashkin
   - Supplemental Harmonic Ledger Leaf
   - Ledger addendum of F120 F380 F610 and F840
   - F840 Map
@@ -96,6 +98,28 @@ F840’s fundamental difference is **aftermath continuity**: not the catastrophe
 | Contrast | Not F500’s hungry null; not F380’s mood bloom; not F432’s unscarred market noon |
 
 F432 storytellers invoke it as proof that injury is not the final phase of a worldline—mentioned rarely, respectfully.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are in F840.** Ash-ember gradients, muted skies, trace heat in workable ash. Shelters matter more than monuments. Hearthline markers and low-intensity warm paths. Contemplative without being dead—the quiet after, not the blast.
+
+**Travel reason — why anyone comes (or is drawn).** Recovery, rest-viability, and rebuild craft. The Ashen Hearthline for stable warmth and shelter practice. Keepers of the Last Warmth in Aelwyn and Hearthvale orient here as ancestry. F432 institutions mention the band rarely but respectfully; Ember Keepers carry the order’s work.
+
+**Unique — what exists nowhere else as a whole.** Aftermath continuity: not catastrophe itself, but what remains warm enough to hold a kettle. Ember Quiet as recovery physics—contrast F500’s hungry null and F380’s mood bloom. Cold gaps named honestly; viable glow at rests.
+
+**Cost — what being here costs.** Quiet determination without spectacle. Naming cold gaps without pretty lies. Confusing ember hush with F500’s erasure or with unscarred F432 market noon. New crossings rare; understanding the band is not a ticket.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+| [Dias](../world/dias.md) | Parent cosmos; recovery as a frequency of the stack |
+| [F432 (frequency realm)](f432-frequency-realm.md) | Hub hosting Keepers in Aelwyn and Hearthvale |
+| [F500 (frequency realm)](f500-frequency-realm.md) | Contrast — aftermath warmth vs hungry null |
+| [The Ashen Hearthline](the-ashen-hearthline.md) | Principal internal corridor |
+| [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md) · [Ember Keepers](../inhabitants/ember-keepers.md) · [Ashkin](../inhabitants/ashkin.md) | F432 community, order, flagship people |
+| [Ledger addendum of F120 F380 F610 and F840](../stories/ledger-addendum-of-f120-f380-f610-and-f840.md) | How F432 recorded the quieter bands |
+| [Structure of Dias](../world/structure-of-dias.md) · [Frequency as fundamental law](../rules/frequency-as-fundamental-law.md) | Stack role and designation expectations |
 
 ## Notes
 

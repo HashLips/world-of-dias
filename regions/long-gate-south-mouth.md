@@ -84,6 +84,23 @@ Step off span, unknot cord, accept or decline bowl honestly, read board, sleep n
 
 **Roads here:** [Long Gate](long-gate.md); [The Exile Road](the-exile-road.md); paths to [Hearthvale Emberslope](hearthvale-emberslope.md). See [Roads of F432](../world/roads-of-f432.md).
 
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Sorel-side landing: Keeper first kindness, Emberslope dust, Exile Road beginning before yard pride hardens.
+
+**Travel reason — why anyone comes.** Arrive into Hearthvale grammar—shelter before story.
+
+**Unique — what exists nowhere else as a whole.** South mouth welcome distinct from north book—unowned Gate’s other face.
+
+**Cost — what being there costs.** Underprovision. Pride hardening too fast. Mistaking kindness for Compact membership already earned.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Long Gate](long-gate.md) · [Hearthvale](hearthvale.md) · [The Exile Road](the-exile-road.md)  | Nest |
+|  [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md)  | Mouth people |
+
 ## Notes
 
 Map pin ~49, 50. Welcome porch, not solved exile politics.

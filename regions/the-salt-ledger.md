@@ -2,6 +2,7 @@
 category: region
 name: The Salt Ledger
 place_type: pub
+origin_frequency: not_applicable
 parent_region: Driftfall
 region: Sorel
 culture:
@@ -14,6 +15,10 @@ related:
   - Delci Beta
   - Mountain of Majestic Good Trade
   - The Still Hours on Good Trade
+  - Why They Call It Good Trade
+  - Signing the Passage
+  - The Harmonic Saga
+  - Saga Side Journeys of Dias
   - Frederick Lumens
   - The Lumen Saga
   - Stolen Blue
@@ -94,6 +99,22 @@ The Ledger is neutral ground with no primary faction. Makers and [unknown factio
 **Leadership:** no single leader. The keeper's seat rotates to the longest-present regular, whatever their faction.
 
 **Roads here:** [The Unlit Way](the-unlit-way.md) (unknown factions, eastern Sorel). See [Roads of F432](../world/roads-of-f432.md).
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Low salt-stained Driftfall pub inland from eastern beaches; shared benches; idle watchers; True Blue talk.
+
+**Travel reason — why anyone comes.** Neutral shore pub for crews and artists—Lumen saga starting texture, Unlit Way end cousin.
+
+**Unique — what exists nowhere else as a whole.** Hang-about institution with danger still in the air—not Claimscar cookfire politics.
+
+**Cost — what being there costs.** Captainless hours. Mistaking idle for safe.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Driftfall](driftfall.md) · [The Unlit Way](the-unlit-way.md) · [The Drift Hour with No Captain](../myths/the-drift-hour-with-no-captain.md)  | Nest |
 
 ## Notes
 

@@ -2,6 +2,7 @@
 category: region
 name: Crown Ash
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Averra Isle
 region: F432 (frequency realm)
 culture:
@@ -60,6 +61,22 @@ Squall-wait vignettes: ropes, a pale notch in cloud, someone choosing not to spe
 No faction is confirmed at Crown Ash. Mainland talk credits [unknown factions](../world/unknown-factions-of-f432.md). See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
 
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Averra Isle](averra-isle.md): Sael Corvin, Veil Keeper of the Quiet Cloister, a Steward.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Cliff-edge pale stone ruin; last light; crown silhouette from offshore; no banner.
+
+**Travel reason — why anyone comes.** Take a bearing on Averra’s obscure coast—ships waiting squalls know where they are.
+
+**Unique — what exists nowhere else as a whole.** Crown Ash as bearing ruin—not an invitation to land and solve Averra.
+
+**Cost — what being there costs.** Squall wait. Unwanted landing. Treating silhouette as a quest dungeon.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Averra Isle](averra-isle.md) · [The Gray Post](the-gray-post.md) · [Old Masters of Averra Isle](../myths/old-masters-of-averra-isle.md)  | Nest / rumor |
 
 ## Notes
 

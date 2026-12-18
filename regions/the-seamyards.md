@@ -95,6 +95,23 @@ No story is set here yet. It suits prototype failures and certification fights.
 
 **Roads here:** [The Core Way](the-core-way.md) passes the quarter in the third ring. See [Roads of F432](../world/roads-of-f432.md).
 
+### Four pillars (region definition)
+
+**Sensory — how you know you are in the Seamyards.** Third-ring Maker tangle: scaffolds standing for years, workshop lanes, rented alcoves, freight-yard spill. Draftkin hands; unfinished edges honest.
+
+**Travel reason — why anyone comes.** Maker quarter of Veloria—mend, scaffold, test rigs. Seekers rent benches; Kharad circles spill from Calibration Row.
+
+**Unique — what exists nowhere else as a whole.** Unfinished as capital craft geography—not Driftfall claim dirt, not Lattice Court light. Open Hand overlap without Maker government of the city.
+
+**Cost — what being there costs.** Years of scaffold patience. Rent and freight noise. Mistaking Seamyard work for Ring Council power.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+| [Veloria City](veloria-city.md) · [Calibration Row](calibration-row.md) · [The Core Way](the-core-way.md) · [Veld Workshop Alcove](veld-workshop-alcove.md) | Ring nest |
+| [Makers of the Unfinished](../cultures/makers-of-the-unfinished.md) · [Seekers of Coherence](../cultures/seekers-of-coherence.md) | Quarter faction and renters |
+
 ## Notes
 
 Part of the faction halls of Veloria (see [Veloria City](veloria-city.md)).

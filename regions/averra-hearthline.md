@@ -2,6 +2,7 @@
 category: region
 name: Averra Hearthline
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Averra Isle
 region: F432 (frequency realm)
 culture:
@@ -57,6 +58,22 @@ Cool-month watch logs with the line drawn as a single restrained stroke. Argumen
 Whoever keeps the Hearthline is unconfirmed. Mainland talk credits [unknown factions](../world/unknown-factions-of-f432.md), and the Ember Keepers who flinch at the name are not claiming it. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
 
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Averra Isle](averra-isle.md): Sael Corvin, Veil Keeper of the Quiet Cloister, a Steward.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Cool-month aligned smoke or heat-shimmer sightline from mainland; no factory tour.
+
+**Travel reason — why anyone comes.** Take a bearing on Averra’s obscure heat line—eyes only, confirmation not owed.
+
+**Unique — what exists nowhere else as a whole.** Mainland sightline named Hearthline—not F840 Ashen Hearthline.
+
+**Cost — what being there costs.** Demanding confirmation. Landing to solve the heat. Confusing bands.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Averra Isle](averra-isle.md) · [Crown Ash](crown-ash.md) · [The Ashen Hearthline](the-ashen-hearthline.md)  | Nest / name caution |
 
 ## Notes
 

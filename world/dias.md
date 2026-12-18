@@ -1,6 +1,7 @@
 ---
 category: world
 name: Dias
+origin_frequency: not_applicable
 related:
   - Frequencies and Factions of Dias
   - Preservation and Reunification of Dias
@@ -94,13 +95,34 @@ time_span: ongoing
 
 ## Overview
 
-Dias is the world in which all known existence unfolds.
+Dias is the world in which all known existence unfolds. It is not a country, a city, or a single frequency. It is the whole container: the frequency substrate, the broken Prime, the lived hub of F432, the feared absence of F500, and every smaller place nested inside those layers.
 
 ## Core Premise
 
 In this universe, reality is shaped not only by matter and time but also by **frequency**. Different layers of reality resonate at different frequencies, forming what are commonly called **frequency realms**. These realms coexist within the same cosmic space but normally remain separate from one another.
 
 The exact number of frequencies that exist in Dias is unknown. Scholars, travelers, and explorers have only encountered a small portion of them. Each frequency may host its own landscapes, inhabitants, and laws of reality. Because of this structure, movement between realms is not necessarily a matter of distance but may involve changes in resonance or frequency.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are in Dias.** Matter holds. Sound leaves a trace. A stone touched at a gate, a laugh on a market road, a ledger mark, and a moth scale on a sleeve all behave as if the world remembers them. Travelers rarely name “Dias” at the first step; they notice that ordinary things echo, and that neighbouring bands are spoken of as weather, omen, or rumour long before anyone claims to have walked them.
+
+**Travel reason — why anyone moves through it.** People cross Dias to trade, mend, record, host, measure, harvest, and rebuild. Behind those errands sits a shared dream held by the Stewards and the frequency factions in F432: uphold what remains and make Dias whole again. Stories leave home for Softfruit tables, orchard grades, exile roads, fair cabinets, and clerk desks—not for a public ferry between frequencies.
+
+**Unique — what exists nowhere else as a whole.** Only Dias holds the Prime’s fracture into vibrational states of itself, with F432 as the broad lived hub and F500 as the null band whose Unweaving is felt without becoming a faction, an army, or a fortress. Frequency Zero remains the named absence of resonance—unresolved. Institutions may be mixed; factions are communities of origin or adoption. No other nested place replaces this cosmos-scale pattern.
+
+**Cost — what being here costs.** Resonance has price: fatigue, consent, unfinished work, and records that outlast the people who made them. Band crossing stays rare and dangerous; understanding a band is not a ticket there. Making Dias whole has not succeeded. Communities quarrel without open war, keep mostly to themselves, and still stand together against the Unweaving. Settling for a bunk, an apprenticeship, or a harvest grade costs marks and manners on F432; mistaking Dias for a single realm costs worse maps and ferry fantasies.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+| [F432 (frequency realm)](../regions/f432-frequency-realm.md) | Lived hub where factions and stories converge |
+| [F200 (frequency realm)](../regions/f200-frequency-realm.md) | Luminosity pole of the known stack |
+| [F500 (frequency realm)](../regions/f500-frequency-realm.md) | Null pole; Unweaving sensed against the dream of wholeness |
+| [F960](../regions/f960-frequency-realm.md) · [F840](../regions/f840-frequency-realm.md) · [F120](../regions/f120-frequency-realm.md) · [F380](../regions/f380-frequency-realm.md) · [F610](../regions/f610-frequency-realm.md) | Other indexed frequency realms |
+| [Nesting and Scale of Dias](nesting-and-scale-of-dias.md) · [Structure of Dias](structure-of-dias.md) · [Frequencies and Factions of Dias](frequencies-and-factions-of-dias.md) | How places nest, what stack roles mean, who lives in the hub |
+| [The Fracture](the-fracture.md) · [Frequency Zero](frequency-zero.md) · [The Unweaving](the-unweaving-of-f500.md) · [Preservation and Reunification of Dias](preservation-and-reunification-of-dias.md) | Origin split, open absence, shared fear, shared unfinished dream |
 
 ## The Prime Realm and the Fracture
 

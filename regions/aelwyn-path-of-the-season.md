@@ -2,6 +2,7 @@
 category: region
 name: Aelwyn Path of the Season
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Aelwyn Canopy
 region: Aelwyn Canopy
 culture:
@@ -50,6 +51,22 @@ The path runs through the Keepers' home area: the [Keepers of the Last Warmth](.
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Aelwyn Canopy](aelwyn-canopy.md): Oryn Pell, Canopy Elder, a Keeper by adoption.
 
 **Roads here:** [The Ember Thread](the-ember-thread.md) (Keepers, Aelwyn Canopy to Hearthvale). See [Roads of F432](../world/roads-of-f432.md).
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Elevated canopy route that holds priority this season only; seven-paths weather.
+
+**Travel reason — why anyone comes.** Walk the allowed path without pretending you own next season.
+
+**Unique — what exists nowhere else as a whole.** Seasonal path priority as living rule—not a permanent named highway.
+
+**Cost — what being there costs.** Using last season’s path. Claiming forever. Carrying too much downhill.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Aelwyn Canopy](aelwyn-canopy.md) · [Softfall Path Junction](softfall-path-junction.md) · [The Canopy Road](the-canopy-road.md)  | Nest |
 
 ## Notes
 

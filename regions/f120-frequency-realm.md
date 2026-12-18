@@ -1,16 +1,19 @@
 ---
-
 category: region
 name: F120 (frequency realm)
 place_type: realm
 parent_region: Dias
 region: Dias
-culture:
+origin_frequency: F120
 related:
   - Dias
   - F432 (frequency realm)
   - F960 (frequency realm)
+  - F200 (frequency realm)
+  - F500 (frequency realm)
   - The Returning Span
+  - Witnesses of Recurrence
+  - Rhymekin
   - Refrain Walkers
   - The Bell That Rings Twice Differently
   - Time Splits
@@ -100,6 +103,29 @@ F120’s fundamental difference is **near-return without exact loop**. Matter an
 | Contrast | Not F432’s solid novelty of ordinary days; not F960’s wet-paint revision; not F610’s brief total reveal |
 
 From F432, the honest proverb is still best: *the same road, not the same day.*
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are in F120.** Stone, path, and milestone look trustworthy—then use changes them. Paired bells, difference marks, offset reflections. Recognition with a thin edge: the same road, not the same day. Gentle unease of almost-having-been-here.
+
+**Travel reason — why anyone comes (or is drawn).** Comparison, recurrence planning, and Witness discipline. The Returning Span makes near-return cartographically useful. Witnesses of Recurrence in Brindle and Nauw’s record rooms carry the ancestry. F432 folklore knows the proverb; institutions still grade the band low-confidence.
+
+**Unique — what exists nowhere else as a whole.** Near-return without exact loop. Events rhyme; outcomes refuse perfect copy. Not F432’s ordinary novelty of days, not F960’s wet-paint revision, not F610’s brief total reveal. Quartermark Drift is native weather.
+
+**Cost — what being here costs.** Comfort that keeps an edge. Mistaking rhyme for repetition or prophecy. Treating “almost” as failure instead of discipline. New crossings rare; understanding the band is not a ticket. Hard time-loop fantasies break soft limits.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+| [Dias](../world/dias.md) | Parent cosmos; echo as a frequency of the stack |
+| [F432 (frequency realm)](f432-frequency-realm.md) | Hub hosting Witnesses; “same road, not same day” folklore |
+| [F960 (frequency realm)](f960-frequency-realm.md) · [F610 (frequency realm)](f610-frequency-realm.md) | Contrast — revision vs brief reveal vs near-return |
+| [The Returning Span](the-returning-span.md) | Most cited internal region |
+| [Witnesses of Recurrence](../cultures/witnesses-of-recurrence.md) · [Rhymekin](../inhabitants/rhymekin.md) | F432 community and flagship people |
+| [Quartermark Drift](../phenomena/quartermark-drift.md) · [Difference Mark Wayside](difference-mark-wayside.md) | Timing drift and comparison craft |
+| [Ledger addendum of F120 F380 F610 and F840](../stories/ledger-addendum-of-f120-f380-f610-and-f840.md) | How F432 recorded the quieter bands |
+| [Structure of Dias](../world/structure-of-dias.md) · [Frequency as fundamental law](../rules/frequency-as-fundamental-law.md) | Stack role and designation expectations |
 
 ## Notes
 

@@ -69,6 +69,22 @@ The Washlines follow Claimscar Yard’s faction pattern. The [Makers of the Unfi
 
 **Roads here:** finished colour and painted cloth can leave Claimscar along [The Turncloth Road](the-turncloth-road.md). The nearby [Unlit Way](the-unlit-way.md) remains the quieter route used heavily by unknown factions.
 
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Mineral-colour yard; verdigris and sulfur sorted; cloth test batches before sale; paint abundance without claim ground.
+
+**Travel reason — why anyone comes.** Buy or sell prepared colour from Saltjaw ore—Maker yard craft.
+
+**Unique — what exists nowhere else as a whole.** Washlines as colour ethics: abundance of paint must not become a claim war.
+
+**Cost — what being there costs.** Mistaking paint wealth for land claim. Batch failures. Yard teeth.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Claimscar Yard](claimscar-yard.md) · [Saltjaw Mine](saltjaw-mine.md) · [Makers of the Unfinished](../cultures/makers-of-the-unfinished.md)  | Nest |
+
 ## Notes
 
 Every mineral used here is ordinary F432 material. The Washlines do not produce frequency-active pigment, prophetic colour or a new form of resonance craft.

@@ -4,6 +4,7 @@ name: Wabet
 place_type: region
 parent_region: F432 (frequency realm)
 region: F432 (frequency realm)
+origin_frequency: not_applicable
 culture:
 related:
   - F432 (frequency realm)
@@ -204,6 +205,28 @@ Wabet holds three faction home areas. The [Keepers of the Last Warmth](../cultur
 **Leadership and faction:** Elyra Mossen, First Keeper, leads the Wabet Keepers, a mixed stewardship institution. Elyra is Human, a [Steward](../cultures/stewards-of-the-living-ground.md). Wabet holds three faction home areas, so its First Keeper answers to all of them.
 
 **Roads here:** [The Ember Thread](the-ember-thread.md) (Keepers, Aelwyn Canopy to Hearthvale); [The Canopy Road](the-canopy-road.md) (Keepers, Aelwyn Canopy to Veloria); [The Tidewalk](the-tidewalk.md) (Weavers, Lumira to the Fruit Road); [The Hearttide Lane](the-hearttide-lane.md) (Weavers, sea lane of the isles); [Eastbound Fruit Road](eastbound-fruit-road.md) (Stewards, Wabet orchards to the Basin); [Saltwhisper Road](saltwhisper-road.md) (Weavers, across Lumira); [Westfold Toll](westfold-toll.md) (unowned crossing, Hearthvale to Wabet). See [Roads of F432](../world/roads-of-f432.md).
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are in Wabet.** Leaf-drip Softfall, bark-sweet air, dune glare that makes speech feel too large, tide-song over orchards, rope-bridge creak, underwood blue dust on boots. Settlements stay sparse; silence has manners.
+
+**Travel reason — why anyone comes.** Chosen calm, cleansing walks, Open Hand reciprocity, and fruit that feeds Nauw eastbound. Quiet Well, Softfall paths, Hallow Bay ribbons. Keepers, Stewards, and Weavers each hold a home area—not a single capital paving the west.
+
+**Unique — what exists nowhere else as a whole.** The country of chosen calm: wilderness and silence laws as regional job, not empty parkland. Fruit source for the crowded heart without becoming Nauw’s rings or Sorel’s salvage. Lucky Fruit belief travels with the harvest; conquest energy fails here.
+
+**Cost — what being there costs.** Match the volume or turn back. Blue Litter uncanny, serpent hours, That Forest manners. Treating wilderness as empty, mapping water wrong, or turning calm into commodity. Belonging can be revoked.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+| [F432 (frequency realm)](f432-frequency-realm.md) | Parent home band |
+| [Nauw](nauw.md) · [Sorel](sorel.md) | Heart triad — calm / crowded / second beginning |
+| [Aelwyn Canopy](aelwyn-canopy.md) · [Verdant Reach](verdant-reach.md) · [Lumira Sands](lumira-sands.md) · [Isle of Calareth](isle-of-calareth.md) · [Songripe Isles](songripe-isles.md) | Subregions and isles |
+| [Eastbound Fruit Road](eastbound-fruit-road.md) · [The Ember Thread](the-ember-thread.md) · [The Tidewalk](the-tidewalk.md) · [Westfold Toll](westfold-toll.md) | Roads and crossings |
+| [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md) · [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) · [Weavers of the Hearttide](../cultures/weavers-of-the-hearttide.md) | Three home factions |
+| [Wabet's Unclaimed Breakfast](../myths/wabets-unclaimed-breakfast.md) · [That Forest](that-forest.md) · [Quiet Well](quiet-well.md) | Customs and place pressure |
+| [F432 Major Regions of Dias](../world/f432-major-regions-of-dias.md) | Comparison sheet with Nauw and Sorel |
 
 ## Notes
 

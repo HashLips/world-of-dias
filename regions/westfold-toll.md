@@ -2,6 +2,7 @@
 category: region
 name: Westfold Toll
 place_type: crossing
+origin_frequency: not_applicable
 parent_region: Hearthvale
 region: Sorel
 culture:
@@ -111,6 +112,24 @@ No faction owns the toll. Keepers of the Last Warmth are strongest on the Hearth
 **Who uses it most:** no faction owns the Toll. Keepers on the Ember Thread cross it more than anyone, travelling between Aelwyn and Hearthvale. Hearthvale carters, fruit runners and walkers looking for work in Wabet use it too.
 
 **Roads here:** [The Ember Thread](the-ember-thread.md) (Keepers, Aelwyn Canopy to Hearthvale). See [Roads of F432](../world/roads-of-f432.md).
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are at Westfold Toll.** Packed west road, timber-and-stone checkpoint, clerk shed, chain that lifts when fees clear. Farm carts, empty fruit runners, walkers hoping for Wabet quiet. Ember Thread coal tins declared honestly.
+
+**Travel reason — why anyone comes.** Supervised Sorel–Wabet door: marks, papers, patience into calm country. Keepers crossing Aelwyn–Hearthvale; Hearthvale carters; work-seekers. Not Long Gate’s exile braid.
+
+**Unique — what exists nowhere else as a whole.** Unowned crossing where calm has a posted price. Dual-side clerks; Witness rotation often in the shed. Distinct from Long Gate (Nauw–Hearthvale).
+
+**Cost — what being there costs.** Almost-enough coin. Raid-energy suspicion. Quiet illegal water temptations (Lira Vesk rumors). Chain down early in scare weeks. Understanding is not a band ferry.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+| [Hearthvale](hearthvale.md) · [Wabet](wabet.md) · [Long Gate](long-gate.md) | Lands joined / the other door |
+| [The Ember Thread](the-ember-thread.md) · [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md) · [Witnesses of Recurrence](../cultures/witnesses-of-recurrence.md) | Main users and shed clerks |
+| [Fruit Road and Toll Travel](../cultures/fruit-road-and-toll-travel.md) · [Lira Vesk](../inhabitants/lira-vesk.md) | Toll culture and quiet-water temptation lore |
 
 ## Notes
 

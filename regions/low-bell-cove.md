@@ -2,6 +2,7 @@
 category: region
 name: Low Bell Cove
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Lumira Sands
 region: Wabet
 culture: Letter-Keepers of Sallow Strand
@@ -90,6 +91,23 @@ The cove lies on the Weavers' coast: the [Weavers of the Hearttide](../cultures/
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Lumira Sands](lumira-sands.md): Iskar Lüm, Dune Keeper of the Silent Dune Keep, a Weaver by adoption.
 
 **Roads here:** [The Hearttide Lane](the-hearttide-lane.md) (Weavers, sea lane of the isles). See [Roads of F432](../world/roads-of-f432.md).
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Small Lumira cove between Sallow and Glasswake; Shelf Set and Long Slack bring Sorel losses ashore.
+
+**Travel reason — why anyone comes.** Find what the sea returns—survey canisters, signals, waiting answers.
+
+**Unique — what exists nowhere else as a whole.** Low Bell as Island-saga shore of return—Maren waited; Saltjaw canister landed.
+
+**Cost — what being there costs.** Waiting. Soft voices. Mistaking returned things for free loot.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Lumira Sands](lumira-sands.md) · [Sallow Strand](sallow-strand.md) · [Glasswake Rock](glasswake-rock.md)  | Nest |
+|  [Maren Kestry](../inhabitants/maren-kestry.md) · [ISLAND-SAGA-PATH](../ISLAND-SAGA-PATH.md)  | Waiter / saga |
 
 ## Notes
 

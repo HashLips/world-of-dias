@@ -2,6 +2,7 @@
 category: region
 name: Visitor Queue Ledge
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Veloria City
 region: Veloria City
 culture:
@@ -16,6 +17,7 @@ related:
   - The Number That Walked Away
   - The Caliburn
   - Still Measuring
+  - Saga Side Journeys of Dias
 themes:
   - stage place
   - haunt aftermath
@@ -63,6 +65,23 @@ Core-approach staff here are mostly [Seekers of Coherence](../cultures/seekers-o
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Veloria City](veloria-city.md): the Ring Council under Ring Regent Oriven Tal, a mixed council.
 
 **Roads here:** [The Core Way](the-core-way.md) (Seekers, DEB Gate to the core). See [Roads of F432](../world/roads-of-f432.md).
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Visitors wait for core-approach clearances; wrong ticks noticed; ask-again weather; soft pamphlets.
+
+**Travel reason — why anyone comes.** Queue for approach after Caliburn escape haunt—Jori Sweepgate and Dott Gildhour texture.
+
+**Unique — what exists nowhere else as a whole.** Queue Ledge as haunt aftermath geography—not a ferry queue.
+
+**Cost — what being there costs.** Wrong ticks ignored. Demanding clearance as entitlement. Haunt panic.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Veloria City](veloria-city.md) · [Core Approach Overlook](core-approach-overlook.md) · [Jori Sweepgate](../inhabitants/jori-sweepgate.md)  | Nest |
+|  [CALIBRATION-SAGA-PATH](../CALIBRATION-SAGA-PATH.md) · [Ask Again at the Ledge](../stories/ask-again-at-the-ledge.md) · [The Calibration Saga](../world/the-calibration-saga.md)  | Saga aftermath ([Saga Side Journeys of Dias](../world/saga-side-journeys-of-dias.md)) |
 
 ## Notes
 

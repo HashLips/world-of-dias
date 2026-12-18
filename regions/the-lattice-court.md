@@ -94,6 +94,24 @@ No story is set here yet.
 
 **Roads here:** [The Core Way](the-core-way.md) passes the Court on its last stretch. See [Roads of F432](../world/roads-of-f432.md).
 
+### Four pillars (region definition)
+
+**Sensory — how you know you are in the Lattice Court.** Bright courtyard on the core seam: coherence light, visitor queue ledge nearby, cafe spill at Third-to-Core. Aurel-kind gatherings; Operators’ technicians with rigs to test.
+
+**Travel reason — why anyone comes.** Seeker front room on the core approaches—consult, calibrate ancestry practice, sit with queue visitors. Core Way’s last stretch.
+
+**Unique — what exists nowhere else as a whole.** Not a guest hall in someone else’s city—Seekers’ home-area porch beside hypertech core. Luminosity ancestry felt without claiming a ferry to F200.
+
+**Cost — what being there costs.** Core opacity beyond the Court. Queue manners. Mistaking consultation for Operator command or band passage.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+| [Veloria City](veloria-city.md) · [The Core Way](the-core-way.md) · [Visitor Queue Ledge](visitor-queue-ledge.md) · [Third-to-Core Seam Cafe](third-to-core-seam-cafe.md) | Core seam nest |
+| [Seekers of Coherence](../cultures/seekers-of-coherence.md) · [F200 (frequency realm)](f200-frequency-realm.md) · [Aurel Meridian](aurel-meridian.md) | Faction and luminosity pole |
+| [Valorian Operators](../inhabitants/valorian-operators.md) | Core keepers who sit and test here |
+
 ## Notes
 
 Part of the faction halls of Veloria (see [Veloria City](veloria-city.md)).

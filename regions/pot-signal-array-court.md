@@ -2,6 +2,7 @@
 category: region
 name: Pot-Signal Array Court
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Veloria City
 region: Veloria City
 culture:
@@ -49,6 +50,22 @@ Culture: Pot Signal Customs. Artwork cousin: Leaning Ring Streets (city silhouet
 The court's households are mostly [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md), with pockets of [unknown factions](../world/unknown-factions-of-f432.md). See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
 
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Veloria City](veloria-city.md): the Ring Council under Ring Regent Oriven Tal, a mixed council.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Pocket court of arranged street flower pots; beauty first; debt/sanctuary/warning grammar second.
+
+**Travel reason — why anyone comes.** Read or set pot signals without Softfruit publicity.
+
+**Unique — what exists nowhere else as a whole.** Array Court as pot-signal civic art—readable debt and sanctuary in blooms.
+
+**Cost — what being there costs.** Misreading beauty as decoration only. Debt softens badly. Pickpocket crush.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Veloria City](veloria-city.md) · [Pot Signal Lane](pot-signal-lane.md) · [Pot Signal Customs](../cultures/pot-signal-customs.md)  | Nest |
 
 ## Notes
 

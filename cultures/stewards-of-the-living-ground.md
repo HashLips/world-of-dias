@@ -33,6 +33,10 @@ related:
   - The Prime Bridge
   - Faction Relations and Conflicts of Dias
   - Preservation and Reunification of Dias
+  - Faction Present Aims of Dias
+  - Wholeform Quest Talk
+  - Seed-of-Resonance Sermons
+  - Triad Corridor Manners of F432
   - The Unweaving
   - F432 Faction Distribution of Dias
 themes:
@@ -152,6 +156,15 @@ Full matrix: [Faction Relations and Conflicts of Dias](../world/faction-relation
 ### Contribution to making Dias whole
 
 The Stewards **keep the living foundation.** They maintain the ground every other faction works on: roads to the workshops, safe halls for research, supply chains for long projects and civic warnings when bleed nights come. Their scholars compare F432's stability against Prime-era accounts. Steward-majority institutions, above all the Resonant Houses, host and regulate the most ambitious reunification research, which is both why that work is possible and why other factions call it slow. Stewards are also the factions' first defence when signs of the Unweaving appear in a district: shutters, soft words, watch rotations.
+
+### Present aims (beyond crystal rumor)
+
+Index: [Faction Present Aims of Dias](../world/faction-present-aims-of-dias.md).
+
+- **Keep the hub standing.** Fruit Road haul, Concord grain/fish, Softfruit belonging, Hostward welcome—present work that needs no crystal ([Triad Corridor Manners of F432](triad-corridor-manners-of-f432.md)).
+- **Host and regulate research** through Resonant Houses and Concord manners without selling reunification as a stamp.
+- **Refuse Forced-Final crystal ads** at Softfruit; Wholeform/Seed talk may be overheard, not sponsored as civic policy.
+- **Bleed-night and Unweaving watch** stay shutters and soft words—not armies.
 
 ## Banner
 

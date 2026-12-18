@@ -32,6 +32,10 @@ related:
   - Weavers of the Hearttide
   - Faction Relations and Conflicts of Dias
   - Preservation and Reunification of Dias
+  - Faction Present Aims of Dias
+  - Wholeform Quest Talk
+  - Seed-of-Resonance Sermons
+  - Pre-War Gearing and Skirmish Pressure of Dias
   - The Unweaving
   - F432 Faction Distribution of Dias
 themes:
@@ -150,6 +154,15 @@ Keepers are pillars of the **Exile Mutual Table** and strong in the **Freebands 
 ### Contribution to making Dias whole
 
 **Upholding what remains.** The Keepers hold that the dream begins with not losing what is left. They shelter the crews who work near bleed and research sites, nurse those hurt by failed experiments, keep the survivor testimony and recovery records of every disaster, and guard the slow continuity that a reunited world would need to return to. Their rebuilding science of second beginnings is cited by those who imagine how a whole Dias could heal rather than shatter again. They are also among the first to notice the Unweaving's mark on a district: shelters that empty for no reason and warmth that will not hold.
+
+### Present aims (beyond crystal rumor)
+
+Index: [Faction Present Aims of Dias](../world/faction-present-aims-of-dias.md).
+
+- **Fair Bed and first bowls first.** Hearthvale, Tinlight, Lastwarm—capacity counts before Wholeform quest talk.
+- **Rebuild fields and Exile Road welcome** as second-beginning science; ash-thistle margins mark the walk, not a Seed ([Exile Road Ash-Thistle](../flora/exile-road-ash-thistle.md)).
+- **Fee-trap campaigns** against inns and tolls that prey on the cold—present quarrel with Steward traders.
+- **Produce-guard nights** may hire geared kits; open war stays off-stage. Crystal sermons are hearth metaphor, not shelter policy.
 
 ## Banner
 

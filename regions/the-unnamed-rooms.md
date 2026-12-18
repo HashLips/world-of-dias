@@ -60,6 +60,23 @@ No story is set here yet. It suits inspections and quiet investigations.
 
 **Roads here:** [The Core Way](the-core-way.md) passes below the stair. See [Roads of F432](../world/roads-of-f432.md).
 
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Unsigned third-ring inspection rooms up a stair between Calibration Row and Operator scrap nooks.
+
+**Travel reason — why anyone comes.** Readers of the Veil meet and inspect discreetly—brief clarity, no banner hall.
+
+**Unique — what exists nowhere else as a whole.** Minor faction’s capital non-hall—reveal manners without Softfruit publicity.
+
+**Cost — what being there costs.** Anti-stare. Mistaking rooms for permanent omniscience desks.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Veloria City](veloria-city.md) · [Calibration Row](calibration-row.md) · [Readers of the Veil](../cultures/readers-of-the-veil.md)  | Nest |
+|  [F610 (frequency realm)](f610-frequency-realm.md)  | Ancestry lean |
+
 ## Notes
 
 Part of the faction halls of Veloria (see [Veloria City](veloria-city.md)).

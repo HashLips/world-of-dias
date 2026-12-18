@@ -2,6 +2,7 @@
 category: region
 name: Span Toll
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Brindle March
 region: Nauw
 culture:
@@ -93,6 +94,23 @@ Span Toll sits at the heart of the Witnesses' home area: the [Witnesses of Recur
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Brindle March](brindle-march.md): Bren Holloway, Road Marshal of the Marchbound Wardens, a Witness by adoption.
 
 **Roads here:** [The Ledger Road](the-ledger-road.md) (Witnesses, Veloria to the Long Gate); [Eastbound Fruit Road](eastbound-fruit-road.md) (Stewards, Wabet orchards to the Basin); [The Canopy Road](the-canopy-road.md) (Keepers, Aelwyn Canopy to Veloria). See [Roads of F432](../world/roads-of-f432.md).
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are at Span Toll.** Brindle toll-ward and bridge-point: chalk, fruit-rank arguments, Basin traffic dust. Payment as coin, labor, or documented rest—never a shrug.
+
+**Travel reason — why anyone comes.** Where Road Marshal discipline meets Fruit Road and Ledger Road traffic. Witness heart of the March.
+
+**Unique — what exists nowhere else as a whole.** Toll as documented rest option—Witness primary culture of payment that is not only marks. Not Westfold’s calm-price door; not Long Gate exile.
+
+**Cost — what being there costs.** No shrug payments. Load-balance disputes. Queue when stillness hits the March.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+| [Brindle March](brindle-march.md) · [The Ledger Road](the-ledger-road.md) · [Eastbound Fruit Road](eastbound-fruit-road.md) · [The Canopy Road](the-canopy-road.md) | March nest and roads |
+| [Witnesses of Recurrence](../cultures/witnesses-of-recurrence.md) · [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) | Primary / secondary |
 
 ## Notes
 

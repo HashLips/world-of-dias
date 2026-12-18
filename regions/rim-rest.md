@@ -2,6 +2,7 @@
 category: region
 name: Rim-Rest
 place_type: town
+origin_frequency: not_applicable
 parent_region: Nauw Outer Rim Seas
 region: Nauw
 culture:
@@ -94,6 +95,23 @@ The [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Nauw Outer Rim Seas](nauw-outer-rim-seas.md): Marek Solon, Tide Warden of the Singing Nets Compact, a Steward.
 
 **Roads here:** [The Concord Road](the-concord-road.md) (Stewards, Basin to the Outer Rim). See [Roads of F432](../world/roads-of-f432.md).
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are in Rim-Rest.** Raft-and-pier rings in a leeward bay; gangplank gossip faster than any road; families sleeping over water part of the year.
+
+**Travel reason — why anyone comes.** Outer Rim raft cluster—mooring, shore trade, Concord Road END cousin to Hollowmere. Unknown-faction rings among Steward waters.
+
+**Unique — what exists nowhere else as a whole.** Living on rings of boats as ordinary civic form—not Tubehold dams, not Veloria streets. Steward primary; unknown enclaves common.
+
+**Cost — what being there costs.** Fog, keel lanes, gangplank politics. Mistaking raft welcome for charted safety.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+| [Nauw Outer Rim Seas](nauw-outer-rim-seas.md) · [Hollowmere](hollowmere.md) · [Ferrylie Joke Pier](ferrylie-joke-pier.md) · [The Concord Road](the-concord-road.md) | Rim nest |
+| [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) · [Unknown Factions of F432](../world/unknown-factions-of-f432.md) | Primary / raft pockets |
 
 ## Notes
 

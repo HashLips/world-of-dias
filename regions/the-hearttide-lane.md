@@ -77,6 +77,23 @@ No story is set on the Lane yet.
 
 **Leadership:** no single authority. Near the isle the Calareth Watch posts the windows. Elsewhere boats answer to their own strings.
 
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Sea lane between Songripe, Calareth/Hallow Bay, and Lumira coast—rope, tide-song, local boats only.
+
+**Travel reason — why anyone comes.** Weaver sea road linking all three home areas. No band ferry theatre.
+
+**Unique — what exists nowhere else as a whole.** Hearttide on water—isles and coast as one manners weather.
+
+**Cost — what being there costs.** Local boats only. Storm and assent. Mistaking lane for frequency transit.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+| [Songripe Isles](songripe-isles.md) · [Isle of Calareth](isle-of-calareth.md) · [Hallow Bay](hallow-bay.md) · [Lumira Sands](lumira-sands.md)  | Sea nest |
+| [Weavers of the Hearttide](../cultures/weavers-of-the-hearttide.md)  | Lane people |
+
 ## Notes
 
 Part of [Roads of F432](../world/roads-of-f432.md). On land, the Weavers' way north is [the Tidewalk](the-tidewalk.md). Local water only, not a band ferry.

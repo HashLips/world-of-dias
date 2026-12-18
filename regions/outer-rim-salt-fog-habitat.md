@@ -2,6 +2,7 @@
 category: region
 name: Outer Rim Salt Fog Habitat
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Nauw Outer Rim Seas
 region: Nauw
 culture:
@@ -63,6 +64,22 @@ First Line Answer seasons thicken this habitat’s social weather.
 The [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) are primary in this habitat, the Singing Fishermen among them. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
 
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Nauw Outer Rim Seas](nauw-outer-rim-seas.md): Marek Solon, Tide Warden of the Singing Nets Compact, a Steward.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Salt air; fog banks; cove tiers; keel-bank water; Singing Fishermen manners with sea life.
+
+**Travel reason — why anyone comes.** Live the wet Outer Rim world—fog as ecology, not empty weather.
+
+**Unique — what exists nowhere else as a whole.** Salt-fog habitat as rim’s living whole—coves and keels sharing one wet body.
+
+**Cost — what being there costs.** Getting lost in fog. Ignoring distress. Treating habitat as conquest sea.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Nauw Outer Rim Seas](nauw-outer-rim-seas.md) · [Outer Rim Keel Banks](outer-rim-keel-banks.md) · [Rim-Rest](rim-rest.md)  | Nest |
 
 ## Notes
 

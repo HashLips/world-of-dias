@@ -2,6 +2,7 @@
 category: region
 name: Glasswater Feed Channels
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Glasswater Fields
 region: Nauw
 culture:
@@ -55,6 +56,22 @@ Mirror Lull lore and Tubehold vigilance both walk these banks. Banana Draft barg
 The channels belong to Steward farm country: the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) are primary. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
 
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Glasswater Fields](glasswater-fields.md): Leora Finn, Harvest Warden of the Field Circles, a Steward.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Irrigation and mirror-bright cuts; glass on lull days; muddy on rain weeks; Tubehold waterlines.
+
+**Travel reason — why anyone comes.** Feed farms and tubes—Steward/Weaver water work.
+
+**Unique — what exists nowhere else as a whole.** Feed channels as Glasswater’s wet infrastructure—not Brindle cord rivers alone.
+
+**Cost — what being there costs.** Neglecting pair watches. Diverting without Concord manners.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Glasswater Fields](glasswater-fields.md) · [Glasswater Mirror Pool](glasswater-mirror-pool.md) · [Tubehold](tubehold.md)  | Nest |
 
 ## Notes
 

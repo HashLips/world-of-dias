@@ -19,6 +19,9 @@ related:
   - Unknown Factions of F432
   - Faction Relations and Conflicts of Dias
   - Preservation and Reunification of Dias
+  - Faction Present Aims of Dias
+  - Wholeform Quest Talk
+  - Seed-of-Resonance Sermons
   - The Unweaving
   - F432 Faction Distribution of Dias
 themes:
@@ -106,6 +109,15 @@ On the map: [F432 Faction Territories Map](../artworks/f432-faction-territories-
 ### Contribution to making Dias whole
 
 **Inspection.** Readers check research sites, Prime Bridge evidence and calibration benches for hidden faults, and their timed annotations are trusted evidence. Some Reader elders believe the Fracture itself is a kind of window that never closed. Others think that idea is dangerous. They are also wary of the Unweaving in a particular way: they say it is the one thing that does not appear even when everything else does.
+
+### Present aims (beyond crystal rumor)
+
+Index: [Faction Present Aims of Dias](../world/faction-present-aims-of-dias.md).
+
+- **Timed truth, not ferry promises.** Phase stamps and Glassfold inspection without claiming band transit.
+- **Annotate Wholeform/Seed talk as glimpse-rumor**, never as Witness-grade find.
+- **Partner Seekers and Witnesses** on evidence manners while staying a minor unbannered community—no new major banner.
+- **Refuse Unweaving “appearances”** sold as proof; absence that will not show stays caution, not taxonomy.
 
 ## Notes
 

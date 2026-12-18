@@ -32,6 +32,10 @@ related:
   - Seekers of Coherence
   - Faction Relations and Conflicts of Dias
   - Preservation and Reunification of Dias
+  - Faction Present Aims of Dias
+  - Wholeform Quest Talk
+  - Seed-of-Resonance Sermons
+  - Pre-War Gearing and Skirmish Pressure of Dias
   - The Unweaving
   - F432 Faction Distribution of Dias
 themes:
@@ -147,6 +151,15 @@ Makers are strongly represented in the **Freebands of Sorel** and the **Exile Mu
 ### Contribution to making Dias whole
 
 **Construction.** The Makers build the physical side of the dream: resonance frames, model bridges after Prime Bridge accounts, calibration rigs for the Seekers, shielding for archive vaults, and shelters for crews who work near bleed. Their great argument is that **reunification will be built, not found**. Somewhere in the yards, they say, is the first scaffold of a whole world. Clean-undo discipline is their answer to the fear that a careless attempt could make the Fracture worse. Maker workshops are also a known target of the Unweaving's influence, through rigs that fail without cause and plans that go quiet. Yard masters post watch rotations that every apprentice learns.
+
+### Present aims (beyond crystal rumor)
+
+Index: [Faction Present Aims of Dias](../world/faction-present-aims-of-dias.md).
+
+- **Build, do not wait on Wholeform.** Claimscar and Secondfire keep unfinished join-models and clean-undo proofs on the floor; [Wholeform Quest Talk](../myths/wholeform-quest-talk.md) may colour yard gossip, but the work is timber and seams.
+- **Protect produce and salvage under pre-war weather.** Geared campaign and Freeband kits guard vents and crates without open war ([Pre-War Gearing and Skirmish Pressure of Dias](../world/pre-war-gearing-and-skirmish-pressure-of-dias.md)).
+- **Argue “new whole” vs restore-Prime** with Keepers and Witnesses at Shared Table—never Forced-Final success.
+- **Seed sermons stay myth.** [Seed-of-Resonance Sermons](../myths/seed-of-resonance-sermons.md) may inspire unfinished metaphors; no yard sells a Seed.
 
 ## Banner
 

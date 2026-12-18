@@ -1,16 +1,18 @@
 ---
-
 category: region
 name: F610 (frequency realm)
 place_type: realm
 parent_region: Dias
 region: Dias
-culture:
+origin_frequency: F610
 related:
   - Dias
   - F432 (frequency realm)
   - F960 (frequency realm)
+  - F120 (frequency realm)
+  - F200 (frequency realm)
   - The Glassfold Ledge
+  - Readers of the Veil
   - Veil Scribes
   - The Minute of True Faces
   - Awake 1
@@ -99,6 +101,29 @@ F610’s fundamental difference is **timed disclosure**: concealed structure bec
 | Contrast | Not F432’s continuous desk clarity; not F120’s near-return rhyme; not F200’s lasting coherence glow |
 
 F432 investigators keep the proverb: *you may see truly, but not for long.*
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are in F610.** Ledge, pane, and fold. Crystalline seams and thin transparency bands with timed marks. For a minute, concealed structure goes sincere—then opacity returns. Surveyor hunger for clarity tempered by refusal to stare past the interval.
+
+**Travel reason — why anyone comes (or is drawn).** Brief true faces, investigative precision, Glassfold study. The Glassfold Ledge for reliable reveal windows. Readers of the Veil in Veloria and Nauw carry discreet inspector work. F432 myths warn: you may see truly, but not for long.
+
+**Unique — what exists nowhere else as a whole.** Timed disclosure—not lie-detection, not omniscience. Truth as a window, then veil again. Contrast F432’s continuous desk clarity, F120’s near-return rhyme, and F200’s lasting coherence glow.
+
+**Cost — what being here costs.** Anti-stare manners. Treating a minute as permanent truth. Soft-limit breach fantasies of forever-visible structure. New crossings rare; understanding the band is not a ticket. Residual seam light in F432 is not a redrawn permanent window.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+| [Dias](../world/dias.md) | Parent cosmos; reveal veil as a frequency of the stack |
+| [F432 (frequency realm)](f432-frequency-realm.md) | Hub hosting minor Readers; investigator proverb |
+| [F120 (frequency realm)](f120-frequency-realm.md) · [F200 (frequency realm)](f200-frequency-realm.md) · [F960 (frequency realm)](f960-frequency-realm.md) | Contrast — near-return, lasting glow, revision vs brief pane |
+| [The Glassfold Ledge](the-glassfold-ledge.md) | Key internal region for studied intervals |
+| [Readers of the Veil](../cultures/readers-of-the-veil.md) | Minor F610 faction in F432 |
+| [Mirror-Wake Inversion](../phenomena/mirror-wake-inversion.md) · [Third Window Shelf](third-window-shelf.md) | Reveal strain and ledge navigation |
+| [Ledger addendum of F120 F380 F610 and F840](../stories/ledger-addendum-of-f120-f380-f610-and-f840.md) | How F432 recorded the quieter bands |
+| [Structure of Dias](../world/structure-of-dias.md) · [Frequency as fundamental law](../rules/frequency-as-fundamental-law.md) | Stack role and designation expectations |
 
 ## Notes
 

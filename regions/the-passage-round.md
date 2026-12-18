@@ -2,6 +2,7 @@
 category: region
 name: The Passage Round
 place_type: dream landmark
+origin_frequency: not_applicable
 parent_region: Delci Beta's inward life
 region: Mountain of Majestic Good Trade
 culture:
@@ -16,6 +17,10 @@ related:
   - Calen Brink
   - My Path
   - Animals on the Round Door
+  - The Still Hours on Good Trade
+  - The Harmonic Saga
+  - Saga Side Journeys of Dias
+  - Driftfall
 themes:
   - dream architecture
   - chosen destination
@@ -61,6 +66,22 @@ Shore rumor calls the whole sequence **passage**. Delci treats it as infrastruct
 ## Stories or Depictions
 
 **Signing the Passage** records Calen Brink's first guided walk through the Round under the handshare rule.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Stable dream threshold inside Delci Beta: tube-shaped coliseum; fixed descent; logbook destination; grand door.
+
+**Travel reason — why anyone comes.** Sign a destination and walk through—inward life geography, not F432 road.
+
+**Unique — what exists nowhere else as a whole.** Passage Round as dream landmark—Delci’s mind-stage, not a band ferry.
+
+**Cost — what being there costs.** Treating dream door as frequency subway. Opening sealed chamber casually.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [The Sealed Beta Chamber](the-sealed-beta-chamber.md) · [Delci Beta](../inhabitants/delci-beta.md)  | Nest / dreamer |
 
 ## Notes
 

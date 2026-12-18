@@ -26,7 +26,7 @@ time_span: ongoing
 
 ## Overview
 
-**Conflict Verbs of F432** translates Dias quarrels into what people actually *do* when they disagree. The world prefers wonder, stamps, boycotts, rebuilds and audits over war. Open faction war is not a verb here.
+**Conflict Verbs of F432** translates Dias quarrels into what people actually *do* when they disagree. The world prefers wonder, stamps, boycotts, rebuilds and audits over war. Open faction war is not a verb here. Skirmish and pre-war gearing exist—armies and geared campaign members protect produce and assets without making conquest the weather ([Pre-War Gearing and Skirmish Pressure of Dias](pre-war-gearing-and-skirmish-pressure-of-dias.md)).
 
 ## Core Premise
 

@@ -92,6 +92,23 @@ No story is set here yet. It suits waiting stories and arrivals with bad news.
 
 **Roads here:** [The Tidewalk](the-tidewalk.md) (Weavers, Lumira to the Fruit Road); [The Hearttide Lane](the-hearttide-lane.md) (Weavers, sea lane of the isles). See [Roads of F432](../world/roads-of-f432.md).
 
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Mainland landing facing Hallow Bay; Tidewalk middle stop; waiting made into hosting; infrequent intentional ferries.
+
+**Travel reason — why anyone comes.** Cross to Calareth or join Tidewalk toward Quiet Well / Open Hand—Weaver coastal door.
+
+**Unique — what exists nowhere else as a whole.** Waiting-as-hosting landing—Hearttide manners on the shore, not a busy Nauw pier.
+
+**Cost — what being there costs.** Weeks of wait. Soft voices. Mistaking delay for refusal.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Wabet](wabet.md) · [Isle of Calareth](isle-of-calareth.md) · [Hallow Bay](hallow-bay.md) · [The Tidewalk](the-tidewalk.md)  | Nest |
+|  [Weavers of the Hearttide](../cultures/weavers-of-the-hearttide.md)  | Landing people |
+
 ## Notes
 
 Named first in the Tidewalk entry. Local water only, not a band ferry.

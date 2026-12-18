@@ -2,6 +2,7 @@
 category: region
 name: Claimscar Yard
 place_type: town
+origin_frequency: not_applicable
 parent_region: Driftfall
 region: Sorel
 culture:
@@ -138,6 +139,24 @@ Claimscar is Maker ground: the [Makers of the Unfinished](../cultures/makers-of-
 **Leadership and faction:** Garen Scar, Free-Captain, leads the yard's dominant crew. Garen is Human and [Steward](../cultures/stewards-of-the-living-ground.md)-born, one of Sorel's Steward community, and captaining a mostly Maker yard has made Garen one of the [Makers of the Unfinished](../cultures/makers-of-the-unfinished.md) by adoption. Race and origin do not change.
 
 **Roads here:** [The Turncloth Road](the-turncloth-road.md) (contested, Hearthvale to Driftfall); [The Unlit Way](the-unlit-way.md) (unknown factions, eastern Sorel). See [Roads of F432](../world/roads-of-f432.md).
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are in Claimscar Yard.** Tarps, scarred hull pieces, cookfires, painted claim marks, washline troughs with fishtail-notched test cloths. Dirt-and-rope Driftfall—not Good Trade mountain hospitality.
+
+**Travel reason — why anyone comes.** Inland Freeband claims on Sprout Vent runoff and salvage rights the shore prefers not to advertise. Shared cookfire breakfast; Turncloth loads; Unlit exit marks. Ugly work made ordinary.
+
+**Unique — what exists nowhere else as a whole.** Claimscar claim politics under Garen Scar’s dominant crew—shared fire, not shared claims. Washlines for Saltjaw mineral tests kept separate from pegs. Tarp Edge rent questions live here in freeband manners.
+
+**Cost — what being there costs.** Double-paint means teeth. Vent-sprout night arguments. Mistaking breakfast for democracy. Vexra Coil’s wider politics brush without owning every fire.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+| [Driftfall](driftfall.md) · [Sorel](sorel.md) · [Sprout Vent](sprout-vent.md) · [Flagweek Strip](flagweek-strip.md) | Nest and vent weather |
+| [Makers of the Unfinished](../cultures/makers-of-the-unfinished.md) · [Freebands of Sorel](../cultures/freebands-of-sorel.md) · [The Turncloth Road](the-turncloth-road.md) | Crew politics and road |
+| [Claimscar Cookfire Circle](claimscar-cookfire-circle.md) · [Freeband Tarp Edge](freeband-tarp-edge.md) · [Keeping House at the Tarp Edge](../cultures/keeping-house-at-the-tarp-edge.md) | Yard customs and household cost |
 
 ## Notes
 

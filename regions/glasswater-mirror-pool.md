@@ -2,6 +2,7 @@
 category: region
 name: Glasswater Mirror Pool
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Glasswater Fields
 region: Glasswater Fields
 culture:
@@ -49,6 +50,22 @@ Glasswater night-watch rule; Still Pool Vigil myth/story cousins.
 The pool lies in Steward farm country: the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) are primary, with Weavers of the Hearttide secondary on calm days. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
 
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Glasswater Fields](glasswater-fields.md): Leora Finn, Harvest Warden of the Field Circles, a Steward.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Still water pocket; sky and grain reflect clean; night-watch pairs log “mirror calm.”
+
+**Travel reason — why anyone comes.** Read beauty as weather that can hide a dam lie if watch is unpaired.
+
+**Unique — what exists nowhere else as a whole.** Mirror Pool as lull-weather landmark—beauty with vigilance cost.
+
+**Cost — what being there costs.** Solo watch. Trusting calm as safety. Dam lies under reflection.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Glasswater Fields](glasswater-fields.md) · [Glasswater Feed Channels](glasswater-feed-channels.md) · [Tubehold](tubehold.md)  | Nest |
 
 ## Notes
 

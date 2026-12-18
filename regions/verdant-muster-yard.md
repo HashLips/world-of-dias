@@ -83,6 +83,23 @@ Enter from Verdant farm lanes, find your lineage ring before sun clears the rank
 
 **Roads here:** [Eastbound Fruit Road](eastbound-fruit-road.md) (western END/start). See [Roads of F432](../world/roads-of-f432.md).
 
+### Four pillars (region definition)
+
+**Sensory — how you know you are at Verdant Muster Yard.** Ox barns, fruit-rank chalk, doorstones at barn mouths, convoy dust before Eastbound Fruit Road. Orchard argument becoming honest loads.
+
+**Travel reason — why anyone comes.** Orchard END muster—Steward farm lines, clerks, ox keepers. Keepers pass on Ember legs. Where carts become road freight for Nauw hunger.
+
+**Unique — what exists nowhere else as a whole.** Fruit-rank honesty at the western start of the Fruit Road—not Basin Span Toll ranks alone, not Flagweek flag meals.
+
+**Cost — what being there costs.** Downgrades. Doorstone manners. Convoy patience after muster grades.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+| [Verdant Reach](verdant-reach.md) · [Eastbound Fruit Road](eastbound-fruit-road.md) · [Open Hand Way](open-hand-way.md) · [Wabet](wabet.md) | Nest and road start |
+| [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) · [The Short Row](../stories/the-short-row.md) | Farm tone and post-muster farm stories |
+
 ## Notes
 
 Map pin ~26, 42. Orchard muster before long haul east.

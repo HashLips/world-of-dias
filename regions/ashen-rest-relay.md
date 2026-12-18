@@ -2,6 +2,7 @@
 category: region
 name: Ashen Rest Relay
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: The Ashen Hearthline
 region: The Ashen Hearthline
 culture:
@@ -74,6 +75,22 @@ Rest viability rule geography. F840 ethics on the road. Distinct from Hearthvale
 ## Stories or Depictions
 
 Hearthline travel planning; Ember Keeper maintenance.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Declared Hearthline stop; heat and shelter checks; Ember Keeper clearance before push.
+
+**Travel reason — why anyone comes.** Clear rest plan before route continues—no rest plan, no route.
+
+**Unique — what exists nowhere else as a whole.** F840 rest-as-building: shelter ethics made into a stop.
+
+**Cost — what being there costs.** Skipping rest. Speeches that dry the air. Pretending ash forgave the day.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [The Ashen Hearthline](the-ashen-hearthline.md) · [Kindle Spur Rest Nook](kindle-spur-rest-nook.md) · [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md)  | Nest |
 
 ## Notes
 

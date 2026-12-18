@@ -2,6 +2,7 @@
 category: region
 name: The Mix Orchard
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Wabet
 region: Wabet
 culture:
@@ -56,6 +57,23 @@ The Vitrin Saga's hidden source. The yield people counted was about ten. One sma
 The orchard sits in rural Steward country: the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) are primary, with Keepers of the Last Warmth secondary. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
 
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Wabet](wabet.md): Elyra Mossen, First Keeper of the Wabet Keepers, a Steward.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Small planting past Lent Strip; Vitrin trees that stop at about ten fruits and one late cling; Sella’s silence about method.
+
+**Travel reason — why anyone comes.** See the mixed fruits that should not be named as recipe—local wonder without harvest pride.
+
+**Unique — what exists nowhere else as a whole.** Vitrin as lived orchard mystery—not Fruit Road convoy ranks.
+
+**Cost — what being there costs.** Questions refused kindly. Protecting the mix. Treating ten fruits as a yield target.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Wabet](wabet.md) · [Lent Strip](lent-strip.md) · [Orrow House](orrow-house.md)  | Nest |
+|  [Sella Orrow](../inhabitants/sella-orrow.md) · [Vitrin](../flora/vitrin.md)  | Grower / fruit |
 
 ## Notes
 

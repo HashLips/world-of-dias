@@ -2,6 +2,7 @@
 category: region
 name: Brindle Cord Rivers
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Brindle March
 region: Nauw
 culture: Nauw Fruit Reverence
@@ -58,6 +59,22 @@ Road songs sometimes call the cords “the March’s wet twin.” Stillness lore
 The [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) are primary among the barge crews, with Witnesses of Recurrence secondary as toll clerks. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
 
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Brindle March](brindle-march.md): Bren Holloway, Road Marshal of the Marchbound Wardens, a Witness by adoption.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Glass-bright feeders and barge channels; mist-lift ropes laid flat; cord to Glasswater and Basin.
+
+**Travel reason — why anyone comes.** Barge and water travel through Witness March without turning channels into conquest.
+
+**Unique — what exists nowhere else as a whole.** Cord rivers as Brindle’s braid identity—Ledger Road’s wet cousin.
+
+**Cost — what being there costs.** Dam lies. Ignoring stillness episodes. Loud barge manners.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Brindle March](brindle-march.md) · [Glasswater Fields](glasswater-fields.md) · [Velorian Basin](velorian-basin.md)  | Nest |
 
 ## Notes
 

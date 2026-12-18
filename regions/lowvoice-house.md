@@ -64,6 +64,22 @@ No story is set here yet. It suits reconciliation and refusal scenes.
 
 **Roads here:** [The Core Way](the-core-way.md) runs through the second ring nearby. See [Roads of F432](../world/roads-of-f432.md).
 
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Second-ring Weaver prepared rooms around the corner from Softfruit—soft voices, assent cloth, shared quiet.
+
+**Travel reason — why anyone comes.** Weaver hall: rooms for anyone who needs a held tone before the street hardens.
+
+**Unique — what exists nowhere else as a whole.** Hearttide capital porch—consent space beside Shared Table joy.
+
+**Cost — what being there costs.** Prepared silence. Mistaking soft rooms for secrecy cabals.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Veloria City](veloria-city.md) · [Softfruit Table Hall](softfruit-table-hall.md) · [Weavers of the Hearttide](../cultures/weavers-of-the-hearttide.md)  | Nest |
+
 ## Notes
 
 Part of the faction halls of Veloria (see [Veloria City](veloria-city.md)).

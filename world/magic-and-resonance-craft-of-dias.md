@@ -36,7 +36,7 @@ time_span: ongoing
 
 ## Overview
 
-**Magic and Resonance Craft of Dias** is the short answer: yes, Dias has magic—and that magic is **resonance crafting**. Basics are common life skill. Career trees (Craft, Clash, Heal, Endure) are optional depth. Frequency remains the law; unexplained spell-mana does not ([CORE-PILLARS](../CORE-PILLARS.md)).
+**Magic and Resonance Craft of Dias** is the short answer: yes, Dias has magic—and that magic is **resonance crafting**. Ordinary livelihoods are the cultural default (*profession, no resonance*). Softfruit noticing may sit beside that without forcing a crafter identity. Career trees (Craft, Clash, Heal, Endure) are optional depth. Crystal spice elevates extraordinary work only—it is not required fuel. Frequency remains the law; unexplained spell-mana does not ([CORE-PILLARS](../CORE-PILLARS.md)). See [Three Registers of Resonance Life of Dias](three-registers-of-resonance-life-of-dias.md) and [Resonance Crystals of Dias](resonance-crystals-of-dias.md).
 
 ## Core Premise
 

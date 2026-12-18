@@ -29,6 +29,9 @@ related:
   - Seekers of Coherence
   - Faction Relations and Conflicts of Dias
   - Preservation and Reunification of Dias
+  - Faction Present Aims of Dias
+  - Wholeform Quest Talk
+  - Seed-of-Resonance Sermons
   - The Unweaving
   - F432 Faction Distribution of Dias
 themes:
@@ -143,6 +146,15 @@ Weavers are prominent in Wabet's gathering life under the **Silent Dune Keep** a
 ### Contribution to making Dias whole
 
 **Resonance among people.** The Weavers argue that a world cannot be reunited by people who cannot sit in one room. They keep the faction meetings livable, guard consent for reunification experiments that affect neighbours, and hold the shared tables where every faction reports to every other. In research settings they run the consent and crowd-safety protocols. Some Weaver circles study whether cooperative, consenting resonance across many people and peoples could contribute to alignment. That is a theory, unproven. Weavers also say they can feel the Unweaving: a room that goes flat, not calm, and a gathering where no one remembers why they came.
+
+### Present aims (beyond crystal rumor)
+
+Index: [Faction Present Aims of Dias](../world/faction-present-aims-of-dias.md).
+
+- **Consent first on every shared experiment**—Hearttide Lane, Tidewalk, Softfruit guest manners.
+- **Keep grief and joy tables open** so reunification talk does not become coercion; Wholeform “full form” talk is refused when it skips neighbour ask.
+- **Host mediation** between Maker haste and Keeper slow; between Seeker tune and Witness pause.
+- **Seed-as-root-tone** may colour song; it is not a prophecy stall and not a ferry.
 
 ## Banner
 

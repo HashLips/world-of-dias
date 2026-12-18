@@ -2,6 +2,7 @@
 category: region
 name: Glasswater Ag Channel Habitat
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Glasswater Fields
 region: Nauw
 culture:
@@ -59,6 +60,22 @@ Mirror Lull lore and Child Who Inherited a Tube both drink from this habitat.
 This habitat is Steward farm country: the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) are primary. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
 
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Glasswater Fields](glasswater-fields.md): Leora Finn, Harvest Warden of the Field Circles, a Steward.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** River-fed plains; irrigation cuts; food-heart farms; mirror-lull water; Tubehold vigilance.
+
+**Travel reason — why anyone comes.** Farm and watch the honest wet ecology that feeds Nauw.
+
+**Unique — what exists nowhere else as a whole.** Ag-channel habitat as Glasswater’s living whole—swallows and dam watches together.
+
+**Cost — what being there costs.** Dam lies. Solo night watch. Treating fields as empty conquest.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Glasswater Fields](glasswater-fields.md) · [Glasswater Feed Channels](glasswater-feed-channels.md) · [Tubehold](tubehold.md)  | Nest |
 
 ## Notes
 

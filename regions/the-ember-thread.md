@@ -89,6 +89,23 @@ No story is set on the Thread yet. It suits relay tales, kin reunions and relief
 
 **Leadership:** no single authority. Each stretch answers to the region it crosses: the Canopy Kin, Verdant Reach, the Westfold clerks and the Hearth Compact.
 
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Canopy lodge hearths to orchard Tinlight coal to Westfold chain to Hearthvale rebuild smoke. Keeper relay warmth.
+
+**Travel reason — why anyone comes.** Ties Keeper home areas: Aelwyn ↔ Verdant ↔ Westfold ↔ Hearthvale. Coal tins, rest-viability, second-beginning hope.
+
+**Unique — what exists nowhere else as a whole.** Last Warmth’s long thread across Wabet into Sorel—not Fruit Road ranks, not Turncloth flag wars.
+
+**Cost — what being there costs.** Cold Gaps between rests. Almost-enough coin at Westfold. Raid-energy watches.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+| [Aelwyn Canopy](aelwyn-canopy.md) · [Tinlight Lodge](tinlight-lodge.md) · [Westfold Toll](westfold-toll.md) · [Hearthvale](hearthvale.md)  | Route nest |
+| [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md)  | Road people |
+
 ## Notes
 
 Part of [Roads of F432](../world/roads-of-f432.md). Tinlight Lodge is named here and has no entry of its own yet.

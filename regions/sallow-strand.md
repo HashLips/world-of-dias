@@ -2,6 +2,7 @@
 category: region
 name: Sallow Strand
 place_type: town
+origin_frequency: not_applicable
 parent_region: Lumira Sands
 region: Wabet
 culture: Letter-Keepers of Sallow Strand
@@ -95,6 +96,23 @@ Sallow Strand is a Lumira coast hamlet in the Weavers' home area. The [Weavers o
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Lumira Sands](lumira-sands.md): Iskar Lüm, Dune Keeper of the Silent Dune Keep, a Weaver by adoption.
 
 **Roads here:** [The Hearttide Lane](the-hearttide-lane.md) (Weavers, sea lane of the isles). See [Roads of F432](../world/roads-of-f432.md).
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Lumira coast shingle east of Glasswake; fishing and glasswort; Letter House holding what the sea brings.
+
+**Travel reason — why anyone comes.** Hamlet known for letters kept until the right person comes—Tidewalk/Hearttide coastal manners.
+
+**Unique — what exists nowhere else as a whole.** Sea-post quiet in Weaver country—not Quiet Well wrong maps, not Hallow Bay ribbons alone.
+
+**Cost — what being there costs.** Waiting. Soft voices. Storm letters that never match.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Lumira Sands](lumira-sands.md) · [Glasswake Rock](glasswake-rock.md) · [The Letter House of Sallow Strand](the-letter-house-of-sallow-strand.md)  | Nest |
+|  [Weavers of the Hearttide](../cultures/weavers-of-the-hearttide.md)  | Hamlet tone |
 
 ## Notes
 

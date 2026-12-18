@@ -2,6 +2,7 @@
 category: region
 name: Fellgrove
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: That Forest
 region: Wabet
 culture:
@@ -58,6 +59,22 @@ No faction settles Fellgrove. Stewards and Keepers of the Last Warmth from the V
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Verdant Reach](verdant-reach.md): Maes Thorn, Orchard Warden of the Verdant Stewards, a Steward.
 
 **Roads here:** [The Ember Thread](the-ember-thread.md) (Keepers, Aelwyn Canopy to Hearthvale). See [Roads of F432](../world/roads-of-f432.md).
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Named deep-stand inside That Forest; bark-wolf country; Listener paths; Softfall like a soft roof.
+
+**Travel reason — why anyone comes.** Deep path work for those who must—silence as manners, not emptiness.
+
+**Unique — what exists nowhere else as a whole.** Fellgrove as That Forest’s named stand—Listener texture inside Steward country.
+
+**Cost — what being there costs.** Wolves. Getting lost. Loud manners refused.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [That Forest](that-forest.md) · [Verdant Reach](verdant-reach.md)  | Nest |
 
 ## Notes
 

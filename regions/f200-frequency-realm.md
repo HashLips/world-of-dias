@@ -1,17 +1,20 @@
 ---
-
 category: region
 name: F200 (frequency realm)
 place_type: realm
 parent_region: Dias
 region: Dias
-culture:
+origin_frequency: F200
 related:
   - Dias
   - F432 (frequency realm)
   - F500 (frequency realm)
   - Aurel Meridian
   - Aurel-kind
+  - Seekers of Coherence
+  - Soft-Ray Procession Hall
+  - Meridian Soft Gathering Manners
+  - Filament Cores of Aurel-kind
   - The Distant Companies
   - Distant lumen-abyss bleed
   - Partial Harmonic Index fragment
@@ -29,14 +32,12 @@ related:
   - F200 Pillar-Stags
   - Bandwidth Sky-Mantas
   - Structure of Dias
-  - Soft-Ray Procession Hall
-  - Meridian Soft Gathering Manners
-  - Filament Cores of Aurel-kind
   - Nesting and Scale of Dias
   - Dias nesting hierarchy
   - Frequency Difference Primer of Dias
   - Established Frequency Realms of Dias
   - Frequency as fundamental law
+  - Preservation and Reunification of Dias
 themes:
   - light
   - serenity
@@ -102,6 +103,28 @@ F200’s fundamental difference is **coherence-as-substance**: luminosity and he
 | Contrast | Pole opposite F500’s null; not F432’s markets; not F380’s mood-weather (clarity ≠ emotion climate) |
 
 F432 meets F200 mostly as leaked glow, instrument jokes, and disputed indexes—not as a treaty coast.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are in F200.** Warm gold-to-champagne light with no soil-green or sea-blue to rest the eye. Sound softens into bells or hush. Architecture reads as filaments, lenses, and standing waves. Soft-ray processions and Meridian manners feel like the air itself prefers alignment.
+
+**Travel reason — why anyone comes (or is drawn).** Coherence, calibration, and held radiance. Soft gatherings and Soft-Ray Procession Hall. Seekers of Coherence in F432 still orient toward this band as ancestry and practice. Most F432 people never arrive; they meet F200 as glow, omen, and disputed index, not as a trade coast.
+
+**Unique — what exists nowhere else as a whole.** Coherence-as-substance: luminosity and light-flow ecologies instead of F432 matter. The luminosity pole of the known stack—mirror opposite F500’s null, not a brighter version of F432 markets or F380 mood-weather.
+
+**Cost — what being here costs.** Peace with weight. Alignment pressure that can feel absolute. Pattern preservation before appetite. Carbon-style habits and F432 forest-and-harbor maps fail here; translate or lose your bearings. New crossings into F432 stay rare; understanding the band is still not a ticket.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+| [Dias](../world/dias.md) | Parent cosmos; frequency substrate and shared dream of wholeness |
+| [F500 (frequency realm)](f500-frequency-realm.md) | Mirror pole — luminosity against null / Unweaving absence |
+| [F432 (frequency realm)](f432-frequency-realm.md) | Home band that hosts Seekers; meets F200 as leaked glow and partial harmonics |
+| [Aurel Meridian](aurel-meridian.md) | Best-documented inhabited corridor inside F200 |
+| [Seekers of Coherence](../cultures/seekers-of-coherence.md) | F200-origin faction community living in F432 |
+| [Distant lumen-abyss bleed](../phenomena/distant-lumen-abyss-bleed.md) · [Ledger mention of F200 and F500](../stories/ledger-mention-of-f200-f500.md) | How the poles are named and feared together from F432 |
+| [Structure of Dias](../world/structure-of-dias.md) · [Frequency as fundamental law](../rules/frequency-as-fundamental-law.md) | Stack roles and designation expectations |
 
 ## Notes
 

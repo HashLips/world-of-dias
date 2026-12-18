@@ -2,6 +2,7 @@
 category: region
 name: The Stillmouth
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Sorel
 region: Sorel
 culture: Aumeri Unfound Ethic
@@ -59,6 +60,23 @@ Salt Ledger talk tells it as a door, a grave, a mirage, and a sunken island. The
 The Stillmouth is the sea approach to the Aumeri's island. The Aumeri are known F432 kinds whose faction ties are not recorded, so the distribution lists the approach as "none recorded" rather than as an [unknown faction](../world/unknown-factions-of-f432.md). See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
 
 **Leadership:** no leader is recorded. These waters are no one's seat.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Broken white water around empty timber ring; Counting Current; south-west of Saltjaw shelf; post-withdrawal sea scar.
+
+**Travel reason — why anyone comes.** Approach the empty ring where Aumere was—Houses fleet met Nessa; shot; island withdrew.
+
+**Unique — what exists nowhere else as a whole.** Stillmouth as Aumere’s sea approach scar—not strait, harbour, or door.
+
+**Cost — what being there costs.** Solving where Aumere went. Treating empty ring as ferry. Raid energy on memory.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Aumere](aumere.md) · [Sorel](sorel.md) · [Saltjaw](saltjaw.md)  | Nest |
+|  [ISLAND-SAGA-PATH](../ISLAND-SAGA-PATH.md) · [Nessa Orvay](../inhabitants/nessa-orvay.md)  | Saga / meeting |
 
 ## Notes
 

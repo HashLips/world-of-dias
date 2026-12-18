@@ -2,6 +2,7 @@
 category: region
 name: Brindle March
 place_type: region
+origin_frequency: not_applicable
 parent_region: Nauw
 region: F432 (frequency realm)
 culture:
@@ -33,6 +34,11 @@ related:
   - Brindle Cord Rivers
   - Landforms of F432
   - F432 Journey Routes of Dias
+  - Roadglow on the Approach
+  - The Lumen Saga
+  - The Harmonic Saga
+  - Saga Side Journeys of Dias
+  - DEB Gate of Veloria
 themes:
   - overland travel
   - road networks
@@ -86,6 +92,25 @@ Brindle March is the home area of the [Witnesses of Recurrence](../cultures/witn
 **Leadership and faction:** Bren Holloway, Road Marshal, leads the Marchbound Wardens. Bren is Human and [Steward](../cultures/stewards-of-the-living-ground.md)-born, and leading the March has made him one of the [Witnesses of Recurrence](../cultures/witnesses-of-recurrence.md) by adoption. His race and origin do not change. The Witnesses keep the records and toll chalk the Wardens enforce.
 
 **Roads here:** [The Ledger Road](the-ledger-road.md) (Witnesses, Veloria to the Long Gate); [Eastbound Fruit Road](eastbound-fruit-road.md) (Stewards, Wabet orchards to the Basin). See [Roads of F432](../world/roads-of-f432.md).
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are in Brindle March.** Road spine and bridge timber; cord-river freight water; toll chalk; traveling settlements. A hush can fall route-wide on stillness nights. Load-share lean posts and Copy Stones along the Ledger Road.
+
+**Travel reason — why anyone comes.** Every traveler has a road. Primary terrestrial belt between Basin/Veloria and Glasswater, and the usual overland approach to Long Gate and Hearthvale. Distant travelers meet Nauw here first.
+
+**Unique — what exists nowhere else as a whole.** Witness home corridor: toll chalk, witness chips, Twopass Ledgers, and road law as culture. Not Veloria’s rings, not Glasswater’s mirror farms—transit geography that can feel like more than wood and stone.
+
+**Cost — what being there costs.** Burden-sharing disputes. Stillness episodes that unsettle schedules. Weak Old Masters charm lore. Leadership by adoption into Witness ways without changing race or origin.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+| [Nauw](nauw.md) · [Velorian Basin](velorian-basin.md) · [Glasswater Fields](glasswater-fields.md) · [Long Gate](long-gate.md) | Nest and destinations |
+| [The Ledger Road](the-ledger-road.md) · [Eastbound Fruit Road](eastbound-fruit-road.md) | Spine roads |
+| [Witnesses of Recurrence](../cultures/witnesses-of-recurrence.md) · [The Copy Stones](the-copy-stones.md) | Home faction and craft |
+| [Brindle March stillness](../phenomena/brindle-march-stillness.md) · [The Long Gate Argument](../myths/the-long-gate-argument.md) | Road-scale hush and moral bridge talk |
 
 ## Notes
 

@@ -2,6 +2,7 @@
 category: region
 name: Coral Strand
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Isle of Calareth
 region: Wabet
 culture:
@@ -48,6 +49,22 @@ Coral Strand proves Calareth is not only prohibition. Joy is scheduled, watched,
 The strand lies in Calareth's Weaver country: the [Weavers of the Hearttide](../cultures/weavers-of-the-hearttide.md) are primary, with Stewards secondary. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
 
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Isle of Calareth](isle-of-calareth.md): Coris Vale, Isle Warden of the Calareth Watch, a Weaver by adoption.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Southern reef-ledge beach; shallow loud water over shell; tide-pool teaching; first swims; allowed boisterous joy.
+
+**Travel reason — why anyone comes.** Learn tide and joy on Calareth’s one loud concession—Hearttide play without conquest.
+
+**Unique — what exists nowhere else as a whole.** Coral Strand as Calareth’s joy beach—contrast to Elder Shelf quiet and Hallow Bay hosting.
+
+**Cost — what being there costs.** Reckless swims. Treating joy as permission to ignore assent elsewhere.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Isle of Calareth](isle-of-calareth.md) · [Elder Shelf](elder-shelf.md) · [Weavers of the Hearttide](../cultures/weavers-of-the-hearttide.md)  | Nest |
 
 ## Notes
 

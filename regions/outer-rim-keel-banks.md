@@ -2,6 +2,7 @@
 category: region
 name: Outer Rim Keel Banks
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Nauw Outer Rim Seas
 region: Nauw
 culture: Singing Fishermen
@@ -56,6 +57,22 @@ Rim songs warn apprentices: “Banks remember bragging.” Deep-keel lore stays 
 The banks are worked by Steward fishers: the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) are primary. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
 
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Nauw Outer Rim Seas](nauw-outer-rim-seas.md): Marek Solon, Tide Warden of the Singing Nets Compact, a Steward.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Shallow-to-sudden banks; fog lanes; shark talk; Singing Fishermen routes; depth as speech.
+
+**Travel reason — why anyone comes.** Learn keel manners off the rim—depth talks back.
+
+**Unique — what exists nowhere else as a whole.** Keel banks as Outer Rim underwater grammar—not Hollowmere loft alone.
+
+**Cost — what being there costs.** Sudden depth. Fog. Treating shark talk as comedy only.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Nauw Outer Rim Seas](nauw-outer-rim-seas.md) · [Rim-Rest](rim-rest.md) · [Hollowmere](hollowmere.md)  | Nest |
 
 ## Notes
 

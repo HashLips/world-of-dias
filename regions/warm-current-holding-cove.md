@@ -2,6 +2,7 @@
 category: region
 name: Warm Current Holding Cove
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: The Bloomline Estuary
 region: F380 (frequency realm)
 culture:
@@ -54,6 +55,22 @@ Tidehearts say the cove has refused fees. Warmth that can be bought stops being 
 ## Stories or Depictions
 
 Maps annotate clear-day and heavy-day timings for the same cove path, because the walk changes when the emotional climate does. Depictions show cloths like low flags and a basin that glows without burning. Negotiation days are remembered by who asked before they spoke.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Managed confluence pocket; amber-rose tributary; stabilize local tone; Hearttide weather; consent as door.
+
+**Travel reason — why anyone comes.** Gather, heal, or talk carefully—kitchen infrastructure, not franchise clinic or war room.
+
+**Unique — what exists nowhere else as a whole.** Warm Current Cove as F380 consent-hold water—without consent, feelings wear you back.
+
+**Cost — what being there costs.** Skipping consent. Crowding feelings. Franchise manners.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [The Bloomline Estuary](the-bloomline-estuary.md) · [Bloomline Holding Terrace](bloomline-holding-terrace.md) · [Weavers of the Hearttide](../cultures/weavers-of-the-hearttide.md)  | Nest |
 
 ## Notes
 

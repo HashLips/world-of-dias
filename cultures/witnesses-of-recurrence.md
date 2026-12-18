@@ -33,6 +33,9 @@ related:
   - Seekers of Coherence
   - Faction Relations and Conflicts of Dias
   - Preservation and Reunification of Dias
+  - Faction Present Aims of Dias
+  - Wholeform Quest Talk
+  - Seed-of-Resonance Sermons
   - The Unweaving
   - F432 Faction Distribution of Dias
 themes:
@@ -148,6 +151,15 @@ Witnesses are very influential among **Nauw Concord** clerks and toll keepers, a
 ### Contribution to making Dias whole
 
 **Research and memory.** The Witnesses compare what remains: Prime-era fragments, Fracture accounts, contradictory chronicles and Prime Bridge evidence. They grade claims, flag false matches, and keep the master difference-logs that every reunification theory must survive. Many Witnesses believe the Fracture left **rhymes**, recurring structures across the planes that could guide a reunion if they were read carefully. Others warn that this belief is itself a false match waiting to happen. Witness ledgers are also the faction network's early warning: when the Unweaving thins a district, names go missing from books before anyone remembers the people.
+
+### Present aims (beyond crystal rumor)
+
+Index: [Faction Present Aims of Dias](../world/faction-present-aims-of-dias.md).
+
+- **Stamp nothing that is not earned.** Wholeform and Seed stay `rumor` / `myth` in the ledgers; no Witness seal sells a reunification stone.
+- **Keep difference-logs and Brindle thank-you honesty** as daily dream-work—Ledger Road, Twopass, copy halls.
+- **Push partial publishes** when Houses seal too hard (Calibration aftermath manners), without inventing Zero answers.
+- **Argue “understand first”** against Maker haste and Seeker tune-pressure at Shared Table.
 
 ## Banner
 

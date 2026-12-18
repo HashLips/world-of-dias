@@ -2,6 +2,7 @@
 category: region
 name: Null-Edge Watch Cairn
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: F500 (frequency realm)
 region: F500 (frequency realm)
 culture:
@@ -54,6 +55,22 @@ Ignore the temporary-naming ban, the one mercy the stories agree on, and you giv
 ## Stories or Depictions
 
 Partial testimony: a clerk who returned without three hours and with a fear of empty shelves, unable to explain which three hours or why the shelves were the part that hurt. The myth says the cairn forgot its stones and the forgetting climbed into the teller. Depictions that try to be precise are the ones teachers cross out.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Contested name for stones or memory of stones; null concentration noticeable enough to frighten without unmaking.
+
+**Travel reason — why anyone comes.** Hold the rumor’s useful shape—not a tour destination or Zero door.
+
+**Unique — what exists nowhere else as a whole.** Null-Edge cairn as F500 rumor with shape—wrong word is already “there.”
+
+**Cost — what being there costs.** Touring it. Coordinates as conquest. Making Frequency Zero a place with a door.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [F500 (frequency realm)](f500-frequency-realm.md) · [Forget-Texture Margin](forget-texture-margin.md) · [The Unweaving](../world/the-unweaving-of-f500.md)  | Nest / mystery |
 
 ## Notes
 

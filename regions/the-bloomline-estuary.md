@@ -4,9 +4,12 @@ name: The Bloomline Estuary
 place_type: region
 parent_region: F380 (frequency realm)
 region: F380 (frequency realm)
+origin_frequency: not_applicable
 culture:
 related:
   - F380 (frequency realm)
+  - F432 (frequency realm)
+  - Weavers of the Hearttide
   - Tidehearts
   - The Day the Rain Learned Names
   - F380 Map
@@ -58,6 +61,25 @@ Maps often annotate the same path with two recommended timings: "clear-day" and 
 ### Nesting
 
 **Dias** → **F380 (frequency realm)** → **The Bloomline Estuary** → holding coves and current-edges. Hearttide coupling is realm-scale; the estuary is where that coupling becomes walkable geography.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are in the Bloomline Estuary.** Fan of mood tributaries—amber-rose Warm, silver-blue Clear, slate-violet Heavy, gold-green Bright, smoke-teal Quiet—blurring at edges, sharpening at holding coves. Affective pressure as much as depth.
+
+**Travel reason — why anyone comes.** Trackable confluence for gathering, healing, negotiation. Tone-share at Warm Current Holding Cove. Weavers in F432 orient to hearttide ancestry; Softfruit manners alone do not substitute for estuary climate.
+
+**Unique — what exists nowhere else as a whole.** F380’s map anchor where emotion-as-weather becomes chartable channels. Living climate cartography—not spectacle storm, not F200 light-coherence.
+
+**Cost — what being there costs.** Communal weather. Griefmute fronts, fear-narrow passages. Clear-day vs heavy-day timings. Mismanaged tone-share. New crossings rare; understanding is not a ticket.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+| [F380 (frequency realm)](f380-frequency-realm.md) · [Dias](../world/dias.md) | Parent Hearttide band and cosmos |
+| [F432 (frequency realm)](f432-frequency-realm.md) · [Weavers of the Hearttide](../cultures/weavers-of-the-hearttide.md) · [Tidehearts](../inhabitants/tidehearts.md) | Hub community and flagship people |
+| [Warm Current Holding Cove](warm-current-holding-cove.md) · [Holding Cove Tone-Share Custom](../cultures/holding-cove-tone-share-custom.md) | Confluence practice |
+| [The Day the Rain Learned Names](../myths/the-day-the-rain-learned-names.md) | Named-rain lore |
 
 ## Notes
 

@@ -83,6 +83,23 @@ Stop at assent porch, one soft sentence of need, accept bed or bowl offer. Pay V
 
 **Roads here:** [Saltwhisper Road](saltwhisper-road.md) (MID toward Quiet Well / Lumira). See [Roads of F432](../world/roads-of-f432.md).
 
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Saltwhisper MID; speech thins; heat-hush noon; honest beds; Weaver soft-voice porches.
+
+**Travel reason — why anyone comes.** Broker assent before Quiet Well manners deepen—Keeper/Weaver rest on dune road.
+
+**Unique — what exists nowhere else as a whole.** Listening Heat Rest as assent broker stop—not Fruit Road waystation comedy boards.
+
+**Cost — what being there costs.** Alone at night. Publishing wells. Loud noon speech.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Saltwhisper Road](saltwhisper-road.md) · [Quiet Well](quiet-well.md) · [Lumira Sands](lumira-sands.md)  | Nest |
+|  [Weavers of the Hearttide](../cultures/weavers-of-the-hearttide.md) · [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md)  | Assent hosts |
+
 ## Notes
 
 Map pin ~28, 64. Settlement-scale beds; not landmark-only.

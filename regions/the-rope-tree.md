@@ -2,6 +2,7 @@
 category: region
 name: The Rope Tree
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Hallow Bay
 region: Wabet
 culture:
@@ -48,6 +49,22 @@ The tree is ceremony that behaves like a contract. Saga fuel: a ribbon cut, a st
 The Rope Tree stands in Calareth's Weaver country: the [Weavers of the Hearttide](../cultures/weavers-of-the-hearttide.md) are primary, with Stewards secondary. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
 
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Isle of Calareth](isle-of-calareth.md): Coris Vale, Isle Warden of the Calareth Watch, a Weaver by adoption.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Salt-silvered mooring bollard; iron rings in bark; lines worn smooth; blue ribbon on first long-stay landing day.
+
+**Travel reason — why anyone comes.** Tie restraint promise—not ownership—on first longer stay at Hallow Bay.
+
+**Unique — what exists nowhere else as a whole.** Rope Tree as Hallow Bay’s public restraint bollard-legend.
+
+**Cost — what being there costs.** Claiming the tree. Skipping ribbon. Treating ribbon as ownership.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Hallow Bay](hallow-bay.md) · [Bay-Ribbon Guest Hall](bay-ribbon-guest-hall.md) · [Weavers of the Hearttide](../cultures/weavers-of-the-hearttide.md)  | Nest |
 
 ## Notes
 

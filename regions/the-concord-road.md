@@ -79,6 +79,23 @@ No story is set here yet.
 
 **Leadership:** within the Nauw Concord.
 
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Steward convoy dust, Tubehold dam mid, scrub redmile, Outer Rim salt approaching. Grain legs and fish legs swapping honesty.
+
+**Travel reason — why anyone comes.** Nauw’s own busiest Steward road: Basin → Tubehold → Cinder Nook / Hollowmere / Rim-Rest. Concord manners on the move.
+
+**Unique — what exists nowhere else as a whole.** Steward home-country spine to the rim—not Ledger Witness chalk, not Exile shame braid.
+
+**Cost — what being there costs.** Lonely scrub stretches. Redmile fear. Fog and joke-ferry misunderstandings at the end.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+| [Nauw](nauw.md) · [Tubehold](tubehold.md) · [Hollowmere](hollowmere.md) · [Redmile Bell Rest](redmile-bell-rest.md)  | Route nest |
+| [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md)  | Road people |
+
 ## Notes
 
 Part of [Roads of F432](../world/roads-of-f432.md).

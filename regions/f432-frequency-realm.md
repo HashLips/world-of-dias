@@ -1,11 +1,10 @@
 ---
-
 category: region
 name: F432 (frequency realm)
 place_type: realm
 parent_region: Dias
 region: Dias
-culture:
+origin_frequency: F432
 related:
   - F432 Faction Territories Map
   - Frequencies and Factions of Dias
@@ -218,6 +217,29 @@ F432’s fundamental difference is **material-like stability that still resonate
 | Contrast | Not F200’s pure held light; not F500’s anti-scenery; not F960’s perpetual draft; not F120’s near-return as default road law |
 
 Other bands are encountered through exceptional visitors as well as omen, bleed, ledger leaf, and story. Cross-frequency public transport is not currently available.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are in F432.** Soil, sea, timber, stone, and roads that mostly behave. Fruit on wagons, gate stone under two fingers, Softfruit laughter, ledger chalk, and moth scales on a sleeve. Matter holds long enough to love—and incomplete enough that neighbouring bands arrive as omen weather, bleed-sky, and story before anyone claims a ferry.
+
+**Travel reason — why anyone comes.** Trade on the VEL Mark, harvest roads, exile second beginnings, fair cabinets, clerk desks, and the shared faction dream of making Dias whole. Wabet, Nauw, and Sorel hold the feet; Veloria draws every faction. People come to live here, not to tour F200 or bargain with F500.
+
+**Unique — what exists nowhere else as a whole.** The home band and hub of Dias: material-like stability that still resonates. Native Stewards and frequency factions (including Seekers of F200 ancestry and no F500 faction) live side by side. Emotionally between luminosity and null without being either. High-contact civic life—Houses, Softfruit, markets—that other bands do not host at this scale.
+
+**Cost — what being here costs.** Marks for bunks, grades, and apprenticeships. Manners at gates and tables. Faction quarrels without open war. Incomplete knowledge of neighbouring bands. No public ferry; mistaking contact for a mapped crossing. The Unweaving felt as shared pressure while wholeness remains unfinished.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+| [Dias](../world/dias.md) | Parent cosmos; F432 is the lived hub inside it, not the whole |
+| [F200 (frequency realm)](f200-frequency-realm.md) | Luminosity pole; Seekers’ ancestry; leaked glow and partial harmonics in F432 skies |
+| [F500 (frequency realm)](f500-frequency-realm.md) | Null pole; Unweaving sensed here; no F500 faction hosted |
+| [F960](f960-frequency-realm.md) · [F840](f840-frequency-realm.md) · [F120](f120-frequency-realm.md) · [F380](f380-frequency-realm.md) · [F610](f610-frequency-realm.md) | Other indexed bands with F432-born faction communities or minor presence |
+| [Wabet](wabet.md) · [Nauw](nauw.md) · [Sorel](sorel.md) · [Veloria City](veloria-city.md) | Macro geography and capital hub |
+| [Frequencies and Factions of Dias](../world/frequencies-and-factions-of-dias.md) · [The Unweaving](../world/the-unweaving-of-f500.md) · [Preservation and Reunification of Dias](../world/preservation-and-reunification-of-dias.md) | Faction map, shared fear, shared dream |
+| [Distant lumen-abyss bleed](../phenomena/distant-lumen-abyss-bleed.md) · [Ledger mention of F200 and F500](../stories/ledger-mention-of-f200-f500.md) | How F432 records the light–null poles |
+| [Structure of Dias](../world/structure-of-dias.md) · [Frequency as fundamental law](../rules/frequency-as-fundamental-law.md) | Stack seat and designation expectations |
 
 ## Notes
 

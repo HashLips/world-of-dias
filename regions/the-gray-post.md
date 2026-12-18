@@ -2,6 +2,7 @@
 category: region
 name: The Gray Post
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Averra Isle
 region: F432 (frequency realm)
 culture:
@@ -59,6 +60,22 @@ Waiting-week stories: captains who practiced manners until the Post returned, an
 Like the rest of Averra, the Post has no confirmed faction. Mainland talk credits [unknown factions](../world/unknown-factions-of-f432.md). See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
 
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Averra Isle](averra-isle.md): Sael Corvin, Veil Keeper of the Quiet Cloister, a Steward.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Narrow Averra pier; sometimes seen, sometimes not same tide week; mooring as isle breath when generous.
+
+**Travel reason — why anyone comes.** Moor when Averra exhales permission—unreliable infrastructure as mood.
+
+**Unique — what exists nowhere else as a whole.** Gray Post as Averra’s inhale/exhale pier—not a ferry schedule or frequency door.
+
+**Cost — what being there costs.** Demanding schedule. Squall wait. Treating post as conquest landing.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Averra Isle](averra-isle.md) · [Quiet Cloister](quiet-cloister.md) · [Crown Ash](crown-ash.md)  | Nest |
 
 ## Notes
 

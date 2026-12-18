@@ -2,6 +2,7 @@
 category: region
 name: Second Crossing Yard
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Sorel
 region: Sorel
 culture:
@@ -83,6 +84,23 @@ The yard has no primary faction. Makers and Keepers of the Last Warmth meet here
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Sorel](sorel.md): Carrow Vale, First Exile, through the Freebands of Sorel, a Steward.
 
 **Roads here:** [The Turncloth Road](the-turncloth-road.md) (contested, Hearthvale to Driftfall). See [Roads of F432](../world/roads-of-f432.md).
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Sorel seam where two roads and too many opinions meet; dust, flags, dance-story fame from the Rose.
+
+**Travel reason — why anyone comes.** Pass Turncloth contested traffic; remember courage can turn a sneer without choosing forever sides.
+
+**Unique — what exists nowhere else as a whole.** Second Crossing as opinion-weather yard—*The Rose at Second Crossing* made it story-famous.
+
+**Cost — what being there costs.** Recruiters. Double paints. Mistaking dance courage for faction enlistment.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Sorel](sorel.md) · [The Turncloth Road](the-turncloth-road.md) · [Flagweek Strip](flagweek-strip.md)  | Nest |
+|  [The Rose at Second Crossing](../stories/the-rose-at-second-crossing.md)  | Named story |
 
 ## Notes
 

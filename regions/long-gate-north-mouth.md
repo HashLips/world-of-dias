@@ -86,6 +86,23 @@ Stop at clerk porch, book honest entry, take chalk copy, knot assent cord. Niche
 
 **Roads here:** [Long Gate](long-gate.md); [The Ledger Road](../regions/the-ledger-road.md) approach; [The Exile Road](../regions/the-exile-road.md) begins south of span. See [Roads of F432](../world/roads-of-f432.md).
 
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Nauw-side porches, Witness chalk desks, exile book, last Basin manners before the span.
+
+**Travel reason — why anyone comes.** Commit feet to Long Gate toward Sorel—Ledger Road end cluster.
+
+**Unique — what exists nowhere else as a whole.** North mouth record culture—names written only when given.
+
+**Cost — what being there costs.** Shame weather. Clerks who remember faces. Peak argument danger.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Long Gate](long-gate.md) · [The Ledger Road](the-ledger-road.md) · [Aster Dulmarch](../inhabitants/aster-dulmarch.md)  | Nest |
+|  [Witnesses of Recurrence](../cultures/witnesses-of-recurrence.md)  | Mouth people |
+
 ## Notes
 
 Map pin ~48, 42. Threshold cluster, not span solve.

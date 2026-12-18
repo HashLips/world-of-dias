@@ -2,6 +2,7 @@
 category: region
 name: Kiln Laughter Yard
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Secondfire
 region: Sorel
 culture:
@@ -51,6 +52,22 @@ The yard is Maker ground: the [Makers of the Unfinished](../cultures/makers-of-t
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Hearthvale](hearthvale.md): Alwen Rusk, Second-Beginning Keeper of the Hearth Compact, a Keeper by adoption.
 
 **Roads here:** [The Kilnway](the-kilnway.md) (Makers, Hearthvale to Secondfire). See [Roads of F432](../world/roads-of-f432.md).
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Open work-court; kilns; slate remakes; Hearth Laughter Week noise and heat.
+
+**Travel reason — why anyone comes.** Practice second beginning as shared dusty square—Maker craft in Keeper country.
+
+**Unique — what exists nowhere else as a whole.** Kiln Laughter Yard as Secondfire’s noisy remake court—not Claimscar secondfire politics.
+
+**Cost — what being there costs.** Hard dignity. Heat. Treating laughter week as mockery license.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Secondfire](secondfire.md) · [The Kilnway](the-kilnway.md) · [Makers of the Unfinished](../cultures/makers-of-the-unfinished.md)  | Nest |
 
 ## Notes
 

@@ -22,6 +22,17 @@ related:
   - The Harmonic Saga — Movement Two
   - The Harmonic Saga — Movement Three
   - The Harmonic Saga — Film Treatment
+  - Saga Side Journeys of Dias
+  - Why They Call It Good Trade
+  - The Still Hours on Good Trade
+  - Signing the Passage
+  - Song of the Passage Flute
+  - Mountain of Majestic Good Trade
+  - The Passage Round
+  - The Sealed Beta Chamber
+  - Driftfall
+  - Veloria City
+  - Music House
 themes:
   - resonance
   - discovery
@@ -164,6 +175,15 @@ Readers who finish a chapter and want more should find **deeper contradiction, n
 **The shared dream.** Calen is not trying to restore the Prime Realm. She wants to know whether the frequencies are drifting toward alignment or toward a second breaking. That fits the factions' open argument about what "whole" means. The saga keeps reunification unresolved, as canon does ([Preservation and Reunification of Dias](preservation-and-reunification-of-dias.md)).
 
 **F500.** The null margin in *Null on the Horizon* and the rumoured Unraveled stay rumour. Whether either has anything to do with [the Unweaving](the-unweaving-of-f500.md) is not established.
+
+## Side Journeys
+
+Optional Driftfall / Passage branch (see [`HARMONIC-SAGA-PATH.md`](../HARMONIC-SAGA-PATH.md) and [Saga Side Journeys of Dias](saga-side-journeys-of-dias.md)):
+
+- [Why They Call It Good Trade](../stories/why-they-call-it-good-trade.md) — naming memory on [Mountain of Majestic Good Trade](../regions/mountain-of-majestic-good-trade.md)
+- [The Still Hours on Good Trade](../stories/the-still-hours-on-good-trade.md) — Calen meets Delci Beta
+- [Signing the Passage](../stories/signing-the-passage.md) — [The Passage Round](../regions/the-passage-round.md) and [The Sealed Beta Chamber](../regions/the-sealed-beta-chamber.md)
+- [Song of the Passage Flute](../stories/song-of-the-passage-flute.md) — Veloria House antechamber ([Music House](../artworks/music-house.md) plate)
 
 ## Notes
 

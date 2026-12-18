@@ -2,6 +2,7 @@
 category: region
 name: Secondfire
 place_type: town
+origin_frequency: not_applicable
 parent_region: Hearthvale
 region: Sorel
 culture: Hearthvale Second-Beginning Craft
@@ -135,6 +136,24 @@ Secondfire is a [Makers of the Unfinished](../cultures/makers-of-the-unfinished.
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Hearthvale](hearthvale.md): Alwen Rusk, Second-Beginning Keeper of the Hearth Compact, a Keeper by adoption.
 
 **Roads here:** [The Kilnway](the-kilnway.md) (Makers, Hearthvale to Secondfire). See [Roads of F432](../world/roads-of-f432.md).
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are in Secondfire.** Kiln breath, slate chalk, ash-brick heat, teaching yards. Tools and selves remade in the same fire. Laughter Week banners between towns; refusal treated as dignity, not a joke.
+
+**Travel reason — why anyone comes.** Hearthvale kiln town for second-beginning craft. Kilnway from Compact life. Displaced people remake plates, tools, and futures.
+
+**Unique — what exists nowhere else as a whole.** Maker kiln town inside Keeper country—heat as metaphor everyone pretends is only craft. Not Driftfall claim yards; not Nauw Concord desks.
+
+**Cost — what being there costs.** Hard dignity. Underprovision memories. Mockery of refusal. Belonging earned slowly in ash and slate.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+| [Hearthvale](hearthvale.md) · [Sorel](sorel.md) · [The Kilnway](the-kilnway.md) | Nest and road |
+| [Makers of the Unfinished](../cultures/makers-of-the-unfinished.md) · [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md) | Primary / secondary |
+| [Ash-Bricks of Hearthvale](../artifacts/ash-bricks-of-hearthvale.md) · [Hearthvale First-Bowl Hall](hearthvale-first-bowl-hall.md) | Craft and welcome before kiln |
 
 ## Notes
 

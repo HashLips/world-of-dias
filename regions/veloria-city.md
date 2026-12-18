@@ -4,6 +4,7 @@ name: Veloria City
 place_type: city
 parent_region: Velorian Basin
 region: Nauw
+origin_frequency: not_applicable
 culture:
 related:
   - Nauw
@@ -40,6 +41,12 @@ related:
   - Ringwash Baths
   - Softfruit Table Hall
   - Outer-Ring Chalk Count
+  - Song of the Passage Flute
+  - The Harmonic Saga
+  - Saga Side Journeys of Dias
+  - Ask Again at the Ledge
+  - Visitor Queue Ledge
+  - Roadglow on the Approach
   - Farstock
   - The Farstock Saga
   - The Vitrin Saga
@@ -146,6 +153,28 @@ Veloria is the one place where every faction lives in strength, and no single fa
 **Faction halls:** each faction keeps one hall or quarter in the city. Outer ring: [Hostward Hall](hostward-hall.md) (Stewards). Second ring: [Lastwarm House](lastwarm-house.md) (Keepers), [Twopass Hall](twopass-hall.md) (Witnesses) and [Lowvoice House](lowvoice-house.md) (Weavers). Third ring: [the Seamyards](the-seamyards.md) (Makers) and [the Unnamed Rooms](the-unnamed-rooms.md) (Readers, unsigned). Core seam: [the Lattice Court](the-lattice-court.md) (Seekers). All of them answer to the Ring Council.
 
 **Roads here:** [The Core Way](the-core-way.md) (Seekers, DEB Gate to the core); [The Ledger Road](the-ledger-road.md) (Witnesses, Veloria to the Long Gate); [The Canopy Road](the-canopy-road.md) (Keepers, Aelwyn Canopy to Veloria); [Eastbound Fruit Road](eastbound-fruit-road.md) (Stewards, Wabet orchards to the Basin). See [Roads of F432](../world/roads-of-f432.md).
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are in Veloria.** Four rings around a glowing core: craft-era outer markets, ordinary second-ring streets, third-ring pot-signal and operator craft, then almost-alien core light. Sky Drifters overhead. Softfruit evenings, Banner Moths, Ringwash steam, Foldwings frames in Fruitcarry.
+
+**Travel reason — why anyone comes.** Capital of Nauw: trade, Ring Council, Softfruit tables, Calibration Row, fair weeks, and power that steadies the realm. Every faction keeps a hall here. Roads end at DEB Gate and the Core Way.
+
+**Unique — what exists nowhere else as a whole.** Concentric craft-to-hypertech city where Valorian Operators keep the centerpiece running, and no single faction governs—the Ring Council does. Fair of Folded Wings for seven days; Sky Drifters never land. Not a uniform craft-era town and not a fourth macro region beside Wabet–Nauw–Sorel.
+
+**Cost — what being there costs.** Core opacity to outer rings. Marks for bunks and apprenticeships. Ring manners and queue length. Outer craft families who remember paving votes. Redmile roads out; mistaking contact with Seekers for a ferry to F200.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+| [Velorian Basin](velorian-basin.md) · [Nauw](nauw.md) · [F432 (frequency realm)](f432-frequency-realm.md) | Nest parents |
+| [DEB Gate of Veloria](deb-gate-of-veloria.md) · [Softfruit Table Hall](softfruit-table-hall.md) · [Calibration Row](calibration-row.md) · [Ringwash Baths](ringwash-baths.md) · [Foldwing Square](foldwing-square.md) | Famous corners |
+| [The Fair of Folded Wings](../cultures/the-fair-of-folded-wings.md) · [Valorian Operators](../inhabitants/valorian-operators.md) · [Sky Drifters](../inhabitants/sky-drifters.md) | Defining institutions and sky phenomenon |
+| All faction halls ([Hostward Hall](hostward-hall.md) … [the Lattice Court](the-lattice-court.md)) | Every faction present; Ring Council mixed |
+| [The Core Way](the-core-way.md) · [Eastbound Fruit Road](eastbound-fruit-road.md) · [The Ledger Road](the-ledger-road.md) | Roads in and through |
+| [F200 (frequency realm)](f200-frequency-realm.md) · [Seekers of Coherence](../cultures/seekers-of-coherence.md) | Core approaches lean Seeker / luminosity ancestry |
+| [Rings of Veloria Primer](../world/rings-of-veloria-primer.md) | How the rings are taught |
 
 ## Notes
 

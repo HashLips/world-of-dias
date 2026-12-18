@@ -2,6 +2,7 @@
 category: region
 name: Difference Mark Wayside
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: The Returning Span
 region: F120 (frequency realm)
 culture:
@@ -52,6 +53,22 @@ If a slip contradicts yesterday’s slip, both stay. Contradiction is a kind of 
 ## Stories or Depictions
 
 Depictions show twin doors with different hinges, or a hand paused over a keystone that has moved the width of a thumb. Myth cousins speak of roads that almost matched and of bells that ring twice differently. Charts use the Difference-Mark Glyph as a header, never as a seal of completion.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Middle-lane pull-off; ink what changed between passes; F120 public notebook wall.
+
+**Travel reason — why anyone comes.** Write the difference so memory keeps a margin—rhyme without prison.
+
+**Unique — what exists nowhere else as a whole.** Difference Mark as Returning Span’s change ledger—road that rhymes is not the same road.
+
+**Cost — what being there costs.** Walking past without marking. Later doors that fit too well. Certainty without margin.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [The Returning Span](the-returning-span.md) · [First Lane Milestone Rest](first-lane-milestone-rest.md) · [Witnesses of Recurrence](../cultures/witnesses-of-recurrence.md)  | Nest |
 
 ## Notes
 

@@ -86,6 +86,23 @@ Pull into shade, water oxen first, write three thank-yous on the cliff, claim ni
 
 **Roads here:** [Eastbound Fruit Road](eastbound-fruit-road.md) (MID-east before Span Toll). See [Roads of F432](../world/roads-of-f432.md).
 
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** MID-east Fruit Road lean; ox shade; thank-you chalk wall; peel sweetness; Steward host with Brindle Witness manners thickening.
+
+**Travel reason — why anyone comes.** Rest before Span Toll and Basin approaches—east lean on the living fruit spine.
+
+**Unique — what exists nowhere else as a whole.** East Lean as thank-you chalk stop—not F120 First Lane Milestone Rest, not Waystation Seven alone.
+
+**Cost — what being there costs.** Downgrades. Convoy disputes. Weaponizing the shade board.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Eastbound Fruit Road](eastbound-fruit-road.md) · [Span Toll](span-toll.md) · [Brindle March](brindle-march.md)  | Nest |
+|  [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md)  | Host people |
+
 ## Notes
 
 Map pin ~46, 34. Distinct from First Lane Milestone Rest (F120).

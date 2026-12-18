@@ -9,6 +9,10 @@ related:
   - Harmonic Echo-Rise
   - Echo interpretation stances
   - Calen Brink
+  - Veloria City
+  - The Harmonic Saga
+  - Saga Side Journeys of Dias
+  - Signing the Passage
 themes:
   - ceremonial sound
   - classification quiet

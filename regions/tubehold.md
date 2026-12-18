@@ -2,6 +2,7 @@
 category: region
 name: Tubehold
 place_type: town
+origin_frequency: not_applicable
 parent_region: Glasswater Fields
 region: Nauw
 culture:
@@ -133,6 +134,25 @@ The [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Glasswater Fields](glasswater-fields.md): Leora Finn, Harvest Warden of the Field Circles, a Steward.
 
 **Roads here:** [The Concord Road](the-concord-road.md) (Stewards, Basin to the Outer Rim). See [Roads of F432](../world/roads-of-f432.md).
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are in Tubehold.** Mill tick, wet stone, tube breath at the ear, dam-gate civic religion, orchard humidity from Glasswater, mirror-lull on calm water. Night-watch footsteps that try not to sound like alarm.
+
+**Travel reason — why anyone comes.** Concord Road MID dam town: water honesty, inherited listening tubes, Field Drifter sky-watch cousins. Teach child-tube benches; host drifter stories outside the wall without bending water law inside.
+
+**Unique — what exists nowhere else as a whole.** Tubes inherited like knives; wrong-season reflections logged and argued (Nimi Tube). Glasswater night-watch rule as civic duty—not Outer Rim salt, not Softfruit steam.
+
+**Cost — what being there costs.** No open/close jokes at the dam. Fog that makes tubes honest or cruel. Sky-raid memory that must not excuse skipped watch. Paired watches in high-alert seasons.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+| [Glasswater Fields](glasswater-fields.md) · [Nauw](nauw.md) · [The Concord Road](the-concord-road.md) | Nest and corridor |
+| [Glasswater night-watch rule](../rules/glasswater-night-watch-rule.md) · [Nimi Tube](../inhabitants/nimi-tube.md) · [Nimi's Listening Tube](../artifacts/nimis-listening-tube.md) | Watch law and inherited tube |
+| [The White Below the Bag](../phenomena/the-white-below-the-bag.md) · [The Other End of the Slate](../stories/the-other-end-of-the-slate.md) | Wrong-season reflection threads |
+| [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) · [Witnesses of Recurrence](../cultures/witnesses-of-recurrence.md) | Field tone and log clerks |
 
 ## Notes
 

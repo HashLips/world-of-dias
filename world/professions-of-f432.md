@@ -85,6 +85,10 @@ related:
   - Resonance Crafter
   - Ward Crafter
   - Echo Reader
+  - Three Registers of Resonance Life of Dias
+  - No-Resonance Profession Append
+  - Profession Resonance Duality of F432
+  - Resonance Crystals of Dias
 themes:
   - professions
   - livelihoods
@@ -114,7 +118,8 @@ time_span: ongoing
 - One entry per profession; this page only maps and rules.
 - Tag people with the exact `name:` from an entry: `profession: Rest Hall Keeper`.
 - When adding a **named person**, always ask what they do; use `Roamer` if they have no settled trade.
-- Basic resonance crafting is civic literacy; tree careers are optional.
+- Ordinary livelihoods are the cultural default; use [No-Resonance Profession Append](../cultures/no-resonance-profession-append.md) when the trade is plain.
+- Resonance alter-paths and tree careers are optional; see [Profession Resonance Duality of F432](profession-resonance-duality-of-dias.md). Crystal spice is optional elevation only.
 - Profession ≠ faction ≠ institution. Race never assigns a job.
 - Authoring gate: [AGENTS.md](../AGENTS.md) profession check; [02-FACTION-CONSTITUTION.md](../agent/02-FACTION-CONSTITUTION.md) Article V / XVIII.
 

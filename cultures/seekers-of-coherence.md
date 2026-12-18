@@ -30,6 +30,10 @@ related:
   - Weavers of the Hearttide
   - Faction Relations and Conflicts of Dias
   - Preservation and Reunification of Dias
+  - Faction Present Aims of Dias
+  - Wholeform Quest Talk
+  - Seed-of-Resonance Sermons
+  - The Calibration Saga
   - The Unweaving
   - The Unraveled
   - F432 Faction Distribution of Dias
@@ -144,6 +148,15 @@ Seekers are heavily represented among **Valorian Operators** technicians and cal
 ### Contribution to making Dias whole
 
 **Research and resonance.** The Seekers measure the planes as far as F432 instruments allow: drift logs, resonance signatures, Prime Bridge evidence and calibration of the experimental frames that Makers build. They maintain the leading theories of how reunification could be attempted and the strongest warnings about how it could go wrong. Seekers are the first to name the Unweaving in measurement: dead zones where no calibration holds, and fields that do not drift but **thin**. Many Seekers say the presence is the one dissonance they cannot tune against, only refuse.
+
+### Present aims (beyond crystal rumor)
+
+Index: [Faction Present Aims of Dias](../world/faction-present-aims-of-dias.md).
+
+- **Measure before miracle.** Calibration Row, Spectrum Frame lineage, Core Way instruments—present science that needs no Wholeform find ([The Calibration Saga](../world/the-calibration-saga.md) manners).
+- **Warn as hard as they hope**—thinning fields named without selling Seed origin sermons as data.
+- **Argue tune vs listen** inside the banner; Softfruit warmth remains a manners debt many Seekers still owe.
+- **Crystal spice elevation** (Blue/Auraglass) is rare commission talk, not baseline fuel for coherence research.
 
 ## Banner
 

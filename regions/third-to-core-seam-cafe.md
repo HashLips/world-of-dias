@@ -2,6 +2,7 @@
 category: region
 name: Third-to-Core Seam Cafe
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Veloria City
 region: Veloria City
 culture:
@@ -60,6 +61,23 @@ The cafe's core-seam techs are mostly [Seekers of Coherence](../cultures/seekers
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Veloria City](veloria-city.md): the Ring Council under Ring Regent Oriven Tal, a mixed council.
 
 **Roads here:** [The Core Way](the-core-way.md) (Seekers, DEB Gate to the core). See [Roads of F432](../world/roads-of-f432.md).
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Bitter tea; conduit glass; load-curve napkins; pipe tones; listening post for Operator “noise.”
+
+**Travel reason — why anyone comes.** Drink near the core seam—Vela Thirdslit sketches noise-with-shape here.
+
+**Unique — what exists nowhere else as a whole.** Seam Cafe as tech listening post—bitter tea against core opacity.
+
+**Cost — what being there costs.** Treating noise as treasure map. Demanding Operator badges from napkins.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Veloria City](veloria-city.md) · [Calibration Row](calibration-row.md) · [Vela Thirdslit](../inhabitants/vela-thirdslit.md)  | Nest |
+|  [Valorian Operators](../inhabitants/valorian-operators.md)  | Noise context |
 
 ## Notes
 

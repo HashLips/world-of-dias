@@ -2,6 +2,7 @@
 category: region
 name: Calibration Row
 place_type: district
+origin_frequency: not_applicable
 parent_region: Veloria City
 region: Nauw
 culture:
@@ -72,6 +73,24 @@ The Row's primary community is its Kharad craft circles, Steward peoples under t
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Veloria City](veloria-city.md): the Ring Council under Ring Regent Oriven Tal, a mixed council.
 
 **Roads here:** [The Core Way](the-core-way.md) (Seekers, DEB Gate to the core). See [Roads of F432](../world/roads-of-f432.md).
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are on Calibration Row.** Third-ring workshop strip: tool hum, load benches, oil mist, copy-desk ink, tea slits between measures. Kharad craft circles; some guilds refuse House classification codes on principle.
+
+**Travel reason — why anyone comes.** Tune loads, tools, and small resonant devices for Basin clients. Operator spill and Seeker/Maker secondary benches. Measure before core opacity.
+
+**Unique — what exists nowhere else as a whole.** Third-ring measure culture between Seamyards and core approaches—not Softfruit joy, not Lattice Court consultation. Steward Kharad primary craft.
+
+**Cost — what being there costs.** Classification refusals. Measurement ethics. Mistaking Row competence for core Operator authority.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+| [Veloria City](veloria-city.md) · [The Seamyards](the-seamyards.md) · [The Lattice Court](the-lattice-court.md) · [The Core Way](the-core-way.md) | Ring nest and neighbors |
+| [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) · [Makers of the Unfinished](../cultures/makers-of-the-unfinished.md) · [Seekers of Coherence](../cultures/seekers-of-coherence.md) | Craft and secondary presence |
+| [Inkspan Copy Desk](inkspan-copy-desk.md) · [Basin Master Resonance Yard](basin-master-resonance-yard.md) | Measure cousins |
 
 ## Notes
 

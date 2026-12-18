@@ -24,6 +24,9 @@ related:
   - Sera Quillmend
   - Tam Brinkoil
   - Issa Partial
+  - Saga Side Journeys of Dias
+  - Ask Again at the Ledge
+  - Visitor Queue Ledge
 themes:
   - measurement ethics
   - background bands
@@ -123,6 +126,12 @@ Plain arc for readers who want the plot without the poetry. Soft limits stay sof
 **Reading the "background bands".** When the saga calls F120, F380, F610 and F840 quiet background bands, and F960 "disputed", it means nobody had yet measured those bands with an instrument. It does not mean their peoples are small or unknown. The Rhymekin, Tidehearts, Ashkin, Readers and Draftkin already live in F432 as large, established factions, and the saga itself says Aurel-kind and Draftkin "already belong to the lived world". Orrin's Frame measures bands, not peoples. See "Known and measured" in [Frequencies and Factions of Dias](frequencies-and-factions-of-dias.md).
 
 **The shared dream.** Orrin's work is the kind of research the factions share to understand the Fracture. It is still not a crossing, and it answers nothing about Frequency Zero.
+
+## Side Journeys
+
+Optional aftermath (see [`CALIBRATION-SAGA-PATH.md`](../CALIBRATION-SAGA-PATH.md) and [Saga Side Journeys of Dias](saga-side-journeys-of-dias.md)):
+
+- [Ask Again at the Ledge](../stories/ask-again-at-the-ledge.md) — [Visitor Queue Ledge](../regions/visitor-queue-ledge.md) after the Caliburn escapes
 
 ## Notes
 

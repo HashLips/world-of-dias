@@ -2,6 +2,7 @@
 category: region
 name: Hearthvale
 place_type: territory
+origin_frequency: not_applicable
 parent_region: Sorel
 region: F432 (frequency realm)
 culture: Hearthvale Second-Beginning Craft
@@ -139,6 +140,25 @@ Hearthvale is a home area of the [Keepers of the Last Warmth](../cultures/keeper
 **Leadership and faction:** Alwen Rusk, Second-Beginning Keeper, leads the Hearth Compact. Alwen is Human and [Steward](../cultures/stewards-of-the-living-ground.md)-born, and leading Hearthvale has made her one of the [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md) by adoption. Her race and origin do not change. The Compact stays mixed.
 
 **Roads here:** [The Ember Thread](the-ember-thread.md) (Keepers, Aelwyn Canopy to Hearthvale); [The Exile Road](the-exile-road.md) (no faction, Long Gate to Hearthvale); [The Turncloth Road](the-turncloth-road.md) (contested, Hearthvale to Driftfall); [The Kilnway](the-kilnway.md) (Makers, Hearthvale to Secondfire). See [Roads of F432](../world/roads-of-f432.md).
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are in Hearthvale.** Emberslope dust, kiln breath from Secondfire, first-bowl steam, green lintels, Fair Bed marks, Long Gate timber still in the mind. Rebuild-smoke and cloth banners between Laughter Weeks.
+
+**Travel reason — why anyone comes.** Every person deserves a second beginning. Receive exile from Long Gate; Compact life; kiln remaking; Westfold toward Wabet; Turncloth toward Driftfall. First Bowl before story.
+
+**Unique — what exists nowhere else as a whole.** Western Sorel Keeper home territory of rebuild farms and teaching fires—not a Concord capital, not Driftfall claim yards. Secondfire Maker kiln town inside Keeper country. Social safety via Compact belonging.
+
+**Cost — what being there costs.** Underprovision on exile roads. Refusal dignity versus mockery. Almost-enough coin at Westfold. Expecting Nauw fruit-rank comfort to follow unchanged.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+| [Sorel](sorel.md) · [Long Gate](long-gate.md) · [Secondfire](secondfire.md) · [Westfold Toll](westfold-toll.md) · [Driftfall](driftfall.md) | Nest, gate, kiln, crossings |
+| [Keepers of the Last Warmth](../cultures/keepers-of-the-last-warmth.md) · [Hearthvale First-Bowl Hall](hearthvale-first-bowl-hall.md) · [Fair Bed Rule](../rules/fair-bed-rule.md) | Home faction and welcome craft |
+| [The Exile Road](the-exile-road.md) · [The Ember Thread](the-ember-thread.md) · [The Kilnway](the-kilnway.md) · [The Turncloth Road](the-turncloth-road.md) | Roads |
+| [The Long Gate Argument](../myths/the-long-gate-argument.md) | Shared moral bridge lore |
 
 ## Notes
 

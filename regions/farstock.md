@@ -2,6 +2,7 @@
 category: region
 name: Farstock
 place_type: shop
+origin_frequency: not_applicable
 parent_region: Veloria City
 region: Nauw
 culture:
@@ -109,6 +110,23 @@ The Farstock Saga is the first long telling. Before it, the shop lived as loop g
 Farstock sits in the Steward outer ring: the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) are primary, with Makers secondary among the workshops. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
 
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Veloria City](veloria-city.md): the Ring Council under Ring Regent Oriven Tal, a mixed council.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Outer-ring narrow shop, old door, no guild sign; children’s chosen-errand story; Pim Farstock’s token bowl quiet.
+
+**Travel reason — why anyone comes.** Real door off the market loop—odds, keepsakes, fair-token talk without stall rights.
+
+**Unique — what exists nowhere else as a whole.** Farstock as lived outer-ring myth that happens to be a shop—saga road texture.
+
+**Cost — what being there costs.** Adults dismiss it; children trust it. Mistaking the shop for Foldwings law.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Veloria City](veloria-city.md) · [Pim Farstock](../inhabitants/pim-farstock.md) · [The Fair of Folded Wings](../cultures/the-fair-of-folded-wings.md)  | Nest |
+|  [What a Fair Token Buys](../cultures/what-a-fair-token-buys.md) · [The Empty Hook](../stories/the-empty-hook.md)  | Token / cabinet threads |
 
 ## Notes
 

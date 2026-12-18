@@ -94,6 +94,24 @@ No story is set here yet. It suits investigations that turn on a second reading.
 
 **Roads here:** [The Ledger Road](the-ledger-road.md) delivers its records here by [the Core Way](the-core-way.md). See [Roads of F432](../world/roads-of-f432.md).
 
+### Four pillars (region definition)
+
+**Sensory — how you know you are in Twopass Hall.** Second-ring open record room: ledgers, stamp gallery nearness, inkspan copy smell. Doors open to anyone who wants to read a record.
+
+**Travel reason — why anyone comes.** Witness hall of Veloria—so the city cannot pretend it has no memory. Steward clerks and Readers among regular readers. Ledger Road deliveries.
+
+**Unique — what exists nowhere else as a whole.** Public recurrence records in the capital—not Brindle toll chalk alone, not Unnamed Rooms’ unsigned Reader pockets. Built so the past can be checked twice.
+
+**Cost — what being there costs.** What is written stays. Copy fees and queue. Mistaking open doors for soft answers.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+| [Veloria City](veloria-city.md) · [Clerk Stamp Gallery](clerk-stamp-gallery.md) · [Inkspan Copy Desk](inkspan-copy-desk.md) · [The Ledger Road](the-ledger-road.md) | Nest and feed |
+| [Witnesses of Recurrence](../cultures/witnesses-of-recurrence.md) · [Readers of the Veil](../cultures/readers-of-the-veil.md) | Hall faction and inspectors |
+| [Twopass Ledgers](../artifacts/twopass-ledgers.md) | Signature record craft |
+
 ## Notes
 
 Part of the faction halls of Veloria (see [Veloria City](veloria-city.md)).

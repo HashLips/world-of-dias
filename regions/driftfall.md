@@ -2,6 +2,7 @@
 category: region
 name: Driftfall
 place_type: territory
+origin_frequency: not_applicable
 parent_region: Sorel
 region: F432 (frequency realm)
 culture:
@@ -25,6 +26,8 @@ related:
   - Claimscar vent-claim rule
   - Frederick Lumens
   - The Lumen Saga
+  - The Harmonic Saga
+  - Saga Side Journeys of Dias
   - Roadglow Shard
   - Settlements of Dias
   - Claimscar Cookfire Circle
@@ -118,6 +121,24 @@ Driftfall is the home area of the [Makers of the Unfinished](../cultures/makers-
 **Leadership and faction:** Vexra Coil, Free-Captain, leads the Drift Crews. Vexra is Axiomorph and [Steward](../cultures/stewards-of-the-living-ground.md)-born, one of Sorel's exile community, and leading Driftfall has made her one of the [Makers of the Unfinished](../cultures/makers-of-the-unfinished.md) by adoption. Her race and origin do not change. The Drift Crews are mixed and mostly Maker, and the captaincy is a crew office.
 
 **Roads here:** [The Turncloth Road](the-turncloth-road.md) (contested, Hearthvale to Driftfall); [The Unlit Way](the-unlit-way.md) (unknown factions, eastern Sorel). See [Roads of F432](../world/roads-of-f432.md).
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are in Driftfall.** Provisional yards, salt-ledger shore hang-about, rope and crab-pinch, Sprout Vent haze inland, claim paint and kiln breath. Captainless hours; danger that never fully leaves the beach idle.
+
+**Travel reason — why anyone comes.** Freedom claimed: salvage, Freeband yards, Good Trade still hours, Mountain of Majestic Good Trade. Artists, dealers, and drifters cross paths. Starting ground for some second long journeys (Salt Ledger talk, Lumen roads).
+
+**Unique — what exists nowhere else as a whole.** Eastern Sorel Maker home territory—rough frontier opposite Hearthvale’s rebuild. Guiding law: freedom belongs to those who claim it. Vent-sprout ground as watched omen, not tourist volcano.
+
+**Cost — what being there costs.** Fluid norms between enclaves. Double-painted claims. Vent nights. Mistaking hang-about for safety. Unknown-faction density and Unlit Way darkness east.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+| [Sorel](sorel.md) · [Hearthvale](hearthvale.md) · [Claimscar Yard](claimscar-yard.md) · [Flagweek Strip](flagweek-strip.md) | Territory nest and faces |
+| [Makers of the Unfinished](../cultures/makers-of-the-unfinished.md) · [The Unlit Way](the-unlit-way.md) · [The Turncloth Road](the-turncloth-road.md) | Home faction and roads |
+| [Sprout Vent](sprout-vent.md) · [The Drift Hour with No Captain](../myths/the-drift-hour-with-no-captain.md) · [The Salt Ledger](the-salt-ledger.md) | Vent omen, founding myth, shore pub |
 
 ## Notes
 

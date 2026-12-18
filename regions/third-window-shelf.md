@@ -2,6 +2,7 @@
 category: region
 name: Third Window Shelf
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: The Glassfold Ledge
 region: F610 (frequency realm)
 culture:
@@ -54,6 +55,22 @@ Reveal is information advantage, local and perishable. It is not a ferry, not a 
 ## Stories or Depictions
 
 Dual-overlay charts show base terrain in graphite and reveal-phase in a thin steel-blue. Side stories follow a clerk who asked again after a helpful glass minute and was answered, because asking again is a different verb from staring.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Highest Glassfold window shelf; translucent terrace; under-structure visible on timed intervals.
+
+**Travel reason — why anyone comes.** Take one minute of true layout—then leave when the minute ends.
+
+**Unique — what exists nowhere else as a whole.** Third Window as F610’s timed reveal terrace—structure shows; motives do not stamp honest.
+
+**Cost — what being there costs.** Staying past the minute. Treating glass as lie detector. Puzzle-box manners.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [The Glassfold Ledge](the-glassfold-ledge.md) · [Glassfold Phase Bench](glassfold-phase-bench.md) · [Readers of the Veil](../cultures/readers-of-the-veil.md)  | Nest |
 
 ## Notes
 

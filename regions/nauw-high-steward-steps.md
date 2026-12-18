@@ -2,6 +2,7 @@
 category: region
 name: Nauw High Steward Steps
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Nauw
 region: Nauw
 culture:
@@ -50,6 +51,22 @@ Concord politics; corridor priority rule.
 The steps are Steward civic ground: the [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) are primary, with Witnesses of Recurrence secondary among the clerks. Petitioners come from every faction. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
 
 **Leadership:** the Steps are the public seat of Serik Dovant, High Steward of the Nauw Concord ([Nauw](nauw.md)), a Steward.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Public outdoor stair to Concord authority; speeches on corridor priority, exile pressure, trade continuity.
+
+**Travel reason — why anyone comes.** Be heard outdoors before arguments harden indoors—Steward civic theatre.
+
+**Unique — what exists nowhere else as a whole.** Steps as open hearing porch—not Twopass ledger desks, not Softfruit joy.
+
+**Cost — what being there costs.** Public pressure. Exile weather. Mistaking outdoor speech for settled law.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Nauw](nauw.md) · [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) · [The Concord Road](the-concord-road.md)  | Nest |
 
 ## Notes
 

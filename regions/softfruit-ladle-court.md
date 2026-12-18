@@ -2,6 +2,7 @@
 category: region
 name: Softfruit Ladle Court
 place_type: landmark
+origin_frequency: not_applicable
 parent_region: Softfruit Table Hall
 region: Veloria City
 culture:
@@ -84,6 +85,22 @@ Softfruit as Witness cousin place; Softfruit Corner stays Row-adjacent while thi
 The [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) set the court's manners, and every faction shares its tables. See [F432 Faction Distribution of Dias](../world/f432-faction-distribution-of-dias.md).
 
 **Leadership:** no local leader is recorded. It falls within the wider authority of [Veloria City](veloria-city.md): the Ring Council under Ring Regent Oriven Tal, a mixed council.
+
+### Four pillars (region definition)
+
+**Sensory — how you know you are here.** Open yard beside Softfruit Hall; ladles; peel jokes; keep-time talk; sticky floors.
+
+**Travel reason — why anyone comes.** Spill Shared Table happiness outdoors—infrastructure with peel.
+
+**Unique — what exists nowhere else as a whole.** Ladle Court as Softfruit outdoor joy floor—not Foldwing fair crush alone.
+
+**Cost — what being there costs.** Weaponizing the table. Fair crush. Mistaking sticky floors for disorder.
+
+### Connections
+
+| Links to | How |
+| --- | --- |
+|  [Softfruit Table Hall](softfruit-table-hall.md) · [Softfruit Second-Ladle Shelf](softfruit-second-ladle-shelf.md) · [The Orchard Tables](the-orchard-tables.md)  | Nest |
 
 ## Notes
 
