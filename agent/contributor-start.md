@@ -23,9 +23,7 @@ Companion Dias rules (this repo):
 | [`canon-safety.md`](canon-safety.md) | Soft limits, conflict framing, what not to solve |
 | [`world-orientation.md`](world-orientation.md) | Hubs, primers, where to start reading before writing |
 | [`stage-readiness.md`](stage-readiness.md) | What is safe to write next on stage |
-| [`plan.md`](plan.md) | Active book-series canon plan (Volumes I–VI phases) |
 | [`timeline-metadata.md`](timeline-metadata.md) | Required `time_era` / `time_span` for every lore entry (dashboard Timeline) |
-| [`timeline-backfill-plan.md`](timeline-backfill-plan.md) | Active backfill of timeline fields across all existing entries |
 | [`../AGENTS.md`](../AGENTS.md) | Thin root index for all agent materials |
 
 ## First-session reading order (short)
@@ -54,11 +52,11 @@ One concept → one Markdown file in the matching category folder:
 
 ## Hand-authored lore only
 
-**Do not use Python, shell loops, or code templates to create lore Markdown.** Author each entry with Write/edit tools under Story Architect judgment. Scripts are fine for search, inventory, git, and dashboard rebuild—not for bulk-writing `world/`, `rules/`, `phenomena/`, or other category lore. See [`plan.md`](plan.md) “Hand-authored lore only.”
+**Do not use Python, shell loops, or code templates to create lore Markdown.** Author each entry with Write/edit tools under Story Architect judgment. Scripts are fine for search, inventory, git, and dashboard rebuild—not for bulk-writing `world/`, `rules/`, `phenomena/`, or other category lore. Hand-author each lore file; scripts may search and rebuild the dashboard, not write category Markdown.
 
 ## Definitional clarity
 
-Canon must support book writing without guessing. Lead with **plain operational definitions** (what it is / does / isn’t). Lived Softfruit texture comes after. Do not use poetry as a substitute for physics. Soft limits and unknowns stay open only when labeled as such—not as beautiful fog. See [`plan.md`](plan.md) “Definitional clarity.”
+Canon must support book writing without guessing. Lead with **plain operational definitions** (what it is / does / isn’t). Lived Softfruit texture comes after. Do not use poetry as a substitute for physics. Soft limits and unknowns stay open only when labeled as such—not as beautiful fog.
 
 ## Contribution checklist
 

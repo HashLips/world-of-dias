@@ -59,7 +59,7 @@ time_span: ongoing
 
 **Traveler Hubs of F432** is the index of planned and named **main hubs**—settlement-scale places travelers aim at on roads, gates, yards, and shore piers. Each line states primary traveler job and points at the canonical region file when one exists. Landmarks and city interiors stay in their own entries; this map is for lived stops with beds, boards, and loops.
 
-**Coordinates, regions, and factions on one drawing sheet:** [F432 Map Catalog of Dias](f432-map-catalog-of-dias.md). Operational detail contract: [`agent/hub-introduction-plan.md`](../agent/hub-introduction-plan.md).
+**Coordinates, regions, and factions on one drawing sheet:** [F432 Map Catalog of Dias](f432-map-catalog-of-dias.md).
 
 ## Veloria City / Velorian Basin (Nauw)
 

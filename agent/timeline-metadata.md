@@ -2,7 +2,7 @@
 
 Companion to canon hub [`../world/timeline-metadata-of-dias.md`](../world/timeline-metadata-of-dias.md). Story Architect schema: `time_era`, `time_span`.
 
-**Backfill execution plan (every existing entry):** [`timeline-backfill-plan.md`](timeline-backfill-plan.md).
+Timeline fields are required on every lore entry; backfill of existing entries is complete.
 
 ## Always set on create (and when enriching)
 

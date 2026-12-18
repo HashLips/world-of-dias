@@ -63,7 +63,7 @@ Also strong: map/roads, six banners + Readers, Softfruit/Valhop, six sagas, dash
 
 | Gap | Why | Suggested action |
 | --- | --- | --- |
-| **Iconic traveler hubs** | Regions/roads exist; mid-scale destinations thin | Follow [`hub-introduction-plan.md`](hub-introduction-plan.md); waves H.1–H.7; no one-liner stubs |
+| **Iconic traveler hubs** | Regions/roads exist; mid-scale destinations thin | Thicken hubs from [`../world/traveler-hubs-of-f432.md`](../world/traveler-hubs-of-f432.md); no one-liner stubs |
 | **Repeatable hub loops** | Sagas are arcs; places need weekly bread | Softfruit Case of the Week; Open Ledger Hour; Fruit Road haul; Claimscar kettle dispute |
 | **Settlement walk packs** | Map pins ≠ street density | Walk packs inside elevated hubs (Claimscar, Hostward, Softfruit, First-Bowl…) |
 | **Named Master Resonance Trainer + yard** | System exists; face/room missing | Basin Master Resonance Yard hub + one named Master (Averra stays rumour) |

@@ -232,4 +232,4 @@ Resari holds F432 together the way Softfruit holds a table: enough shared words 
 
 ## Notes
 
-Script plate: [Resari Script Glyphs](../symbols/resari-script-glyphs.md). Speech manners about bands: [F432 Band Speech Customs](../cultures/f432-band-speech-customs.md). Plan history: [`agent/common-tongue-plan.md`](../agent/common-tongue-plan.md).
+Script plate: [Resari Script Glyphs](../symbols/resari-script-glyphs.md). Speech manners about bands: [F432 Band Speech Customs](../cultures/f432-band-speech-customs.md).

@@ -84,15 +84,10 @@ Dias has factions everywhere in F432. Before you write any new entry, answer the
 | [`agent/stage-readiness.md`](agent/stage-readiness.md) | What sagas/arcs may touch next; forbidden solves |
 | [`agent/DIAS-REFERENCE-MAP.md`](agent/DIAS-REFERENCE-MAP.md) | External GUID bridge (IRL / Arweave / social / physical) |
 | [`agent/dias-map.yaml`](agent/dias-map.yaml) | Permanent `DIAS-{UUID}` → Markdown index |
-| [`agent/plan.md`](agent/plan.md) | **Active** book-series canon plan (Volumes I–VI; one question = one phase) |
 | [`agent/timeline-metadata.md`](agent/timeline-metadata.md) | Required soft timeline fields (`time_era` / `time_span`) for every lore entry |
-| [`agent/timeline-backfill-plan.md`](agent/timeline-backfill-plan.md) | **Active** plan to tag all existing lore (phases T.0–T.17) |
-| [`agent/life-origin-backfill-plan.md`](agent/life-origin-backfill-plan.md) | Phased manual review for flora/fauna/people `origin_frequency` coverage |
-| [`agent/common-tongue-plan.md`](agent/common-tongue-plan.md) | Common-tongue plan (Resari shipped; dialects deferred) |
 | [`world/resari-common-tongue-of-f432.md`](world/resari-common-tongue-of-f432.md) | **Resari** — F432 common tongue (no in-world English) |
 | [`symbols/resari-script-glyphs.md`](symbols/resari-script-glyphs.md) | Resari script plate + transliteration |
 | [`agent/game-universe-readiness.md`](agent/game-universe-readiness.md) | Game/3D universe readiness: strengths, soft mysteries, ranked gaps |
-| [`agent/hub-introduction-plan.md`](agent/hub-introduction-plan.md) | **Active** plan: why/where/how to introduce detailed traveler hubs (waves H.1–H.7) |
 | [`world/traveler-hubs-of-f432.md`](world/traveler-hubs-of-f432.md) | Index of main traveler hubs (purpose + region links) |
 | [`world/f432-map-catalog-of-dias.md`](world/f432-map-catalog-of-dias.md) | Map-drawing catalog: regions, factions, hub coordinates |
 | [`agent/secrets-pointer.md`](agent/secrets-pointer.md) | Author secret staging (saga-key vs texture; not a spoiler bible) |

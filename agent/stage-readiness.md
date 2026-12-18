@@ -6,7 +6,7 @@ Companion to [`world/stage-readiness-of-dias.md`](../world/stage-readiness-of-di
 
 Stage-building Sections **1–35** are complete (flesh-and-balance done; soft limits intact).
 
-**Active plan:** [`plan.md`](plan.md) — Book-series canon readiness (Volumes I–VI). Each book question is a phase. Run one phase at a time with full Story Architect diligence; add as many descriptive entries as needed (bulk stubs forbidden). Hand-authored lore only; definitional clarity required.
+**Book-series canon readiness** (Volumes I–VI) was the prior phase track. Hand-authored lore only; definitional clarity required.
 
 **Volume I (Laws):** phases I.1–I.11 marked complete; volume status **ready for book draft** (publication gates still separate).
 
@@ -20,9 +20,9 @@ Stage-building Sections **1–35** are complete (flesh-and-balance done; soft li
 
 **Volume VI (Echoes and Mysteries):** phases VI.1–VI.10 marked complete; volume status **ready for book draft**.
 
-**Book-series lore phases (I–VI):** all 61 phases marked complete for repository readiness. **Publication gates** in `plan.md` remain separate (0 of 8).
+**Book-series lore phases (I–VI):** all 61 phases marked complete for repository readiness. Publication gates remain separate (0 of 8).
 
-**Timeline backfill:** [`timeline-backfill-plan.md`](timeline-backfill-plan.md) — **complete** (T.0–T.17). All **2889** lore entries have `time_era` + `time_span`. Dashboard Timeline tab rebuilt.
+**Timeline backfill:** **complete** (T.0–T.17). All **2889** lore entries have `time_era` + `time_span`. Dashboard Timeline tab rebuilt.
 
 ## Safe to write next
 
