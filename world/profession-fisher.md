@@ -10,6 +10,9 @@ related:
   - Tide Guide
   - Boat Builder
   - Route Singer
+  - Harbor Catch Trade of F432
+  - Seas of F432
+  - Keel-Salt Quay
 themes:
   - profession
   - livelihood
@@ -33,7 +36,7 @@ Fishers feed Rim and bay tables under catch-share ethics. Tide Guides and Route 
 | | |
 | --- | --- |
 | **Band** | Survive |
-| **Strong where** | Hollowmere, Outer Rim, Hallow Bay approaches |
+| **Strong where** | Hollowmere, Outer Rim, Hallow Bay approaches, Keel-Salt Quay, Sallow Strand, local peg shores |
 | **Needs / sells** | Nets, salt ledger stub, rope-before-stone kit |
 | **Resonance** | Basic Endure/Heal in storms; career optional |
 

@@ -9,6 +9,11 @@ related:
   - Mega Butterfly
   - Canopy Soft-Bears
   - Human-Eyed Whales
+  - Sea Life of Dias
+  - Tide-Crown Jellies
+  - Lowtide Click-Fish
+  - Saltwhisper Longjaw
+  - Hold-Magenta
   - Banner Moths
   - Verdant Choir-Frogs
   - F500 Horizon-Nulls
@@ -97,7 +102,9 @@ Related fear lore: [The Beak That Watches the Road](../myths/the-beak-that-watch
 
 ## Quick class samples (not exhaustive)
 
-**Wonder:** Meridian Soft-Rays, Glasswater Mirror-Koi, Filament-Fish, Moodtide Otters, Embersleep Hounds, Sketchline Foxes, Coral Lantern-Fish.
+**Wonder:** Meridian Soft-Rays, Glasswater Mirror-Koi, Filament-Fish, Moodtide Otters, Embersleep Hounds, Sketchline Foxes, Coral Lantern-Fish, Tide-Crown Jellies, Lowtide Click-Fish, Saltwhisper Longjaw, Hold-Magenta.
+
+**Rumor sea life:** Averra Damp-Rays, Unlit Margin Pale-Fry, Unlit Margin Grey-Drifters.
 
 **Hazard:** Fogbank Siren-Eels, Outer Rim Keel-Sharks, Rose-Thorn Wolves, Exile Road Wolves, Fellgrove Bark-Wolves, Opacity Serpents, Fear-Narrow Foxes, Revision Wolves.
 

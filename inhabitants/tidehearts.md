@@ -12,6 +12,8 @@ related:
   - The Unweaving
   - F380 (frequency realm)
   - The Bloomline Estuary
+  - The Magenta Hold
+  - Hold-Magenta
   - Tonewash Hamlet
   - Asha Tideline
   - Nima Covetone

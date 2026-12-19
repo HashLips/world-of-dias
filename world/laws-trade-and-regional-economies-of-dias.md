@@ -9,6 +9,14 @@ related:
   - VEL Mark Trade Standard
   - F432 Plural Tender Economies
   - Kindness Markets and Black Markets
+  - Magenta Hold Water
+  - Frequency Realm Overlap
+  - Meridian Radiance Fleck
+  - Draft-Hold Chip
+  - Ashwarm Rest-Grain
+  - Rhymed Threshold Dust
+  - Interval Grain Fleck
+  - Contrast-Hungry Grain
   - Fruit Trade Economy
   - Salvage and Claim Economy
   - Fruit Road Reciprocity
@@ -57,7 +65,7 @@ time_span: ongoing
 | **Obligation for belonging** | Soft address; fair rank; clerk forms | Soft-step; hush water; ribbon assent | Pact honesty; kettle contribution; Compact debt memory |
 | **Political economy bite** | Concord + House shadow can end belonging via Long Gate | Keep/Watch can turnback or revoke bed | Freebands can exile-within; Mutual Table feeds without capturing |
 | **Kindness market** | Softfruit seats; pot sanctuary codes | Unclaimed breakfast; path-only gifts | Kettle peace; Flagweek breakfast hold |
-| **Black market wound** | Exile-story product; forged stamps | Well-coordinate sales | Double-paint; mask destiny silencing |
+| **Black market wound** | Exile-story product; forged stamps; untraceable overlap harvests, Magenta Hold Water first | Well-coordinate sales | Double-paint; mask destiny silencing |
 
 Detail: [Kindness Markets and Black Markets](../cultures/kindness-markets-and-black-markets.md). Fruit apex: [Fruit Trade Economy](../cultures/fruit-trade-economy.md). Salvage: [Salvage and Claim Economy](../cultures/salvage-and-claim-economy.md).
 

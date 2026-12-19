@@ -745,6 +745,34 @@ frequencies:
         x: 23.6
         y: 77.0
         kind: story
+      - entry: Keel-Salt Quay
+        x: 74.2
+        y: 71.8
+        kind: place
+      - entry: Hushline Posts
+        x: 34.5
+        y: 78.8
+        kind: landmark
+      - entry: Mirror Channel Stakes
+        x: 68.5
+        y: 36.5
+        kind: landmark
+      - entry: West Wabet Peg Shore
+        x: 7.5
+        y: 48.0
+        kind: landmark
+      - entry: Rim Fog Pegs
+        x: 73.2
+        y: 14.2
+        kind: landmark
+      - entry: Shelf-Inside Lines
+        x: 72.2
+        y: 81.2
+        kind: landmark
+      - entry: Canopy North Peg Cove
+        x: 16.0
+        y: 13.2
+        kind: landmark
 
   f500:
     label: F500
@@ -998,6 +1026,10 @@ frequencies:
       - entry: Tonewash Hamlet
         x: 50
         y: 76
+        kind: place
+      - entry: The Magenta Hold
+        x: 78
+        y: 34
         kind: place
 
   f610:

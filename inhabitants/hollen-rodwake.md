@@ -15,6 +15,7 @@ related:
   - Profession Resonance Duality of F432
   - Blue Resonance Crystal
   - Weavers of the Hearttide
+  - Saltwhisper Longjaw
 themes:
   - fishing
   - craft alter

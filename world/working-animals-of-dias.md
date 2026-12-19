@@ -13,6 +13,7 @@ related:
   - Ring Dust-Swifts
   - Heldlight Wick-Moths
   - Unlit Margin Grey-Mites
+  - Sea Life of Dias
 themes:
   - animals
   - working fauna
@@ -132,6 +133,10 @@ Use may be food, hide, shell, wax, pest control, or a living tell: a silent seep
 | Animal | Origin | Use |
 | --- | --- | --- |
 | [Unlit Margin Grey-Mites](../inhabitants/unlit-margin-grey-mites.md) | unknown | Observed claims only |
+
+### Sea catalog
+
+Shore fish, shellfish and sea creatures added for harbor and local fishing work are listed in [Sea Life of Dias](sea-life-of-dias.md). They are not folded into the 78-count above.
 
 ## Notes
 

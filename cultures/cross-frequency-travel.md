@@ -13,6 +13,7 @@ related:
   - The Unfinished
   - Aurel Meridian
   - Distant lumen-abyss bleed
+  - Frequency Realm Overlap
   - Inter-Frequency Interaction of Dias
   - Exceptional crossing is not infrastructure
   - Frequency Contact and Discovery Progression of Dias
@@ -47,6 +48,7 @@ Treating band-hopping as tourism breaks tone and safety. Partial ledgers are not
 | Metaphor speech | again-but, window talk, hearth-spine | Proof of visit |
 | Dream / Passage architectures | Sealed Beta Chamber type | Mapped ferry |
 | Bleed-Sky / bleed events | Weather of stack bruise | Scheduled route |
+| Frequency Realm Overlap | Brief patch of another realm’s water or matter in F432 | Door, ferry, or people-crossing |
 | Exceptional persons / sagas | Calen-scale sensitivity; Operator multi-realm tech | Public ticket |
 | Icon approaches | Returning Span, Glassfold, Hearthline, Unfinished, Meridian | Casual weekend |
 

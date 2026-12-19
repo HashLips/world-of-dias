@@ -12,6 +12,7 @@ related:
   - F380 (frequency realm)
   - Tidehearts
   - The Bloomline Estuary
+  - The Magenta Hold
   - Tonewash Hamlet
   - Warm Current Holding Cove
   - F432 (frequency realm)
@@ -125,6 +126,7 @@ On the map: [F432 Faction Territories Map](../artworks/f432-faction-territories-
 - **Softfruit Table Hall** and its sister tables: where Weaver and Steward hospitality meet.
 - **Wabet's gathering grounds** near the dune keeps.
 - **Warm Current Holding Cove** and **The Bloomline Estuary** in F380, known through inherited cloth patterns, song and rare travellers.
+- **The Magenta Hold**, the inland F380 lake whose water stays one solid magenta, known the same way. Weavers do not keep the lake, and the lake is not a ferry.
 
 ### Institutions
 

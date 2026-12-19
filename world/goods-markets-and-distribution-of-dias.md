@@ -14,6 +14,15 @@ related:
   - Professions of F432
   - Profession Kits and Vendor Goods of F432
   - VEL Price Anchors of Dias
+  - Magenta Hold Water
+  - Frequency Realm Overlap
+  - Kindness Markets and Black Markets
+  - Meridian Radiance Fleck
+  - Draft-Hold Chip
+  - Ashwarm Rest-Grain
+  - Rhymed Threshold Dust
+  - Interval Grain Fleck
+  - Contrast-Hungry Grain
 themes:
   - trade
   - markets
@@ -45,12 +54,12 @@ Regional law/trade contrast (IV.7): [Laws Trade and Regional Economies of Dias](
 
 | Step | Canon tools |
 | --- | --- |
-| **1. Source** | Orchard labor; salvage yard; kiln craft; Rim catch; Open Hand goods |
+| **1. Source** | Orchard labor; salvage yard; kiln craft; Rim catch; Open Hand goods; rare overlap harvest |
 | **2. Price** | VEL Marks; ladle fee; wire/news; pot favor; ribbon assent |
 | **3. Move** | Eastbound Fruit Road; Span Toll; barge; skiff; beast relay; claim haul |
 | **4. Meter** | Toll books; bruise timing; ferry windows; Keep assent |
 | **5. Sell** | Softfruit Hall; Basin stalls; Claimscar kettle trade; Good Trade still hours |
-| **6. Risk** | Green-crate; double-paint; well-publish black market; stamp forgery |
+| **6. Risk** | Green-crate; double-paint; well-publish black market; stamp forgery; counterfeit Magenta Hold Water |
 
 ---
 

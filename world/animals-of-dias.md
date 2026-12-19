@@ -38,6 +38,8 @@ related:
   - Working Animals of Dias
   - Ring Dust-Swifts
   - Heldlight Wick-Moths
+  - Sea Life of Dias
+  - Keel-Salt Palebacks
 themes:
   - animals
   - ordinary life
@@ -126,6 +128,10 @@ A child in Veloria should have a normal animal life: Lap-Cats on sills, Ringroad
 | [Salt-Ledger Fish](../inhabitants/salt-ledger-fish.md) | Salt Ledger | Work trough life |
 | [Human-Eyed Whales](../inhabitants/human-eyed-whales.md) | Outer Rim | Food *and* contested kinship |
 | [Coral Strand Tide-Shrimp](../inhabitants/coral-strand-tide-shrimp.md) | Calareth | Forage / release games |
+| [Keel-Salt Palebacks](../inhabitants/keel-salt-palebacks.md) | Driftfall quay | Harbor food fish |
+| [Hollowmere Loft-Silvers](../inhabitants/hollowmere-loft-silvers.md) | Hollowmere | Rim loft catch |
+
+Full shore catalog: [Sea Life of Dias](sea-life-of-dias.md).
 
 ---
 

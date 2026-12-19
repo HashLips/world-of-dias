@@ -10,6 +10,10 @@ related:
   - Outer Rim Distress Listen
   - Ferrylie Joke Pier
   - Isle Ferry and Rim Crossing
+  - Keel-Salt Quay
+  - Harbor Life of Dias
+  - Seas of F432
+  - Sea Life of Dias
 themes:
   - harbors
   - piers
@@ -37,6 +41,9 @@ Piers teach soft limits in public: floating claims, no-ferry jokes, distress bef
 | Place / habit | Feel | Entry |
 | --- | --- | --- |
 | Driftfall piers | Floating flags, hour claims | [Driftfall](../regions/driftfall.md); [Driftfall Piers](../regions/driftfall-piers.md); [Driftfall floating-flag rule](../rules/driftfall-floating-flag-rule.md) |
+| Keel-Salt Quay | Fish tally on the salvage shore | [Keel-Salt Quay](../regions/keel-salt-quay.md); [Harbor Life of Dias](harbor-life-of-dias.md) |
+| Hollowmere lofts | Rim catch and check-in | [Hollowmere](../regions/hollowmere.md); [The Loft Tally at Hollowmere](../stories/the-loft-tally-at-hollowmere.md) |
+| Sallow Strand racks | Quiet drying shore | [Sallow Strand](../regions/sallow-strand.md); [Drying Racks at Sallow Strand](../stories/drying-racks-at-sallow-strand.md) |
 | No-Captain Hour | Courtesy without a boss | [No-Captain Hour Pier](../regions/no-captain-hour-pier.md) |
 | Outer Rim listen | Distress before ledgers | [Outer Rim Distress Listen](../regions/outer-rim-distress-listen.md); [Nauw Outer Rim mutual rescue rule](../rules/nauw-outer-rim-mutual-rescue-rule.md) |
 | Joke pier | Soft-limit comedy | [Ferrylie Joke Pier](../regions/ferrylie-joke-pier.md); [Fake Band Ferry Ticket](../artifacts/fake-band-ferry-ticket.md) |

@@ -226,6 +226,9 @@ Settlement-scale stops. Detail: linked region files. Purpose list: [Traveler Hub
 | [Hallow Bay](../regions/hallow-bay.md) | 40 | 56 | Calareth guest shore | Weavers | Hearttide |
 | [Bay-Ribbon Guest Hall](../regions/bay-ribbon-guest-hall.md) | 40.2 | 56.2 | Ribbon-law beds | Weavers | Hallow Bay |
 | [Songripe Tide Pier](../regions/songripe-tide-pier.md) | 4 | 52 | Hearttide west END | Weavers | Hearttide Lane |
+| [Hushline Posts](../regions/hushline-posts.md) | 34.5 | 78.8 | Local Lumira rod posts | Weavers / Steward fishers | Lumira shore |
+| [West Wabet Peg Shore](../regions/west-wabet-peg-shore.md) | 7.5 | 48 | Local peg-hole fishing | Mixed Wabet | West shore |
+| [Canopy North Peg Cove](../regions/canopy-north-peg-cove.md) | 16 | 13.2 | Local north cove fishing | Keepers | Aelwyn coast |
 
 #### Sorel — Hearthvale / Exile / Kiln
 
@@ -248,6 +251,10 @@ Settlement-scale stops. Detail: linked region files. Purpose list: [Traveler Hub
 | [No-Captain Hour Pier](../regions/no-captain-hour-pier.md) | 73 | 70.5 | Rank-pause pier | Makers | Shore |
 | [Mountain of Majestic Good Trade](../regions/mountain-of-majestic-good-trade.md) | 70 | 64 | Quiet trade MID | Unknown | Unlit Way |
 | [The Salt Ledger](../regions/the-salt-ledger.md) | 76 | 72 | Unlit endstop | Unknown / mixed | Unlit END |
+| [Keel-Salt Quay](../regions/keel-salt-quay.md) | 74.2 | 71.8 | Driftfall fish quay | Makers / Steward fishers | Salvage shore |
+| [Shelf-Inside Lines](../regions/shelf-inside-lines.md) | 72.2 | 81.2 | Local Saltjaw hand lines | Mixed | Inside shelf line |
+| [Rim Fog Pegs](../regions/rim-fog-pegs.md) | 73.2 | 14.2 | Fog-day near-shore pegs | Stewards | Outer Rim |
+| [Mirror Channel Stakes](../regions/mirror-channel-stakes.md) | 68.5 | 36.5 | Glasswater supper fishing | Stewards | Farm channels |
 
 #### Averra (thin — do not densify)
 

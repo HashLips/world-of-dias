@@ -36,6 +36,7 @@ related:
   - Dias nesting hierarchy
   - F432 (frequency realm)
   - Driftfall Salvage Shore
+  - Keel-Salt Quay
   - Landforms of F432
   - Place Safety Classes of Dias
   - Place Webs of Dias

@@ -12,6 +12,8 @@ related:
   - No-Ferry Mark
   - Distant lumen-abyss bleed
   - Bleed-Sky Weather
+  - Frequency Realm Overlap
+  - Magenta Hold Water
   - Bleed Weather Manners of Dias
   - F432 partial knowledge protocol
   - Frequency Speech Metaphors
@@ -40,7 +42,7 @@ time_span: ongoing
 
 | Term | Definition |
 | --- | --- |
-| **Inter-frequency interaction** | Any real effect of one frequency layer on another (bleed weather, residual glow, omen pressure, exceptional person/tool contact) |
+| **Inter-frequency interaction** | Any real effect of one frequency layer on another (bleed weather, residual glow, omen pressure, rare realm overlap, exceptional person/tool contact) |
 | **Cross-frequency communication** | Transfer of meaning across bands—usually partial, omenized, or delayed—not reliable mail |
 | **Exceptional crossing** | Rare movement of a being or prepared instrument between bands; treated as omen, sealed practice, accident, or legend |
 | **Ordinary travel** | Commute, ticket, ferry, subway, grocery tour between bands—**does not exist** as working infrastructure |
@@ -52,10 +54,11 @@ time_span: ongoing
 The F432 factions are not crossings in progress. They are large communities, long settled in F432, whose peoples trace their origins to other bands, and they share a dream of making Dias whole. See [Frequencies and Factions of Dias](frequencies-and-factions-of-dias.md).
 
 1. **Bleed / wrong-sky weather** — another band’s pressure visits a place as event weather (Bleed-Sky Weather; Distant lumen-abyss bleed)
-2. **Residual measurement** — instruments and Houses file partial harmonics; catalogs stay incomplete (F432 partial knowledge protocol)
-3. **Metaphor and omen speech** — Frequency Speech Metaphors; Cross-Frequency Omenspeak
-4. **Icon approaches** — places that teach another band’s law-feel without being tickets (Returning Span, Glassfold, Hearthline, Unfinished, Meridian)
-5. **Exceptional persons / sealed tech** — saga-scale, Operator-class, or sealed practice—not public transit
+2. **Frequency Realm Overlap** — rare, unpredictable meeting in which a small patch of another realm’s water or matter can appear briefly in F432 and be collected; not a door, and not a crossing for people or living creatures
+3. **Residual measurement** — instruments and Houses file partial harmonics; catalogs stay incomplete (F432 partial knowledge protocol)
+4. **Metaphor and omen speech** — Frequency Speech Metaphors; Cross-Frequency Omenspeak
+5. **Icon approaches** — places that teach another band’s law-feel without being tickets (Returning Span, Glassfold, Hearthline, Unfinished, Meridian)
+6. **Exceptional persons / sealed tech** — saga-scale, Operator-class, or sealed practice—not public transit
 
 ### Why ordinary travel is exceptional (fails as infrastructure)
 
@@ -63,6 +66,7 @@ The F432 factions are not crossings in progress. They are large communities, lon
 | --- | --- | --- |
 | “Buy a ticket F432 → F200” | Fail / taboo comedy | No-Ferry; soft limits |
 | “Bleed night is a door to F500” | Fail / wrong nest | Local phenomenon ≠ realm |
+| “An overlap puddle is a ferry” | Fail / wrong nest | Collectible remainder ≠ passage; No-Ferry still holds for people |
 | “Understanding a band is a ferry” | Fail | Knowledge ≠ ticket (Resonance Can and Cannot) |
 | Rare successful approach / saga crossing | Exceptional succeed | Costly, disputed, not schedule |
 

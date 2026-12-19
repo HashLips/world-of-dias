@@ -11,6 +11,15 @@ related:
   - Wabet Orchard and Unclaimed Breakfast
   - Restricted and Taboo Tech
   - Creatures of Dias
+  - Magenta Hold Water
+  - Frequency Realm Overlap
+  - The Magenta Hold
+  - Meridian Radiance Fleck
+  - Draft-Hold Chip
+  - Ashwarm Rest-Grain
+  - Rhymed Threshold Dust
+  - Interval Grain Fleck
+  - Contrast-Hungry Grain
 themes:
   - kindness markets
   - black markets
@@ -57,6 +66,8 @@ A kindness market is not naive; it is infrastructure (unclaimed breakfast, Softf
 | Double-paint claim fraud | Vent rights | Yard wars |
 | Concord stamp forgery | Fake legitimacy | Gate/toll crises |
 | Whale tonnage without compact | Meat over kinship | Rim split |
+| Magenta Hold Water | Genuine F380 lake-water gathered in F432 during a Frequency Realm Overlap | Untraceable rare goods; forged magenta sold as Hold water |
+| Other overlap harvests | Meridian Radiance Fleck; Draft-Hold Chip; Ashwarm Rest-Grain; Rhymed Threshold Dust; Interval Grain Fleck; Contrast-Hungry Grain | Untraceable rare goods; counterfeits; F500 grain as taboo curiosity |
 
 ### Gray lanes
 

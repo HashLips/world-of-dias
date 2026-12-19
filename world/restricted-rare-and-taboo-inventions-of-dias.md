@@ -13,6 +13,9 @@ related:
   - Thin-Room Ear
   - Well-Beacon Shard
   - Icebound Flame Cell
+  - Magenta Hold Water
+  - Contrast-Hungry Grain
+  - Frequency Realm Overlap
 themes:
   - restricted
   - rare
@@ -46,9 +49,9 @@ Detail culture: [Restricted and Taboo Tech](../cultures/restricted-and-taboo-tec
 | --- | --- | --- | --- |
 | **Dangerous** | Harms bodies, rooms, wells, undo | Thin-Room Ear; Forced-Final Clamp; Well-Beacon | Softfruit manners + Keep/House; black markets still move |
 | **Restricted** | Clearance / Keep / House required | Core instruments; Icebound Flame Cell; accurate water instruments; harmonic classifiers | Operators/Houses/Keep; gray pot lanes if codes leak |
-| **Rare** | Few exist or few admit | Golden Tear Vials; true Prime attributions; strong Roadglow claims | Collectors; gift fights; wages arguments |
+| **Rare** | Few exist or few admit | Golden Tear Vials; true Prime attributions; strong Roadglow claims; Magenta Hold Water and other overlap harvests | Collectors; gift fights; wages arguments |
 | **Expensive** | High VEL or belonging cost | Ring clearance tools; ferry windows; sealed beta access | Concord/Ring fees; Belonging price > coin |
-| **Taboo** | Social freeze if open | Null-adjacent listeners; unconsented memory seals; well-coordinate sales; grief-as-product | Street + Secondfire hard edge; Null Curiosity Cell pressure |
+| **Taboo** | Social freeze if open | Null-adjacent listeners; unconsented memory seals; well-coordinate sales; grief-as-product; Contrast-Hungry Grain kept as sport | Street + Secondfire hard edge; Null Curiosity Cell pressure |
 
 Black twin: [Kindness Markets and Black Markets](../cultures/kindness-markets-and-black-markets.md).
 

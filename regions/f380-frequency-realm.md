@@ -11,6 +11,8 @@ related:
   - F200 (frequency realm)
   - F500 (frequency realm)
   - The Bloomline Estuary
+  - The Magenta Hold
+  - Hold-Magenta
   - Tonewash Hamlet
   - Asha Tideline
   - Nima Covetone
@@ -73,6 +75,8 @@ Maps depict F380 with gradient bands, pulse-like currents, and estuary-style bra
 
 The internal map anchor is **The Bloomline Estuary**, where flow boundaries between states are trackable enough to chart.
 
+Apart from that fan lies **The Magenta Hold**, a massive inland lake whose water stays one solid magenta. The color comes from **Hold-Magenta**, fish found only there. The lake is not a mood tributary and not the estuary.
+
 ### Awareness in F432
 
 F432 references F380 when trying to explain why some gatherings "change a place" without obvious physical cause. Most mentions remain in poet logs, healer notes, and performance communities.
@@ -87,7 +91,7 @@ The **F380 Map V2** artwork is the current visual reference for **The Bloomline 
 
 ### Nesting
 
-**Dias** → **F380 (frequency realm)** → places such as **The Bloomline Estuary** → local phenomena such as hearttide color shift and moodtint cloth drape. Softfruit hearttide interviews measure feeling without converting a Veloria hall into F380.
+**Dias** → **F380 (frequency realm)** → places such as **The Bloomline Estuary** and **The Magenta Hold** → local phenomena such as hearttide color shift and moodtint cloth drape. Softfruit hearttide interviews measure feeling without converting a Veloria hall into F380. The Magenta Hold stays one color because of its fish, not because a crowd dyes it.
 
 ### Unlike the others
 
@@ -121,6 +125,7 @@ F432 poets and healers name it when gatherings change a place without moving a s
 | [F432 (frequency realm)](f432-frequency-realm.md) | Hub hosting Weavers; poets and healers name place-changing gatherings |
 | [F200 (frequency realm)](f200-frequency-realm.md) · [F500 (frequency realm)](f500-frequency-realm.md) | Contrast — coherence glow and null hush vs mood climate |
 | [The Bloomline Estuary](the-bloomline-estuary.md) | Internal map anchor |
+| [The Magenta Hold](the-magenta-hold.md) · [Hold-Magenta](../inhabitants/hold-magenta.md) | Inland lake apart from the estuary; fish that keep its solid magenta |
 | [Weavers of the Hearttide](../cultures/weavers-of-the-hearttide.md) · [Tidehearts](../inhabitants/tidehearts.md) | F432 community and flagship people |
 | [Holding Cove Tone-Share Custom](../cultures/holding-cove-tone-share-custom.md) · [Warm Current Holding Cove](warm-current-holding-cove.md) | Tone held and shared |
 | [Ledger addendum of F120 F380 F610 and F840](../stories/ledger-addendum-of-f120-f380-f610-and-f840.md) | How F432 recorded the quieter bands |

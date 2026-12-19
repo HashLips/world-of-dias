@@ -22,6 +22,9 @@ related:
   - Wick Hollen
   - Maren Kestry
   - The Shelf Set
+  - Hushline Posts
+  - Sallow Strand Needles
+  - Harbor Life of Dias
 themes:
   - quiet Wabet shore
   - where the sea's letters come

@@ -18,6 +18,7 @@ related:
   - Ring-Cough Thyme
   - Heldlight Wick-Reed
   - Unlit Margin Greyweed
+  - Sea Life of Dias
 themes:
   - flora
   - working stores
@@ -153,6 +154,10 @@ Else-green stays else-green. A cutting in an F432 hall is not a ticket home.
 | Plant | Origin | Use |
 | --- | --- | --- |
 | [Unlit Margin Greyweed](../flora/unlit-margin-greyweed.md) | unknown | Observed claims only; not harvested |
+
+### Sea plants
+
+Kelp, wrack and shore plants added for fishing shores are listed in [Sea Life of Dias](sea-life-of-dias.md). They are not folded into the 91-count above.
 
 ## Notes
 

@@ -24,6 +24,14 @@ related:
   - Artifact Illustration Briefs of Dias
   - Domestic Tools and Instruments of Dias
   - Glasswake Lantern
+  - Magenta Hold Water
+  - Meridian Radiance Fleck
+  - Draft-Hold Chip
+  - Ashwarm Rest-Grain
+  - Rhymed Threshold Dust
+  - Interval Grain Fleck
+  - Contrast-Hungry Grain
+  - Frequency Realm Overlap
 themes:
   - artifacts
   - objects
@@ -81,6 +89,13 @@ Class umbrella: [`Resonant Artifacts`](../artifacts/resonant-artifacts.md). Ever
 | Icebound Flame Cell | [icebound-flame-cell.md](../artifacts/icebound-flame-cell.md) | What it keeps is the danger |
 | Roadglow Shard | [roadglow-shard.md](../artifacts/roadglow-shard.md) | Gift, theft, wages argument |
 | Half-Made Atlas | [the-half-made-atlas.md](../artifacts/the-half-made-atlas.md) | Coastline that renegotiates |
+| Magenta Hold Water | [magenta-hold-water.md](../artifacts/magenta-hold-water.md) | A tone-hold rinse no one can trace to a crossing |
+| Meridian Radiance Fleck | [meridian-radiance-fleck.md](../artifacts/meridian-radiance-fleck.md) | A gold flake that sits only if aligned |
+| Draft-Hold Chip | [draft-hold-chip.md](../artifacts/draft-hold-chip.md) | A chip that still wants another pass |
+| Ashwarm Rest-Grain | [ashwarm-rest-grain.md](../artifacts/ashwarm-rest-grain.md) | Trace heat that asks if a rest still holds |
+| Rhymed Threshold Dust | [rhymed-threshold-dust.md](../artifacts/rhymed-threshold-dust.md) | A sister groove beside a copied mark |
+| Interval Grain Fleck | [interval-grain-fleck.md](../artifacts/interval-grain-fleck.md) | A seam that opens, then reseals |
+| Contrast-Hungry Grain | [contrast-hungry-grain.md](../artifacts/contrast-hungry-grain.md) | A taboo pinch that starves a name |
 
 ### True relic / ledger class (existing)
 

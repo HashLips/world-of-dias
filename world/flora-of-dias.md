@@ -37,6 +37,8 @@ related:
   - Field Guide Pattern of Dias
   - Life Kinds of Dias
   - Afterline Ledger-Moss
+  - Sea Life of Dias
+  - Keel-Salt Blade
   - Unnamed Room Panefern
   - Lattice Court Sunwort
   - Hostward Guest-Mint
@@ -265,6 +267,7 @@ Locals use most plants. A minority are watched, feared, sung about, or refused. 
 | 153 | [**Lattice Court Sunwort**](../flora/lattice-court-sunwort.md) | Lattice Court | else-green | Seeker beauty / observed | F200; gold pane-rays, not chlorophyll brag |
 | 154 | [**Hostward Guest-Mint**](../flora/hostward-guest-mint.md) | Hostward Hall | ordinary+culture | hospitality tea / garnish | F432 Steward welcome mint |
 | 155+ | Working stores | many hubs | ordinary / else-green / rumor | kitchen, craft, rare crossing stock | Full list: [Working Flora of Dias](working-flora-of-dias.md) |
+| 156+ | Sea plants | shores and channels | ordinary / else-green / rumor | food kelp, packing, habitat | Full list: [Sea Life of Dias](sea-life-of-dias.md) |
 
 ---
 

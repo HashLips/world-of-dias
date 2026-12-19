@@ -15,6 +15,8 @@ related:
   - The Glasswater Mirror Lull
   - Distant lumen-abyss bleed
   - Bleed-Sky Weather
+  - Frequency Realm Overlap
+  - Magenta Hold Water
   - Sorel Vent Haze
   - Wabet Softfall
   - Lumira Listening Heat
@@ -87,6 +89,7 @@ Inside **F432**, climate is mostly recognizable: rain, heat, mist, wind, salt fo
 | [Sorel Vent Haze](../phenomena/sorel-vent-haze.md) | Sorel vents / yards | Sweet-rot grit, hazard |
 | [Bleed-Sky Weather](../phenomena/bleed-sky-weather.md) | F432 rare | Unease; wrong light / absence-cold |
 | [Distant lumen-abyss bleed](../phenomena/distant-lumen-abyss-bleed.md) | Cross-band residue | Structural bruise behind the weather |
+| [Frequency Realm Overlap](../phenomena/frequency-realm-overlap.md) | F432 rare | Brief collectible patch; not a door |
 
 ## Global Lore
 
