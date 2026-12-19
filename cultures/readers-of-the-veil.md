@@ -8,6 +8,7 @@ related:
   - Frequencies and Factions of Dias
   - F610 (frequency realm)
   - The Glassfold Ledge
+  - Quietfold Households
   - Veil Scribes
   - Window Shelf Timers
   - The Window Walker

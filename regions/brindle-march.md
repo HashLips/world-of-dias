@@ -11,6 +11,8 @@ related:
   - Velorian Basin
   - Glasswater Fields
   - Old Masters of Averra Isle
+  - Sera Marchbrace
+  - Marchbrace Span Hold-Cord
   - Wabet
   - Sorel
   - Hearthvale

@@ -11,6 +11,8 @@ related:
   - Frequency Surveyor
   - Coherence Surveyor
   - Calibration Row
+  - Calibration Row Journeys of Dias
+  - Calibration Researcher Journey of Dias
 themes:
   - profession
   - livelihood

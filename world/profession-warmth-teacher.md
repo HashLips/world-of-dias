@@ -11,6 +11,8 @@ related:
   - Healer
   - Heal Resonance Trainer
   - Blacksmith
+  - Warmth Teacher Journeys of Dias
+  - Warmth Teacher Seat Journey of Dias
 themes:
   - profession
   - livelihood

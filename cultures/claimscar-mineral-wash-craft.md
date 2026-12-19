@@ -13,6 +13,11 @@ related:
   - VEL Mark Trade Standard
   - Makers of the Unfinished
   - Stewards of the Living Ground
+  - Minerals of Dias
+  - Saltjaw Smithing Ore
+  - Saltjaw Green Crust
+  - Saltjaw Sulfur Crust
+  - Claimscar Mineral Fines
 themes:
   - mineral pigments
   - practical beauty

@@ -16,6 +16,14 @@ related:
   - F840 Map
   - F840 Map V2
   - Kindle Spur Rest Nook
+  - Bowlspine Cluster
+  - Hesta Bowlcount
+  - Corren Ashmend
+  - Liri Scarname
+  - Dace Ashrelay
+  - Merra Kettlewise
+  - Bowlspine Kettle Rounds
+  - Palebar Cold Gap
   - Rest-Viability Hospitality
   - Ember Quiet Bowl
   - Kindle Spur Viable Glow
@@ -62,7 +70,7 @@ Hearthline maps are often marked with "rest viability" ratings rather than conve
 
 ### Nesting
 
-**Dias** → **F840 (frequency realm)** → **The Ashen Hearthline** → workshops and rest nooks. Ember quiet is realm role; the Hearthline is aftermath geography.
+**Dias** → **F840 (frequency realm)** → **The Ashen Hearthline** → lived clusters, workshops and rest nooks. [Bowlspine Cluster](bowlspine-cluster.md) is a home town on the Core Hearth Spine. Ember quiet is realm role; the Hearthline is aftermath geography.
 
 ### Four pillars (region definition)
 

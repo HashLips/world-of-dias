@@ -11,6 +11,7 @@ related:
   - Ward Crafter
   - No-Resonance Profession Append
   - Blue Resonance Crystal
+  - Hold-Pieces of Dias
 themes:
   - ward
   - promise

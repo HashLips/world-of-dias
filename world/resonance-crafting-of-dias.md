@@ -27,6 +27,11 @@ related:
   - Resonance Item Rarity of Dias
   - Pre-War Gearing and Skirmish Pressure of Dias
   - Higher-Order Resonance of Dias
+  - Shared Sound of Resonance Crafting of Dias
+  - Resonance Craft Ranks of Dias
+  - Hold-Pieces of Dias
+  - High-Craft Street Talk of F432
+  - Resonance Craft Journeys of Dias
   - Basin Master Resonance Yard
 themes:
   - resonance crafting
@@ -48,6 +53,8 @@ time_span: ongoing
 **Resonance Crafting of Dias** is how F432 works wonder on purpose—from boiling a kettle edge to throwing a clash-burst. Softfruit still says *magic* or *wizard* for the flashy end. Houses say *feat*. The working name is **resonance crafting**.
 
 Life around that craft sits in three registers—**Ordinary**, **Resonance-touched**, and **Resonance-as-being**—see [Three Registers of Resonance Life of Dias](three-registers-of-resonance-life-of-dias.md). Ordinary livelihoods are the cultural default and name themselves with [No-Resonance Profession Append](../cultures/no-resonance-profession-append.md). Career trees remain optional depth for those who alter blanks into hireable gear.
+
+The main reason for the craft is **shared sound**: bringing separated things into a workable answering for a time ([Shared Sound of Resonance Crafting of Dias](shared-sound-of-resonance-crafting-of-dias.md)). Skill reach is named in [Resonance Craft Ranks of Dias](resonance-craft-ranks-of-dias.md). The iconic object is the [hold-piece](../artifacts/hold-pieces-of-dias.md).
 
 ## Core Premise
 
@@ -226,6 +233,9 @@ Street may still say *wizard*. Index: [Professions of F432](professions-of-f432.
 | [Three Registers of Resonance Life of Dias](three-registers-of-resonance-life-of-dias.md) | Ordinary / Touched / Being |
 | [Resonance Item Rarity of Dias](resonance-item-rarity-of-dias.md) | Ordinary → Super-ordinary → legendary rumor |
 | [Higher-Order Resonance of Dias](higher-order-resonance-of-dias.md) | Wholeform / Seed myth ceiling |
+| [Shared Sound of Resonance Crafting of Dias](shared-sound-of-resonance-crafting-of-dias.md) | Main purpose of the craft |
+| [Resonance Craft Ranks of Dias](resonance-craft-ranks-of-dias.md) | Basic → Hobbyist → Specialist → Master → High craft |
+| [Hold-Pieces of Dias](../artifacts/hold-pieces-of-dias.md) | Iconic shared-sound objects |
 
 ## Notes
 

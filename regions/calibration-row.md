@@ -22,6 +22,7 @@ related:
   - Veld Workshop Alcove
   - Cracked Upright, Incomplete Aperture
   - Oil and Argument on the Row
+  - Calibration Row Journeys of Dias
 themes:
   - third ring workshops
   - load calibration

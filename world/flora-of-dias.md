@@ -40,6 +40,10 @@ related:
   - Unnamed Room Panefern
   - Lattice Court Sunwort
   - Hostward Guest-Mint
+  - Working Flora of Dias
+  - Ring-Cough Thyme
+  - Heldlight Wick-Reed
+  - Unlit Margin Greyweed
 themes:
   - flora
   - orchards
@@ -59,7 +63,7 @@ time_span: ongoing
 
 **Flora of Dias** is the living plant index of the archive. Each named plant has its own entry in [`flora/`](../flora/). Heavy behaviors may also appear as phenomena (Apple Touch, Blue Litter, Bleed-Sky Nightbloom).
 
-**Count:** named key flora live one file each in [`flora/`](../flora/).
+**Count:** named key flora live one file each in [`flora/`](../flora/). Working kitchen, craft and rare else-green additions are listed in [Working Flora of Dias](working-flora-of-dias.md).
 
 **Field-guide deepen pass:** Entries use Look / Where / Habit / Tell / Local Use blocks (Field Guide Pattern of Dias). Else-green and omen plants stay thin-honest on soft limits—no band-ferry seeds, no Zero botany.
 
@@ -260,6 +264,7 @@ Locals use most plants. A minority are watched, feared, sung about, or refused. 
 | 152 | [**Unnamed Room Panefern**](../flora/unnamed-room-panefern.md) | Unnamed Rooms | else-green | Reader timing cue | F610; fronds go brief-clear in reveal windows |
 | 153 | [**Lattice Court Sunwort**](../flora/lattice-court-sunwort.md) | Lattice Court | else-green | Seeker beauty / observed | F200; gold pane-rays, not chlorophyll brag |
 | 154 | [**Hostward Guest-Mint**](../flora/hostward-guest-mint.md) | Hostward Hall | ordinary+culture | hospitality tea / garnish | F432 Steward welcome mint |
+| 155+ | Working stores | many hubs | ordinary / else-green / rumor | kitchen, craft, rare crossing stock | Full list: [Working Flora of Dias](working-flora-of-dias.md) |
 
 ---
 
@@ -284,7 +289,10 @@ Lucky Fruit forms, Vitrin, Bleed-Sky Nightbloom, Singing Bark Willow, Leaf-Speec
 Listener Ear-Fungus, Underwood Bluecap, Stillhollow Mouth-Fern, Daughter-Vent Warmfern, Forget-Grass, Nullseed, Unraveled Pale-Weed, Vorrith Broth-Herb (rumor).
 
 ### Other-frequency else-green
-Filament-Bloom, Champagne Glass-Petal, Near-Return Moss, Moodbloom Lily, Pane-Moss, Ash-Hardy Moss, Sketchleaf, Guide-Mark Vine, Afterline Ledger-Moss, Unnamed Room Panefern, Lattice Court Sunwort, Forget-Grass (rumor).
+Filament-Bloom, Champagne Glass-Petal, Near-Return Moss, Moodbloom Lily, Pane-Moss, Ash-Hardy Moss, Sketchleaf, Guide-Mark Vine, Afterline Ledger-Moss, Unnamed Room Panefern, Lattice Court Sunwort, Forget-Grass (rumor), Heldlight Wick-Reed, Seamhold Join-Flax, Twicepeg Count-Rush, Tonewash Cloth-Kelp, Bowlspine Kettle-Moss, Quietfold Minute-Fern.
+
+### Working stores
+Ring-Cough Thyme, Driftfall Tar-Kelp, Vent-Filter Lichen, Dune-Lid Aloe, Banked-Ash Kale. Full working list: Working Flora of Dias.
 
 ---
 

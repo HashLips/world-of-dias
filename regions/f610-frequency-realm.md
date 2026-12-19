@@ -12,6 +12,11 @@ related:
   - F120 (frequency realm)
   - F200 (frequency realm)
   - The Glassfold Ledge
+  - Quietfold Households
+  - Nim Foldminute
+  - Cor Shelfcount
+  - Wren Afterpane
+  - Quietfold Minute Rest
   - Readers of the Veil
   - Veil Scribes
   - The Minute of True Faces

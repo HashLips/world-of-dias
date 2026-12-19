@@ -12,6 +12,11 @@ related:
   - F200 (frequency realm)
   - F500 (frequency realm)
   - The Unfinished
+  - Seamhold Yard
+  - Kira Seamhold
+  - Joren Passline
+  - Ryn Draftcount
+  - Seamhold Pass Meals
   - Draftkin
   - Makers of the Unfinished
   - The Open Hand of Making

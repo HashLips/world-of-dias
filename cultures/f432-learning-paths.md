@@ -15,6 +15,14 @@ related:
   - Driftfall Vent-Crew Subculture
   - Orchard Watch and Loft Apprenticeship
   - Clerk and House Study Paths
+  - Resonance Craft Journeys of Dias
+  - Basic Resonance Craft Journey of Dias
+  - Open Hand Making Journeys of Dias
+  - Warmth Teacher Journeys of Dias
+  - Orchard Fruit-Road Journeys of Dias
+  - Calareth Watch Journeys of Dias
+  - Outer Rim Loft Journeys of Dias
+  - Calibration Row Journeys of Dias
 themes:
   - learning paths
   - childhood

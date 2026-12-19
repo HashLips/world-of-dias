@@ -12,6 +12,7 @@ related:
   - F200 (frequency realm)
   - Aurel-kind
   - Aurel Meridian
+  - Heldlight Row
   - Lumen Stair
   - Soft-Ray Procession Hall
   - F200 Light-as-Sustenance

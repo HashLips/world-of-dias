@@ -12,6 +12,7 @@ related:
   - Human-Eyed Whales
   - Singing Fishermen
   - Hollowmere Net-Loft Stage
+  - Outer Rim Loft Journeys of Dias
 themes:
   - sailors
   - loft culture

@@ -16,6 +16,8 @@ related:
   - Seekers of Coherence
   - Stewards of the Living Ground
   - Softfruit Table Hall
+  - Resonance Craft Ranks of Dias
+  - Seeking High Craft of F432
 themes:
   - resonance foundation
   - civic training

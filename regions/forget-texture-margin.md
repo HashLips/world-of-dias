@@ -13,6 +13,9 @@ related:
   - Dias
   - The Unweaving
   - Null-Edge Watch Cairn
+  - Unlit Notch
+  - Late Name Return
+  - The Second Footfall
   - Forget-Texture Worms
   - F500 negation proximity rule
   - Distant lumen-abyss bleed

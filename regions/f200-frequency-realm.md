@@ -13,6 +13,11 @@ related:
   - Aurel-kind
   - Seekers of Coherence
   - Soft-Ray Procession Hall
+  - Heldlight Row
+  - Lira Quietnode
+  - Orren Filament
+  - Pell Corona
+  - Heldlight Node Rest
   - Meridian Soft Gathering Manners
   - Filament Cores of Aurel-kind
   - The Distant Companies

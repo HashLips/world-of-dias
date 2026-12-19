@@ -15,6 +15,7 @@ related:
   - The Half-Made Atlas
   - Icebound Flame Cell
   - Soft Limits of Dias
+  - Hold-Pieces of Dias
 themes:
   - artifacts
   - classification
@@ -44,6 +45,7 @@ Classify by **role in a scene**, not loot tier. History weight can sit on a ladl
 | --- | --- | --- | --- |
 | **Mundane tool** | Dead-enough matter; slight echo at most | Cook, mend, haul | Ordinary knives, carts, kiln tongs |
 | **Everyday resonant** | Ordinary wonder; slight alive behavior | Market, table, road manners | Softfruit Ladle; loft hail chalk; flower pots; share-knife |
+| **Hold-piece** | Crafted object that keeps a shared sound | Purpose of resonance craft made visible | Rings, bowls, cords, frames; Keep-Mark Ward Ring |
 | **Civic / joy object** | Belonging, festival, assent | Welcome or revoke | Assent ribbon spool; ring-fair token; Banner Soft-Brush |
 | **Personal resonant tech** | Pocket instruments with mythic failure | Clearance, short message, jot | Ring-pass wafer; tone-mark reed; pocket load slate |
 | **Document / evidence** | Paper, slate, song calendar, seal | Prove, mislead, move carts | Span Toll Book; House sealed beta note; Mir Weekly Leaf |

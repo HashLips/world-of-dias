@@ -10,6 +10,9 @@ related:
   - Tide-Song Custodianship
   - Lumira Silence Law
   - Fruit Road Reciprocity
+  - Orchard Fruit-Road Journeys of Dias
+  - Calareth Watch Journeys of Dias
+  - Outer Rim Loft Journeys of Dias
 themes:
   - apprenticeship
   - orchard

@@ -12,6 +12,7 @@ related:
   - F960 (frequency realm)
   - Draftkin
   - The Unfinished
+  - Seamhold Yard
   - Ghost Quarter Foundation Court
   - The Open Hand of Making
   - Open Hand Way

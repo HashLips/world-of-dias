@@ -10,6 +10,8 @@ related:
   - Weavers of the Hearttide
   - Fisher
   - Route Singer
+  - Outer Rim Loft Journeys of Dias
+  - Tide Guide Journey of Dias
 themes:
   - profession
   - livelihood

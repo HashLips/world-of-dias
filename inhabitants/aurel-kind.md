@@ -11,6 +11,11 @@ related:
   - Aurel Meridian Gathering
   - F200 (frequency realm)
   - Aurel Meridian
+  - Heldlight Row
+  - Lira Quietnode
+  - Orren Filament
+  - Pell Corona
+  - Heldlight Node Rest
   - Dias
   - F200 Map
   - F200 Map V2

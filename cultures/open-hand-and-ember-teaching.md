@@ -11,6 +11,8 @@ related:
   - Hearthvale Second-Beginning Craft
   - Secondfire
   - Joy of Learning Practices
+  - Open Hand Making Journeys of Dias
+  - Warmth Teacher Journeys of Dias
 themes:
   - maker teaching
   - hearth teaching

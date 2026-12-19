@@ -14,6 +14,10 @@ related:
   - Alwen Rusk
   - Second-Beginning Slate fragment
   - First Bowl Before the Story
+  - Neris Firstbowl
+  - Maela Hearthcount
+  - Firstbowl Hold-Ring
+  - Hearthcount Hall Frame
 
 themes:
   - mutual aid

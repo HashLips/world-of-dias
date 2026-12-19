@@ -13,6 +13,7 @@ related:
   - Resonant Artifacts
   - Cultures Customs and Expectations of Dias
   - Open Hand Ways of Dias
+  - Open Hand Making Journeys of Dias
 themes:
   - revision ethics
   - humility

@@ -18,6 +18,8 @@ related:
   - Cinder Nook
   - Rim-Rest
   - Jessa Quill
+  - Hadrin Kell
+  - The Seeming Cord
   - Bran Cinder
   - Pell Rim
   - Outer Rim Line Answer

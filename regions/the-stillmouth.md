@@ -18,6 +18,8 @@ related:
   - Saltjaw Shelf Survey Line
   - Bleed Weather Ward
   - Hadrin Stell
+  - Lirae Vossun
+  - The Unfaced Bowl
   - Severin Ault
 themes:
   - contested sea approach

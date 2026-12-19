@@ -10,6 +10,8 @@ related:
   - Eastbound Fruit Road
   - Verdant Reach
   - Wabet's Unclaimed Breakfast
+  - Orchard Fruit-Road Journeys of Dias
+  - Orchard Child Journey of Dias
 themes:
   - children
   - orchards

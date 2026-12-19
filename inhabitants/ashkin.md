@@ -17,6 +17,10 @@ related:
   - Emberfile Workshops
   - Kindle Spur Rest Nook
   - Ashen Rest Relay
+  - Bowlspine Cluster
+  - Hesta Bowlcount
+  - Corren Ashmend
+  - Liri Scarname
   - The Warmth That Stayed
   - F840 Recovery Ethics
   - F840 recovery continuity rule

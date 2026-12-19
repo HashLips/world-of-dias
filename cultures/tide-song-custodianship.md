@@ -10,6 +10,8 @@ related:
   - Cultures Customs and Expectations of Dias
   - Outer Rim Sailor Subculture
   - Outer Rim Line Answer
+  - Outer Rim Loft Journeys of Dias
+  - Tide Guide Journey of Dias
 themes:
   - maritime stewardship
   - ritual memory

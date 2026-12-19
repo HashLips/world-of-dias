@@ -22,6 +22,10 @@ related:
   - Saltjaw Shelf Survey Line
   - Saltjaw Shelf Survey Ledger
   - VEL Mark Trade Standard
+  - Minerals of Dias
+  - Saltjaw Smithing Ore
+  - Saltjaw Green Crust
+  - Saltjaw Sulfur Crust
 themes:
   - heat-warped strata
   - verdigris iron and sulfur crust

@@ -19,6 +19,7 @@ related:
   - Echoforms
   - The Still Pot
   - Glasswake Lantern
+  - Hold-Pieces of Dias
 themes:
   - retained echo
   - historical weight
@@ -50,6 +51,7 @@ The class includes, without replacing existing names:
 - atlas fragments and mutable cartographic objects (such as **The Half-Made Atlas**)
 - gate-related keys, sigils, and threshold tools when they behave as echo-carriers
 - instruments, scrolls, encoded relics, and other objects that hold or voice resonance
+- **Hold-pieces** (rings, bowls, cords, and frames that keep a shared sound)
 
 An object may hold an echo from a vanished civilization, retain fragments of everyone who carried it, or contain impressions that cannot yet be interpreted. Some accounts claim artifacts hold information that seems to belong to events not yet occurred—always disputed.
 

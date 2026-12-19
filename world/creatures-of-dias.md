@@ -26,6 +26,8 @@ related:
   - Peoples of Dias
   - Inhabitant Nature Vocabulary of Dias
   - Soft Limits of Dias
+  - Unlit Margin Grey-Mites
+  - Working Animals of Dias
 themes:
   - creatures
   - wonder
@@ -99,7 +101,7 @@ Related fear lore: [The Beak That Watches the Road](../myths/the-beak-that-watch
 
 **Hazard:** Fogbank Siren-Eels, Outer Rim Keel-Sharks, Rose-Thorn Wolves, Exile Road Wolves, Fellgrove Bark-Wolves, Opacity Serpents, Fear-Narrow Foxes, Revision Wolves.
 
-**Rumor:** Glasswater Sky-Turtles, Sorel Horizon-Walkers, Long-Gate Beast, Forest Listeners, Watching Absence (borderline existential).
+**Rumor:** Glasswater Sky-Turtles, Sorel Horizon-Walkers, Long-Gate Beast, Forest Listeners, Watching Absence (borderline existential), Unlit Margin Grey-Mites.
 
 **Existential:** Unraveled Remnant-Beasts, Voidback Leviathan-Shades, Forget-Texture Worms, Pocket Floor Mites, Twice-Road Leviathans.
 

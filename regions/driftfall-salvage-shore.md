@@ -16,6 +16,10 @@ related:
   - Sorel Salvage Architecture
   - Hull Ribs and Claim Smoke
   - Climates of Dias
+  - Rusk Saltshoulder
+  - Vessa Claimhush
+  - Saltshoulder Load-Cord
+  - Claimhush Salvage Frame
 themes:
   - shore
   - salvage

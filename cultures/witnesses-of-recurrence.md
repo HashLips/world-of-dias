@@ -13,6 +13,7 @@ related:
   - Rhymekin
   - Refrain Walkers
   - The Returning Span
+  - Twicepeg Hamlet
   - Difference Mark Wayside
   - First Lane Milestone Rest
   - F432 (frequency realm)

@@ -11,6 +11,11 @@ related:
   - Ghost Quarter Court
   - F960 (frequency realm)
   - The Unfinished
+  - Seamhold Yard
+  - Kira Seamhold
+  - Joren Passline
+  - Ryn Draftcount
+  - Seamhold Pass Meals
   - The Open Hand of Making
   - Unfinished edge drift
   - The Last Line Never Drawn

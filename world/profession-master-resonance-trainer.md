@@ -14,6 +14,8 @@ related:
   - Softfruit Host
   - Old Masters of Averra Isle
   - Averra Isle
+  - Resonance Craft Ranks of Dias
+  - Shared Sound of Resonance Crafting of Dias
 themes:
   - profession
   - livelihood

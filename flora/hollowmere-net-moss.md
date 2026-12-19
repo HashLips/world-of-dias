@@ -10,6 +10,8 @@ related:
   - Hollowmere
   - Outer Rim Salt Fog Habitat
   - Singing Fishermen
+  - Net-Oil Reed
+  - Hollowmere Oil-Midges
 themes:
   - ordinary
   - rope softener

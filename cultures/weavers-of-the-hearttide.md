@@ -12,6 +12,7 @@ related:
   - F380 (frequency realm)
   - Tidehearts
   - The Bloomline Estuary
+  - Tonewash Hamlet
   - Warm Current Holding Cove
   - F432 (frequency realm)
   - Wabet

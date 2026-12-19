@@ -15,6 +15,9 @@ related:
   - Basin Master Resonance Yard
   - Softfruit Table Hall
   - Everyday Resonant Tech
+  - Shared Sound of Resonance Crafting of Dias
+  - Resonance Craft Ranks of Dias
+  - Hold-Pieces of Dias
 themes:
   - resonance crafting
   - ordinary life

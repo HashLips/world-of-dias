@@ -788,7 +788,11 @@ frequencies:
           - [28, 40]
           - [34, 30]
     regions: []
-    markers: []
+    markers:
+      - entry: Unlit Notch
+        x: 50
+        y: 48
+        kind: landmark
 
   f200:
     label: F200
@@ -826,6 +830,10 @@ frequencies:
         x: 68
         y: 52
         kind: landmark
+      - entry: Heldlight Row
+        x: 34
+        y: 50
+        kind: place
 
   f840:
     label: F840
@@ -886,6 +894,14 @@ frequencies:
         x: 72
         y: 82
         kind: place
+      - entry: Bowlspine Cluster
+        x: 50
+        y: 36
+        kind: place
+      - entry: Palebar Cold Gap
+        x: 46
+        y: 42
+        kind: landmark
 
   f120:
     label: F120
@@ -926,7 +942,11 @@ frequencies:
           - [30, 58]
           - [28, 40]
           - [32, 28]
-    markers: []
+    markers:
+      - entry: Twicepeg Hamlet
+        x: 48
+        y: 42
+        kind: place
 
   f380:
     label: F380
@@ -974,7 +994,11 @@ frequencies:
           - [58, 88]
           - [42, 88]
           - [36, 68]
-    markers: []
+    markers:
+      - entry: Tonewash Hamlet
+        x: 50
+        y: 76
+        kind: place
 
   f610:
     label: F610
@@ -1014,7 +1038,11 @@ frequencies:
           - [36, 70]
           - [24, 54]
           - [28, 40]
-    markers: []
+    markers:
+      - entry: Quietfold Households
+        x: 46
+        y: 48
+        kind: place
 
   f960:
     label: F960
@@ -1065,4 +1093,8 @@ frequencies:
           - [40, 64]
           - [28, 48]
           - [34, 30]
-    markers: []
+    markers:
+      - entry: Seamhold Yard
+        x: 48
+        y: 72
+        kind: place

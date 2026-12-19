@@ -11,6 +11,11 @@ related:
   - F432 (frequency realm)
   - Readers of the Veil
   - Veil Scribes
+  - Quietfold Households
+  - Nim Foldminute
+  - Cor Shelfcount
+  - Wren Afterpane
+  - Quietfold Minute Rest
   - The Minute of True Faces
   - F610 Map
   - F610 Map V2

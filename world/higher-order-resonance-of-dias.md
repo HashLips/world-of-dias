@@ -15,6 +15,9 @@ related:
   - Averra Isle
   - Preservation and Reunification of Dias
   - Soft Limits of Dias
+  - Resonance Craft Ranks of Dias
+  - High-Craft Street Talk of F432
+  - Shared Sound of Resonance Crafting of Dias
 themes:
   - mystery
   - myth
@@ -43,7 +46,7 @@ time_span: ongoing
 
 ### Soft limits
 
-Higher-order talk does **not** ferry bands, grant wishes, arm the Unweaving, explain Frequency Zero, or complete reunification on stage. [The Wholeform Crystal](../myths/the-wholeform-crystal.md) and [The Resonance Seed](../myths/the-resonance-seed.md) may motivate long aims; they must not casually succeed.
+Higher-order talk does **not** ferry bands, grant wishes, arm the Unweaving, explain Frequency Zero, or complete reunification on stage. Street talk may call rare High-craft makers demigods; that remains awe, not a confirmed divine rank ([High-Craft Street Talk of F432](../cultures/high-craft-street-talk-of-f432.md); [Resonance Craft Ranks of Dias](resonance-craft-ranks-of-dias.md)). [The Wholeform Crystal](../myths/the-wholeform-crystal.md) and [The Resonance Seed](../myths/the-resonance-seed.md) may motivate long aims; they must not casually succeed.
 
 ## Global Lore
 

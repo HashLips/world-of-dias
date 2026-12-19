@@ -16,6 +16,8 @@ related:
   - Cold-Gap Quiet Tarp
   - Ember-Shell Campaign Cloak
   - Object and Artifact Classes of Dias
+  - Hold-Pieces of Dias
+  - Shared Sound of Resonance Crafting of Dias
 themes:
   - rarity
   - economy

@@ -19,6 +19,7 @@ related:
   - Shard Keeper
   - Profession Resonance Duality of F432
   - Basin Master Resonance Yard
+  - Minerals of Dias
 themes:
   - resonance crystals
   - rarity
@@ -69,4 +70,4 @@ Item tiers that may *optionally* take spice: [Resonance Item Rarity of Dias](res
 
 ## Notes
 
-C2–C5 working names may shift; spice-not-fuel law and purposes stay. Soft limits: crystals do not ferry bands, grant wishes, arm the Unweaving, or solve Frequency Zero.
+C2–C5 working names may shift; spice-not-fuel law and purposes stay. Soft limits: crystals do not ferry bands, grant wishes, arm the Unweaving, or solve Frequency Zero. Working ores, clays, salts and rare gems live in [Minerals of Dias](minerals-of-dias.md) and are not crystal spice.

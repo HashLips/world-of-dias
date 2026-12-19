@@ -9,6 +9,8 @@ related:
   - Driftfall Salvage Tide Habitat
   - Plant Use Classes of Dias
   - Field Guide Pattern of Dias
+  - Claim-Chalk Moss
+  - Vent-Filter Lichen
 themes:
   - ordinary
   - observed

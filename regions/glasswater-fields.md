@@ -12,6 +12,8 @@ related:
   - Brindle March
   - Velorian Basin
   - Old Masters of Averra Isle
+  - Pell Mirrorward
+  - Mirrorward Listening Bowl
   - Glasswater Field Drifters
   - At Sea
   - The Sky-Raid Memory of Glasswater Fields

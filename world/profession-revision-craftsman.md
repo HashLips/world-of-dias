@@ -11,6 +11,8 @@ related:
   - Salvage Claimwright
   - Engineer
   - Craft Resonance Trainer
+  - Open Hand Making Journeys of Dias
+  - Revision Craftsman Journey of Dias
 themes:
   - profession
   - livelihood

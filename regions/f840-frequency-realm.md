@@ -31,6 +31,14 @@ related:
   - F840 Rebuild Aurochs
   - Hearthline Ash-Whales
   - Kindle Spur Rest Nook
+  - Bowlspine Cluster
+  - Hesta Bowlcount
+  - Corren Ashmend
+  - Liri Scarname
+  - Dace Ashrelay
+  - Merra Kettlewise
+  - Bowlspine Kettle Rounds
+  - Palebar Cold Gap
   - Rest-Viability Hospitality
   - Nesting and Scale of Dias
   - Dias nesting hierarchy

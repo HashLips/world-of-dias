@@ -38,6 +38,9 @@ related:
   - Faction Present Aims of Dias
   - Wholeform Quest Talk
   - Seed-of-Resonance Sermons
+  - Shared Sound of Resonance Crafting of Dias
+  - Resonance Crafting of Dias
+  - Hold-Pieces of Dias
 themes:
   - shared dream
   - preservation
@@ -84,6 +87,7 @@ Every faction holds the dream as a **shared thread**. It is in their songs, thei
 - **Veloria's workshop lanes and core districts:** calibration rigs and instruments.
 
 **Resonance**
+- **Shared-sound craft:** people who speak of one day undoing the Fracture may say resonance crafting is the way—holds, frames, and calibration that try to keep separated things answering together ([Shared Sound of Resonance Crafting of Dias](shared-sound-of-resonance-crafting-of-dias.md)). This is hope and method-talk. It is not a proven undo.
 - **Seeker calibration** benches and field-steadying circles.
 - **Weaver holds** for consenting groups, which some Weaver circles think may be one small key to alignment. **Theory.**
 - **Witness comparison** of recurring patterns or "rhymes" across Prime fragments.

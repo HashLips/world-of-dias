@@ -35,6 +35,9 @@ related:
   - Creatures of Dias
   - Peoples of Dias
   - Inhabitant Nature Vocabulary of Dias
+  - Working Animals of Dias
+  - Ring Dust-Swifts
+  - Heldlight Wick-Moths
 themes:
   - animals
   - ordinary life
@@ -176,3 +179,5 @@ That is enough animal life to feel at home before any saga begins.
 ## Notes
 
 Strange, feared, and magnificent beings beyond ordinary farm-and-pet life: [`Creatures of Dias`](creatures-of-dias.md). Prefer linking an indexed animal in scenes before inventing a new ordinary species.
+
+Working yard, kitchen, road and rare crossed animals added for craft and food use: [Working Animals of Dias](working-animals-of-dias.md).

@@ -7,6 +7,9 @@ culture:
 related:
   - F610 (frequency realm)
   - The Glassfold Ledge
+  - Quietfold Households
+  - Nim Foldminute
+  - Quietfold Minute Rest
   - The Minute of True Faces
   - Veil Scribe Discipline
   - Knowledge of Dias

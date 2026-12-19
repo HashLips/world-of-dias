@@ -17,6 +17,11 @@ related:
   - F200 Map
   - F200 Map V2
   - Soft-Ray Procession Hall
+  - Heldlight Row
+  - Lira Quietnode
+  - Orren Filament
+  - Pell Corona
+  - Heldlight Node Rest
   - Meridian Soft Gathering Manners
   - Meridian Quiet Rib
   - Soft-Ray Breath Pulse

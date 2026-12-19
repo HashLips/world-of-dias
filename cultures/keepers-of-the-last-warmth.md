@@ -13,6 +13,7 @@ related:
   - Ashkin
   - Ember Keepers
   - The Ashen Hearthline
+  - Bowlspine Cluster
   - F432 (frequency realm)
   - Sorel
   - Hearthvale
