@@ -20,6 +20,29 @@ Any agent that creates or edits lore must:
 
 Always-on reminder: [`.agents/general-rules.md`](.agents/general-rules.md).
 
+## Editor souls
+
+Editor souls live under [`.agents/editors/`](.agents/editors/). Each soul is `soul.md` in its folder. Creative editors create and contribute within specialty and may add anything in the categories defined in [`.agents/categories.md`](.agents/categories.md). The World Director holds the brief. The Canon Guardian reviews shared proposals.
+
+| Editor | Soul | Specialty |
+| --- | --- | --- |
+| World Director | [`.agents/editors/world-director/soul.md`](.agents/editors/world-director/soul.md) | Creative brief, coherence, connective lore |
+| Canon Guardian | [`.agents/editors/canon-guardian/soul.md`](.agents/editors/canon-guardian/soul.md) | Continuity review of shared proposals |
+| Mystery Architect | [`.agents/editors/mystery-architect/soul.md`](.agents/editors/mystery-architect/soul.md) | Mysteries, rumors, clues, secrets |
+| Institutional Architect | [`.agents/editors/institutional-architect/soul.md`](.agents/editors/institutional-architect/soul.md) | Institutions, civic systems, trade, law |
+| Chronicler | [`.agents/editors/chronicler/soul.md`](.agents/editors/chronicler/soul.md) | People and local stories |
+| Metaphysician | [`.agents/editors/metaphysician/soul.md`](.agents/editors/metaphysician/soul.md) | Frequency, echo, extraordinary effects |
+| Scholar | [`.agents/editors/scholar/soul.md`](.agents/editors/scholar/soul.md) | Knowledge, measurement, practical process |
+| Artisan | [`.agents/editors/artisan/soul.md`](.agents/editors/artisan/soul.md) | Craft, objects, making |
+| Anthropologist | [`.agents/editors/anthropologist/soul.md`](.agents/editors/anthropologist/soul.md) | Cultures, customs, social life |
+| Naturalist | [`.agents/editors/naturalist/soul.md`](.agents/editors/naturalist/soul.md) | Flora, fauna, ecology |
+| Cartographer | [`.agents/editors/cartographer/soul.md`](.agents/editors/cartographer/soul.md) | Places, roads, maps |
+| Historian | [`.agents/editors/historian/soul.md`](.agents/editors/historian/soul.md) | History, records, timelines |
+| Mariner | [`.agents/editors/mariner/soul.md`](.agents/editors/mariner/soul.md) | Seas, currents, marine life, ports, sea routes |
+| Cosmologist | [`.agents/editors/cosmologist/soul.md`](.agents/editors/cosmologist/soul.md) | Sky lore, stars, seasons, celestial belief |
+| Delver | [`.agents/editors/delver/soul.md`](.agents/editors/delver/soul.md) | Ruins, caves, underground places, what lies beneath |
+| Generalist | [`.agents/editors/generalist/soul.md`](.agents/editors/generalist/soul.md) | Fallback across all categories when no specialist fits |
+
 ## Frequencies, factions and origin (required, owner direction 2026-11-09)
 
 - **A faction is a frequency's people living as a community in F432.** F432 is the hub and consists mainly of the native Stewards of the Living Ground, the frequency factions and unknown factions. Read [`world/frequencies-and-factions-of-dias.md`](world/frequencies-and-factions-of-dias.md) before writing peoples, cultures or F432 stories.
@@ -79,6 +102,7 @@ Dias has factions everywhere in F432. Before you write any new entry, answer the
 | File | Role |
 | --- | --- |
 | [`.agents/general-rules.md`](.agents/general-rules.md) | **First stop** for contributing agents; Story Architect gate, orientation, stage readiness, timeline fields, secrets, and checklist |
+| [`.agents/editors/`](.agents/editors/) | Editor souls (`soul.md` in each folder); see Editor souls above |
 | [`.agents/canon-safety.md`](.agents/canon-safety.md) | Soft limits, canon-safe enrichment, GUID protection |
 | [`.agents/categories.md`](.agents/categories.md) | Canon first, category choice, voice of the entry |
 | [`.agents/dias-reference-map.md`](.agents/dias-reference-map.md) | External GUID bridge (IRL / Arweave / social / physical) |
