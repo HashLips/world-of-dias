@@ -10,6 +10,10 @@ related:
   - Averra Isle
   - The Sketchy Gallery
   - Festival Dyer
+  - The Unhung Hour
+  - Gallery Rest Trestles
+  - Sera Vell
+  - The Patch Behind the Rain
 themes:
   - profession
   - livelihood
@@ -36,6 +40,10 @@ Managers keep doors, panels, and moth-safe brushes honest. Uncanny afternoon doo
 | **Strong where** | Averra damp studios, Sketchy Gallery |
 | **Needs / sells** | Soft gallery brush, panel chalk, door latch manners |
 | **Resonance** | Basic room-air; Averra rumor adjacent |
+
+During [the Unhung Hour](../cultures/the-unhung-hour.md), a Gallery Manager assigns works to [Gallery Rest Trestles](../artifacts/gallery-rest-trestles.md), establishes visitor lines and records what each repair can and cannot prove. The work requires judgment as much as handling: preserving damage honestly, refusing decorative alterations disguised as maintenance and keeping uncertain provenance uncertain.
+
+[Sera Vell](../inhabitants/sera-vell.md) practices the profession at The Sketchy Gallery.
 
 ## Global Lore
 

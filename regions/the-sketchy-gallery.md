@@ -13,6 +13,11 @@ related:
   - Sketchy Ape Book Club Collection
   - Architecture of Dias
   - Settlements of Dias
+  - The Unhung Hour
+  - Gallery Rest Trestles
+  - Sera Vell
+  - The Patch Behind the Rain
+  - Gallery Manager
 themes:
   - evolving exhibition space
   - kinetic displays
@@ -42,6 +47,8 @@ A recognizable feature is the Sketchy Ape Book Club collection, shown as illumin
 
 Regulars joke that the gallery **keeps** an afternoon—you mean to glance and leave having stayed through two panel cycles. Staff neither confirm nor sell the joke.
 
+At recurring maintenance intervals, the moving panels are lowered for [the Unhung Hour](../cultures/the-unhung-hour.md). Physical and illuminated works rest on [Gallery Rest Trestles](../artifacts/gallery-rest-trestles.md) while custodians inspect frames, mounts and surfaces in public view. [Sera Vell](../inhabitants/sera-vell.md), a Gallery Manager, coordinates the floor without opening the blue door or treating uncertain provenance as fact.
+
 ## Lore
 
 The Sketchy Gallery is often described as a cultural bridge between Veloria's physical art traditions and newer illuminated panel craft emerging in parts of F432. Classed as the primary **uncanny architectural** exemplar in [`Architecture of Dias`](../world/architecture-of-dias.md).
@@ -56,6 +63,8 @@ The Sketchy Gallery is often described as a cultural bridge between Veloria's ph
 ## Stories or Depictions
 
 Corridor panels and custodian talk keep the collection's living inventory in-world. Outside the gallery, an external ownership ledger is sometimes cited for the same panel set.
+
+[The Patch Behind the Rain](../stories/the-patch-behind-the-rain.md) depicts an Unhung Hour disagreement over an old canvas repair, showing how the gallery separates preservation from the stories buyers prefer.
 
 ## Factions Here
 
