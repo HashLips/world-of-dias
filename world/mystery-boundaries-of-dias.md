@@ -53,7 +53,7 @@ Menu: [Mysteries of Dias](mysteries-of-dias.md). Orientation: [Known Unknowns of
 | **Who seals what** | Ethics fights among House/Operator/Open Hand | Complete seal org chart for public |
 | **The Unweaving** | Every faction senses it, felt as coming from F500; it shapes the shared dream | What it is, what it wants, any link to Zero or the Horizon-Nulls |
 
-Distant Companies / Unraveled / Horizon-Nulls: rumor pressure only—do not promote casually ([canon-safety](../agent/canon-safety.md) lean).
+Distant Companies / Unraveled / Horizon-Nulls: rumor pressure only—do not promote casually ([canon-safety.md](../.agents/canon-safety.md) lean).
 
 ---
 
@@ -64,7 +64,7 @@ Distant Companies / Unraveled / Horizon-Nulls: rumor pressure only—do not prom
 | Thicken witness weather | Crown answers in ordinary chapters |
 | Cultural habits around the fear | Villain-monologue collapse of Zero |
 | Competing theories on stage | Band ferry as mystery “fix” |
-| Author pressure via secrets-pointer | Dumping spoiler bible into public lore |
+| Author pressure via the secrets table in general-rules.md | Dumping spoiler bible into public lore |
 
 ## Global Lore
 

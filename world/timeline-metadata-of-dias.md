@@ -95,7 +95,7 @@ Allowed values only from the tables above. No extra timeline keys in frontmatter
 
 ## Global Lore
 
-Agent ops: [`agent/timeline-metadata.md`](../agent/timeline-metadata.md). Story Architect: schema `time_era` / `time_span`. Annotated spine for readers: [Annotated Timeline of Dias](annotated-timeline-of-dias.md).
+Agent ops: [`.agents/general-rules.md`](../.agents/general-rules.md). Story Architect: schema `time_era` / `time_span`. Annotated spine for readers: [Annotated Timeline of Dias](annotated-timeline-of-dias.md).
 
 ## Notes
 

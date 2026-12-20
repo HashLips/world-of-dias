@@ -31,7 +31,7 @@ time_span: ongoing
 
 ## Core Premise
 
-Do not keep a single readable spoiler bible in canon. Secrets live distributed inside factions, places, and people. This hub names **types** and **where to look**. Author staging notes (saga-key vs texture) stay under `agent/` when needed.
+Do not keep a single readable spoiler bible in canon. Secrets live distributed inside factions, places, and people. This hub names **types** and **where to look**. Author staging notes (saga-key vs texture) stay under `.agents/` when needed.
 
 ### Mystery vs secret
 
@@ -66,7 +66,7 @@ Do not keep a single readable spoiler bible in canon. Secrets live distributed i
 
 These cards were titled "Faction Card" until 2026-11-09, an older label for institution, circle and vocation cards. The frequency communities (factions in the current sense) hold secrets too; see [Frequencies and Factions of Dias](frequencies-and-factions-of-dias.md).
 
-Author pointer (agent-only): [`agent/secrets-pointer.md`](../agent/secrets-pointer.md).
+Author pointer (agent-only): [`.agents/general-rules.md`](../.agents/general-rules.md).
 
 ## Notes
 

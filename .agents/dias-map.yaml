@@ -1,5 +1,5 @@
 # Dias Reference Map
-# Spec: agent/DIAS-REFERENCE-MAP.md
+# Spec: .agents/dias-reference-map.md
 # Each key: DIAS-{UUIDv4}
 # Fields: file (required), note (optional), link (optional)
 #

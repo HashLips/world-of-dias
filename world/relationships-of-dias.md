@@ -33,7 +33,7 @@ time_span: ongoing
 
 Prioritize **F432 hubs** first. Cross-frequency links stay thin threads, not subways. Record **affections** as carefully as enmities. Full indexes live elsewhere; this page is the relationship pass.
 
-Stage status for authors: [`Stage Readiness of Dias`](stage-readiness-of-dias.md) · agent note [`agent/stage-readiness.md`](../agent/stage-readiness.md).
+Stage status for authors: [`Stage Readiness of Dias`](stage-readiness-of-dias.md) · agent note [`.agents/general-rules.md`](../.agents/general-rules.md).
 
 ---
 

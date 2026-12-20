@@ -29,7 +29,7 @@ time_span: ongoing
 
 Stage-building (plan Sections 1–35) is **done enough** for journeys to touch places, factions, evidence, and open doors safely. Crown cosmology stays locked. New sagas are scheduled only when a real journey is ready (`SAGAS.md`).
 
-Author detail: [`agent/stage-readiness.md`](../agent/stage-readiness.md).
+Author detail: [`.agents/general-rules.md`](../.agents/general-rules.md).
 
 ---
 

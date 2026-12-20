@@ -75,4 +75,4 @@ Carried. Reread under stress. Kept when Roadglow was lost. Produced when he gift
 
 **Dias ID:** `DIAS-271c0632-d8aa-4cc7-bf9b-358dafbb9019`
 
-Mapped in [`agent/dias-map.yaml`](../agent/dias-map.yaml). External archive: [arweave.net/cksz5A71NJj7OAClqPnz-scvyo1kuE5lB07BHOgcu1c](https://arweave.net/cksz5A71NJj7OAClqPnz-scvyo1kuE5lB07BHOgcu1c).
+Mapped in [`.agents/dias-map.yaml`](../.agents/dias-map.yaml). External archive: [arweave.net/cksz5A71NJj7OAClqPnz-scvyo1kuE5lB07BHOgcu1c](https://arweave.net/cksz5A71NJj7OAClqPnz-scvyo1kuE5lB07BHOgcu1c).

@@ -69,4 +69,4 @@ Creatures of Dias already classes wonder / hazard / rumor / existential. This sh
 
 ## Notes
 
-Promoting Distant Companies / Unraveled to settled taxonomy still requires deliberate plan (canon-safety).
+Promoting Distant Companies / Unraveled to settled taxonomy still requires deliberate plan (see canon-safety.md).

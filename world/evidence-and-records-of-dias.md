@@ -67,7 +67,7 @@ Culture: [Reliable and Unreliable Records](../cultures/reliable-and-unreliable-r
 
 ## External / physical
 
-When a document exists outside Markdown (Arweave, NFC, paper prop), assign `DIAS-{UUIDv4}` per [`agent/DIAS-REFERENCE-MAP.md`](../agent/DIAS-REFERENCE-MAP.md). Do not invent GUID lore dumps.
+When a document exists outside Markdown (Arweave, NFC, paper prop), assign `DIAS-{UUIDv4}` per [`.agents/dias-reference-map.md`](../.agents/dias-reference-map.md). Do not invent GUID lore dumps.
 
 ## Notes
 

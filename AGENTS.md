@@ -3,8 +3,8 @@
 Thin root entry for agents and authoring tools.
 
 **Human orientation** stays at the repo root (`START-HERE.md`, `GUIDED-PATH.md`, `CORE-PILLARS.md`, `SAGAS.md`, and related paths).  
-**Agent-only ops** live under [`agent/`](agent/).  
-**Always-on Cursor rules** live under [`.cursor/rules/`](.cursor/rules/).
+**Agent-only ops** live under [`.agents/`](.agents/).  
+**Always-on agent rules** live in [`.agents/general-rules.md`](.agents/general-rules.md).
 
 Lore stays in category folders. Do not invent a second lore store.
 
@@ -12,13 +12,13 @@ Lore stays in category folders. Do not invent a second lore store.
 
 Any agent that creates or edits lore must:
 
-1. Read [`agent/contributor-start.md`](agent/contributor-start.md).
-2. **Always use the Story Architect skill** — read its `SKILL.md` and `references/` (schema, templates, naming, categories, canon rules) before writing files. Do not invent a parallel format or stub schema.
-3. Follow [`agent/canon-safety.md`](agent/canon-safety.md) (soft limits, conflict framing, GUID protection).
-4. Orient with [`agent/world-orientation.md`](agent/world-orientation.md), then check [`agent/stage-readiness.md`](agent/stage-readiness.md) for what is safe to write next.
-5. [Canon comes first](agent/entry-classification.md). Check rules, numbers and history; stop and flag conflicts for HashLips to decide. Then identify the subject, choose the correct entry type and run the full Story Architect workflow before filing. Never default to artifacts.
+1. Read [`.agents/general-rules.md`](.agents/general-rules.md).
+2. **Always use the Story Architect skill** — read [`.agents/skills/story-architect/SKILL.md`](.agents/skills/story-architect/SKILL.md) and its [`.agents/skills/story-architect/references/`](.agents/skills/story-architect/references/) (schema, templates, naming, categories, canon rules) before writing files. Do not invent a parallel format or stub schema.
+3. Follow [`.agents/canon-safety.md`](.agents/canon-safety.md) (soft limits, conflict framing, GUID protection).
+4. Orient with [`.agents/general-rules.md`](.agents/general-rules.md), then check [`.agents/general-rules.md`](.agents/general-rules.md) for what is safe to write next.
+5. [Canon comes first](.agents/categories.md). Check rules, numbers and history; stop and flag conflicts for HashLips to decide. Then identify the subject, choose the correct entry type and run the full Story Architect workflow before filing. Never default to artifacts.
 
-Always-on reminder: [`.cursor/rules/dias-contributor.mdc`](.cursor/rules/dias-contributor.mdc).
+Always-on reminder: [`.agents/general-rules.md`](.agents/general-rules.md).
 
 ## Frequencies, factions and origin (required, owner direction 2026-11-09)
 
@@ -78,21 +78,16 @@ Dias has factions everywhere in F432. Before you write any new entry, answer the
 
 | File | Role |
 | --- | --- |
-| [`agent/contributor-start.md`](agent/contributor-start.md) | **First stop** for contributing agents; Story Architect gate + checklist |
-| [`agent/canon-safety.md`](agent/canon-safety.md) | Soft limits, canon-safe enrichment, GUID protection |
-| [`agent/world-orientation.md`](agent/world-orientation.md) | Hubs, primers, navigation starting points |
-| [`agent/stage-readiness.md`](agent/stage-readiness.md) | What sagas/arcs may touch next; forbidden solves |
-| [`agent/DIAS-REFERENCE-MAP.md`](agent/DIAS-REFERENCE-MAP.md) | External GUID bridge (IRL / Arweave / social / physical) |
-| [`agent/dias-map.yaml`](agent/dias-map.yaml) | Permanent `DIAS-{UUID}` → Markdown index |
-| [`agent/timeline-metadata.md`](agent/timeline-metadata.md) | Required soft timeline fields (`time_era` / `time_span`) for every lore entry |
+| [`.agents/general-rules.md`](.agents/general-rules.md) | **First stop** for contributing agents; Story Architect gate, orientation, stage readiness, timeline fields, secrets, and checklist |
+| [`.agents/canon-safety.md`](.agents/canon-safety.md) | Soft limits, canon-safe enrichment, GUID protection |
+| [`.agents/categories.md`](.agents/categories.md) | Canon first, category choice, voice of the entry |
+| [`.agents/dias-reference-map.md`](.agents/dias-reference-map.md) | External GUID bridge (IRL / Arweave / social / physical) |
+| [`.agents/dias-map.yaml`](.agents/dias-map.yaml) | Permanent `DIAS-{UUID}` → Markdown index |
+| [`.agents/skills/story-architect/`](.agents/skills/story-architect/) | Story Architect skill ([`.agents/skills/story-architect/SKILL.md`](.agents/skills/story-architect/SKILL.md) and [`.agents/skills/story-architect/references/`](.agents/skills/story-architect/references/)) |
 | [`world/resari-common-tongue-of-f432.md`](world/resari-common-tongue-of-f432.md) | **Resari** — F432 common tongue (no in-world English) |
 | [`symbols/resari-script-glyphs.md`](symbols/resari-script-glyphs.md) | Resari script plate + transliteration |
-| [`agent/game-universe-readiness.md`](agent/game-universe-readiness.md) | Game/3D universe readiness: strengths, soft mysteries, ranked gaps |
 | [`world/traveler-hubs-of-f432.md`](world/traveler-hubs-of-f432.md) | Index of main traveler hubs (purpose + region links) |
 | [`world/f432-map-catalog-of-dias.md`](world/f432-map-catalog-of-dias.md) | Map-drawing catalog: regions, factions, hub coordinates |
-| [`agent/secrets-pointer.md`](agent/secrets-pointer.md) | Author secret staging (saga-key vs texture; not a spoiler bible) |
-| [`.cursor/rules/dias-contributor.mdc`](.cursor/rules/dias-contributor.mdc) | Always-on: Story Architect + contributor docs |
-| [`.cursor/rules/dias-reference-map.mdc`](.cursor/rules/dias-reference-map.mdc) | Always-on permanence rule for Dias GUIDs |
 | [`dashboard/map-registry.yaml`](dashboard/map-registry.yaml) | 2D atlas pin/land positions for the Map tab |
 
 ## Lore folders
@@ -105,8 +100,8 @@ Note: `rules/` is **world lore** (laws, protocols). Agent instructions are **not
 
 When capturing something outside this repo (artwork, letter, Arweave, social post, NFC, Easter egg, and so on):
 
-1. Read [`agent/DIAS-REFERENCE-MAP.md`](agent/DIAS-REFERENCE-MAP.md).
-2. Add or update an entry in [`agent/dias-map.yaml`](agent/dias-map.yaml).
+1. Read [`.agents/dias-reference-map.md`](.agents/dias-reference-map.md).
+2. Add or update an entry in [`.agents/dias-map.yaml`](.agents/dias-map.yaml).
 3. Point `file` at an existing canonical Markdown entry when possible (paths are relative to the **repo root**).
 4. Treat mapped Markdown files as protected during moves, renames, and cleanup.
 
@@ -114,7 +109,7 @@ Core rule: **DIAS GUID → Markdown file**. The map is a bridge, not a lore data
 
 ## How to grow the world
 
-Follow [`agent/contributor-start.md`](agent/contributor-start.md) and Story Architect first. Then:
+Follow [`.agents/general-rules.md`](.agents/general-rules.md) and Story Architect first. Then:
 
 1. Prefer extending and categorizing existing entries over rewriting them.
 2. Use [`CORE-PILLARS.md`](CORE-PILLARS.md) when deciding what new lore should serve.

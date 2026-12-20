@@ -121,7 +121,7 @@ time_span: ongoing
 - Ordinary livelihoods are the cultural default; use [No-Resonance Profession Append](../cultures/no-resonance-profession-append.md) when the trade is plain.
 - Resonance alter-paths and tree careers are optional; see [Profession Resonance Duality of F432](profession-resonance-duality-of-dias.md). Crystal spice is optional elevation only.
 - Profession ≠ faction ≠ institution. Race never assigns a job.
-- Authoring gate: [AGENTS.md](../AGENTS.md) profession check; [02-FACTION-CONSTITUTION.md](../agent/02-FACTION-CONSTITUTION.md) Article V / XVIII.
+- Authoring gate: [AGENTS.md](../AGENTS.md) profession check; [general-rules.md](../.agents/general-rules.md) faction check.
 
 ---
 

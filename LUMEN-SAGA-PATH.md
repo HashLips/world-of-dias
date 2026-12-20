@@ -74,4 +74,4 @@ Branch using [`GUIDED-PATH.md`](GUIDED-PATH.md) or return to Wabet / Stillhollow
 
 ## Maintenance
 
-Keep Frederick’s crossing outcome open unless the creator later canonizes it. Letter ID is in [`agent/dias-map.yaml`](agent/dias-map.yaml).
+Keep Frederick’s crossing outcome open unless the creator later canonizes it. Letter ID is in [`.agents/dias-map.yaml`](.agents/dias-map.yaml).
