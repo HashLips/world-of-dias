@@ -23,6 +23,9 @@ related:
   - Cracked Upright, Incomplete Aperture
   - Oil and Argument on the Row
   - Calibration Row Journeys of Dias
+  - Ledger Dust-Fleas
+  - Calibration Row Ledger Airing
+  - The Night the Ledgers Came Outside
 themes:
   - third ring workshops
   - load calibration
@@ -49,6 +52,10 @@ The Row smells of oil, warm metal, and argument. **Dox Khar** heads a calibratio
 
 Sketchy Gallery sits culturally nearby—art and craft trading sideways glances.
 
+Paper belongs to the Row as much as metal does. Copy desks, adjustment notes and classification disputes leave bindings and drawers full of the grit that shelters [Ledger Dust-Fleas](../inhabitants/ledger-dust-fleas.md).
+
+When neighbouring desks can no longer control the bites through ordinary sweeping, workers may conduct a [Calibration Row Ledger Airing](../cultures/calibration-row-ledger-airing.md). Authorized working records are carried beneath the awnings while desks and shelf joints are cleared. Protected material remains sealed or enclosed.
+
 ## Learning Card
 
 | | |
@@ -63,9 +70,13 @@ Sketchy Gallery sits culturally nearby—art and craft trading sideways glances.
 
 This is craft politics: who owns the right to name a frequency event. Saga fuel without requiring High Resonant schism plots.
 
+The Row’s shared inconveniences rarely end its disagreements. They merely place the people having them around the same tables. Dust-flea airings are one such occasion: Steward clerks, Makers, Witnesses, Seekers and Readers bring different record habits to the same practical work.
+
 ## Stories or Depictions
 
 Primary stage for [`The Calibration Saga`](../world/the-calibration-saga.md) and Orrin Veld’s Spectrum Frame work.
+
+The adult daily-life incident [The Night the Ledgers Came Outside](../stories/the-night-the-ledgers-came-outside.md) records an airing during which two tied bundles reached the wrong tables and were returned without being opened.
 
 ## Factions Here
 
@@ -92,6 +103,7 @@ The Row's primary community is its Kharad craft circles, Steward peoples under t
 | [Veloria City](veloria-city.md) · [The Seamyards](the-seamyards.md) · [The Lattice Court](the-lattice-court.md) · [The Core Way](the-core-way.md) | Ring nest and neighbors |
 | [Stewards of the Living Ground](../cultures/stewards-of-the-living-ground.md) · [Makers of the Unfinished](../cultures/makers-of-the-unfinished.md) · [Seekers of Coherence](../cultures/seekers-of-coherence.md) | Craft and secondary presence |
 | [Inkspan Copy Desk](inkspan-copy-desk.md) · [Basin Master Resonance Yard](basin-master-resonance-yard.md) | Measure cousins |
+| [Ledger Dust-Fleas](../inhabitants/ledger-dust-fleas.md) · [Calibration Row Ledger Airing](../cultures/calibration-row-ledger-airing.md) | Office ecology and shared maintenance |
 
 ## Notes
 
