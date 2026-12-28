@@ -27,6 +27,7 @@ related:
   - Silent Dune Keep
   - The Half-Made Atlas
   - Bowl That Hides a Goldfish
+  - Quiet Well Filling Rest
 themes:
   - hidden oasis
   - deliberate misdirection
@@ -66,6 +67,7 @@ Hidden oasis with wrong maps on purpose: drink after soft assent, not after publ
 - Follow Keth Dunewalk's false marks only after Keep teaching.
 - Avoid Lucky Fruit caravan shortcuts through Lumira glass dunes.
 - Water skins fill quietly; no triumph posting on leaving.
+- Pass the [Quiet Well Filling Rest](../artifacts/quiet-well-filling-rest.md) to the next person at the lip.
 - Teach apprentices wrong-map craft without Frequency Zero theater.
 
 ## Hour Rhythm
