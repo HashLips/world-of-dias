@@ -797,6 +797,22 @@ frequencies:
         x: 52.5
         y: 33.5
         kind: landmark
+      - entry: Rainlip Rest-Shed
+        x: 48.3
+        y: 56.2
+        kind: place
+      - entry: String-Rest Skerry
+        x: 16.0
+        y: 83.0
+        kind: landmark
+      - entry: The Slopebank Cellar
+        x: 48.3
+        y: 55.6
+        kind: landmark
+      - entry: Odren Merrit
+        x: 69.2
+        y: 22.2
+        kind: inhabitant
 
   f500:
     label: F500
