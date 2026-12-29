@@ -43,6 +43,8 @@ A clean trough with scrapers is ordinary works care. Boiler safety still needs f
 **Use:** trough upkeep. Not a market food fish.  
 **Life kind:** ordinary animal. Role class: work animal.
 
+In a full trough left still between shifts, the fish tend to gather along the shaded wall, where their rough backs are hard to pick out against the stone. When the water moves again, they spread out along the trough. A worker passing after the change can see the pale crescents they grazed into the film, crowded together where the fish had been.
+
 ## Narrative Role
 
 They make Tubehold maintenance a living yard practice.
