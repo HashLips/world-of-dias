@@ -77,6 +77,12 @@ Most neighborhood sight-decks keep a weathered chalkboard or wax-leaf ledger div
 - **No VEL Marks for fortunes.** Anyone caught charging coin on a public sight-deck to read personal destiny, guilt, or market prices from the stars is politely asked down the ladder.
 - **Shared tea at bell-turn.** Watchers who keep the late lamp-row shift leave a warm kettle and a dry cloth for the dawn shift; misted brass is considered a minor insult.
 
+### A Seat at the Sight-Ring
+
+On one outer-ring roof in Veloria, neighbors keep a low stool at the brass sight-ring. The seat lets a watcher rest through a turn at the ring. On a clear Hushlean night the brass feels cold even through a sleeve, and the next watcher can find the stool by putting a hand on its worn back edge.
+
+During a Silver-Drift, the person at the ring may see a short bright stretch of ribbon while someone standing at the parapet can follow it farther across the sky. Both observations go under *Seen*, with a note of where each watcher looked from. The next person can take the stool and see which part of the ribbon lies inside the ring.
+
 ### Regional Cousins
 
 Rooftop Sky-Keeping shares vocabulary with—but does not replace—the water-mirror vigilance of **Glasswater Watch Ways of Dias** and the deck-chant bearings of **Outer Rim Song-Calendar Speech**. Inland watchers often trade notes with visiting coastal crews, arguing cheerfully over whether a horizon-line reads truer from a swaying mast or a stone parapet.
