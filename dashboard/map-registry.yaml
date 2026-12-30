@@ -813,6 +813,14 @@ frequencies:
         x: 69.2
         y: 22.2
         kind: inhabitant
+      - entry: Lumira Quiet Ridges
+        x: 29.2
+        y: 65.4
+        kind: landmark
+      - entry: Wenda Orrick
+        x: 56.6
+        y: 23.6
+        kind: inhabitant
 
   f500:
     label: F500
