@@ -821,6 +821,18 @@ frequencies:
         x: 56.6
         y: 23.6
         kind: inhabitant
+      - entry: Lio's Saloon
+        x: 60.4
+        y: 26.8
+        kind: place
+      - entry: Harun Voss
+        x: 60.5
+        y: 26.9
+        kind: inhabitant
+      - entry: Sayer Holt
+        x: 60.3
+        y: 26.7
+        kind: inhabitant
 
   f500:
     label: F500

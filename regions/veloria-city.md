@@ -26,6 +26,10 @@ related:
   - Veloria ring-fair token
   - The Fair of Folded Wings
   - Foldwing Square
+  - Lio's Saloon
+  - Harun Voss
+  - Sayer Holt
+  - New Year's Eve on the Craft Street
   - VEL Mark Trade Standard
   - 1 VEL Mark
   - 5 VEL Mark
