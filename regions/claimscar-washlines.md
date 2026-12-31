@@ -47,6 +47,8 @@ The Washlines occupy a long strip between the main salvage stacks and the cookfi
 
 Above the troughs hang horizontal lines of fishtail-notched cloth. Fresh samples begin as wet squares of startling green, blue-green, olive or pale mineral yellow. They become quieter as the salt wind dries them. Old test cloths are stitched into the awnings, leaving the yard roofed in hundreds of faded decisions.
 
+On repair mornings, someone holds a loose awning up to the light while a stitcher marks the patches that have worn through to pinholes. When the stitcher opens a seam, the folded edge can still be green as a fresh-cut leek beside the grey cloth that spent its years in the sun. A sound edge is folded into the next seam. The threadbare middle goes into the rag basket.
+
 The air smells of wet stone, boiled binder, tar and the sulfur that escapes whenever somebody leaves a lid open. Grinding wheels rasp through the morning. Cloth clips chatter in the coastal wind.
 
 No test cloth may be tied to a claim peg, painted upright or piece of stacked salvage. Claimscar paint can represent temporary ownership, and the Washlines keep colour samples on their own cords so ordinary craft cannot be mistaken for a claim.
