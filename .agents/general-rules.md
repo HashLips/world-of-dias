@@ -2,6 +2,8 @@
 
 Read this before creating or editing lore. This file stands on its own as shared guidance for every contributing agent.
 
+Layers are opt-in. Read [`layers.md`](layers.md) only when the user explicitly asks to use the layers. Otherwise create entries freely as usual. Layers do not limit normal entry creation.
+
 Human onboarding stays at the repo root (`START-HERE.md`, `GUIDED-PATH.md`, `CORE-PILLARS.md`, `SAGAS.md`). Agent ops live in this folder. Lore stays in category folders only. Root index: [`../AGENTS.md`](../AGENTS.md).
 
 Editor souls live under [`editors/`](editors/). Current editors: World Director, Canon Guardian, Mystery Architect, Institutional Architect, Chronicler, Metaphysician, Scholar, Artisan, Anthropologist, Naturalist, Cartographer, Historian, Mariner, Cosmologist, Delver, and Generalist. Each soul is `soul.md` in its folder. Specialty is a center of attention. Every editor may add anything within the categories defined in [`categories.md`](categories.md).

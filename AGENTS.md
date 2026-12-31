@@ -20,6 +20,12 @@ Any agent that creates or edits lore must:
 
 Always-on reminder: [`.agents/general-rules.md`](.agents/general-rules.md).
 
+## Layers (opt-in only)
+
+Layers are optional. Consult [`.agents/layers.md`](.agents/layers.md) only when the user explicitly asks to **use the layers**. Then create at least one entry per layer, from the biggest layer down to the most granular, and still follow canon, Story Architect, and category rules.
+
+Without that request, create entries freely as usual. Layers do not limit normal entry creation.
+
 ## Editor souls
 
 Editor souls live under [`.agents/editors/`](.agents/editors/). Each soul is `soul.md` in its folder. Creative editors create and contribute within specialty and may add anything in the categories defined in [`.agents/categories.md`](.agents/categories.md). The World Director holds the brief. The Canon Guardian reviews shared proposals.
@@ -105,6 +111,7 @@ Dias has factions everywhere in F432. Before you write any new entry, answer the
 | [`.agents/editors/`](.agents/editors/) | Editor souls (`soul.md` in each folder); see Editor souls above |
 | [`.agents/canon-safety.md`](.agents/canon-safety.md) | Soft limits, canon-safe enrichment, GUID protection |
 | [`.agents/categories.md`](.agents/categories.md) | Canon first, category choice, voice of the entry |
+| [`.agents/layers.md`](.agents/layers.md) | Opt-in only: seven layers, used when the user asks to use the layers |
 | [`.agents/dias-reference-map.md`](.agents/dias-reference-map.md) | External GUID bridge (IRL / Arweave / social / physical) |
 | [`.agents/dias-map.yaml`](.agents/dias-map.yaml) | Permanent `DIAS-{UUID}` → Markdown index |
 | [`.agents/skills/story-architect/`](.agents/skills/story-architect/) | Story Architect skill ([`.agents/skills/story-architect/SKILL.md`](.agents/skills/story-architect/SKILL.md) and [`.agents/skills/story-architect/references/`](.agents/skills/story-architect/references/)) |
