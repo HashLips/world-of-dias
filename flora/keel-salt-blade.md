@@ -38,6 +38,8 @@ Keel-Salt Blade is a stiff shore kelp of the Driftfall fish quay, steamed for cr
 **Habit:** grows in moving water; goes soft in slack quay corners.  
 **Tell:** a blade that tears instead of bending was cut from still water and is not sold.
 
+From the planks at Keel-Salt Quay, the slack corners can look like the fuller picking. Gatherers pass over those mats for the sparser blades on the washed faces of the rocks. A stiff blade bends over the thumb in one piece. One from the slack water may tear before the hand has closed around it.
+
 ## Local Use
 
 **Edible.** Steam, salt, pack. Distinct from Driftfall Tar-Kelp, which is craft stock, not supper.

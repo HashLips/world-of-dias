@@ -56,6 +56,8 @@ Hollowmere is the Outer Rim’s best-known cove town: stacked net sheds, open me
 
 The town climbs a northern cove in tiers. Lower slopes hold drying lines and brine barrels; mid-slopes hold family sheds; the highest net-lofts are public stages for the **First Line Answer** and storm check-ins. Visitors sleep in borrowed hammocks more often than inns. Gossip prefers rope-height to street-height.
 
+In one open mending loft, a strip of raised boards runs along the wall beyond the last working line. Finished net goes there in folded heaps. When a wet net comes in, the mender nearest the door usually shifts a stool to keep the dripping bundle from being set down on that strip.
+
 **Sensory:** salt rope, brine barrel funk, loft song at dusk, lantern hooks clicking in wind, fruit-barge banana-sweet when the rare barge docks, fog that can smell like teeth on keel-bank mornings.
 
 **Climate:** Outer Rim salt air—fog banks, wet wind, clearer choir nights after storms. Signature pressure sits in fog lanes and missed check-ins, not basin mist gold. See Climates of Dias / Seasons and Regional Weather of Dias.
@@ -120,6 +122,8 @@ Concord coastal end, climb tier, register hammock if offered, attend loft check-
 ## Lore
 
 Tide Warden Marek Solon’s Compact uses Hollowmere as a coordination hub, not a throne. Loft-singer **Jessa Quill** keeps the practical memory of who answered whom, and when a season’s first spout was honest. Cove politics are about shared lines, inherited routes, and whether friendship with human-eyed whales is reverence or weakness.
+
+When fog leaves several crews ashore, some lower-tier households take turns offering hammock space. A shed that slept four guests the previous night may spend the next evening drying its canvas while a neighbor takes the first arrivals. People ask what will hang dry before they count what is free.
 
 **Place web:** people (Marek, Jessa, Singing Fishermen) · manners (First Line Answer, loft check-in) · craft (Boat in a Bottle cousins; net-loft stage) · story (*The Loft*; *The First Line That Failed*).
 

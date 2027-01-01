@@ -54,6 +54,8 @@ Because each fragment vibrates differently, different Frequencies may exhibit:
 
 The time before the Fracture is commonly called **The Prime Age**, and the era after is commonly called **The Present Age**.
 
+These names give the events an order. The Prime Realm separated, and the Present Age followed. That order is established even though the exact date and cause of the separation remain unknown.
+
 The cause of the Fracture remains unknown. Across the Frequencies, myths and theories diverge—some describing a natural cosmic limit, others a forgotten civilization, a betrayal, or a war that ruptured reality.
 
 ## Notes

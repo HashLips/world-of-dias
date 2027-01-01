@@ -73,6 +73,8 @@ F840 reads as post-event continuity. Surfaces hold trace heat, skies stay muted,
 
 Maps use ash-ember gradients, hearthline markers, and low-intensity flow paths indicating where warmth and livability persist.
 
+At [Bowlspine Cluster](bowlspine-cluster.md), low ash-brick houses follow a warm vein in the hearth spine. The brick shows orange-gold at the nodes and dulls where the ash thins. Inside are bunks and stacks of overturned bowls. The kettle yard is shared. Bowlspine gives the realm’s continuity checks a household scale: the warmth people live with is uneven, and having room to keep another bunk in use matters.
+
 ## Lore
 
 The principal internal region is **The Ashen Hearthline**, a mapped corridor of stable warmth, shelter craft, and long-term restoration practice.
