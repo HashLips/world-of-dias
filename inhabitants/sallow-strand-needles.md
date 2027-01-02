@@ -9,6 +9,7 @@ related:
   - Lumira Sands
   - Sea Life of Dias
   - Animals of Dias
+  - Glasswake Slate-Terns
 themes:
   - quiet shore fish
   - drying racks

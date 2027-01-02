@@ -18,6 +18,8 @@ related:
   - Driftfall Hull-Lace
   - Shelf-Edge Pale-Fans
   - Sallow Half-Tide Snails
+  - Glasswake Copper-Edge Barnacles
+  - Glasswake Slate-Terns
 themes:
   - sea life
   - catalog

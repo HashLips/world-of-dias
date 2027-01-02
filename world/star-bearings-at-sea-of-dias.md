@@ -22,6 +22,8 @@ related:
   - The Count at String-Rest Skerry
   - F432 Star-Figures and Moon Names
   - Sky and Space of F432
+  - Glasswake Offing Custom
+  - The Pulse Not Followed off Glasswake
 themes:
   - star bearings
   - night seamanship

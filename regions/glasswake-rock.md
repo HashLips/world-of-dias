@@ -22,6 +22,16 @@ related:
   - Place Webs of Dias
   - Place Safety Classes of Dias
   - Landforms of F432
+  - Glasswake Binding Crust
+  - The Glasswake Foot
+  - Glasswake Pulse Reach through Stone, Water and Air
+  - Glasswake Surround Answering
+  - Glasswake Copper-Edge Barnacles
+  - Glasswake Slate-Terns
+  - The Pulse Not Followed off Glasswake
+  - The Visitor Who Shouted at the Stone
+  - The Glasswake Hands in Two Lists
+  - Three Tellings of the First Finding
 themes:
   - coastal landmark
   - fracture scar

@@ -16,6 +16,7 @@ related:
   - Everything resonates echo principle
   - Glasswake Lantern
   - Glasswake Rock
+  - Prime-Age Ship Signal Lantern
 themes:
   - transfrequency
   - lost technology

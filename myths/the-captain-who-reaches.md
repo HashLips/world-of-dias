@@ -12,6 +12,7 @@ related:
   - Lumira Sands
   - Lumira Silence Law
   - The Fracture
+  - The Glasswake Hands in Two Lists
 themes:
   - unfinished voyage
   - ghost or echo

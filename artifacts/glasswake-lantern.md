@@ -19,6 +19,14 @@ related:
   - Lumira Silence Law
   - Silent Dune Keep
   - Major Relics and Artifacts of Dias
+  - Glasswake Binding Crust
+  - Glasswake Copper-Edge Barnacles
+  - The Glasswake Hands in Two Lists
+  - Three Tellings of the First Finding
+  - Lumira Shore Hood-Lamp
+  - Prime-Age Ship Signal Lantern
+  - Glasswake Pulse Reach through Stone, Water and Air
+  - Glasswake Surround Answering
 themes:
   - prime relic
   - fracture fusion

@@ -12,6 +12,7 @@ related:
   - Auraglass Resonance Crystal
   - Resonance Crystals of Dias
   - Lumira Silence Law
+  - The Glasswake Foot
 themes:
   - crystal rumor
   - black rock water

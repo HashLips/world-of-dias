@@ -361,6 +361,10 @@ frequencies:
         x: 20
         y: 78
         kind: landmark
+      - entry: The Glasswake Foot
+        x: 19.8
+        y: 78.4
+        kind: landmark
       - entry: Hallow Bay
         x: 40
         y: 56
@@ -720,6 +724,10 @@ frequencies:
       - entry: Wick Hollen
         x: 25.0
         y: 76.8
+        kind: inhabitant
+      - entry: Orla Fenwick
+        x: 22.0
+        y: 77.4
         kind: inhabitant
       - entry: Bastien Crale
         x: 74.0

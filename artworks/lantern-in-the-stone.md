@@ -11,6 +11,7 @@ related:
   - Disappearance of the Glasswake
   - Prime Relics
   - Lumira Sands
+  - Glasswake Binding Crust
 themes:
   - fused relic
   - salt corrosion

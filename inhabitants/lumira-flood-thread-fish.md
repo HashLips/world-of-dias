@@ -11,6 +11,7 @@ related:
   - Hushline Posts
   - Sallow Strand Needles
   - Animals of Dias
+  - Glasswake Slate-Terns
 themes:
   - tidal zone
   - flood band

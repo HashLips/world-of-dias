@@ -40,6 +40,7 @@ related:
   - Heldlight Wick-Moths
   - Sea Life of Dias
   - Keel-Salt Palebacks
+  - Glasswake Slate-Terns
 themes:
   - animals
   - ordinary life

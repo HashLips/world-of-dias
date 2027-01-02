@@ -19,6 +19,7 @@ related:
   - Hushline Kelp
   - Saltwhisper Road
   - Seas of F432
+  - Lumira Shore Hood-Lamp
 themes:
   - local rod fishing
   - quiet shore

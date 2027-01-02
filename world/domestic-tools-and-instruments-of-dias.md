@@ -14,6 +14,7 @@ related:
   - Ordinary Day of Dias
   - Food of Dias
   - Plant Use Classes of Dias
+  - Lumira Shore Hood-Lamp
 themes:
   - domestic objects
   - tools

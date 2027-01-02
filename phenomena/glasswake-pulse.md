@@ -14,6 +14,10 @@ related:
   - Everything resonates echo principle
   - Frequency as fundamental law
   - Resonant Artifacts
+  - Glasswake Pulse Reach through Stone, Water and Air
+  - Glasswake Surround Answering
+  - Glasswake Copper-Edge Barnacles
+  - Glasswake Slate-Terns
 themes:
   - residual resonance
   - maritime echo

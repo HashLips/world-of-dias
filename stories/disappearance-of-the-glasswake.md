@@ -13,6 +13,8 @@ related:
   - Prime Relics
   - Lumira Sands
   - Wabet
+  - The Glasswake Hands in Two Lists
+  - Three Tellings of the First Finding
 themes:
   - lost vessel
   - fracture hinge
